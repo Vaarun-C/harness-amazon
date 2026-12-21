@@ -1,3 +1,5 @@
+Hand mechanical work to a Haiku subagent, and only go deep yourself on hard tasks
+
 # Amazon bets harness
 
 Goal: 100 orders/day on Amazon.in (account eshwar) by February 2027. A bet is one Nayaglobal variant listed
