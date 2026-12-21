@@ -168,7 +168,7 @@ def product_type(keywords: str) -> str:
 @mcp.tool()
 def list_bet(variant_id: str, draft: dict) -> dict:
     """Publish a queued bet. draft: title, bullets (5), description, keywords, hsn, product_type, optional weight_g and
-    extra (attribute name -> list of values, e.g. color, size, item_length_width_height). Runs Amazon's preview first."""
+    extra (attribute name -> list of values, e.g. color, size, item_length_width_height), brand when the rule picks wrong. Runs Amazon's preview first."""
     items = bets.load()
     bet = next((b for b in items if b["variant_id"] == variant_id), None)
     if not bet or not bet.get("photos"):
@@ -185,7 +185,7 @@ def list_bet(variant_id: str, draft: dict) -> dict:
         bets.save(items)
         return {"state": "failed", "reason": "gone from Nayaglobal"}
     draft.setdefault("weight_g", round((bet.get("weight_kg") or bet["kg"]) * 1000))
-    brand = amazon.brand({"top": bet.get("category", "")}, bet["title"])
+    brand = draft.get("brand") or amazon.brand({"top": bet.get("category", "")}, bet["title"])
     attributes = amazon.listing_attributes(variant_id, draft, brand, bet["asp"], images.upload(bet["photos"]))
     errors = amazon.errors(amazon.put_listing(variant_id, draft["product_type"], attributes, preview=True))
     if errors:

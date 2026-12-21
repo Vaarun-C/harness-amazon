@@ -171,3 +171,11 @@ def test_features_photo_goes_in_the_variant_folder(tmp_path, monkeypatch):
     monkeypatch.setattr(drawn, "features_image", lambda items, out: str(out))
     items = [{"photo": "a.jpg", "title": "Rim", "text": "Thick"}]
     assert server.features_photo("v1", items) == str(tmp_path / "v1" / "features.jpg")
+
+
+def test_list_bet_uses_draft_brand(store):
+    path, _ = store
+    server.save_photo_verdict("V1", ["main.jpg"], "clean")
+    server.save_demand(["V1"], "big sales")
+    server.list_bet("V1", {**DRAFT, "brand": "BLUEGEARS"})
+    assert saved(path)[0]["brand"] == "BLUEGEARS"
