@@ -1,3 +1,5 @@
+import time
+
 import httpx
 
 from .config import env
@@ -10,11 +12,15 @@ class Gone(Exception):
 
 
 def call(path, body):
-    reply = httpx.post(URL + path, json={"destination": {"country": "IN"}, **body},
-                       headers={"Authorization": "Bearer " + env("NAYAGLOBAL_API_KEY")}, timeout=60)
-    if reply.status_code == 404:
-        raise Gone(body)
-    data = reply.json()
+    for wait in (5, 15, 30, 60, 120, 240):
+        reply = httpx.post(URL + path, json={"destination": {"country": "IN"}, **body},
+                           headers={"Authorization": "Bearer " + env("NAYAGLOBAL_API_KEY")}, timeout=60)
+        if reply.status_code == 404:
+            raise Gone(body)
+        data = reply.json()
+        if (data.get("error") or {}).get("code") != "RATE_LIMITED":
+            break
+        time.sleep(wait)
     if not data.get("success"):
         raise RuntimeError(f"Nayaglobal {path}: {data.get('error')}")
     return data["data"]

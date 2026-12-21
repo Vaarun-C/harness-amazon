@@ -79,3 +79,17 @@ def test_404_with_html_body_is_gone(monkeypatch):
 def test_cheap_caps_each_query(fake):
     result = funnel.cheap(["x", "y"], target=100, existing=[], per_query=2)
     assert [v["id"] for v in result["kept"]] == ["V6", "V4"]
+
+
+def test_rate_limit_waits_and_retries(monkeypatch):
+    replies = [{"success": False, "error": {"code": "RATE_LIMITED"}}, {"success": True, "data": {"ok": 1}}]
+
+    class Reply:
+        status_code = 429
+        def json(self):
+            return replies.pop(0)
+    waits = []
+    monkeypatch.setattr(nayaglobal.httpx, "post", lambda *a, **k: Reply())
+    monkeypatch.setattr(nayaglobal, "env", lambda n: "k")
+    monkeypatch.setattr(nayaglobal.time, "sleep", waits.append)
+    assert nayaglobal.call("/products/detail", {"product_id": "P"}) == {"ok": 1} and waits
