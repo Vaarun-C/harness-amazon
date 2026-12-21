@@ -195,6 +195,8 @@ def list_bet(variant_id: str, draft: dict) -> dict:
         return {"refused": f"bet is already {bet['state']}"}
     if not bet.get("notes"):
         return {"refused": "no demand notes saved"}
+    if not 900 <= len(draft["description"]) <= 1100:
+        return {"refused": f"description is {len(draft['description'])} characters; R51 wants 900-1,100"}
     issues = images.qa_main(bet["photos"][0])
     if issues:
         return {"refused": "main image: " + ", ".join(issues)}

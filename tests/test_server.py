@@ -11,7 +11,7 @@ TOOLS = {"cheap_funnel", "candidates", "variant_photos", "photo_grid", "prep_pho
          "enhance_bet", "bets_find", "bets_summary", "claude_usage", "next_batch", "size_photo", "box_photo", "features_photo",
          "required_attributes"}
 
-DRAFT = {"title": "BlueSailor Box", "bullets": ["a"] * 5, "description": "d", "keywords": "k", "hsn": "1",
+DRAFT = {"title": "BlueSailor Box", "bullets": ["a"] * 5, "description": "d" * 1000, "keywords": "k", "hsn": "1",
          "weight_g": 100, "product_type": "HOME"}
 
 
@@ -199,3 +199,11 @@ def test_next_batch_skips_terms_that_sell_little(tmp_path, monkeypatch):
 def test_required_attributes_lists_what_the_draft_must_add(monkeypatch):
     monkeypatch.setattr(amazon, "required", lambda pt, listing: ["item_name", "brand", "fabric_type", "pattern"])
     assert server.required_attributes("PILLOW") == ["fabric_type", "pattern"]
+
+
+def test_list_bet_refuses_short_description(store):
+    path, sent = store
+    server.save_photo_verdict("V1", ["main.jpg"], "clean")
+    server.save_demand(["V1"], "sells")
+    assert "R51" in server.list_bet("V1", DRAFT | {"description": "short"})["refused"]
+    assert sent == []
