@@ -207,3 +207,13 @@ def test_list_bet_refuses_short_description(store):
     server.save_demand(["V1"], "sells")
     assert "R51" in server.list_bet("V1", DRAFT | {"description": "short"})["refused"]
     assert sent == []
+
+
+def test_photo_verdict_keeps_scratch_images_in_work(store, tmp_path, monkeypatch):
+    monkeypatch.setattr(images, "WORK", tmp_path / "work")
+    scratch = tmp_path / "scratch" / "main.jpg"
+    scratch.parent.mkdir()
+    scratch.write_bytes(b"jpg")
+    server.save_photo_verdict("V1", [str(scratch)], "ok")
+    [kept] = bets.load()[0]["photos"]
+    assert kept == str(tmp_path / "work" / "V1" / "final" / "01.jpg") and open(kept, "rb").read() == b"jpg"

@@ -1,5 +1,7 @@
 import json
 import os
+import shutil
+from pathlib import Path
 from datetime import date, timedelta
 
 from mcp.server.mcpserver import MCPServer
@@ -134,13 +136,23 @@ def ai_edit(prompt: str, refs: list[str], out: str) -> dict:
     return images.ai_edit(prompt, refs, out)
 
 
+def _keep(variant_id, i, path):
+    # images built in a scratch dir would be lost on reboot before list_bet uploads them
+    if Path(path).resolve().is_relative_to(images.WORK.resolve()) or not Path(path).exists():
+        return path
+    dest = images.WORK / variant_id / "final" / f"{i + 1:02d}{Path(path).suffix}"
+    dest.parent.mkdir(parents=True, exist_ok=True)
+    shutil.copy(path, dest)
+    return str(dest)
+
+
 @mcp.tool()
 def save_photo_verdict(variant_id: str, photos: list[str], notes: str) -> dict:
     """Record that a variant passed the photo review, with its final images in order (main first). Adds a queued bet."""
     v = _variant(variant_id)
     if not v:
         return {"refused": f"{variant_id} is not in the last cheap_funnel run"}
-    fields = {"photos": photos, "photo_notes": notes}
+    fields = {"photos": [_keep(variant_id, i, p) for i, p in enumerate(photos)], "photo_notes": notes}
     with bets.edit() as items:
         if not bets.add(items, {"variant_id": v["id"], "product_id": v["product_id"], "title": v["title"], "asp": v["asp"],
                                 "kg": v["kg"], "weight_kg": v.get("weight_kg"), "category": v.get("category", {}).get("top", ""), **fields}):
