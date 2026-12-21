@@ -5575,6 +5575,9 @@
   "asp": 380,
   "cancels": 0,
   "category": "Office Products",
+  "checks": [
+   "estimated dimensions: roll 3.5 x 3.5 x 1.5 cm guessed from the photos (data gives only 15 mm x 5 m and 20 g); three near-identical foil colour variants (gold, silver, rose gold) listed as separate bets with different titles"
+  ],
   "created": "2026-12-21",
   "history": [],
   "kg": 0.02,
@@ -5601,6 +5604,9 @@
   "asp": 380,
   "cancels": 0,
   "category": "Office Products",
+  "checks": [
+   "estimated dimensions: roll 3.5 x 3.5 x 1.5 cm guessed from the photos (data gives only 15 mm x 5 m and 20 g); three near-identical foil colour variants (gold, silver, rose gold) listed as separate bets with different titles"
+  ],
   "created": "2026-12-21",
   "history": [],
   "kg": 0.02,
@@ -5627,6 +5633,9 @@
   "asp": 380,
   "cancels": 0,
   "category": "Office Products",
+  "checks": [
+   "estimated dimensions: roll 3.5 x 3.5 x 1.5 cm guessed from the photos (data gives only 15 mm x 5 m and 20 g); three near-identical foil colour variants (gold, silver, rose gold) listed as separate bets with different titles"
+  ],
   "created": "2026-12-21",
   "history": [],
   "kg": 0.02,
@@ -6011,6 +6020,9 @@
   "asp": 1010,
   "cancels": 0,
   "category": "Sports, Fitness & Outdoors",
+  "checks": [
+   "estimated dimensions: 22 x 13 cm wrist strengthener from the photos (data has none); estimated weight 300 g (single) / 700 g (set) because the API weight is a 0.001 kg placeholder: the ASP (Rs 1,010 / 1,913) was priced on that weight, so it may be low; ASP is also far above competitors (median Rs 179)"
+  ],
   "created": "2026-12-21",
   "history": [],
   "kg": 0.001,
@@ -6036,6 +6048,9 @@
   "asp": 1913,
   "cancels": 0,
   "category": "Sports, Fitness & Outdoors",
+  "checks": [
+   "estimated dimensions: 22 x 13 cm wrist strengthener from the photos (data has none); estimated weight 300 g (single) / 700 g (set) because the API weight is a 0.001 kg placeholder: the ASP (Rs 1,010 / 1,913) was priced on that weight, so it may be low; ASP is also far above competitors (median Rs 179)"
+  ],
   "created": "2026-12-21",
   "history": [],
   "kg": 0.001,
@@ -6061,6 +6076,9 @@
   "asp": 611,
   "cancels": 0,
   "category": "Sports, Fitness & Outdoors",
+  "checks": [
+   "pack count unsure: listed as 1 wristband (API weight 18-49 g); item height set to 8 cm because the spec only says 8*8 cm; ASP Rs 567-611 vs competitors median Rs 149; near-identical colour variants (title and colour differ)"
+  ],
   "created": "2026-12-21",
   "history": [],
   "kg": 0.049,
@@ -6086,6 +6104,9 @@
   "asp": 611,
   "cancels": 0,
   "category": "Sports, Fitness & Outdoors",
+  "checks": [
+   "pack count unsure: listed as 1 wristband (API weight 18-49 g); item height set to 8 cm because the spec only says 8*8 cm; ASP Rs 567-611 vs competitors median Rs 149; near-identical colour variants (title and colour differ)"
+  ],
   "created": "2026-12-21",
   "history": [],
   "kg": 0.049,
@@ -6111,6 +6132,10 @@
   "asp": 567,
   "cancels": 0,
   "category": "Sports, Fitness & Outdoors",
+  "checks": [
+   "pack count unsure: listed as 1 wristband (API weight 18-49 g); item height set to 8 cm because the spec only says 8*8 cm; ASP Rs 567-611 vs competitors median Rs 149; near-identical colour variants (title and colour differ)",
+   "estimated dimensions: grey variant has no size spec; 8 x 8 cm assumed from the other colours of the same product and drawn on the size image"
+  ],
   "created": "2026-12-21",
   "history": [],
   "kg": 0.049,
@@ -6131,5 +6156,145 @@
   "variant_id": "101000023024900001",
   "visits": 0,
   "weight_kg": 0.018
+ },
+ {
+  "asp": 493,
+  "cancels": 0,
+  "category": "Office Products",
+  "checks": [
+   "unsure pack count: supplier lists '4 m 12 pieces' and '4 m 15 pieces' but this variant has no options; 12 flags / 35 g assumed from the description and photos. Our ASP Rs 493 vs competitors median Rs 187"
+  ],
+  "created": "2026-12-21",
+  "history": [],
+  "kg": 0.035,
+  "kind": "new",
+  "n": 129,
+  "notes": "Keepa 'birthday banner' Amazon.in: 20 sellers, about 4,650 units a month, best rank 2,957, median price Rs 187. Our ASP Rs 493 is above competitors but the kind sells well over Varun's 500/month bar; pastel linen bunting is a decor niche within it.",
+  "orders": 0,
+  "photo_notes": "Main is the real white-background photo of the 12-flag garland (already_white, padded). 2 and 3 are real lay-flat photos of the same garland, 4 is a close-up of the linen-look flags. Variant 1's own listing photo of 3 darker strands was dropped (different garland). Flag size 12.5 x 17 cm and 4 m length from the supplier description.",
+  "photos": [
+   "/private/tmp/claude-501/s/227104299381/scratchpad/craft/bun_main.jpg",
+   "/Users/varun/base/harness-amazon/work/1010000110592/clean/cc0f5a0a3d2c.jpg",
+   "/Users/varun/base/harness-amazon/work/1010000110592/clean/bb35a017381b.jpg",
+   "/Users/varun/base/harness-amazon/work/1010000110592/clean/246bbc0d4440.jpg"
+  ],
+  "product_id": "1010000110592",
+  "state": "queued",
+  "title": "6 color imitation linen flag colorful wedding decoration Christmas birthday party banner pull flag linen cloth pennant factory",
+  "variant_id": "101000011059200001",
+  "visits": 0,
+  "weight_kg": 0.035
+ },
+ {
+  "asp": 1392,
+  "cancels": 0,
+  "category": "Office Products",
+  "checks": [
+   "price doubt: ASP Rs 720-1,622 vs competitor median Rs 197 for sketchbooks; four sizes (16K, A4, A5, A6) share one main photo and differ only in size/title (near-duplicate risk); dimensions are the API's (may be package); main photo has a faint inpaint smudge at the bottom right corner; paper weight 160 GSM / 30 sheets from the supplier's spec"
+  ],
+  "created": "2026-12-21",
+  "history": [],
+  "kg": 0.31,
+  "kind": "new",
+  "n": 130,
+  "notes": "Keepa 'sketchbook' Amazon.in: 20 sellers, about 6,900 units a month, best rank 40, median price Rs 197. Our ASP is much higher (A4 Rs 1,622, 16K Rs 1,392, A5 Rs 1,067, A6 Rs 720) but the kind sells far above Varun's 500/month bar.",
+  "orders": 0,
+  "photo_notes": "Main is the supplier's white-background photo of the kraft top-coil sketchbook (Chinese watermark already painted out; a faint smudge remains near the bottom right corner). 2 is the supplier lifestyle photo cropped above its banner (shows all four sizes, this size included), 3 is a drawn size image from the API dimensions, 4 a close-up of the paper pages. Same main photo for every size, sizes differ in size image, title and weight.",
+  "photos": [
+   "/private/tmp/claude-501/s/227104299381/scratchpad/craft/sk_main.jpg",
+   "/private/tmp/claude-501/s/227104299381/scratchpad/craft/sk_life.jpg",
+   "/Users/varun/base/harness-amazon/work/101000057840000001/size.jpg",
+   "/private/tmp/claude-501/s/227104299381/scratchpad/craft/sk_pages.jpg"
+  ],
+  "product_id": "1010000578400",
+  "state": "queued",
+  "title": "A4 Coil Sketch Book Art Student Picture Book A5 Toddler Sketch Book Wholesale 8K Watercolor Painting Book Gouache Paper",
+  "variant_id": "101000057840000001",
+  "visits": 0,
+  "weight_kg": 0.31
+ },
+ {
+  "asp": 1622,
+  "cancels": 0,
+  "category": "Office Products",
+  "checks": [
+   "price doubt: ASP Rs 720-1,622 vs competitor median Rs 197 for sketchbooks; four sizes (16K, A4, A5, A6) share one main photo and differ only in size/title (near-duplicate risk); dimensions are the API's (may be package); main photo has a faint inpaint smudge at the bottom right corner; paper weight 160 GSM / 30 sheets from the supplier's spec"
+  ],
+  "created": "2026-12-21",
+  "history": [],
+  "kg": 0.385,
+  "kind": "new",
+  "n": 131,
+  "notes": "Keepa 'sketchbook' Amazon.in: 20 sellers, about 6,900 units a month, best rank 40, median price Rs 197. Our ASP is much higher (A4 Rs 1,622, 16K Rs 1,392, A5 Rs 1,067, A6 Rs 720) but the kind sells far above Varun's 500/month bar.",
+  "orders": 0,
+  "photo_notes": "Main is the supplier's white-background photo of the kraft top-coil sketchbook (Chinese watermark already painted out; a faint smudge remains near the bottom right corner). 2 is the supplier lifestyle photo cropped above its banner (shows all four sizes, this size included), 3 is a drawn size image from the API dimensions, 4 a close-up of the paper pages. Same main photo for every size, sizes differ in size image, title and weight.",
+  "photos": [
+   "/private/tmp/claude-501/s/227104299381/scratchpad/craft/sk_main.jpg",
+   "/private/tmp/claude-501/s/227104299381/scratchpad/craft/sk_life.jpg",
+   "/Users/varun/base/harness-amazon/work/101000057840000002/size.jpg",
+   "/private/tmp/claude-501/s/227104299381/scratchpad/craft/sk_pages.jpg"
+  ],
+  "product_id": "1010000578400",
+  "state": "queued",
+  "title": "A4 Coil Sketch Book Art Student Picture Book A5 Toddler Sketch Book Wholesale 8K Watercolor Painting Book Gouache Paper",
+  "variant_id": "101000057840000002",
+  "visits": 0,
+  "weight_kg": 0.385
+ },
+ {
+  "asp": 1067,
+  "cancels": 0,
+  "category": "Office Products",
+  "checks": [
+   "price doubt: ASP Rs 720-1,622 vs competitor median Rs 197 for sketchbooks; four sizes (16K, A4, A5, A6) share one main photo and differ only in size/title (near-duplicate risk); dimensions are the API's (may be package); main photo has a faint inpaint smudge at the bottom right corner; paper weight 160 GSM / 30 sheets from the supplier's spec"
+  ],
+  "created": "2026-12-21",
+  "history": [],
+  "kg": 0.21,
+  "kind": "new",
+  "n": 132,
+  "notes": "Keepa 'sketchbook' Amazon.in: 20 sellers, about 6,900 units a month, best rank 40, median price Rs 197. Our ASP is much higher (A4 Rs 1,622, 16K Rs 1,392, A5 Rs 1,067, A6 Rs 720) but the kind sells far above Varun's 500/month bar.",
+  "orders": 0,
+  "photo_notes": "Main is the supplier's white-background photo of the kraft top-coil sketchbook (Chinese watermark already painted out; a faint smudge remains near the bottom right corner). 2 is the supplier lifestyle photo cropped above its banner (shows all four sizes, this size included), 3 is a drawn size image from the API dimensions, 4 a close-up of the paper pages. Same main photo for every size, sizes differ in size image, title and weight.",
+  "photos": [
+   "/private/tmp/claude-501/s/227104299381/scratchpad/craft/sk_main.jpg",
+   "/private/tmp/claude-501/s/227104299381/scratchpad/craft/sk_life.jpg",
+   "/Users/varun/base/harness-amazon/work/101000057840000003/size.jpg",
+   "/private/tmp/claude-501/s/227104299381/scratchpad/craft/sk_pages.jpg"
+  ],
+  "product_id": "1010000578400",
+  "state": "queued",
+  "title": "A4 Coil Sketch Book Art Student Picture Book A5 Toddler Sketch Book Wholesale 8K Watercolor Painting Book Gouache Paper",
+  "variant_id": "101000057840000003",
+  "visits": 0,
+  "weight_kg": 0.21
+ },
+ {
+  "asp": 720,
+  "cancels": 0,
+  "category": "Office Products",
+  "checks": [
+   "price doubt: ASP Rs 720-1,622 vs competitor median Rs 197 for sketchbooks; four sizes (16K, A4, A5, A6) share one main photo and differ only in size/title (near-duplicate risk); dimensions are the API's (may be package); main photo has a faint inpaint smudge at the bottom right corner; paper weight 160 GSM / 30 sheets from the supplier's spec"
+  ],
+  "created": "2026-12-21",
+  "history": [],
+  "kg": 0.088,
+  "kind": "new",
+  "n": 133,
+  "notes": "Keepa 'sketchbook' Amazon.in: 20 sellers, about 6,900 units a month, best rank 40, median price Rs 197. Our ASP is much higher (A4 Rs 1,622, 16K Rs 1,392, A5 Rs 1,067, A6 Rs 720) but the kind sells far above Varun's 500/month bar.",
+  "orders": 0,
+  "photo_notes": "Main is the supplier's white-background photo of the kraft top-coil sketchbook (Chinese watermark already painted out; a faint smudge remains near the bottom right corner). 2 is the supplier lifestyle photo cropped above its banner (shows all four sizes, this size included), 3 is a drawn size image from the API dimensions, 4 a close-up of the paper pages. Same main photo for every size, sizes differ in size image, title and weight.",
+  "photos": [
+   "/private/tmp/claude-501/s/227104299381/scratchpad/craft/sk_main.jpg",
+   "/private/tmp/claude-501/s/227104299381/scratchpad/craft/sk_life.jpg",
+   "/Users/varun/base/harness-amazon/work/101000057840000005/size.jpg",
+   "/private/tmp/claude-501/s/227104299381/scratchpad/craft/sk_pages.jpg"
+  ],
+  "product_id": "1010000578400",
+  "state": "queued",
+  "title": "A4 Coil Sketch Book Art Student Picture Book A5 Toddler Sketch Book Wholesale 8K Watercolor Painting Book Gouache Paper",
+  "variant_id": "101000057840000005",
+  "visits": 0,
+  "weight_kg": 0.088
  }
 ]
