@@ -22,7 +22,8 @@ def reject(variant):
     ok, reason = price.viable(variant)
     if not ok:
         return reason
-    reason = rules.text_reject(variant["title"] + " " + " ".join(map(str, variant["options"].values())))
+    material = " ".join(map(str, (variant.get("attributes") or {}).get("Material") or []))
+    reason = rules.text_reject(" ".join([variant["title"], *map(str, variant["options"].values()), material]))
     if reason:
         return reason
     if len({variant.get("image"), *(variant.get("images") or [])} - {"", None}) < MIN_PHOTOS:

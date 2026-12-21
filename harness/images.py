@@ -175,6 +175,9 @@ def qa_main(path):
         issues.append("tight")
     if max(fw, fh) < 0.45:
         issues.append("small")
+    # judge the outline only: fill the silhouette so thin lines inside clear products don't count as ragged
+    contours, _ = cv2.findContours(m.astype(np.uint8), cv2.RETR_EXTERNAL, cv2.CHAIN_APPROX_NONE)
+    m = cv2.drawContours(np.zeros(m.shape, np.uint8), contours, -1, 1, cv2.FILLED).astype(bool)
     opened = cv2.morphologyEx(m.astype(np.uint8), cv2.MORPH_OPEN, np.ones((3, 3), np.uint8)).astype(bool)
     if (m & ~opened).sum() > 0.012 * m.sum():
         issues.append("ragged_edge")
