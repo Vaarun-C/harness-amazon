@@ -1,4 +1,5 @@
 import json
+import os
 from datetime import date, timedelta
 
 from mcp.server.mcpserver import MCPServer
@@ -62,7 +63,9 @@ def check_main(path: str) -> list[str]:
 
 @mcp.tool()
 def ai_edit(prompt: str, refs: list[str], out: str) -> dict:
-    """Paid AI image edit grounded on real photos (recolouring). Capped at AI_IMAGE_CAP_USD in total."""
+    """Paid AI image edit grounded on real photos (recolouring). Not implemented yet: needs OPENROUTER_API_KEY."""
+    if not os.environ.get("OPENROUTER_API_KEY"):
+        return {"refused": "not implemented yet: no OpenRouter key. Drop variants with no real photo of their colour."}
     return images.ai_edit(prompt, refs, out)
 
 

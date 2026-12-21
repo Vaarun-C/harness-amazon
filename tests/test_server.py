@@ -126,3 +126,9 @@ def test_list_bet_refuses_live_bet(store):
     sent.clear()
     assert "live" in server.list_bet("V1", DRAFT)["refused"]
     assert sent == []
+
+
+def test_ai_edit_not_implemented_without_key(monkeypatch):
+    monkeypatch.delenv("OPENROUTER_API_KEY", raising=False)
+    monkeypatch.setattr(images, "ai_edit", lambda *a: pytest.fail("no AI call expected"))
+    assert "not implemented yet" in server.ai_edit("make it red", [], "o.png")["refused"]

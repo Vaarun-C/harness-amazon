@@ -24,8 +24,9 @@ orders, cancels and the notes saying why we bet. Don't guess numbers; they come 
    - Chinese text elsewhere: `photo_grid`, then `prep_photo` with inpaint boxes or a crop, or drop that photo.
    - Main: a photo in `already_white` goes through `prep_photo(mode="pad")`; otherwise `mode="cutout"`.
      `check_main` must return []. Look at every built image yourself.
-   - No real photo of the sold colour: `ai_edit` from the real photos (say which part carries the colour), then
-     pad it and say "AI-edited image" in the notes. The spend cap stops it at $10.
+   - No real photo of the sold colour: drop the variant. (`ai_edit` recolouring is not implemented yet: no
+     OpenRouter key. When it is, use it from the real photos, say which part carries the colour, then
+     pad it and say "AI-edited image" in the notes. The spend cap stops it at $10.)
    - Fewer than 4 good images: drop. Otherwise `save_photo_verdict(variant_id, [main, ...], notes)`.
 5. Demand, last and only for survivors (Keepa is slow: one search per product, share terms across similar ones):
    `demand(term)`. Our formula prices us above competitors, so "cheaper" is never the reason. Bet when it fills a
