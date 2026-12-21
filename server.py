@@ -1,0 +1,192 @@
+import json
+import os
+from datetime import date, timedelta
+
+from mcp.server.mcpserver import MCPServer
+
+from harness import amazon, bets, funnel, images, judge, keepa, nayaglobal, rules as rulebook
+from harness.config import ROOT
+
+mcp = MCPServer("bets")
+SNAPSHOTS = ROOT / "snapshots"
+LATEST = funnel.RUNS / "latest-cheap.json"
+
+
+def _kept():
+    return json.loads(LATEST.read_text())["kept"] if LATEST.exists() else []
+
+
+def _variant(variant_id):
+    return next((v for v in _kept() if v["id"] == variant_id), None)
+
+
+@mcp.tool()
+def cheap_funnel(queries: list[str], target: int = 5000) -> dict:
+    """Pull Nayaglobal variants for search terms and drop those failing price, weight, banned kinds, brands or already bet."""
+    result = funnel.cheap(queries, target)
+    LATEST.write_text(json.dumps(result, ensure_ascii=False))
+    return {"kept": len(result["kept"]), "dropped": result["dropped"], "file": str(LATEST)}
+
+
+@mcp.tool()
+def candidates(start: int = 0, count: int = 50) -> list[dict]:
+    """Page through the last cheap_funnel's kept variants."""
+    keys = ("id", "product_id", "title", "options", "asp", "kg", "check_logo", "weight_doubt", "category")
+    return [{k: v.get(k) for k in keys} | {"photos": len(v["images"])} for v in _kept()[start:start + count]]
+
+
+@mcp.tool()
+def variant_photos(variant_id: str) -> dict:
+    """Download a candidate's photos; returns their paths, one numbered collage to look at, and which are already on white."""
+    paths = images.fetch(_variant(variant_id))
+    return {"photos": paths, "sheet": images.sheet(paths), "already_white": [p for p in paths if images.is_white(p)]}
+
+
+@mcp.tool()
+def photo_grid(path: str) -> str:
+    """Draw a labelled grid over a photo to read crop and inpaint boxes as fractions."""
+    return images.grid(path)
+
+
+@mcp.tool()
+def prep_photo(src: str, out: str, mode: str = "cutout", crop: list[float] | None = None,
+               inpaint: list[list[float]] | None = None, fill: float = 0.85) -> dict:
+    """Erase boxes, crop, then 'pad' a photo already on white or 'cutout' onto white. 1600x1600."""
+    return images.prep(src, out, mode, crop, inpaint or [], fill)
+
+
+@mcp.tool()
+def check_main(path: str) -> list[str]:
+    """Automatic main-image check: empty list means it passes."""
+    return images.qa_main(path)
+
+
+@mcp.tool()
+def ai_edit(prompt: str, refs: list[str], out: str) -> dict:
+    """Paid AI image edit grounded on real photos (recolouring). Not implemented yet: needs OPENROUTER_API_KEY."""
+    if not os.environ.get("OPENROUTER_API_KEY"):
+        return {"refused": "not implemented yet: no OpenRouter key. Drop variants with no real photo of their colour."}
+    return images.ai_edit(prompt, refs, out)
+
+
+@mcp.tool()
+def save_photo_verdict(variant_id: str, photos: list[str], notes: str) -> dict:
+    """Record that a variant passed the photo review, with its final images in order (main first). Adds a queued bet."""
+    v = _variant(variant_id)
+    if not v:
+        return {"refused": f"{variant_id} is not in the last cheap_funnel run"}
+    items = bets.load()
+    fields = {"photos": photos, "photo_notes": notes}
+    if not bets.add(items, {"variant_id": v["id"], "product_id": v["product_id"], "title": v["title"], "asp": v["asp"],
+                            "kg": v["kg"], "weight_kg": v.get("weight_kg"), "category": v.get("category", {}).get("top", ""), **fields}):
+        bets.update(items, v["id"], **fields)
+    bets.save(items)
+    return {"queued": v["id"]}
+
+
+@mcp.tool()
+def demand(term: str) -> dict:
+    """Keepa facts for a search term on Amazon.in: competing products, monthly units, best rank, prices. Slow: use once per product."""
+    return keepa.demand(term)
+
+
+@mcp.tool()
+def save_demand(variant_ids: list[str], notes: str) -> dict:
+    """Write the demand verdict and its reasons (sellers, monthly units, rank, our ASP vs theirs) into queued bets."""
+    items = bets.load()
+    for vid in variant_ids:
+        bets.update(items, vid, notes=notes)
+    bets.save(items)
+    return {"saved": variant_ids}
+
+
+@mcp.tool()
+def rules() -> str:
+    """The team's listing rules. Read before judging photos or writing a listing."""
+    return rulebook.rules_text()
+
+
+@mcp.tool()
+def product_type(keywords: str) -> str:
+    """Amazon product type for a few keywords."""
+    return amazon.product_type(keywords)
+
+
+@mcp.tool()
+def list_bet(variant_id: str, draft: dict) -> dict:
+    """Publish a queued bet. draft: title, bullets (5), description, keywords, hsn, product_type, optional weight_g and
+    extra (attribute name -> list of values, e.g. color, size, item_length_width_height). Runs Amazon's preview first."""
+    items = bets.load()
+    bet = next((b for b in items if b["variant_id"] == variant_id), None)
+    if not bet or not bet.get("photos"):
+        return {"refused": "no photo verdict saved"}
+    if bet["state"] not in ("queued", "failed"):
+        return {"refused": f"bet is already {bet['state']}"}
+    if not bet.get("notes"):
+        return {"refused": "no demand notes saved"}
+    issues = images.qa_main(bet["photos"][0])
+    if issues:
+        return {"refused": "main image: " + ", ".join(issues)}
+    if not nayaglobal.still_there(bet["product_id"], variant_id):
+        bets.update(items, variant_id, state="failed", reason="gone from Nayaglobal")
+        bets.save(items)
+        return {"state": "failed", "reason": "gone from Nayaglobal"}
+    draft.setdefault("weight_g", round((bet.get("weight_kg") or bet["kg"]) * 1000))
+    brand = amazon.brand({"top": bet.get("category", "")}, bet["title"])
+    attributes = amazon.listing_attributes(variant_id, draft, brand, bet["asp"], images.upload(bet["photos"]))
+    errors = amazon.errors(amazon.put_listing(variant_id, draft["product_type"], attributes, preview=True))
+    if errors:
+        bets.update(items, variant_id, last_errors=errors)
+        bets.save(items)
+        return {"errors": errors}
+    errors = amazon.errors(amazon.put_listing(variant_id, draft["product_type"], attributes))
+    state = "failed" if errors else "live"
+    bets.update(items, variant_id, state=state, last_errors=errors, brand=brand, sku=variant_id, listed_title=draft["title"],
+                live_on=date.today().isoformat())
+    bets.save(items)
+    return {"state": state, "errors": errors}
+
+
+@mcp.tool()
+def enhance_candidates(limit: int = 100) -> list[dict]:
+    """Listings in the account with visits but no orders in the last 30 days, most visited first."""
+    end = date.today()
+    sessions = amazon.traffic((end - timedelta(days=30)).isoformat(), end.isoformat())
+    sold = {o["sku"] for o in amazon.orders_since((end - timedelta(days=30)).isoformat()) if o["status"] != "Canceled"}
+    taken = {judge.sku(b) for b in bets.load()}
+    visited = sorted((a for a, n in sessions.items() if n), key=lambda a: -sessions[a])
+    skus = amazon.skus_for(visited[:limit * 2])
+    rows = [{"sku": skus[a], "asin": a, "visits": sessions[a]} for a in visited if a in skus and skus[a] not in sold | taken]
+    return rows[:limit]
+
+
+@mcp.tool()
+def enhance_bet(sku: str, product_type: str, patches: list[dict], notes: str) -> dict:
+    """Rework an existing listing (any part). Saves a snapshot first, previews, then patches. Never change its brand (R94)."""
+    SNAPSHOTS.mkdir(exist_ok=True)
+    (SNAPSHOTS / f"{sku}-{date.today()}.json").write_text(json.dumps(amazon.listing(sku), ensure_ascii=False))
+    errors = amazon.errors(amazon.patch_listing(sku, product_type, patches, preview=True))
+    if errors:
+        return {"errors": errors}
+    errors = amazon.errors(amazon.patch_listing(sku, product_type, patches))
+    items = bets.load()
+    bets.add(items, {"variant_id": sku, "sku": sku, "kind": "enhance", "notes": notes, "title": sku})
+    bets.update(items, sku, state="failed" if errors else "live", live_on=date.today().isoformat(), last_errors=errors)
+    bets.save(items)
+    return {"state": "failed" if errors else "live", "errors": errors}
+
+
+@mcp.tool()
+def bets_find(text: str) -> list[dict]:
+    """Find bets by number, variant id, SKU, ASIN or title words."""
+    return bets.find(bets.load(), text)
+
+
+@mcp.tool()
+def bets_summary() -> dict:
+    """Counts by state, kind and category, and orders per day over the last 30 days against the 100/day goal."""
+    return bets.summary(bets.load())
+
+
+if __name__ == "__main__":
+    mcp.run()

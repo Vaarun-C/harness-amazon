@@ -1,0 +1,49 @@
+# Amazon bets harness
+
+Goal: 100 orders/day on Amazon.in (account eshwar) by February 2027. A bet is one Nayaglobal variant listed
+(`new`) or one existing listing reworked (`enhance`). Bets are experiments: never kill one. Losers are flagged in
+the tracker; for winners, add up to 3 similar variants as new bets. Read `rules` (the tool) before any photo or
+listing work. Code style: KISS, DRY, no docstrings, short comments only where non-obvious.
+
+## Keeping bets.json in step
+`git pull --rebase` before any work that changes bets, and commit and push `bets.json` after each batch of
+`list_bet`, `enhance_bet` or `save_*` calls. The nightly task commits it too.
+
+## Answering "how's my bet doing?"
+`bets_find` (number, variant id, SKU, ASIN or title words) or `bets_summary`. Report state, days live, visits,
+orders, cancels and the notes saying why we bet. Don't guess numbers; they come from SP-API nightly.
+
+## A selection run (always end with 500 or more viable bets, never fewer)
+1. Pick categories and search terms; write why in `runs/<date>-plan.md`.
+2. `cheap_funnel(terms, 5000)` drops price (ASP < 3000), weight, banned kinds, protected brands, existing bets.
+3. `candidates` pages through the rest. Text check against the rules: drop what breaks one (batteries, wireless,
+   mains without BIS, worn jewellery, famous designs, children's toys; pet toys are fine).
+4. Photos, per variant: `variant_photos`, then look at the sheet (Read the image).
+   - Any brand logo (including `check_logo`'s name) on product, print or packaging: drop the product.
+   - Photos don't show this variant: drop the variant. Chinese printed on the product itself: drop.
+   - Chinese text elsewhere: `photo_grid`, then `prep_photo` with inpaint boxes or a crop, or drop that photo.
+   - Main: a photo in `already_white` goes through `prep_photo(mode="pad")`; otherwise `mode="cutout"`.
+     `check_main` must return []. Look at every built image yourself.
+   - No real photo of the sold colour: drop the variant. (`ai_edit` recolouring is not implemented yet: no
+     OpenRouter key. When it is, use it from the real photos, say which part carries the colour, then
+     pad it and say "AI-edited image" in the notes. The spend cap stops it at $10.)
+   - Fewer than 4 good images: drop. Otherwise `save_photo_verdict(variant_id, [main, ...], notes)`.
+5. Demand, last and only for survivors (Keepa is slow: one search per product, share terms across similar ones):
+   `demand(term)`. Our formula prices us above competitors, so "cheaper" is never the reason. Bet when it fills a
+   niche (few similar products, little supply) or the kind of product sells big anyway. Otherwise drop it.
+   `save_demand(ids, notes)` with the reasons: sellers, monthly units, best rank, our ASP against theirs.
+6. `list_bet(variant_id, draft)`: title (starts with the brand: BLUETAILS animal products, BLUEGEARS car and bike,
+   BlueSailor everything else), 5 bullets, ~1,000-character description, search terms, HSN, `product_type`,
+   and `extra` for colour, size, dimensions. Fix preview errors and call again.
+7. Repeat from 1 with new terms until at least 500 bets are live.
+
+## Enhance bets
+`enhance_candidates` lists listings with visits but no orders. Rebuild from the Nayaglobal photos when the product
+is there (R79), keep the listing's brand (R94), then `enhance_bet(sku, product_type, patches, notes)`.
+
+## The tracker
+Dashboard artifact https://claude.ai/artifact/AZf9YBjBQYTjq1SJSpwgK9 (slug 4d718ec0-b48f-45b3-8d85-093b9a15a458).
+Its page source is `tracker-page/index.html` (stored in the artifact as `files/index.html`). It reads the Google Sheet
+"Amazon bets tracker data" (id 1XS7y0285o8jWimUzfMWV_Vm23jPoIyqHND8KQ62xHGM, tab `bets`) live. To refresh it:
+`uv run python nightly.py` writes `tracker/sheet.json` (header row + one row per bet); with the Google Sheets
+connector clear `bets!A2:O5000`, then `update_values` `bets!A1` with those rows.

@@ -1,0 +1,76 @@
+import pytest
+
+from harness import funnel, nayaglobal
+
+
+def variant(vid, usd=1.0, kg=0.2):
+    return {"id": vid, "options": {}, "image": "", "price": {"amount": usd}, "weight_kg": kg, "dimensions": None}
+
+
+PRODUCTS = {
+    "P1": {"id": "P1", "title": "Silicone pet bowl", "brand": None, "category": {"top": "Pet Supplies"}, "images": ["a"], "variants": [variant("V1", usd=30)]},
+    "P2": {"id": "P2", "title": "LED desk lamp", "brand": None, "category": {"top": "Home"}, "images": [], "variants": [variant("V2")]},
+    "P3": {"id": "P3", "title": "Plain storage box", "brand": "Kingshore", "category": {"top": "Home"}, "images": [], "variants": [variant("V3")]},
+    "P5": {"id": "P5", "title": "Drawer divider", "brand": "Weisiyu", "category": {"top": "Home"}, "images": [], "variants": [variant("V6")]},
+    "P4": {"id": "P4", "title": "Kitchen sponge holder", "brand": "Other", "category": {"top": "Home"}, "images": ["x"], "variants": [variant("V4"), variant("V5")]},
+}
+
+
+@pytest.fixture
+def fake(monkeypatch, tmp_path):
+    calls = []
+
+    def call(path, body):
+        calls.append((path, body))
+        if path == "/products/list":
+            return {"products": [{"id": k} for k in PRODUCTS], "page": {"has_more": False}}
+        if body["product_id"] not in PRODUCTS:
+            raise nayaglobal.Gone(body["product_id"])
+        return {"product": PRODUCTS[body["product_id"]]}
+
+    monkeypatch.setattr(nayaglobal, "call", call)
+    monkeypatch.setattr(funnel, "RUNS", tmp_path)
+    return calls
+
+
+def test_cheap_drops_by_reason(fake):
+    result = funnel.cheap(["x"], target=100, existing=[])
+    assert [v["id"] for v in result["kept"]] == ["V6", "V4", "V5"]
+    assert result["dropped"] == {"asp>=3000": 1, "bis": 1, "brand": 1}
+    assert result["kept"][0]["check_logo"] == "Weisiyu"
+    kept = result["kept"][1]
+    assert kept["product_id"] == "P4" and kept["title"] == "Kitchen sponge holder" and kept["asp"] > 0
+
+
+def test_cheap_stops_at_target(fake):
+    funnel.cheap(["x"], target=1, existing=[])
+    assert sum(1 for path, _ in fake if path == "/products/detail") == 4
+    fake.clear()
+    PRODUCTS["P0"] = {**PRODUCTS["P4"], "id": "P0", "variants": [variant("V0")]}
+    try:
+        result = funnel.cheap(["x"], target=1, existing=[])
+    finally:
+        del PRODUCTS["P0"]
+    assert len(result["kept"]) == 1
+
+
+def test_cheap_skips_existing_bets(fake):
+    result = funnel.cheap(["x"], target=100, existing=[{"variant_id": "V4"}])
+    assert [v["id"] for v in result["kept"]] == ["V6", "V5"]
+
+
+def test_still_there(fake):
+    assert nayaglobal.still_there("P4", "V5")
+    assert not nayaglobal.still_there("P4", "V9")
+    assert not nayaglobal.still_there("P9", "V1")
+
+
+def test_404_with_html_body_is_gone(monkeypatch):
+    class Reply:
+        status_code = 404
+        def json(self):
+            raise ValueError("not json")
+    monkeypatch.setattr(nayaglobal.httpx, "post", lambda *a, **k: Reply())
+    monkeypatch.setattr(nayaglobal, "env", lambda n: "k")
+    with pytest.raises(nayaglobal.Gone):
+        nayaglobal.call("/products/detail", {"product_id": "P"})
