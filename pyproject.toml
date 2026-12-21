@@ -2,7 +2,17 @@
 name = "harness-amazon"
 version = "0.1.0"
 requires-python = ">=3.12,<3.13"
-dependencies = ["httpx", "mcp", "boto3[crt]", "opencv-python-headless", "rembg", "onnxruntime", "pillow", "numpy"]
+dependencies = [
+    "httpx",
+    "mcp",
+    "boto3[crt]",
+    "opencv-python-headless",
+    "rembg",
+    "onnxruntime",
+    "pillow",
+    "numpy",
+    "rapidocr>=3.10.1",
+]
 
 [dependency-groups]
 dev = ["pytest"]
