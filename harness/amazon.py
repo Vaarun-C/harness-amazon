@@ -1,0 +1,161 @@
+import gzip
+import json
+import re
+import time
+from urllib.parse import quote
+
+import httpx
+
+from .config import env
+
+IN = "A21TJRUUN4KGV"
+HOST = "https://sellingpartnerapi-eu.amazon.com"
+_token = {"value": None, "expires": 0}
+
+PETS = re.compile(r"\b(pets?|dogs?|cats?|puppy|puppies|kittens?|birds?|parrots?|fish|aquarium|hamsters?|rabbits?)\b", re.I)
+VEHICLES = re.compile(r"\b(cars?|bikes?|motorcycles?|motorbikes?|scooters?|vehicles?|automobiles?|auto|automotive)\b", re.I)
+
+
+def call(method, path, params=None, json=None):
+    if time.time() > _token["expires"]:
+        reply = httpx.post("https://api.amazon.com/auth/o2/token", timeout=30, data={
+            "grant_type": "refresh_token", "refresh_token": env("ESHWAR_REFRESH_TOKEN"),
+            "client_id": env("ESHWAR_CLIENT_ID"), "client_secret": env("ESHWAR_CLIENT_SECRET")})
+        reply.raise_for_status()
+        _token.update(value=reply.json()["access_token"], expires=time.time() + 3000)
+    url = HOST + path.format(seller=env("ESHWAR_SELLER_ID"))
+    for attempt in range(6):
+        reply = httpx.request(method, url, params={"marketplaceIds": IN, **(params or {})}, json=json, timeout=60,
+                              headers={"x-amz-access-token": _token["value"]})
+        if reply.status_code != 429:
+            break
+        time.sleep(2 ** attempt)
+    if reply.status_code == 404 and method == "GET":
+        return None
+    if reply.status_code >= 400:
+        raise RuntimeError(f"Amazon {method} {path}: {reply.status_code} {reply.text[:1000]}")
+    return reply.json()
+
+
+def brand(category, title):
+    text = f"{(category or {}).get('top', '')} {(category or {}).get('second', '')} {title}"
+    if "pet" in text.lower() or PETS.search(text):
+        return "BLUETAILS"
+    if VEHICLES.search(text):
+        return "BLUEGEARS"
+    return "BlueSailor"
+
+
+def product_type(keywords):
+    found = call("GET", "/definitions/2020-09-01/productTypes", {"keywords": keywords})["productTypes"]
+    return found[0]["name"] if found else "HOME"
+
+
+def _path(sku):
+    return "/listings/2021-08-01/items/{seller}/" + quote(sku, safe="")
+
+
+def put_listing(sku, ptype, attributes, preview=False):
+    params = {"includedData": "issues", **({"mode": "VALIDATION_PREVIEW"} if preview else {})}
+    reply = call("PUT", _path(sku), params, {"productType": ptype, "requirements": "LISTING", "attributes": attributes})
+    return {"status": reply.get("status"), "issues": reply.get("issues") or []}
+
+
+def errors(reply):
+    return [i for i in reply["issues"] if i.get("severity") == "ERROR"]
+
+
+def listing(sku):
+    return call("GET", _path(sku), {"includedData": "summaries,attributes,issues,offers,fulfillmentAvailability"})
+
+
+def patch_listing(sku, ptype, patches, preview=False):
+    params = {"includedData": "issues", **({"mode": "VALIDATION_PREVIEW"} if preview else {})}
+    reply = call("PATCH", _path(sku), params, {"productType": ptype, "patches": patches})
+    return {"status": reply.get("status"), "issues": reply.get("issues") or []}
+
+
+def _value(v):
+    return [{"value": v, "marketplace_id": IN}]
+
+
+def _text(v):
+    return [{"value": v, "marketplace_id": IN, "language_tag": "en_IN"}]
+
+
+def offer_attributes(asp):
+    price = lambda: [{"schedule": [{"value_with_tax": asp}]}]
+    return {"purchasable_offer": [{"marketplace_id": IN, "currency": "INR", "our_price": price(), "maximum_retail_price": price()}],
+            "fulfillment_availability": [{"fulfillment_channel_code": "DEFAULT", "quantity": 1, "lead_time_to_ship_max_days": 25}]}
+
+
+def listing_attributes(sku, draft, brand_name, asp, image_urls):
+    a = {
+        "item_name": _text(draft["title"]),
+        "bullet_point": [t for b in draft["bullets"] for t in _text(b)],
+        "product_description": _text(draft["description"]),
+        "generic_keyword": _text(draft["keywords"]),
+        "brand": _text(brand_name),
+        "manufacturer": _text(brand_name),
+        "supplier_declared_has_product_identifier_exemption": _value(True),
+        "model_number": _value(sku),
+        "part_number": _value(sku),
+        "supplier_declared_dg_hz_regulation": _value("not_applicable"),
+        "number_of_items": _value(1),
+        "unit_count": [{"value": 1.0, "type": {"value": "count", "language_tag": "en_IN"}, "marketplace_id": IN}],
+        "item_weight": [{"value": draft["weight_g"], "unit": "grams", "marketplace_id": IN}],
+        "item_type_name": _text("Not Applicable"),
+        "country_of_origin": _value("CN"),
+        "importer_contact_information": _text("Globali,Delhi"),
+        "packer_contact_information": _text("Globali,Delhi"),
+        "rtip_manufacturer_contact_information": _text("Nayaglobal"),
+        "condition_type": _value("new_new"),
+        "warranty_description": _text("No warranty"),
+        "external_product_information": [{"entity": "HSN Code", "value": draft["hsn"], "marketplace_id": IN}],
+        "main_product_image_locator": [{"media_location": image_urls[0], "marketplace_id": IN}],
+        **{f"other_product_image_locator_{i}": [{"media_location": u, "marketplace_id": IN}] for i, u in enumerate(image_urls[1:9], 1)},
+        **offer_attributes(asp),
+    }
+    for name, values in (draft.get("extra") or {}).items():
+        a[name] = [{**v, "marketplace_id": IN} for v in values]
+    return a
+
+
+def orders_since(after):
+    found, token = [], None
+    while True:
+        params = {"NextToken": token} if token else {"CreatedAfter": after}
+        page = call("GET", "/orders/v0/orders", params)["payload"]
+        for order in page.get("Orders", []):
+            items = call("GET", f"/orders/v0/orders/{order['AmazonOrderId']}/orderItems")["payload"]["OrderItems"]
+            for item in items:
+                found.append({"sku": item["SellerSKU"], "order_id": order["AmazonOrderId"], "status": order["OrderStatus"],
+                              "date": order["PurchaseDate"][:10], "units": item.get("QuantityOrdered", 0)})
+            time.sleep(2)
+        token = page.get("NextToken")
+        if not token:
+            return found
+
+
+def _report(report_type, options, start, end):
+    made = call("POST", "/reports/2021-06-30/reports", json={"reportType": report_type, "marketplaceIds": [IN],
+                                                              "dataStartTime": start, "dataEndTime": end, "reportOptions": options})
+    while True:
+        report = call("GET", f"/reports/2021-06-30/reports/{made['reportId']}")
+        if report["processingStatus"] == "DONE":
+            break
+        if report["processingStatus"] in ("CANCELLED", "FATAL"):
+            raise RuntimeError(f"report {report_type}: {report['processingStatus']}")
+        time.sleep(30)
+    doc = call("GET", f"/reports/2021-06-30/documents/{report['reportDocumentId']}")
+    raw = httpx.get(doc["url"], timeout=120).content
+    return json.loads(gzip.decompress(raw) if doc.get("compressionAlgorithm") == "GZIP" else raw)
+
+
+def traffic(start, end):
+    data = _report("GET_SALES_AND_TRAFFIC_REPORT", {"dateGranularity": "DAY", "asinGranularity": "SKU"}, start, end)
+    sessions = {}
+    for row in data.get("salesAndTrafficByAsin", []):
+        if row.get("sku"):
+            sessions[row["sku"]] = sessions.get(row["sku"], 0) + (row.get("trafficByAsin") or {}).get("sessions", 0)
+    return sessions
