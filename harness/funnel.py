@@ -101,7 +101,11 @@ def next_batch(queries, size=50, existing=None, tried_path=None):
                     done.add(row["id"])
             if all(r["id"] in done for r in products):
                 state["pages"][query] = page + 1 if more else 0
-    state["products"] = sorted(done)
     path.parent.mkdir(exist_ok=True)
-    path.write_text(json.dumps(state, indent=0))
+    with bets.locked():  # merge with what parallel batches wrote meanwhile
+        now = json.loads(path.read_text()) if path.exists() else {"products": [], "variants": {}, "pages": {}}
+        state["products"] = sorted(done | set(now["products"]))
+        state["variants"] = now["variants"] | tried
+        state["pages"] = now["pages"] | state["pages"]
+        path.write_text(json.dumps(state, indent=0))
     return kept

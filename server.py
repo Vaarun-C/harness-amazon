@@ -44,8 +44,9 @@ def next_batch(queries: list[str], size: int = 50, min_monthly: int = 4000) -> d
     terms = {q: _demand_facts(keepa.demand(q)) for q in queries}
     good = [q for q in queries if terms[q]["monthly_sold"] >= min_monthly]
     kept = funnel.next_batch(good, size) if good else []
-    known = {v["id"]: v for v in _kept()} | {v["id"]: v for v in kept}
-    LATEST.write_text(json.dumps({"kept": list(known.values())}, ensure_ascii=False))
+    with bets.locked():
+        known = {v["id"]: v for v in _kept()} | {v["id"]: v for v in kept}
+        LATEST.write_text(json.dumps({"kept": list(known.values())}, ensure_ascii=False))
     return {"terms": terms, "skipped": [q for q in queries if q not in good], "variants": _with_photos(kept)}
 
 
@@ -137,12 +138,11 @@ def save_photo_verdict(variant_id: str, photos: list[str], notes: str) -> dict:
     v = _variant(variant_id)
     if not v:
         return {"refused": f"{variant_id} is not in the last cheap_funnel run"}
-    items = bets.load()
     fields = {"photos": photos, "photo_notes": notes}
-    if not bets.add(items, {"variant_id": v["id"], "product_id": v["product_id"], "title": v["title"], "asp": v["asp"],
-                            "kg": v["kg"], "weight_kg": v.get("weight_kg"), "category": v.get("category", {}).get("top", ""), **fields}):
-        bets.update(items, v["id"], **fields)
-    bets.save(items)
+    with bets.edit() as items:
+        if not bets.add(items, {"variant_id": v["id"], "product_id": v["product_id"], "title": v["title"], "asp": v["asp"],
+                                "kg": v["kg"], "weight_kg": v.get("weight_kg"), "category": v.get("category", {}).get("top", ""), **fields}):
+            bets.update(items, v["id"], **fields)
     return {"queued": v["id"]}
 
 
@@ -155,10 +155,9 @@ def demand(term: str) -> dict:
 @mcp.tool()
 def save_demand(variant_ids: list[str], notes: str) -> dict:
     """Write the demand verdict and its reasons (sellers, monthly units, rank, our ASP vs theirs) into queued bets."""
-    items = bets.load()
-    for vid in variant_ids:
-        bets.update(items, vid, notes=notes)
-    bets.save(items)
+    with bets.edit() as items:
+        for vid in variant_ids:
+            bets.update(items, vid, notes=notes)
     return {"saved": variant_ids}
 
 
@@ -198,22 +197,22 @@ def list_bet(variant_id: str, draft: dict) -> dict:
     if issues:
         return {"refused": "main image: " + ", ".join(issues)}
     if not nayaglobal.still_there(bet["product_id"], variant_id):
-        bets.update(items, variant_id, state="failed", reason="gone from Nayaglobal")
-        bets.save(items)
+        with bets.edit() as items:
+            bets.update(items, variant_id, state="failed", reason="gone from Nayaglobal")
         return {"state": "failed", "reason": "gone from Nayaglobal"}
     draft.setdefault("weight_g", round((bet.get("weight_kg") or bet["kg"]) * 1000))
     brand = draft.get("brand") or amazon.brand({"top": bet.get("category", "")}, bet["title"])
     attributes = amazon.listing_attributes(variant_id, draft, brand, bet["asp"], images.upload(bet["photos"]))
     errors = amazon.errors(amazon.put_listing(variant_id, draft["product_type"], attributes, preview=True))
     if errors:
-        bets.update(items, variant_id, last_errors=errors)
-        bets.save(items)
+        with bets.edit() as items:
+            bets.update(items, variant_id, last_errors=errors)
         return {"errors": errors}
     errors = amazon.errors(amazon.put_listing(variant_id, draft["product_type"], attributes))
     state = "failed" if errors else "live"
-    bets.update(items, variant_id, state=state, last_errors=errors, brand=brand, sku=variant_id, listed_title=draft["title"],
-                live_on=date.today().isoformat())
-    bets.save(items)
+    with bets.edit() as items:
+        bets.update(items, variant_id, state=state, last_errors=errors, brand=brand, sku=variant_id,
+                    listed_title=draft["title"], live_on=date.today().isoformat())
     return {"state": state, "errors": errors}
 
 
@@ -239,10 +238,9 @@ def enhance_bet(sku: str, product_type: str, patches: list[dict], notes: str) ->
     if errors:
         return {"errors": errors}
     errors = amazon.errors(amazon.patch_listing(sku, product_type, patches))
-    items = bets.load()
-    bets.add(items, {"variant_id": sku, "sku": sku, "kind": "enhance", "notes": notes, "title": sku})
-    bets.update(items, sku, state="failed" if errors else "live", live_on=date.today().isoformat(), last_errors=errors)
-    bets.save(items)
+    with bets.edit() as items:
+        bets.add(items, {"variant_id": sku, "sku": sku, "kind": "enhance", "notes": notes, "title": sku})
+        bets.update(items, sku, state="failed" if errors else "live", live_on=date.today().isoformat(), last_errors=errors)
     return {"state": "failed" if errors else "live", "errors": errors}
 
 

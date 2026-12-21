@@ -1,5 +1,7 @@
+import fcntl
 import json
 from collections import Counter
+from contextlib import contextmanager
 from datetime import date, timedelta
 
 from .config import ROOT
@@ -16,6 +18,22 @@ def load(path=None):
 
 def save(items, path=None):
     open(path or PATH, "w").write(json.dumps(items, indent=1, sort_keys=True, ensure_ascii=False) + "\n")
+
+
+@contextmanager
+def locked():
+    # parallel batch workers share bets.json, runs/tried.json and runs/latest-cheap.json
+    with open(ROOT / ".lock", "w") as f:
+        fcntl.flock(f, fcntl.LOCK_EX)
+        yield
+
+
+@contextmanager
+def edit(path=None):
+    with locked():
+        items = load(path)
+        yield items
+        save(items, path)
 
 
 def add(items, bet):
