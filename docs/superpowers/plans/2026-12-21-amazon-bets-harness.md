@@ -17,7 +17,8 @@
 - Nayaglobal: `POST https://api.nayaglobalshop.com/v1{path}`, `Authorization: Bearer <key>`, body always includes `{"destination": {"country": "IN"}}`. Paths: `/products/list` (`query`, `page`, `page_size`) → `data.products`, `data.page.has_more`; `/products/detail` (`product_id`) → `data.product` with `variants[]` of `{id, options, image, price{amount, currency:"usd"}, weight_kg, dimensions{length,width,height}|null}`.
 - Price: RMB = USD × 7.2. chargeable_kg = max(weight_kg, L×W×H/5000) (dimensions missing → weight_kg; weight missing → drop variant). SV = (21.87·RMB + 1698·kg + 97) × 1.2441; margin = 100 if SV < 500 else 70; ASP = round((SV + margin) × 1.25). Keep ASP < 3000 and kg < 2.
 - Amazon.in marketplace `A21TJRUUN4KGV`, SP-API host `https://sellingpartnerapi-eu.amazon.com`, Keepa `domain=10`.
-- New listings: stock 1, handling time 25 days, SKU = Nayaglobal variant id (digits only). Brand and barcode-exemption values copied from the account's existing live listings.
+- New listings: stock 1, handling time 25 days, SKU = Nayaglobal variant id. Brand by category: animal/pet products and pet toys → `BLUETAILS`; car and bike accessories and parts → `BLUEGEARS`; home decor and everything else → `BlueSailor`. Listings declare the barcode exemption (`supplier_declared_has_product_identifier_exemption`), confirmed by Amazon's validation preview.
+- Any SKU in the account may be enhanced, whatever its format (Varun, 21 Dec 2026). The copied rule R78 is left out.
 - Bet = one variant. `kind` ∈ `new`, `enhance`. `state` ∈ `queued`, `live`, `waiting`, `winning`, `flagged`, `failed`. Bets are never deleted or killed.
 - Judging: `winning` once it has ≥1 order not cancelled; `flagged` after 30 days live with none; else `waiting`.
 - Every bet carries `notes`: Claude's demand reasoning (sellers, monthly units, rank, our ASP vs theirs).
@@ -148,10 +149,11 @@ def test_magnifying_glass_not_breakable():
 - Produces:
   - `images.fetch(variant: dict) -> list[str]` (downloads all product photos to `work/<variant_id>/` and returns paths, for Claude to look at)
   - `images.erase(path: str, boxes: list[list[int]]) -> str` (cv2 inpaint of `[x1,y1,x2,y2]` boxes, returns new path)
-  - `images.white(path: str) -> str` (rembg cutout centred on white 2000×2000, product filling ~85%)
+  - `images.is_white(path: str) -> bool` (border pixels all near white; Nayaglobal often has a white-background shot as photo 4 or 5, which becomes the main image before any editing)
+  - `images.white(path: str) -> str` (only when no photo `is_white`: rembg cutout centred on white 2000×2000, product filling ~85%)
   - `images.upload(paths: list[str]) -> list[str]` (S3 put + 7-day presigned URLs)
   - `amazon.call(method, path, params=None, json=None) -> dict | None` (LWA token cache, 429 retry)
-  - `amazon.brand_setup() -> dict` (brand, manufacturer and `supplier_declared_has_product_identifier_exemption` from the newest live digit-only SKU)
+  - `amazon.brand(category: dict, title: str) -> str` (one of the three brands per Global Constraints)
   - `amazon.product_type(keywords: str) -> str`
   - `amazon.put_listing(sku: str, product_type: str, attributes: dict) -> dict` (returns status and issues)
   - `amazon.listing(sku) -> dict | None`
@@ -167,7 +169,7 @@ def test_magnifying_glass_not_breakable():
   - `test_offer_attributes`: quantity 1, lead time 25, price equals ASP, marketplace `A21TJRUUN4KGV`.
   - `test_put_listing_marks_gone_variant` (in `test_amazon.py`, using a helper `amazon.still_on_nayaglobal(variant_id) -> bool` with `nayaglobal.call` mocked to lack the variant → False).
 - [ ] **Step 2–4:** FAIL, implement, PASS.
-- [ ] **Step 5: Live check:** `uv run python -c "from harness import amazon; print(amazon.brand_setup())"` prints a brand and an exemption flag. If no live listing has them, stop and ask Varun.
+- [ ] **Step 5: Live check:** one real variant through `put_listing` in validation-preview mode returns no errors for each of the three brands. If Amazon refuses a brand or the exemption, stop and ask Varun.
 - [ ] **Step 6: Commit.**
 
 ### Task 7: Judging bets
@@ -190,7 +192,7 @@ def test_magnifying_glass_not_breakable():
 
 **Interfaces:**
 - Consumes: everything above.
-- Produces MCP tools (thin wrappers, no logic of their own): `cheap_funnel(queries, target)`, `variant_photos(variant_id)`, `erase_text(path, boxes)`, `white_background(path)`, `demand(term)`, `rules()`, `brand_setup()`, `product_type(keywords)`, `list_bet(variant_id, listing)` (uploads images, puts the listing, adds/updates the bet, sets `live` or `failed` with Amazon's issues), `enhance_bet(sku, patches, notes)`, `enhance_candidates(limit)` (our digit-only SKUs with visits but no orders in 30 days), `add_bet(...)`, `bets_find(text)`, `bets_summary()` (counts by state, kind, category; orders/day trend).
+- Produces MCP tools (thin wrappers, no logic of their own): `cheap_funnel(queries, target)`, `variant_photos(variant_id)`, `erase_text(path, boxes)`, `white_background(path)`, `demand(term)`, `rules()`, `product_type(keywords)`, `list_bet(variant_id, listing)` (uploads images, puts the listing, adds/updates the bet, sets `live` or `failed` with Amazon's issues), `enhance_bet(sku, patches, notes)`, `enhance_candidates(limit)` (any listing in the account with visits but no orders in 30 days), `add_bet(...)`, `bets_find(text)`, `bets_summary()` (counts by state, kind, category; orders/day trend).
 - `CLAUDE.md` spells out the selection run in order: pick categories → `cheap_funnel` to ~5,000 → rules check on text → photos (logo → drop product; mismatch → drop variant; Chinese on product → drop; Chinese elsewhere → `erase_text` or drop photo; <4 good photos → drop) → `demand` → verdict written into `notes` (niche with little supply, or big sales; never "cheaper") → list. Repeat until ≥500 viable. Plus how to answer "how's bet 42 doing?" from `bets_find`.
 
 - [ ] **Step 1: Write the failing test:** `test_tools_registered` — the server lists exactly the tools above.

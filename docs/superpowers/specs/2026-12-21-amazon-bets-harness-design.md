@@ -62,9 +62,9 @@ Bets are experiments: nobody kills them. Winners lead to more bets like them; lo
   cancels, state), shared by Varun with Eshwar and Pradyun.
 
 ## Left to the builder (Claude's calls, flagged for Varun to check)
-- **Brand and barcode exemption:** nothing is hard-coded in the old projects, and Amazon refuses a listing with a
-  brand the account isn't approved for. The harness reads the brand and exemption used by the account's existing
-  live listings through SP-API and uses the same.
+- **Brand (decided by Varun):** animal/pet products → BLUETAILS; car and bike accessories and parts → BLUEGEARS;
+  home decor and everything else → BlueSailor. Any SKU in the account may be enhanced, whatever its format.
+- **Main image:** use a Nayaglobal photo that already has a white background (often photo 4 or 5) before editing one.
 - **When a bet is judged:** a new bet is "waiting" for its first 30 days live; "winning" once it has an order that
   wasn't cancelled; "flagged" after 30 days live with none.
 - **Image editing tool:** chosen at plan time; must erase text and put the main photo on white without visible edits.
