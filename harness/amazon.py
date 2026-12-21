@@ -5,6 +5,7 @@ import time
 from urllib.parse import quote
 
 import httpx
+from jsonschema import Draft202012Validator
 
 from .config import env
 
@@ -49,6 +50,21 @@ def brand(category, title):
 def product_type(keywords):
     found = call("GET", "/definitions/2020-09-01/productTypes", {"keywords": keywords})["productTypes"]
     return found[0]["name"] if found else "HOME"
+
+
+def required(ptype, listing):
+    found = call("GET", f"/definitions/2020-09-01/productTypes/{ptype}", {"requirements": "LISTING", "locale": "en_IN"})
+    return _required(httpx.get(found["schema"]["link"]["resource"], timeout=60).json(), listing)
+
+
+def _required(schema, listing):
+    # top-level fields, plus each "if ... then required" whose condition holds for our listing
+    out = list(schema.get("required", []))
+    for rule in schema.get("allOf", []):
+        if "if" in rule and Draft202012Validator(rule["if"]).is_valid(listing):
+            out += rule["then"].get("required", [])
+        out += _required({"allOf": rule.get("allOf", [])}, listing)
+    return list(dict.fromkeys(out))
 
 
 def _path(sku):

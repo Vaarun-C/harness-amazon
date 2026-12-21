@@ -36,3 +36,12 @@ def test_incomplete_dims_treated_as_missing():
 def test_missing_weight_uses_volumetric():
     v = {"price": {"amount": 1}, "weight_kg": None, "dimensions": {"length": 10, "width": 10, "height": 10}}
     assert price.viable(v) == (True, "") and v["kg"] == 0.2
+
+
+def test_option_sizes_count_for_weight():
+    v = {"price": {"amount": 1}, "weight_kg": 0.05, "dimensions": None, "options": {"Dimensions": '55*15*28 "Crystal super soft'}}
+    assert price.viable(v) == (False, "asp>=3000") and v["kg"] == 4.62
+    v = {"price": {"amount": 1}, "weight_kg": 0.2, "dimensions": None, "options": {"Size": "100x50x20mm"}}
+    assert price.viable(v) == (True, "") and v["kg"] == 0.2
+    v = {"price": {"amount": 1}, "weight_kg": 0.05, "dimensions": None, "options": {"Spec": "regular 0.10*20mm"}}
+    assert price.viable(v) == (True, "") and v["kg"] == 0.05

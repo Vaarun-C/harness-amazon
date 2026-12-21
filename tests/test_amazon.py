@@ -80,3 +80,27 @@ def test_brand_no_substring_matches():
     assert amazon.brand({"top": "Home"}, "Round Carpet Rug") == "BlueSailor"
     assert amazon.brand({"top": "Lights"}, "Auto Rotating Night Light") == "BlueSailor"
     assert amazon.brand({"top": "Auto Accessories"}, "Seat gap filler") == "BLUEGEARS"
+
+
+def test_required_reads_the_product_type_schema(monkeypatch):
+    asked = []
+    monkeypatch.setattr(amazon, "call", lambda m, path, params=None, json=None: asked.append((path, params)) or
+                        {"schema": {"link": {"resource": "https://schema"}}})
+
+    class Reply:
+        def json(self):
+            not_parent = {"not": {"required": ["parentage_level"]}}
+            return {"required": ["item_name"], "allOf": [
+                {"if": {"anyOf": [not_parent]}, "then": {"required": ["department"]}},
+                {"if": {"not": {"required": ["exemption"]}}, "then": {"required": ["identifier"]}},
+                {"if": {"required": ["dg"], "properties": {"dg": {"contains": {"properties": {"value": {"enum": ["ghs"]}}}}}},
+                 "then": {"required": ["safety_sheet"]}},
+                {"allOf": [{"if": not_parent, "then": {"required": ["pattern"]}},
+                           {"if": {"required": ["parentage_level"]}, "then": {"required": ["variation_theme"]}}]}]}
+
+    monkeypatch.setattr(amazon.httpx, "get", lambda url, timeout=60: Reply())
+    listing = {"exemption": [{"value": True}], "dg": [{"value": "not_applicable"}]}
+    assert amazon.required("PILLOW", listing) == ["item_name", "department", "pattern"]
+    assert "identifier" in amazon.required("PILLOW", {})
+    assert "safety_sheet" in amazon.required("PILLOW", {"dg": [{"value": "ghs"}]})
+    assert asked[0][0].endswith("/productTypes/PILLOW") and asked[0][1]["requirements"] == "LISTING"

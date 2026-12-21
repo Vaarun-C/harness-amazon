@@ -5,15 +5,15 @@ from harness import funnel, nayaglobal
 
 
 def variant(vid, usd=1.0, kg=0.2):
-    return {"id": vid, "options": {}, "image": "", "price": {"amount": usd}, "weight_kg": kg, "dimensions": None}
+    return {"id": vid, "options": {}, "image": f"{vid}.jpg", "price": {"amount": usd}, "weight_kg": kg, "dimensions": None}
 
 
 PRODUCTS = {
     "P1": {"id": "P1", "title": "Silicone pet bowl", "brand": None, "category": {"top": "Pet Supplies"}, "images": ["a"], "variants": [variant("V1", usd=30)]},
     "P2": {"id": "P2", "title": "LED desk lamp", "brand": None, "category": {"top": "Home"}, "images": [], "variants": [variant("V2")]},
     "P3": {"id": "P3", "title": "Plain storage box", "brand": "Kingshore", "category": {"top": "Home"}, "images": [], "variants": [variant("V3")]},
-    "P5": {"id": "P5", "title": "Drawer divider", "brand": "Weisiyu", "category": {"top": "Home"}, "images": [], "variants": [variant("V6")]},
-    "P4": {"id": "P4", "title": "Kitchen sponge holder", "brand": "Other", "category": {"top": "Home"}, "images": ["x"], "variants": [variant("V4"), variant("V5")]},
+    "P5": {"id": "P5", "title": "Drawer divider", "brand": "Weisiyu", "category": {"top": "Home"}, "images": ["a", "b"], "variants": [variant("V6")]},
+    "P4": {"id": "P4", "title": "Kitchen sponge holder", "brand": "Other", "category": {"top": "Home"}, "images": ["x", "y"], "variants": [variant("V4"), variant("V5")]},
 }
 
 
@@ -105,3 +105,14 @@ def test_next_batch_skips_tried_and_remembers(fake, tmp_path):
     second = funnel.next_batch(["x"], size=2, existing=[], tried_path=tried)
     assert [v["id"] for v in second] == ["V5"]
     assert funnel.next_batch(["x"], size=2, existing=[], tried_path=tried) == []
+
+
+def test_reject_few_photos():
+    v = {**variant("V9"), "title": "Box", "brand": None, "images": ["a"]}
+    assert funnel.reject(v) == "few photos"
+    assert funnel.reject({**v, "images": ["a", "b"]}) is None
+
+
+def test_next_batch_shares_size_across_terms(fake, tmp_path):
+    kept = funnel.next_batch(["x", "y"], size=2, existing=[], tried_path=tmp_path / "tried.json")
+    assert [(v["id"], v["term"]) for v in kept] == [("V6", "x"), ("V4", "y")]

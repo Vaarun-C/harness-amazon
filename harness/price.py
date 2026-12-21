@@ -1,12 +1,24 @@
+import re
+
 USD_TO_RMB = 7.2
 MAX_ASP = 3000
 MAX_KG = 2
+SIZE = re.compile(r"(\d+(?:\.\d+)?)\s*[*x×]\s*(\d+(?:\.\d+)?)\s*[*x×]\s*(\d+(?:\.\d+)?)\s*(mm|cm)?", re.I)
 
 
 def chargeable_kg(weight_kg, dims):
     sides = [(dims or {}).get(k) for k in ("length", "width", "height")]
     volumetric = sides[0] * sides[1] * sides[2] / 5000 if all(sides) else 0
     return max(weight_kg or 0, volumetric)
+
+
+def option_dims(options):
+    for value in (options or {}).values():
+        m = SIZE.search(str(value))
+        if m:
+            scale = 10 if (m[4] or "").lower() == "mm" else 1
+            return dict(zip(("length", "width", "height"), (float(x) / scale for x in m.groups()[:3])))
+    return None
 
 
 def asp(usd, kg):
@@ -16,7 +28,9 @@ def asp(usd, kg):
 
 
 def viable(variant):
-    variant["kg"] = round(chargeable_kg(variant.get("weight_kg"), variant.get("dimensions")), 3)
+    # sizes written in the options (e.g. "55*15*28") catch supplier weights that are far too low
+    kg = max(chargeable_kg(variant.get("weight_kg"), variant.get("dimensions")), chargeable_kg(0, option_dims(variant.get("options"))))
+    variant["kg"] = round(kg, 3)
     if not variant["kg"]:
         return False, "no weight"
     variant["asp"] = asp(variant["price"]["amount"], variant["kg"])

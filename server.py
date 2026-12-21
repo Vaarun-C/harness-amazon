@@ -36,14 +36,23 @@ def candidates(start: int = 0, count: int = 50) -> list[dict]:
 
 
 @mcp.tool()
-def next_batch(queries: list[str], size: int = 50) -> list[dict]:
-    """Fetch the next untried Nayaglobal variants for a category's search terms, price and filter them, remember every
-    one in runs/tried.json, clean their photos (drop text pages, paint out Chinese off the product, recolour photos of
-    another colour, upscale) and return the survivors with their photos, one sheet and the text found on the photos."""
-    kept = funnel.next_batch(queries, size)
+def next_batch(queries: list[str], size: int = 50, min_monthly: int = 4000) -> dict:
+    """Check each search term's Amazon.in demand with Keepa and skip terms selling under min_monthly a month; share
+    size across the rest; fetch the next untried Nayaglobal variants, price and filter them (fewer than 3 photos
+    drops one), remember every one in runs/tried.json, clean their photos (drop text pages, paint out Chinese off the
+    product, recolour photos of another colour, upscale) and return terms, skipped and the surviving variants."""
+    terms = {q: _demand_facts(keepa.demand(q)) for q in queries}
+    good = [q for q in queries if terms[q]["monthly_sold"] >= min_monthly]
+    kept = funnel.next_batch(good, size) if good else []
     known = {v["id"]: v for v in _kept()} | {v["id"]: v for v in kept}
     LATEST.write_text(json.dumps({"kept": list(known.values())}, ensure_ascii=False))
-    return _with_photos(kept)
+    return {"terms": terms, "skipped": [q for q in queries if q not in good], "variants": _with_photos(kept)}
+
+
+def _demand_facts(r):
+    prices = sorted(r["prices"])
+    return {"sellers": r["sellers"], "monthly_sold": r["monthly_sold"], "best_rank": r["best_rank"],
+            "median_price": prices[len(prices) // 2] if prices else None}
 
 
 def _with_photos(kept):
@@ -54,7 +63,7 @@ def _with_photos(kept):
     out = []
     for v in kept:
         r = done[v["id"]]
-        out.append({k: v.get(k) for k in ("id", "title", "options", "asp", "kg", "check_logo", "weight_doubt")}
+        out.append({k: v.get(k) for k in ("id", "title", "options", "asp", "kg", "check_logo", "weight_doubt", "term")}
                    | {"sheet": images.sheet(r["kept"], out=images.WORK / v["id"] / "sheet.jpg") if r["kept"] else None, "photos": r["kept"],
                       "already_white": [p for p in r["kept"] if images.is_white(p)], "dropped": r["dropped"],
                       "recoloured": r["recoloured"], "text": r["text"], "short": len(r["kept"]) < 4})
@@ -163,6 +172,14 @@ def rules() -> str:
 def product_type(keywords: str) -> str:
     """Amazon product type for a few keywords."""
     return amazon.product_type(keywords)
+
+
+@mcp.tool()
+def required_attributes(product_type: str) -> list[str]:
+    """Attributes Amazon requires for this product type that list_bet does not fill: put them in the draft's extra."""
+    filled = amazon.listing_attributes("x", {"title": "", "bullets": [], "description": "", "keywords": "", "hsn": "",
+                                             "weight_g": 0}, "", 0, ["u"])
+    return [a for a in amazon.required(product_type, filled) if a not in filled]
 
 
 @mcp.tool()

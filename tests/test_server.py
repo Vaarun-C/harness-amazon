@@ -4,11 +4,12 @@ import json
 import pytest
 
 import server
-from harness import amazon, bets, images, nayaglobal
+from harness import amazon, bets, images, keepa, nayaglobal
 
 TOOLS = {"cheap_funnel", "candidates", "variant_photos", "photo_grid", "prep_photo", "check_main", "ai_edit",
          "save_photo_verdict", "demand", "save_demand", "rules", "product_type", "list_bet", "enhance_candidates",
-         "enhance_bet", "bets_find", "bets_summary", "claude_usage", "next_batch", "size_photo", "box_photo", "features_photo"}
+         "enhance_bet", "bets_find", "bets_summary", "claude_usage", "next_batch", "size_photo", "box_photo", "features_photo",
+         "required_attributes"}
 
 DRAFT = {"title": "BlueSailor Box", "bullets": ["a"] * 5, "description": "d", "keywords": "k", "hsn": "1",
          "weight_g": 100, "product_type": "HOME"}
@@ -140,6 +141,7 @@ def test_next_batch_returns_cleaned_photos_and_translated_text(tmp_path, monkeyp
          "check_logo": "Meng", "weight_doubt": False}
     monkeypatch.setattr(server, "LATEST", tmp_path / "latest.json")
     monkeypatch.setattr(funnel, "next_batch", lambda q, size: [v])
+    monkeypatch.setattr(keepa, "demand", lambda term: {"sellers": 20, "monthly_sold": 9000, "best_rank": 5, "prices": [99]})
     monkeypatch.setattr(images, "sheet", lambda paths, out=None: str(out))
     monkeypatch.setattr(images, "WORK", tmp_path)
     monkeypatch.setattr(images, "is_white", lambda p: p.endswith("a.jpg"))
@@ -147,7 +149,7 @@ def test_next_batch_returns_cleaned_photos_and_translated_text(tmp_path, monkeyp
         "kept": ["clean/a.jpg", "v1/recoloured_03.jpg"], "dropped": [{"photo": "b.jpg", "why": "mostly text"}],
         "recoloured": ["v1/recoloured_03.jpg"], "text": ["包邮", "ACME"]}})
     monkeypatch.setattr(translate, "english", lambda texts: {t: "free shipping" for t in texts})
-    [r] = server.next_batch(["bowl"], 1)
+    [r] = server.next_batch(["bowl"], 1)["variants"]
     assert r["photos"] == ["clean/a.jpg", "v1/recoloured_03.jpg"] and r["already_white"] == ["clean/a.jpg"]
     assert r["recoloured"] == ["v1/recoloured_03.jpg"]
     assert r["sheet"] == str(tmp_path / "v1" / "sheet.jpg")  # each variant its own sheet, not the product's
@@ -179,3 +181,21 @@ def test_list_bet_uses_draft_brand(store):
     server.save_demand(["V1"], "big sales")
     server.list_bet("V1", {**DRAFT, "brand": "BLUEGEARS"})
     assert saved(path)[0]["brand"] == "BLUEGEARS"
+
+
+def test_next_batch_skips_terms_that_sell_little(tmp_path, monkeypatch):
+    from harness import funnel
+    asked = []
+    monkeypatch.setattr(server, "LATEST", tmp_path / "latest.json")
+    monkeypatch.setattr(keepa, "demand", lambda term: {"sellers": 20, "monthly_sold": {"brush": 52000, "mat": 1500}[term],
+                                                      "best_rank": 9, "prices": [100, 200, 300]})
+    monkeypatch.setattr(funnel, "next_batch", lambda q, size: asked.append(q) or [])
+    r = server.next_batch(["brush", "mat"], 10)
+    assert asked == [["brush"]] and r["skipped"] == ["mat"]
+    assert r["terms"]["mat"] == {"sellers": 20, "monthly_sold": 1500, "best_rank": 9, "median_price": 200}
+    assert r["variants"] == []
+
+
+def test_required_attributes_lists_what_the_draft_must_add(monkeypatch):
+    monkeypatch.setattr(amazon, "required", lambda pt, listing: ["item_name", "brand", "fabric_type", "pattern"])
+    assert server.required_attributes("PILLOW") == ["fabric_type", "pattern"]

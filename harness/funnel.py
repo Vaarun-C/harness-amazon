@@ -1,11 +1,13 @@
 import json
 from collections import Counter
 from datetime import date
+from math import ceil
 
 from . import bets, nayaglobal, price, rules
 from .config import ROOT
 
 RUNS = ROOT / "runs"
+MIN_PHOTOS = 3
 NO_BRAND = {"", "other", "others", "other/other", "generic", "no", "none", "nothing", "-", "--", "n/a", "na", "null", "oem", "/"}
 
 
@@ -20,7 +22,12 @@ def reject(variant):
     ok, reason = price.viable(variant)
     if not ok:
         return reason
-    return rules.text_reject(variant["title"] + " " + " ".join(map(str, variant["options"].values())))
+    reason = rules.text_reject(variant["title"] + " " + " ".join(map(str, variant["options"].values())))
+    if reason:
+        return reason
+    if len({variant.get("image"), *(variant.get("images") or [])} - {"", None}) < MIN_PHOTOS:
+        return "few photos"
+    return None
 
 
 def cheap(queries, target=5000, existing=None, per_query=None):
@@ -64,12 +71,13 @@ def next_batch(queries, size=50, existing=None, tried_path=None):
     done, tried = set(state["products"]), state["variants"]
     taken = {b["variant_id"] for b in (bets.load() if existing is None else existing)}
     kept = []
-    for query in queries:
-        while len(kept) < size and state["pages"].get(query, 1):
+    for i, query in enumerate(queries):
+        stop = len(kept) + ceil((size - len(kept)) / (len(queries) - i))  # each term gets its share
+        while len(kept) < stop and state["pages"].get(query, 1):
             page = state["pages"].get(query, 1)
             products, more = nayaglobal.search(query, page)
             for row in products:
-                if len(kept) >= size:
+                if len(kept) >= stop:
                     break
                 if row["id"] in done:
                     continue
@@ -80,13 +88,14 @@ def next_batch(queries, size=50, existing=None, tried_path=None):
                 for v in found:
                     if v["id"] in tried:
                         continue
-                    if len(kept) >= size:
+                    if len(kept) >= stop:
                         break
                     reason = "already a bet" if v["id"] in taken else reject(v)
                     tried[v["id"]] = reason or "sent"
                     if not reason:
                         v["weight_doubt"] = v["weight_kg"] == 0.05
                         v["check_logo"] = supplier_brand(v)
+                        v["term"] = query
                         kept.append(v)
                 if all(v["id"] in tried for v in found):
                     done.add(row["id"])
