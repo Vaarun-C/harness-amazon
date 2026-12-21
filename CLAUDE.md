@@ -5,6 +5,10 @@ Goal: 100 orders/day on Amazon.in (account eshwar) by February 2027. A bet is on
 the tracker; for winners, add up to 3 similar variants as new bets. Read `rules` (the tool) before any photo or
 listing work. Code style: KISS, DRY, no docstrings, short comments only where non-obvious.
 
+## Keeping bets.json in step
+`git pull --rebase` before any work that changes bets, and commit and push `bets.json` after each batch of
+`list_bet`, `enhance_bet` or `save_*` calls. The nightly task commits it too.
+
 ## Answering "how's my bet doing?"
 `bets_find` (number, variant id, SKU, ASIN or title words) or `bets_summary`. Report state, days live, visits,
 orders, cancels and the notes saying why we bet. Don't guess numbers; they come from SP-API nightly.

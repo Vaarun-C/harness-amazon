@@ -21,7 +21,7 @@ def apply(items, orders, traffic, today):
         if bet["state"] not in JUDGED:
             continue
         statuses = bet.setdefault("order_status", {})
-        mine = [o for o in orders if o["sku"] == sku(bet)]
+        mine = [o for o in orders if o["sku"] == sku(bet) and o["date"] >= bet["live_on"]]
         statuses.update({o["order_id"]: o["status"] for o in mine})
         dates = bet.setdefault("order_day", {})
         dates.update({o["order_id"]: o["date"] for o in mine})

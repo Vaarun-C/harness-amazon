@@ -67,9 +67,11 @@ def ai_edit(prompt: str, refs: list[str], out: str) -> dict:
 
 
 @mcp.tool()
-def save_photo_verdict(variant: dict | str, photos: list[str], notes: str) -> dict:
+def save_photo_verdict(variant_id: str, photos: list[str], notes: str) -> dict:
     """Record that a variant passed the photo review, with its final images in order (main first). Adds a queued bet."""
-    v = _variant(variant) if isinstance(variant, str) else variant
+    v = _variant(variant_id)
+    if not v:
+        return {"refused": f"{variant_id} is not in the last cheap_funnel run"}
     items = bets.load()
     fields = {"photos": photos, "photo_notes": notes}
     if not bets.add(items, {"variant_id": v["id"], "product_id": v["product_id"], "title": v["title"], "asp": v["asp"],
@@ -115,6 +117,8 @@ def list_bet(variant_id: str, draft: dict) -> dict:
     bet = next((b for b in items if b["variant_id"] == variant_id), None)
     if not bet or not bet.get("photos"):
         return {"refused": "no photo verdict saved"}
+    if bet["state"] not in ("queued", "failed"):
+        return {"refused": f"bet is already {bet['state']}"}
     if not bet.get("notes"):
         return {"refused": "no demand notes saved"}
     issues = images.qa_main(bet["photos"][0])

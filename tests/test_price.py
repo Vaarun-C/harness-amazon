@@ -26,3 +26,13 @@ def test_viable_adds_price_fields():
     v = {"price": {"amount": 20 / 7.2}, "weight_kg": 0.5, "dimensions": None}
     assert price.viable(v) == (True, "")
     assert (v["kg"], v["asp"]) == (0.5, 2239)
+
+
+def test_incomplete_dims_treated_as_missing():
+    assert price.chargeable_kg(0.3, {"length": 10, "width": None, "height": 5}) == 0.3
+    assert price.chargeable_kg(0.3, {"length": 10}) == 0.3
+
+
+def test_missing_weight_uses_volumetric():
+    v = {"price": {"amount": 1}, "weight_kg": None, "dimensions": {"length": 10, "width": 10, "height": 10}}
+    assert price.viable(v) == (True, "") and v["kg"] == 0.2

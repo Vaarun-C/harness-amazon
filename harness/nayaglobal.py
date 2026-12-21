@@ -12,9 +12,9 @@ class Gone(Exception):
 def call(path, body):
     reply = httpx.post(URL + path, json={"destination": {"country": "IN"}, **body},
                        headers={"Authorization": "Bearer " + env("NAYAGLOBAL_API_KEY")}, timeout=60)
-    data = reply.json()
     if reply.status_code == 404:
         raise Gone(body)
+    data = reply.json()
     if not data.get("success"):
         raise RuntimeError(f"Nayaglobal {path}: {data.get('error')}")
     return data["data"]

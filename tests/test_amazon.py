@@ -74,3 +74,9 @@ def test_skus_for_asins(monkeypatch):
     monkeypatch.setattr(amazon, "call", call)
     assert amazon.skus_for(["B1", "B2"]) == {"B1": "S1"}
     assert seen[0]["identifiers"] == "B1,B2" and seen[0]["identifiersType"] == "ASIN"
+
+
+def test_brand_no_substring_matches():
+    assert amazon.brand({"top": "Home"}, "Round Carpet Rug") == "BlueSailor"
+    assert amazon.brand({"top": "Lights"}, "Auto Rotating Night Light") == "BlueSailor"
+    assert amazon.brand({"top": "Auto Accessories"}, "Seat gap filler") == "BLUEGEARS"

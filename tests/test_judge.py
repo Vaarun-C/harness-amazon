@@ -70,3 +70,9 @@ def test_keeps_good_order_dates():
     items = [bet()]
     judge.apply(items, [order(), order("Canceled", oid="O2")], {}, TODAY)
     assert items[0]["order_dates"] == ["2027-01-25"]
+
+
+def test_orders_before_live_on_dont_count():
+    items = [bet(live_on="2027-01-28")]
+    judge.apply(items, [order()], {}, TODAY)
+    assert items[0]["orders"] == 0 and items[0]["state"] == "waiting"

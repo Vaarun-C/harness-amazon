@@ -1,3 +1,5 @@
+import pytest
+
 from harness import keepa
 
 
@@ -25,3 +27,10 @@ def test_waits_when_out_of_tokens(monkeypatch):
     monkeypatch.setattr(keepa.time, "sleep", sleeps.append)
     assert keepa.demand("x")["sellers"] == 3
     assert sleeps == [0.01]
+
+
+def test_keeps_served_result_even_with_negative_tokens(monkeypatch):
+    calls = []
+    monkeypatch.setattr(keepa, "_get", lambda params: calls.append(1) or {**REPLY, "tokensLeft": -3})
+    monkeypatch.setattr(keepa.time, "sleep", lambda s: pytest.fail("no wait expected"))
+    assert keepa.demand("x")["sellers"] == 3 and len(calls) == 1

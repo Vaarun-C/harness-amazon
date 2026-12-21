@@ -4,9 +4,9 @@ MAX_KG = 2
 
 
 def chargeable_kg(weight_kg, dims):
-    if not dims:
-        return weight_kg
-    return max(weight_kg, dims["length"] * dims["width"] * dims["height"] / 5000)
+    sides = [(dims or {}).get(k) for k in ("length", "width", "height")]
+    volumetric = sides[0] * sides[1] * sides[2] / 5000 if all(sides) else 0
+    return max(weight_kg or 0, volumetric)
 
 
 def asp(usd, kg):
@@ -16,9 +16,9 @@ def asp(usd, kg):
 
 
 def viable(variant):
-    if not variant.get("weight_kg"):
+    variant["kg"] = round(chargeable_kg(variant.get("weight_kg"), variant.get("dimensions")), 3)
+    if not variant["kg"]:
         return False, "no weight"
-    variant["kg"] = round(chargeable_kg(variant["weight_kg"], variant.get("dimensions")), 3)
     variant["asp"] = asp(variant["price"]["amount"], variant["kg"])
     if variant["asp"] >= MAX_ASP:
         return False, "asp>=3000"

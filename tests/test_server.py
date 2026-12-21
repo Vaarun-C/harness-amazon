@@ -23,6 +23,7 @@ def store(tmp_path, monkeypatch):
     monkeypatch.setattr(nayaglobal, "still_there", lambda p, v: True)
     monkeypatch.setattr(images, "qa_main", lambda p: [])
     monkeypatch.setattr(images, "upload", lambda paths: ["https://x/" + p for p in paths])
+    monkeypatch.setattr(server, "_variant", lambda vid: {"V1": {"id": "V1", "product_id": "P1", "title": "Box", "asp": 499, "kg": 0.2, "category": {}}}.get(vid))
     monkeypatch.setattr(amazon, "put_listing", lambda sku, pt, a, preview=False: sent.append(preview) or {"status": "ACCEPTED", "issues": []})
     return path, sent
 
@@ -38,14 +39,14 @@ def test_tools_registered():
 def test_list_bet_refuses_without_verdict(store):
     path, sent = store
     assert "photo" in server.list_bet("V1", DRAFT)["refused"]
-    server.save_photo_verdict({"id": "V1", "product_id": "P1", "title": "Box", "asp": 499, "kg": 0.2, "category": {}}, ["main.jpg"], "clean")
+    server.save_photo_verdict("V1", ["main.jpg"], "clean")
     assert "demand" in server.list_bet("V1", DRAFT)["refused"]
     assert sent == []
 
 
 def test_list_bet_goes_live(store):
     path, sent = store
-    server.save_photo_verdict({"id": "V1", "product_id": "P1", "title": "Box", "asp": 499, "kg": 0.2, "category": {}}, ["main.jpg"], "clean")
+    server.save_photo_verdict("V1", ["main.jpg"], "clean")
     server.save_demand(["V1"], "Niche: 3 sellers, 400/month")
     assert server.list_bet("V1", DRAFT)["state"] == "live"
     assert sent == [True, False]
@@ -57,7 +58,7 @@ def test_list_bet_stops_on_preview_errors(store, monkeypatch):
     path, sent = store
     monkeypatch.setattr(amazon, "put_listing", lambda sku, pt, a, preview=False: sent.append(preview) or
                         {"status": "INVALID", "issues": [{"severity": "ERROR", "message": "Color is required"}]})
-    server.save_photo_verdict({"id": "V1", "product_id": "P1", "title": "Box", "asp": 499, "kg": 0.2, "category": {}}, ["main.jpg"], "clean")
+    server.save_photo_verdict("V1", ["main.jpg"], "clean")
     server.save_demand(["V1"], "big sales")
     result = server.list_bet("V1", DRAFT)
     assert result["errors"][0]["message"] == "Color is required"
@@ -68,7 +69,7 @@ def test_list_bet_stops_on_preview_errors(store, monkeypatch):
 def test_list_bet_fails_gone_variant(store, monkeypatch):
     path, _ = store
     monkeypatch.setattr(nayaglobal, "still_there", lambda p, v: False)
-    server.save_photo_verdict({"id": "V1", "product_id": "P1", "title": "Box", "asp": 499, "kg": 0.2, "category": {}}, ["main.jpg"], "clean")
+    server.save_photo_verdict("V1", ["main.jpg"], "clean")
     server.save_demand(["V1"], "big sales")
     server.list_bet("V1", DRAFT)
     assert saved(path)[0]["state"] == "failed"
@@ -77,7 +78,7 @@ def test_list_bet_fails_gone_variant(store, monkeypatch):
 def test_list_bet_refuses_bad_main(store, monkeypatch):
     path, sent = store
     monkeypatch.setattr(images, "qa_main", lambda p: ["cut_off"])
-    server.save_photo_verdict({"id": "V1", "product_id": "P1", "title": "Box", "asp": 499, "kg": 0.2, "category": {}}, ["main.jpg"], "clean")
+    server.save_photo_verdict("V1", ["main.jpg"], "clean")
     server.save_demand(["V1"], "big sales")
     assert "cut_off" in server.list_bet("V1", DRAFT)["refused"]
     assert sent == []
@@ -111,3 +112,17 @@ def test_enhance_candidates_skip_sold_and_bet(store, monkeypatch):
     monkeypatch.setattr(amazon, "orders_since", lambda a: [{"sku": "S2", "status": "Shipped"}])
     monkeypatch.setattr(amazon, "skus_for", lambda asins: {"B1": "S1", "B2": "S2", "B3": "S3"})
     assert server.enhance_candidates(5) == [{"sku": "S1", "asin": "B1", "visits": 10}]
+
+
+def test_photo_verdict_refuses_unknown_variant(store):
+    assert "refused" in server.save_photo_verdict("V9", ["main.jpg"], "clean")
+
+
+def test_list_bet_refuses_live_bet(store):
+    path, sent = store
+    server.save_photo_verdict("V1", ["main.jpg"], "clean")
+    server.save_demand(["V1"], "big sales")
+    server.list_bet("V1", DRAFT)
+    sent.clear()
+    assert "live" in server.list_bet("V1", DRAFT)["refused"]
+    assert sent == []

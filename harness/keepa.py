@@ -17,7 +17,7 @@ def _rupees(paise):
 def demand(term):
     while True:
         data = _get({"term": term})
-        if data.get("tokensLeft", 0) >= 0 and "error" not in data:
+        if "error" not in data and "products" in data:
             break
         if data.get("tokensLeft", 0) >= 0:
             raise RuntimeError(f"Keepa: {data['error']}")

@@ -13,7 +13,7 @@ HOST = "https://sellingpartnerapi-eu.amazon.com"
 _token = {"value": None, "expires": 0}
 
 PETS = re.compile(r"\b(pets?|dogs?|cats?|puppy|puppies|kittens?|birds?|parrots?|fish|aquarium|hamsters?|rabbits?)\b", re.I)
-VEHICLES = re.compile(r"\b(cars?|bikes?|motorcycles?|motorbikes?|scooters?|vehicles?|automobiles?|auto|automotive)\b", re.I)
+VEHICLES = re.compile(r"\b(cars?|bikes?|motorcycles?|motorbikes?|scooters?|vehicles?|automobiles?|automotive|auto accessor\w*)\b", re.I)
 
 
 def call(method, path, params=None, json=None):
@@ -39,7 +39,7 @@ def call(method, path, params=None, json=None):
 
 def brand(category, title):
     text = f"{(category or {}).get('top', '')} {(category or {}).get('second', '')} {title}"
-    if "pet" in text.lower() or PETS.search(text):
+    if PETS.search(text):
         return "BLUETAILS"
     if VEHICLES.search(text):
         return "BLUEGEARS"

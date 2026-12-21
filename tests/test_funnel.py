@@ -63,3 +63,14 @@ def test_still_there(fake):
     assert nayaglobal.still_there("P4", "V5")
     assert not nayaglobal.still_there("P4", "V9")
     assert not nayaglobal.still_there("P9", "V1")
+
+
+def test_404_with_html_body_is_gone(monkeypatch):
+    class Reply:
+        status_code = 404
+        def json(self):
+            raise ValueError("not json")
+    monkeypatch.setattr(nayaglobal.httpx, "post", lambda *a, **k: Reply())
+    monkeypatch.setattr(nayaglobal, "env", lambda n: "k")
+    with pytest.raises(nayaglobal.Gone):
+        nayaglobal.call("/products/detail", {"product_id": "P"})
