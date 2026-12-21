@@ -36,11 +36,12 @@ def candidates(start: int = 0, count: int = 50) -> list[dict]:
 
 
 @mcp.tool()
-def next_batch(queries: list[str], size: int = 50, min_monthly: int = 4000) -> dict:
+def next_batch(queries: list[str], size: int = 50, min_monthly: int = 1000) -> dict:
     """Check each search term's Amazon.in demand with Keepa and skip terms selling under min_monthly a month; share
     size across the rest; fetch the next untried Nayaglobal variants, price and filter them (fewer than 3 photos
-    drops one), remember every one in runs/tried.json, clean their photos (drop text pages, paint out Chinese off the
-    product, recolour photos of another colour, upscale) and return terms, skipped and the surviving variants."""
+    drops one), remember every one in runs/tried.json, clean their photos (Chinese off the product rewritten in English,
+    Chinese on the product drops the photo, recolour photos of another colour, upscale) and return terms, skipped and
+    the surviving variants."""
     terms = {q: _demand_facts(keepa.demand(q)) for q in queries}
     good = [q for q in queries if terms[q]["monthly_sold"] >= min_monthly]
     kept = funnel.next_batch(good, size) if good else []
@@ -57,6 +58,7 @@ def _demand_facts(r):
 
 
 def _with_photos(kept):
+    chinese.prefetch([p for v in kept for p in images.fetch(v)])  # one OCR pass on Modal for the whole batch
     by_product = {}
     for v in kept:
         by_product.setdefault(v["product_id"], []).append(v)
@@ -67,7 +69,7 @@ def _with_photos(kept):
         out.append({k: v.get(k) for k in ("id", "title", "options", "asp", "kg", "check_logo", "weight_doubt", "term")}
                    | {"sheet": images.sheet(r["kept"], out=images.WORK / v["id"] / "sheet.jpg") if r["kept"] else None, "photos": r["kept"],
                       "already_white": [p for p in r["kept"] if images.is_white(p)], "dropped": r["dropped"],
-                      "recoloured": r["recoloured"], "text": r["text"], "short": len(r["kept"]) < 4})
+                      "recoloured": r["recoloured"], "translated": r["translated"], "text": r["text"], "short": len(r["kept"]) < 4})
     english = translate.english([t for o in out for t in o["text"] if chinese.HAN.search(t)])
     for o in out:
         o["text"] = [f"{t} = {english[t]}" if t in english else t for t in o["text"]]

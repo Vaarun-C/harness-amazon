@@ -3,7 +3,7 @@ import shutil
 import numpy as np
 from PIL import Image
 
-from harness import chinese, images, photos, recolour
+from harness import chinese, images, photos, recolour, translate
 
 
 def _photo(tmp_path, name="a.jpg", product=(200, 30, 30)):
@@ -18,21 +18,28 @@ def _setup(monkeypatch, pieces):
     monkeypatch.setattr(chinese, "read", lambda p: pieces)
     monkeypatch.setattr(images, "product_mask", lambda im: np.asarray(im)[:, :, 0] - np.asarray(im)[:, :, 1].astype(int) > 100)
     monkeypatch.setattr(photos, "upscale", lambda paths: None)
+    monkeypatch.setattr(chinese, "prefetch", lambda paths: None)
+    monkeypatch.setattr(translate, "english", lambda texts: {t: "free shipping" for t in texts})
 
 
-def test_mostly_text_photo_is_dropped(tmp_path, monkeypatch):
-    _setup(monkeypatch, [{"text": "尺码表", "han": True, "box": [0, i / 10, 0.5, i / 10 + 0.05]} for i in range(10)])
-    p = _photo(tmp_path)
-    assert photos.clean([p], tmp_path / "out")[p]["why"] == "mostly text"
-
-
-def test_chinese_off_the_product_is_painted_out(tmp_path, monkeypatch):
+def test_chinese_off_the_product_is_written_in_english(tmp_path, monkeypatch):
     _setup(monkeypatch, [{"text": "包邮", "han": True, "box": [0.05, 0.05, 0.3, 0.1]}])
     p = _photo(tmp_path)
     r = photos.clean([p], tmp_path / "out")[p]
-    a = np.asarray(Image.open(r["out"]))
-    assert a[20:40, 20:120].mean() > 200 and a[200, 200, 1] < 100
+    plain, written = np.asarray(Image.open(r["plain"])), np.asarray(Image.open(r["out"]))
+    assert plain[20:40, 20:120].mean() > 200 and plain[200, 200, 1] < 100
+    assert written[20:40, 20:120].mean() < plain[20:40, 20:120].mean()  # English drawn where the Chinese was
     assert r["text"] == ["包邮"]
+
+
+def test_main_photo_gets_no_english(tmp_path, monkeypatch):
+    _setup(monkeypatch, [{"text": "包邮", "han": True, "box": [0.05, 0.05, 0.3, 0.1]}])
+    a, b = _photo(tmp_path, "a.jpg"), _photo(tmp_path, "b.jpg", (201, 30, 30))
+    monkeypatch.setattr(images, "fetch", lambda v: [a, b])
+    monkeypatch.setattr(images, "WORK", tmp_path)
+    monkeypatch.setattr(recolour, "carriers", lambda own: {})
+    r = photos.for_product([{"id": "v", "product_id": "p"}])["v"]
+    assert r["kept"][0].endswith("_plain.jpg") and r["translated"] == [r["kept"][1]]
 
 
 def test_chinese_on_the_product_drops_the_photo(tmp_path, monkeypatch):
@@ -44,7 +51,8 @@ def test_chinese_on_the_product_drops_the_photo(tmp_path, monkeypatch):
 def test_same_photo_is_cleaned_once(tmp_path, monkeypatch):
     calls = []
     _setup(monkeypatch, [])
-    monkeypatch.setattr(chinese, "read", lambda p: calls.append(p) or [])
+    real = photos._clean_one
+    monkeypatch.setattr(photos, "_clean_one", lambda p, out: calls.append(p) or real(p, out))
     a = _photo(tmp_path, "a.jpg")
     b = str(tmp_path / "b.jpg")
     shutil.copy(a, b)

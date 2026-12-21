@@ -19,11 +19,12 @@ orders, cancels and the notes saying why we bet. Don't guess numbers; they come 
 1. Pick a category and its search terms; write why in `runs/<date>-plan.md`. One term per kind of product
    ("car cleaning brush", not "car accessories"), kinds that sell big on Amazon.in.
 2. `next_batch(terms, 50)`: the script checks each term with Keepa first and skips terms selling under `min_monthly`
-   (4,000) a month (`terms` and `skipped` say why), shares the 50 across the rest, skips every variant in
+   (1,000) a month (`terms` and `skipped` say why), shares the 50 across the rest, skips every variant in
    `runs/tried.json`, fetches the next ones, prices them (a size in the options like "55*15*28" counts for weight),
    drops price (ASP >= 3000), weight, banned kinds, protected brands, fewer than 3 photos and existing bets, records every variant it saw
-   in `runs/tried.json`, and returns only the survivors. Their photos come back cleaned: mostly-text pictures dropped,
-   Chinese off the product painted out, photos with Chinese on the product dropped (`dropped` says why), photos
+   in `runs/tried.json`, and returns only the survivors. Their photos come back cleaned (OCR on Modal): Chinese off the
+   product translated and written back in English (`translated`: look at each, drop garbled or misspelt ones), photos
+   with Chinese on the product dropped (`dropped` says why), photos
    showing only another variant's colour recoloured locally to this variant's colour (`recoloured`; plain parts only,
    or dropped), everything upscaled to 1600 px. `text` is all text read off the photos, Chinese with its English. `short` means fewer than 4
    photos are left. Commit `runs/tried.json` with bets.json.
@@ -47,12 +48,14 @@ orders, cancels and the notes saying why we bet. Don't guess numbers; they come 
      description's 尺寸, a figure on a photo; the API's are often the package), the height arrow only on a side-on
      photo. `box_photo` with what the description says is in the box. `features_photo`: 2-4 close-ups cropped from
      the real photos, each framing one whole detail (not a straight cut across the product), captioned only with what
-     the photos or description back up. Look at each. Still fewer than 4: drop.
+     the photos or description back up. Look at each. Still fewer than 4: drop. No dimensions anywhere is never a
+     reason to drop: skip the size image and list with the weight.
      Otherwise `save_photo_verdict(variant_id, [main, ...], notes)`.
 5. Demand, last and only for survivors (Keepa is slow: one search per product, share terms across similar ones; the
    batch term's figures cover products that match it; search again only when a product is a different kind):
-   `demand(term)`. Our formula prices us above competitors, so "cheaper" is never the reason. Bet when it fills a
-   niche (few similar products, little supply) or the kind of product sells big anyway. Otherwise drop it.
+   `demand(term)`. Our formula prices us above competitors, so "cheaper" is never the reason. Bet when the kind sells
+   about 500 a month or more on Amazon.in (e.g. 1,050/month at Rs 621 against Rs 149-579 is a bet), or fills a niche
+   with little supply. Drop only what barely sells.
    `save_demand(ids, notes)` with the reasons: sellers, monthly units, best rank, our ASP against theirs.
 6. `required_attributes(product_type)` lists what Amazon needs beyond what `list_bet` fills: put each in `extra`.
    `list_bet(variant_id, draft)`: title (starts with the brand: BLUETAILS animal products, BLUEGEARS car and bike,

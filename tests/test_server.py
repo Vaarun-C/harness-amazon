@@ -147,7 +147,7 @@ def test_next_batch_returns_cleaned_photos_and_translated_text(tmp_path, monkeyp
     monkeypatch.setattr(images, "is_white", lambda p: p.endswith("a.jpg"))
     monkeypatch.setattr(photos, "for_product", lambda vs: {"v1": {
         "kept": ["clean/a.jpg", "v1/recoloured_03.jpg"], "dropped": [{"photo": "b.jpg", "why": "mostly text"}],
-        "recoloured": ["v1/recoloured_03.jpg"], "text": ["包邮", "ACME"]}})
+        "recoloured": ["v1/recoloured_03.jpg"], "translated": [], "text": ["包邮", "ACME"]}})
     monkeypatch.setattr(translate, "english", lambda texts: {t: "free shipping" for t in texts})
     [r] = server.next_batch(["bowl"], 1)["variants"]
     assert r["photos"] == ["clean/a.jpg", "v1/recoloured_03.jpg"] and r["already_white"] == ["clean/a.jpg"]
@@ -187,12 +187,12 @@ def test_next_batch_skips_terms_that_sell_little(tmp_path, monkeypatch):
     from harness import funnel
     asked = []
     monkeypatch.setattr(server, "LATEST", tmp_path / "latest.json")
-    monkeypatch.setattr(keepa, "demand", lambda term: {"sellers": 20, "monthly_sold": {"brush": 52000, "mat": 1500}[term],
+    monkeypatch.setattr(keepa, "demand", lambda term: {"sellers": 20, "monthly_sold": {"brush": 52000, "mat": 600}[term],
                                                       "best_rank": 9, "prices": [100, 200, 300]})
     monkeypatch.setattr(funnel, "next_batch", lambda q, size: asked.append(q) or [])
     r = server.next_batch(["brush", "mat"], 10)
     assert asked == [["brush"]] and r["skipped"] == ["mat"]
-    assert r["terms"]["mat"] == {"sellers": 20, "monthly_sold": 1500, "best_rank": 9, "median_price": 200}
+    assert r["terms"]["mat"] == {"sellers": 20, "monthly_sold": 600, "best_rank": 9, "median_price": 200}
     assert r["variants"] == []
 
 

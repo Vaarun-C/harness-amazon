@@ -22,13 +22,16 @@ def local(texts):
     return [tgt.decode(o.hypotheses[0]) for o in out]
 
 
+_done = {}
+
+
 def english(texts):
-    texts = list(dict.fromkeys(texts))
-    if not texts:
-        return {}
-    try:
-        out = remote(texts)
-    except Exception as e:
-        print("Modal translator failed, using local quickmt:", e)
-        out = local(texts)
-    return dict(zip(texts, out))
+    new = [t for t in dict.fromkeys(texts) if t not in _done]
+    if new:
+        try:
+            out = remote(new)
+        except Exception as e:
+            print("Modal translator failed, using local quickmt:", e)
+            out = local(new)
+        _done.update(zip(new, out))
+    return {t: _done[t] for t in texts}
