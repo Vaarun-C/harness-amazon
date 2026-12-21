@@ -61,6 +61,14 @@ Bets are experiments: nobody kills them. Winners lead to more bets like them; lo
 - Tracker: a private Claude artifact, a dashboard of all bets (kind, category, ASP, live date, visits, orders,
   cancels, state), shared by Varun with Eshwar and Pradyun.
 
+## Added 21 Dec 2026 (decided by Varun)
+- Toys: only children's toys (HSN 9503) are excluded; products made for animals, pet toys included, are allowed (BLUETAILS).
+- Guards: a listing publishes only with a saved photo verdict and demand notes, a main image that passes the automatic
+  check, and a clean Amazon validation preview. Every enhance saves the old listing first. No wave pacing.
+- Losers show only in the tracker artifact.
+- Images: adapt Pradyun's local tools from `alaiy-tech/ai-native-alaiy-commerce/listing_tools` (prep_image, grid,
+  contact_sheet, qa_mains) and his image rules. Paid AI image editing is left out.
+
 ## Left to the builder (Claude's calls, flagged for Varun to check)
 - **Brand (decided by Varun):** animal/pet products → BLUETAILS; car and bike accessories and parts → BLUEGEARS;
   home decor and everything else → BlueSailor. Any SKU in the account may be enhanced, whatever its format.

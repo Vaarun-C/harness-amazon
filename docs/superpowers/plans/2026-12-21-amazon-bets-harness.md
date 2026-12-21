@@ -6,7 +6,7 @@
 
 **Architecture:** Small Python modules, one per outside service, exposed to Claude Code as tools by one MCP server. Bulk, cheap work (price, text filters, Keepa) is code; judgement (category, photos, listing copy, demand verdict) is Claude, guided by `CLAUDE.md`. Bets live in `bets.json` in this repo; a cloud scheduled routine runs `nightly.py`, commits, and republishes the tracker.
 
-**Tech Stack:** Python 3.12 via `uv`, `httpx`, `mcp` (FastMCP), `boto3`, `opencv-python-headless`, `rembg`, `pytest`.
+**Tech Stack:** Python 3.12 via `uv`, `httpx`, `mcp` (FastMCP), `boto3`, `opencv-python-headless`, `rembg` + `onnxruntime`, `Pillow`, `pytest`.
 
 **Spec:** `docs/superpowers/specs/2026-12-21-amazon-bets-harness-design.md`
 
@@ -21,6 +21,9 @@
 - Any SKU in the account may be enhanced, whatever its format (Varun, 21 Dec 2026). The copied rule R78 is left out.
 - Bet = one variant. `kind` ∈ `new`, `enhance`. `state` ∈ `queued`, `live`, `waiting`, `winning`, `flagged`, `failed`. Bets are never deleted or killed.
 - Judging: `winning` once it has ≥1 order not cancelled; `flagged` after 30 days live with none; else `waiting`.
+- Toys: the toys exclusion means children's toys (HSN 9503). Articles identifiable as made for animals, pet toys included, are outside 9503 (Chapter 95 note) and are allowed, under `BLUETAILS`.
+- Publish guards: `list_bet` refuses unless the bet already has a saved photo verdict and demand notes, the main image passes `images.qa_main`, and Amazon's validation preview returns no errors. `enhance_bet` saves the current listing to `snapshots/<sku>-<date>.json` before changing it. No wave pacing (Varun is working with Amazon on limits).
+- Losers are only shown in the tracker artifact; no Slack message.
 - Every bet carries `notes`: Claude's demand reasoning (sellers, monthly units, rank, our ASP vs theirs).
 - A selection run ends with ≥500 viable bets; start from ~5,000 candidate variants.
 
@@ -89,6 +92,11 @@ def test_rejects_excluded_kinds():
 def test_keeps_plain_product():
     assert rules.text_reject("Silicone pet bowl, non-slip") is None
 
+def test_pet_toys_allowed_kids_toys_not():
+    assert rules.text_reject("Dog chew toy, rope ball") is None
+    assert rules.text_reject("Cat teaser toy with feather") is None
+    assert rules.text_reject("Building blocks toy set for kids") == "toys"
+
 def test_magnifying_glass_not_breakable():
     assert rules.text_reject("Magnifying glass for reading") is None
 ```
@@ -148,9 +156,12 @@ def test_magnifying_glass_not_breakable():
 **Interfaces:**
 - Produces:
   - `images.fetch(variant: dict) -> list[str]` (downloads all product photos to `work/<variant_id>/` and returns paths, for Claude to look at)
-  - `images.erase(path: str, boxes: list[list[int]]) -> str` (cv2 inpaint of `[x1,y1,x2,y2]` boxes, returns new path)
-  - `images.is_white(path: str) -> bool` (border pixels all near white; Nayaglobal often has a white-background shot as photo 4 or 5, which becomes the main image before any editing)
-  - `images.white(path: str) -> str` (only when no photo `is_white`: rembg cutout centred on white 2000×2000, product filling ~85%)
+  - Image code is adapted (copied and trimmed, not imported) from Pradyun's `alaiy-tech/ai-native-alaiy-commerce/listing_tools`: `prep_image.py`, `grid.py`, `contact_sheet.py`, `qa_mains.py`. Their image rules (`.claude/skills/amazon-listing-pipeline/references/amazon_india_rules.md`, section 1) are copied into `rules/images.md`.
+  - `images.sheet(paths: list[str]) -> str` (one numbered collage of all photos, so Claude reviews a variant in one look)
+  - `images.grid(path: str) -> str` (10% labelled grid overlay, so Claude reads crop and inpaint boxes as fractions)
+  - `images.prep(src: str, out: str, mode: str = "cutout", crop: list[float] | None = None, inpaint: list[list[float]] = []) -> dict` (Telea inpaint of fraction boxes, then `pad` for a photo already on white, or `cutout` with rembg `isnet-general-use` and stray-blob removal; 1600×1600, 85% fill; returns `border_pure_white`, `upscale`, warnings). Nayaglobal often has a white-background shot as photo 4 or 5: that one becomes the main with `mode="pad"` before any cutout is tried.
+  - `images.qa_main(path: str) -> list[str]` (issues: `cut_off`, `tight`, `small`, `flat_cut_*`, `ragged_edge`, `not_white`; empty list = pass)
+  - Paid AI image editing (their `ai_image.py`, OpenRouter) is left out.
   - `images.upload(paths: list[str]) -> list[str]` (S3 put + 7-day presigned URLs)
   - `amazon.call(method, path, params=None, json=None) -> dict | None` (LWA token cache, 429 retry)
   - `amazon.brand(category: dict, title: str) -> str` (one of the three brands per Global Constraints)
@@ -164,8 +175,9 @@ def test_magnifying_glass_not_breakable():
   - `amazon.offer_attributes(asp: int) -> dict` (price, `fulfillment_availability` quantity 1 and `lead_time_to_ship_max_days` 25)
 
 - [ ] **Step 1: Write the failing tests:**
-  - `test_erase_removes_box`: a white image with a black rectangle, erased with its box → mean pixel in the box > 240.
-  - `test_white_pads_to_square`: any input → output 2000×2000 with white corners.
+  - `test_inpaint_removes_box`: a white image with a black rectangle, `prep(..., mode="pad", inpaint=[[0.4,0.4,0.6,0.6]])` → mean pixel in the box > 240.
+  - `test_pad_makes_white_square`: an off-centre object on white → 1600×1600, `border_pure_white` True.
+  - `test_qa_main_flags_cut_off`: an object touching the edge → `"cut_off"` in `qa_main`; a centred object at 85% → `[]`.
   - `test_offer_attributes`: quantity 1, lead time 25, price equals ASP, marketplace `A21TJRUUN4KGV`.
   - `test_put_listing_marks_gone_variant` (in `test_amazon.py`, using a helper `amazon.still_on_nayaglobal(variant_id) -> bool` with `nayaglobal.call` mocked to lack the variant → False).
 - [ ] **Step 2–4:** FAIL, implement, PASS.
@@ -192,10 +204,10 @@ def test_magnifying_glass_not_breakable():
 
 **Interfaces:**
 - Consumes: everything above.
-- Produces MCP tools (thin wrappers, no logic of their own): `cheap_funnel(queries, target)`, `variant_photos(variant_id)`, `erase_text(path, boxes)`, `white_background(path)`, `demand(term)`, `rules()`, `product_type(keywords)`, `list_bet(variant_id, listing)` (uploads images, puts the listing, adds/updates the bet, sets `live` or `failed` with Amazon's issues), `enhance_bet(sku, patches, notes)`, `enhance_candidates(limit)` (any listing in the account with visits but no orders in 30 days), `add_bet(...)`, `bets_find(text)`, `bets_summary()` (counts by state, kind, category; orders/day trend).
-- `CLAUDE.md` spells out the selection run in order: pick categories → `cheap_funnel` to ~5,000 → rules check on text → photos (logo → drop product; mismatch → drop variant; Chinese on product → drop; Chinese elsewhere → `erase_text` or drop photo; <4 good photos → drop) → `demand` → verdict written into `notes` (niche with little supply, or big sales; never "cheaper") → list. Repeat until ≥500 viable. Plus how to answer "how's bet 42 doing?" from `bets_find`.
+- Produces MCP tools (thin wrappers, no logic of their own): `cheap_funnel(queries, target)`, `variant_photos(variant_id)`, `photo_sheet(paths)`, `photo_grid(path)`, `prep_photo(src, mode, crop, inpaint)`, `check_main(path)`, `save_photo_verdict(variant_id, verdict, notes)`, `demand(term)`, `rules()`, `product_type(keywords)`, `list_bet(variant_id, listing)` (refuses without a saved photo verdict, demand notes and a passing `check_main`; runs Amazon's validation preview and stops on errors; then uploads images, puts the listing, sets `live` or `failed` with Amazon's issues), `enhance_bet(sku, patches, notes)` (saves a snapshot of the listing first), `enhance_candidates(limit)` (any listing in the account with visits but no orders in 30 days), `add_bet(...)`, `bets_find(text)`, `bets_summary()` (counts by state, kind, category; orders/day trend).
+- `CLAUDE.md` spells out the selection run in order: pick categories → `cheap_funnel` to ~5,000 → rules check on text → photos (logo → drop product; mismatch → drop variant; Chinese on product → drop; Chinese elsewhere → `prep_photo` inpaint or crop, or drop photo; <4 good photos → drop) → `demand` → verdict written into `notes` (niche with little supply, or big sales; never "cheaper") → list. Repeat until ≥500 viable. Plus how to answer "how's bet 42 doing?" from `bets_find`.
 
-- [ ] **Step 1: Write the failing test:** `test_tools_registered` — the server lists exactly the tools above.
+- [ ] **Step 1: Write the failing tests:** `test_tools_registered` — the server lists exactly the tools above; `test_list_bet_refuses_without_verdict` — no saved photo verdict or empty notes → refused, nothing sent to Amazon; `test_list_bet_stops_on_preview_errors` — preview returns an error → bet `failed`, no live PUT; `test_enhance_saves_snapshot` — a snapshot file exists before the patch is sent.
 - [ ] **Step 2–4:** FAIL, implement, PASS.
 - [ ] **Step 5: Manual check:** start `claude` in this folder, ask "how many bets do I have?" → answered via `bets_summary`.
 - [ ] **Step 6: Commit.**
