@@ -124,7 +124,7 @@ def listing_attributes(sku, draft, brand_name, asp, image_urls):
 def orders_since(after):
     found, token = [], None
     while True:
-        params = {"NextToken": token} if token else {"CreatedAfter": after}
+        params = {"MarketplaceIds": IN, **({"NextToken": token} if token else {"CreatedAfter": after})}
         page = call("GET", "/orders/v0/orders", params)["payload"]
         for order in page.get("Orders", []):
             items = call("GET", f"/orders/v0/orders/{order['AmazonOrderId']}/orderItems")["payload"]["OrderItems"]
@@ -153,9 +153,16 @@ def _report(report_type, options, start, end):
 
 
 def traffic(start, end):
-    data = _report("GET_SALES_AND_TRAFFIC_REPORT", {"dateGranularity": "DAY", "asinGranularity": "SKU"}, start, end)
-    sessions = {}
-    for row in data.get("salesAndTrafficByAsin", []):
-        if row.get("sku"):
-            sessions[row["sku"]] = sessions.get(row["sku"], 0) + (row.get("trafficByAsin") or {}).get("sessions", 0)
-    return sessions
+    data = _report("GET_SALES_AND_TRAFFIC_REPORT", {"dateGranularity": "DAY", "asinGranularity": "CHILD"}, start, end)
+    return {r["childAsin"]: (r.get("trafficByAsin") or {}).get("sessions", 0) for r in data.get("salesAndTrafficByAsin", [])}
+
+
+def skus_for(asins):
+    found = {}
+    for i in range(0, len(asins), 20):
+        reply = call("GET", "/listings/2021-08-01/items/{seller}", {"identifiers": ",".join(asins[i:i + 20]),
+                                                                    "identifiersType": "ASIN", "includedData": "summaries"})
+        for item in reply.get("items", []):
+            for summary in item.get("summaries", []):
+                found[summary["asin"]] = item["sku"]
+    return found

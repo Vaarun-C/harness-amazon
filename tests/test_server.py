@@ -102,3 +102,12 @@ def test_summary_orders_per_day(store):
                                  "order_dates": [date.today().isoformat()] * 3}]))
     s = server.bets_summary()
     assert s["orders_per_day_30d"] == 0.1 and s["by_state"] == {"winning": 1}
+
+
+def test_enhance_candidates_skip_sold_and_bet(store, monkeypatch):
+    path, _ = store
+    path.write_text(json.dumps([{"n": 1, "variant_id": "S3", "sku": "S3", "kind": "enhance", "state": "live"}]))
+    monkeypatch.setattr(amazon, "traffic", lambda s, e: {"B1": 10, "B2": 50, "B3": 7, "B4": 0})
+    monkeypatch.setattr(amazon, "orders_since", lambda a: [{"sku": "S2", "status": "Shipped"}])
+    monkeypatch.setattr(amazon, "skus_for", lambda asins: {"B1": "S1", "B2": "S2", "B3": "S3"})
+    assert server.enhance_candidates(5) == [{"sku": "S1", "asin": "B1", "visits": 10}]

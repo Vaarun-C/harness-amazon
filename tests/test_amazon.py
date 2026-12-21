@@ -41,3 +41,36 @@ def test_listing_attributes_follow_conventions():
     assert a["number_of_items"][0]["value"] == 1
     assert a["unit_count"][0]["type"]["value"] == "count"
     assert a["item_weight"][0] == {"value": 120, "unit": "grams", "marketplace_id": IN}
+
+
+def test_orders_since_names_marketplace(monkeypatch):
+    seen = []
+
+    def call(method, path, params=None, json=None):
+        seen.append(params)
+        if path.endswith("/orderItems"):
+            return {"payload": {"OrderItems": [{"SellerSKU": "V1", "QuantityOrdered": 1}]}}
+        return {"payload": {"Orders": [{"AmazonOrderId": "O1", "OrderStatus": "Shipped", "PurchaseDate": "2027-01-30T10:00:00Z"}]}}
+
+    monkeypatch.setattr(amazon, "call", call)
+    monkeypatch.setattr(amazon.time, "sleep", lambda s: None)
+    assert amazon.orders_since("2027-01-01") == [{"sku": "V1", "order_id": "O1", "status": "Shipped", "date": "2027-01-30", "units": 1}]
+    assert seen[0]["MarketplaceIds"] == IN
+
+
+def test_traffic_by_child_asin(monkeypatch):
+    monkeypatch.setattr(amazon, "_report", lambda kind, options, start, end: options == {"dateGranularity": "DAY", "asinGranularity": "CHILD"} and
+                        {"salesAndTrafficByAsin": [{"childAsin": "B1", "trafficByAsin": {"sessions": 5}}, {"childAsin": "B2", "trafficByAsin": {"sessions": 0}}]})
+    assert amazon.traffic("2027-01-01", "2027-01-31") == {"B1": 5, "B2": 0}
+
+
+def test_skus_for_asins(monkeypatch):
+    seen = []
+
+    def call(method, path, params=None, json=None):
+        seen.append(params)
+        return {"items": [{"sku": "S1", "summaries": [{"asin": "B1"}]}]}
+
+    monkeypatch.setattr(amazon, "call", call)
+    assert amazon.skus_for(["B1", "B2"]) == {"B1": "S1"}
+    assert seen[0]["identifiers"] == "B1,B2" and seen[0]["identifiersType"] == "ASIN"

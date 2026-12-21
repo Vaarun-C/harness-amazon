@@ -28,7 +28,7 @@ def apply(items, orders, traffic, today):
         bet["order_dates"] = sorted(dates[i] for i, s in statuses.items() if s != "Canceled")
         bet["cancels"] = sum(s == "Canceled" for s in statuses.values())
         bet["orders"] = len(statuses) - bet["cancels"]
-        bet["visits"] = traffic.get(sku(bet), bet["visits"])
+        bet["visits"] = traffic.get(bet.get("asin"), bet["visits"])
         new = state(bet, today)
         if new != bet["state"]:
             changed.append(bet)

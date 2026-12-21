@@ -21,8 +21,8 @@ def test_waiting_before_30_days():
 
 
 def test_flagged_after_30_days_without_orders():
-    items = [bet(live_on="2026-12-31")]
-    judge.apply(items, [], {"V1": 40}, TODAY)
+    items = [bet(live_on="2026-12-31", asin="B0V1")]
+    judge.apply(items, [], {"B0V1": 40, "V1": 99}, TODAY)
     assert items[0]["state"] == "flagged" and items[0]["visits"] == 40
 
 

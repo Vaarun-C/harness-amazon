@@ -1,5 +1,4 @@
 import json
-from collections import Counter
 from datetime import date, timedelta
 
 from mcp.server.mcpserver import MCPServer
@@ -148,8 +147,10 @@ def enhance_candidates(limit: int = 100) -> list[dict]:
     sessions = amazon.traffic((end - timedelta(days=30)).isoformat(), end.isoformat())
     sold = {o["sku"] for o in amazon.orders_since((end - timedelta(days=30)).isoformat()) if o["status"] != "Canceled"}
     taken = {judge.sku(b) for b in bets.load()}
-    rows = [{"sku": s, "visits": n} for s, n in sessions.items() if n and s not in sold and s not in taken]
-    return sorted(rows, key=lambda r: -r["visits"])[:limit]
+    visited = sorted((a for a, n in sessions.items() if n), key=lambda a: -sessions[a])
+    skus = amazon.skus_for(visited[:limit * 2])
+    rows = [{"sku": skus[a], "asin": a, "visits": sessions[a]} for a in visited if a in skus and skus[a] not in sold | taken]
+    return rows[:limit]
 
 
 @mcp.tool()
@@ -177,12 +178,7 @@ def bets_find(text: str) -> list[dict]:
 @mcp.tool()
 def bets_summary() -> dict:
     """Counts by state, kind and category, and orders per day over the last 30 days against the 100/day goal."""
-    items = bets.load()
-    since = (date.today() - timedelta(days=30)).isoformat()
-    orders = sum(1 for b in items for o in (b.get("order_dates") or []) if o >= since)
-    return {"bets": len(items), "by_state": Counter(b["state"] for b in items), "by_kind": Counter(b["kind"] for b in items),
-            "by_category": Counter(b.get("category", "") for b in items).most_common(15),
-            "orders_per_day_30d": round(orders / 30, 2), "goal_per_day": 100}
+    return bets.summary(bets.load())
 
 
 if __name__ == "__main__":

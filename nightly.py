@@ -1,0 +1,38 @@
+import json
+from datetime import date, timedelta
+
+from harness import amazon, bets, judge
+from harness.config import ROOT
+
+TRACKER = ROOT / "tracker"
+
+
+def row(bet, today):
+    live = bet.get("live_on")
+    return {"bet": bet["n"], "title": bet.get("listed_title") or bet.get("title", ""), "kind": bet["kind"],
+            "category": bet.get("category", ""), "state": bet["state"], "asp": bet.get("asp"), "live_on": live,
+            "days_live": (today - date.fromisoformat(live)).days if live else None, "visits": bet["visits"],
+            "orders": bet["orders"], "cancels": bet["cancels"], "asin": bet.get("asin"), "notes": bet.get("notes", ""),
+            "order_dates": bet.get("order_dates", []), "updated": today.isoformat()}
+
+
+def run(today=None):
+    today = today or date.today()
+    items = bets.load()
+    orders = amazon.orders_since((today - timedelta(days=60)).isoformat())
+    traffic = amazon.traffic((today - timedelta(days=30)).isoformat(), today.isoformat())
+    for bet in items:
+        if bet["state"] in judge.JUDGED and not bet.get("asin"):
+            found = amazon.listing(judge.sku(bet)) or {}
+            bet["asin"] = ((found.get("summaries") or [{}])[0]).get("asin")
+    judge.apply(items, orders, traffic, today)
+    bets.save(items)
+    TRACKER.mkdir(exist_ok=True)
+    rows = [row(b, today) for b in items]
+    (TRACKER / "bets.json").write_text(json.dumps({"rows": rows}, ensure_ascii=False))
+    return {"winners": [b for b in items if b["state"] == "winning"], "flagged": [b for b in items if b["state"] == "flagged"]}
+
+
+if __name__ == "__main__":
+    result = run()
+    print(json.dumps({k: [b["n"] for b in v] for k, v in result.items()}))
