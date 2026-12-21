@@ -4,7 +4,7 @@ from datetime import date, timedelta
 
 from mcp.server.mcpserver import MCPServer
 
-from harness import amazon, bets, chinese, funnel, images, judge, keepa, nayaglobal, photos, translate, usage, rules as rulebook
+from harness import amazon, bets, chinese, drawn, funnel, images, judge, keepa, nayaglobal, photos, translate, usage, rules as rulebook
 from harness.config import ROOT
 
 mcp = MCPServer("bets")
@@ -78,6 +78,22 @@ def prep_photo(src: str, out: str, mode: str = "cutout", crop: list[float] | Non
                inpaint: list[list[float]] | None = None, fill: float = 0.85) -> dict:
     """Erase boxes, crop, then 'pad' a photo already on white or 'cutout' onto white. 1600x1600."""
     return images.prep(src, out, mode, crop, inpaint or [], fill)
+
+
+@mcp.tool()
+def size_photo(variant_id: str, photo: str, dims: list[float], width_cm: float, height_cm: float | None = None,
+               crop: list[float] | None = None) -> str:
+    """Draw a size image from a real photo: all dims (cm) on top, a width arrow under the product, and a height arrow
+    beside it only when the photo is side-on. Use dimensions you checked (description, a photo's figures), not a guess."""
+    (images.WORK / variant_id).mkdir(parents=True, exist_ok=True)
+    return drawn.size_image(photo, images.WORK / variant_id / "size.jpg", dims, width_cm, height_cm, crop)
+
+
+@mcp.tool()
+def box_photo(variant_id: str, items: list[dict]) -> str:
+    """Draw a "What's in the box" image: items are {photo, count, name, crop (optional)}, each cut out of a real photo."""
+    (images.WORK / variant_id).mkdir(parents=True, exist_ok=True)
+    return drawn.box_image(items, images.WORK / variant_id / "box.jpg")
 
 
 @mcp.tool()

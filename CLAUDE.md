@@ -38,7 +38,10 @@ orders, cancels and the notes saying why we bet. Don't guess numbers; they come 
    - No real or recoloured photo of the sold colour: drop the variant. (`ai_edit` recolouring is not implemented yet: no
      OpenRouter key. When it is, use it from the real photos, say which part carries the colour, then
      pad it and say "AI-edited image" in the notes. The spend cap stops it at $10.)
-   - Fewer than 4 good images: drop. Otherwise `save_photo_verdict(variant_id, [main, ...], notes)`.
+   - Short of 4 good images (`short`): draw more from real data. `size_photo` with dimensions you checked (the
+     description's 尺寸, a figure on a photo; the API's are often the package), the height arrow only on a side-on
+     photo. `box_photo` with what the description says is in the box. Look at both. Still fewer than 4: drop.
+     Otherwise `save_photo_verdict(variant_id, [main, ...], notes)`.
 5. Demand, last and only for survivors (Keepa is slow: one search per product, share terms across similar ones):
    `demand(term)`. Our formula prices us above competitors, so "cheaper" is never the reason. Bet when it fills a
    niche (few similar products, little supply) or the kind of product sells big anyway. Otherwise drop it.

@@ -1,0 +1,85 @@
+# Images drawn from real data for variants short of photos (R19/R31 size image, R70 slot 6 what's in the box).
+# Claude gives the facts (checked dimensions, box contents); the script cuts the product out and draws.
+import math
+
+import cv2
+import numpy as np
+from PIL import Image, ImageDraw, ImageFont
+
+from . import images, recolour
+
+SIZE = 1600
+
+
+def _font(px):
+    return ImageFont.load_default(size=px)
+
+
+def accent(photo):
+    (_, lab), *_ = recolour._parts(photo)[0]
+    if math.hypot(lab[1], lab[2]) < recolour.NEUTRAL:
+        return (70, 70, 70)
+    lab = np.array([[[min(lab[0], 40), lab[1], lab[2]]]], np.float32)
+    return tuple(int(v) for v in (np.clip(cv2.cvtColor(lab, cv2.COLOR_LAB2RGB)[0, 0], 0, 1) * 255).round())
+
+
+def _cut(photo, crop=None):
+    im = images._rgb(photo)
+    if crop:
+        im = im.crop(images._px(crop, *im.size))
+    return images._trim_white(np.array(im))  # not the cutter: it loses clear plastic (R1)
+
+
+def _fit(im, w, h):
+    scale = min(w / im.width, h / im.height)
+    return im.resize((max(1, round(im.width * scale)), max(1, round(im.height * scale))), Image.LANCZOS)
+
+
+def _arrow(draw, a, b, colour, width=6, head=28):
+    draw.line([a, b], fill=colour, width=width)
+    for p, q in ((a, b), (b, a)):
+        ang = math.atan2(q[1] - p[1], q[0] - p[0])
+        draw.polygon([p, (p[0] + head * math.cos(ang + 0.4), p[1] + head * math.sin(ang + 0.4)),
+                      (p[0] + head * math.cos(ang - 0.4), p[1] + head * math.sin(ang - 0.4))], fill=colour)
+
+
+def _save(canvas, out):
+    canvas.save(out, quality=92, subsampling=0)
+    return str(out)
+
+
+def dims_text(dims):
+    return " x ".join(f"{d:g}" for d in dims) + " cm"
+
+
+def size_image(photo, out, dims, width_cm, height_cm=None, crop=None):
+    colour = accent(photo)
+    product = _fit(_cut(photo, crop), SIZE * 0.6, SIZE * 0.55)
+    canvas = Image.new("RGB", (SIZE, SIZE), "white")
+    draw = ImageDraw.Draw(canvas)
+    draw.text((SIZE / 2, 120), dims_text(dims), fill=colour, font=_font(84), anchor="mm")
+    x0, y0 = (SIZE - product.width) // 2 - (80 if height_cm else 0), 260 + (round(SIZE * 0.55) - product.height) // 2
+    canvas.paste(product, (x0, y0))
+    x1, y1 = x0 + product.width, y0 + product.height
+    _arrow(draw, (x0, y1 + 70), (x1, y1 + 70), colour)
+    draw.text(((x0 + x1) / 2, y1 + 150), f"{width_cm:g} cm", fill=colour, font=_font(64), anchor="mm")
+    if height_cm:
+        _arrow(draw, (x1 + 70, y0), (x1 + 70, y1), colour)
+        draw.text((x1 + 110, (y0 + y1) / 2), f"{height_cm:g} cm", fill=colour, font=_font(64), anchor="lm")
+    return _save(canvas, out)
+
+
+def box_image(items, out):
+    colour = accent(items[0]["photo"])
+    canvas = Image.new("RGB", (SIZE, SIZE), "white")
+    draw = ImageDraw.Draw(canvas)
+    draw.text((SIZE / 2, 110), "What's in the box", fill=colour, font=_font(84), anchor="mm")
+    cols = 1 if len(items) == 1 else 2
+    rows = math.ceil(len(items) / cols)
+    tw, th = (SIZE - 120) / cols, (SIZE - 260) / rows
+    for i, item in enumerate(items):
+        left, top = 60 + (i % cols) * tw, 220 + (i // cols) * th
+        im = _fit(_cut(item["photo"], item.get("crop")), tw * 0.8, th - 150)
+        canvas.paste(im, (round(left + (tw - im.width) / 2), round(top + (th - 120 - im.height) / 2)))
+        draw.text((left + tw / 2, top + th - 70), f"{item['count']} x {item['name']}", fill=colour, font=_font(58), anchor="mm")
+    return _save(canvas, out)

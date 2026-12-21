@@ -8,7 +8,7 @@ from harness import amazon, bets, images, nayaglobal
 
 TOOLS = {"cheap_funnel", "candidates", "variant_photos", "photo_grid", "prep_photo", "check_main", "ai_edit",
          "save_photo_verdict", "demand", "save_demand", "rules", "product_type", "list_bet", "enhance_candidates",
-         "enhance_bet", "bets_find", "bets_summary", "claude_usage", "next_batch"}
+         "enhance_bet", "bets_find", "bets_summary", "claude_usage", "next_batch", "size_photo", "box_photo"}
 
 DRAFT = {"title": "BlueSailor Box", "bullets": ["a"] * 5, "description": "d", "keywords": "k", "hsn": "1",
          "weight_g": 100, "product_type": "HOME"}
@@ -152,3 +152,12 @@ def test_next_batch_returns_cleaned_photos_and_translated_text(tmp_path, monkeyp
     assert r["dropped"] == [{"photo": "b.jpg", "why": "mostly text"}]
     assert r["text"] == ["包邮 = free shipping", "ACME"]
     assert r["short"] is True
+
+
+def test_size_and_box_photos_go_in_the_variant_folder(tmp_path, monkeypatch):
+    from harness import drawn
+    monkeypatch.setattr(images, "WORK", tmp_path)
+    monkeypatch.setattr(drawn, "size_image", lambda photo, out, dims, w, h=None, crop=None: str(out))
+    monkeypatch.setattr(drawn, "box_image", lambda items, out: str(out))
+    assert server.size_photo("v1", "a.jpg", [13.7, 10, 4.5], 13.7) == str(tmp_path / "v1" / "size.jpg")
+    assert server.box_photo("v1", [{"photo": "a.jpg", "count": 1, "name": "Bowl"}]) == str(tmp_path / "v1" / "box.jpg")
