@@ -67,7 +67,8 @@ Bets are experiments: nobody kills them. Winners lead to more bets like them; lo
   check, and a clean Amazon validation preview. Every enhance saves the old listing first. No wave pacing.
 - Losers show only in the tracker artifact.
 - Images: adapt Pradyun's local tools from `alaiy-tech/ai-native-alaiy-commerce/listing_tools` (prep_image, grid,
-  contact_sheet, qa_mains) and his image rules. Paid AI image editing is left out.
+  contact_sheet, qa_mains, ai_image) and his image rules. The paid AI edit (OpenRouter) is used for recolouring,
+  with a spend cap (default $10 total, set by AI_IMAGE_CAP_USD) and every call logged.
 
 ## Left to the builder (Claude's calls, flagged for Varun to check)
 - **Brand (decided by Varun):** animal/pet products → BLUETAILS; car and bike accessories and parts → BLUEGEARS;
