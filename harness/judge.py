@@ -21,7 +21,11 @@ def apply(items, orders, traffic, today):
         if bet["state"] not in JUDGED:
             continue
         statuses = bet.setdefault("order_status", {})
-        statuses.update({o["order_id"]: o["status"] for o in orders if o["sku"] == sku(bet)})
+        mine = [o for o in orders if o["sku"] == sku(bet)]
+        statuses.update({o["order_id"]: o["status"] for o in mine})
+        dates = bet.setdefault("order_day", {})
+        dates.update({o["order_id"]: o["date"] for o in mine})
+        bet["order_dates"] = sorted(dates[i] for i, s in statuses.items() if s != "Canceled")
         bet["cancels"] = sum(s == "Canceled" for s in statuses.values())
         bet["orders"] = len(statuses) - bet["cancels"]
         bet["visits"] = traffic.get(sku(bet), bet["visits"])

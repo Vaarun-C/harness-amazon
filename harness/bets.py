@@ -6,15 +6,15 @@ from .config import ROOT
 PATH = ROOT / "bets.json"
 
 
-def load(path=PATH):
+def load(path=None):
     try:
-        return json.loads(open(path).read())
+        return json.loads(open(path or PATH).read())
     except FileNotFoundError:
         return []
 
 
-def save(items, path=PATH):
-    open(path, "w").write(json.dumps(items, indent=1, sort_keys=True, ensure_ascii=False) + "\n")
+def save(items, path=None):
+    open(path or PATH, "w").write(json.dumps(items, indent=1, sort_keys=True, ensure_ascii=False) + "\n")
 
 
 def add(items, bet):

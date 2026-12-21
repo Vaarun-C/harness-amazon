@@ -1,0 +1,104 @@
+import asyncio
+import json
+
+import pytest
+
+import server
+from harness import amazon, bets, images, nayaglobal
+
+TOOLS = {"cheap_funnel", "candidates", "variant_photos", "photo_grid", "prep_photo", "check_main", "ai_edit",
+         "save_photo_verdict", "demand", "save_demand", "rules", "product_type", "list_bet", "enhance_candidates",
+         "enhance_bet", "bets_find", "bets_summary"}
+
+DRAFT = {"title": "BlueSailor Box", "bullets": ["a"] * 5, "description": "d", "keywords": "k", "hsn": "1",
+         "weight_g": 100, "product_type": "HOME"}
+
+
+@pytest.fixture
+def store(tmp_path, monkeypatch):
+    path = tmp_path / "bets.json"
+    monkeypatch.setattr(bets, "PATH", path)
+    monkeypatch.setattr(server, "SNAPSHOTS", tmp_path / "snapshots")
+    sent = []
+    monkeypatch.setattr(nayaglobal, "still_there", lambda p, v: True)
+    monkeypatch.setattr(images, "qa_main", lambda p: [])
+    monkeypatch.setattr(images, "upload", lambda paths: ["https://x/" + p for p in paths])
+    monkeypatch.setattr(amazon, "put_listing", lambda sku, pt, a, preview=False: sent.append(preview) or {"status": "ACCEPTED", "issues": []})
+    return path, sent
+
+
+def saved(path):
+    return json.loads(path.read_text())
+
+
+def test_tools_registered():
+    assert {t.name for t in asyncio.run(server.mcp.list_tools())} == TOOLS
+
+
+def test_list_bet_refuses_without_verdict(store):
+    path, sent = store
+    assert "photo" in server.list_bet("V1", DRAFT)["refused"]
+    server.save_photo_verdict({"id": "V1", "product_id": "P1", "title": "Box", "asp": 499, "kg": 0.2, "category": {}}, ["main.jpg"], "clean")
+    assert "demand" in server.list_bet("V1", DRAFT)["refused"]
+    assert sent == []
+
+
+def test_list_bet_goes_live(store):
+    path, sent = store
+    server.save_photo_verdict({"id": "V1", "product_id": "P1", "title": "Box", "asp": 499, "kg": 0.2, "category": {}}, ["main.jpg"], "clean")
+    server.save_demand(["V1"], "Niche: 3 sellers, 400/month")
+    assert server.list_bet("V1", DRAFT)["state"] == "live"
+    assert sent == [True, False]
+    bet = saved(path)[0]
+    assert bet["state"] == "live" and bet["live_on"] and "Niche" in bet["notes"]
+
+
+def test_list_bet_stops_on_preview_errors(store, monkeypatch):
+    path, sent = store
+    monkeypatch.setattr(amazon, "put_listing", lambda sku, pt, a, preview=False: sent.append(preview) or
+                        {"status": "INVALID", "issues": [{"severity": "ERROR", "message": "Color is required"}]})
+    server.save_photo_verdict({"id": "V1", "product_id": "P1", "title": "Box", "asp": 499, "kg": 0.2, "category": {}}, ["main.jpg"], "clean")
+    server.save_demand(["V1"], "big sales")
+    result = server.list_bet("V1", DRAFT)
+    assert result["errors"][0]["message"] == "Color is required"
+    assert sent == [True]
+    assert saved(path)[0]["state"] == "queued"
+
+
+def test_list_bet_fails_gone_variant(store, monkeypatch):
+    path, _ = store
+    monkeypatch.setattr(nayaglobal, "still_there", lambda p, v: False)
+    server.save_photo_verdict({"id": "V1", "product_id": "P1", "title": "Box", "asp": 499, "kg": 0.2, "category": {}}, ["main.jpg"], "clean")
+    server.save_demand(["V1"], "big sales")
+    server.list_bet("V1", DRAFT)
+    assert saved(path)[0]["state"] == "failed"
+
+
+def test_list_bet_refuses_bad_main(store, monkeypatch):
+    path, sent = store
+    monkeypatch.setattr(images, "qa_main", lambda p: ["cut_off"])
+    server.save_photo_verdict({"id": "V1", "product_id": "P1", "title": "Box", "asp": 499, "kg": 0.2, "category": {}}, ["main.jpg"], "clean")
+    server.save_demand(["V1"], "big sales")
+    assert "cut_off" in server.list_bet("V1", DRAFT)["refused"]
+    assert sent == []
+
+
+def test_enhance_saves_snapshot(store, monkeypatch):
+    path, _ = store
+    order = []
+    monkeypatch.setattr(amazon, "listing", lambda sku: order.append("snapshot") or {"sku": sku, "attributes": {}})
+    monkeypatch.setattr(amazon, "patch_listing", lambda sku, pt, patches, preview=False: order.append(("patch", preview)) or {"status": "ACCEPTED", "issues": []})
+    server.enhance_bet("ABC-1", "HOME", [{"op": "replace", "path": "/attributes/item_name", "value": []}], "visits, no orders")
+    assert order == ["snapshot", ("patch", True), ("patch", False)]
+    assert list((path.parent / "snapshots").iterdir())
+    bet = saved(path)[0]
+    assert bet["kind"] == "enhance" and bet["sku"] == "ABC-1" and bet["state"] == "live"
+
+
+def test_summary_orders_per_day(store):
+    path, _ = store
+    from datetime import date
+    path.write_text(json.dumps([{"n": 1, "variant_id": "V1", "kind": "new", "state": "winning",
+                                 "order_dates": [date.today().isoformat()] * 3}]))
+    s = server.bets_summary()
+    assert s["orders_per_day_30d"] == 0.1 and s["by_state"] == {"winning": 1}

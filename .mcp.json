@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "bets": {"command": "uv", "args": ["run", "--directory", "${CLAUDE_PROJECT_DIR}", "python", "server.py"]}
+  }
+}

@@ -64,3 +64,9 @@ def test_queued_and_failed_untouched():
     items = [bet(state="queued", live_on=None), bet(state="failed", live_on=None)]
     assert judge.apply(items, [order()], {}, TODAY) == []
     assert [b["state"] for b in items] == ["queued", "failed"]
+
+
+def test_keeps_good_order_dates():
+    items = [bet()]
+    judge.apply(items, [order(), order("Canceled", oid="O2")], {}, TODAY)
+    assert items[0]["order_dates"] == ["2027-01-25"]
