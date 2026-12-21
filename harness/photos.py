@@ -82,8 +82,8 @@ def for_product(variants):
             shows = recolour.which(colours, r["out"]) if r["out"] and i and vid in colours else None
             if r["why"]:
                 dropped.append({"photo": p, "why": r["why"]})
-            elif shows and shows != vid:
-                new = recolour.recolour(r["out"], colours[shows], colours[vid], images.WORK / vid / f"recoloured_{i + 1:02d}.jpg")
+            elif shows is not None and recolour._dist(shows, colours[vid]) > recolour.TOL:
+                new = recolour.recolour(r["out"], shows, colours[vid], images.WORK / vid / f"recoloured_{i + 1:02d}.jpg")
                 if new:
                     kept.append(new)
                     recoloured.append(new)

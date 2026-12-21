@@ -43,6 +43,10 @@ def next_batch(queries: list[str], size: int = 50) -> list[dict]:
     kept = funnel.next_batch(queries, size)
     known = {v["id"]: v for v in _kept()} | {v["id"]: v for v in kept}
     LATEST.write_text(json.dumps({"kept": list(known.values())}, ensure_ascii=False))
+    return _with_photos(kept)
+
+
+def _with_photos(kept):
     by_product = {}
     for v in kept:
         by_product.setdefault(v["product_id"], []).append(v)
@@ -51,7 +55,7 @@ def next_batch(queries: list[str], size: int = 50) -> list[dict]:
     for v in kept:
         r = done[v["id"]]
         out.append({k: v.get(k) for k in ("id", "title", "options", "asp", "kg", "check_logo", "weight_doubt")}
-                   | {"sheet": images.sheet(r["kept"]) if r["kept"] else None, "photos": r["kept"],
+                   | {"sheet": images.sheet(r["kept"], out=images.WORK / v["id"] / "sheet.jpg") if r["kept"] else None, "photos": r["kept"],
                       "already_white": [p for p in r["kept"] if images.is_white(p)], "dropped": r["dropped"],
                       "recoloured": r["recoloured"], "text": r["text"], "short": len(r["kept"]) < 4})
     english = translate.english([t for o in out for t in o["text"] if chinese.HAN.search(t)])

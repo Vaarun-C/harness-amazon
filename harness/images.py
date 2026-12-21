@@ -41,7 +41,7 @@ def _rgb(path):
     return im.convert("RGB")
 
 
-def sheet(paths, tile=400):
+def sheet(paths, tile=400, out=None):
     cols = 4
     rows = (len(paths) + cols - 1) // cols
     canvas = Image.new("RGB", (cols * tile, rows * tile), "white")
@@ -52,7 +52,7 @@ def sheet(paths, tile=400):
         x, y = (i % cols) * tile, (i // cols) * tile
         canvas.paste(im, (x + 5, y + 25))
         draw.text((x + 8, y + 5), f"{i + 1}  {Path(p).name}", fill="red")
-    out = str(Path(paths[0]).parent / "sheet.jpg")
+    out = str(out or Path(paths[0]).parent / "sheet.jpg")
     canvas.save(out, quality=85)
     return out
 

@@ -140,7 +140,8 @@ def test_next_batch_returns_cleaned_photos_and_translated_text(tmp_path, monkeyp
          "check_logo": "Meng", "weight_doubt": False}
     monkeypatch.setattr(server, "LATEST", tmp_path / "latest.json")
     monkeypatch.setattr(funnel, "next_batch", lambda q, size: [v])
-    monkeypatch.setattr(images, "sheet", lambda paths: "sheet.jpg")
+    monkeypatch.setattr(images, "sheet", lambda paths, out=None: str(out))
+    monkeypatch.setattr(images, "WORK", tmp_path)
     monkeypatch.setattr(images, "is_white", lambda p: p.endswith("a.jpg"))
     monkeypatch.setattr(photos, "for_product", lambda vs: {"v1": {
         "kept": ["clean/a.jpg", "v1/recoloured_03.jpg"], "dropped": [{"photo": "b.jpg", "why": "mostly text"}],
@@ -149,6 +150,7 @@ def test_next_batch_returns_cleaned_photos_and_translated_text(tmp_path, monkeyp
     [r] = server.next_batch(["bowl"], 1)
     assert r["photos"] == ["clean/a.jpg", "v1/recoloured_03.jpg"] and r["already_white"] == ["clean/a.jpg"]
     assert r["recoloured"] == ["v1/recoloured_03.jpg"]
+    assert r["sheet"] == str(tmp_path / "v1" / "sheet.jpg")  # each variant its own sheet, not the product's
     assert r["dropped"] == [{"photo": "b.jpg", "why": "mostly text"}]
     assert r["text"] == ["包邮 = free shipping", "ACME"]
     assert r["short"] is True

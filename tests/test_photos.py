@@ -68,9 +68,10 @@ def test_other_colour_photo_is_recoloured_or_dropped(tmp_path, monkeypatch):
     shared = _photo(tmp_path, "shared.jpg", (30, 30, 201))
     monkeypatch.setattr(images, "fetch", lambda v: [own[v["id"]], shared])
     monkeypatch.setattr(images, "WORK", tmp_path)
-    monkeypatch.setattr(recolour, "carriers", lambda own: {"red": "R", "blue": "B", "green": "G"})
-    monkeypatch.setattr(recolour, "which", lambda c, p: "blue")
-    monkeypatch.setattr(recolour, "recolour", lambda src, frm, to, out: str(out) if to == "R" else None)
+    R, B, G = np.array([50., 70, 50]), np.array([30., 20, -70]), np.array([60., -60, 50])
+    monkeypatch.setattr(recolour, "carriers", lambda own: {"red": R, "blue": B, "green": G})
+    monkeypatch.setattr(recolour, "which", lambda c, p: B)
+    monkeypatch.setattr(recolour, "recolour", lambda src, frm, to, out: str(out) if to is R else None)
     r = photos.for_product([{"id": "red", "product_id": "p"}, {"id": "blue", "product_id": "p"},
                             {"id": "green", "product_id": "p"}])
     assert r["red"]["recoloured"] == [str(tmp_path / "red" / "recoloured_02.jpg")]

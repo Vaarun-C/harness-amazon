@@ -31,8 +31,8 @@ def test_finds_the_part_that_changes_colour(tmp_path, monkeypatch):
     _setup(monkeypatch)
     c = recolour.carriers({"red": _hook(tmp_path, "r.jpg", RED), "blue": _hook(tmp_path, "b.jpg", BLUE)})
     assert set(c) == {"red", "blue"}
-    assert recolour.which({"red": c["red"]}, _hook(tmp_path, "r2.jpg", RED)) == "red"
-    assert recolour.which(c, _hook(tmp_path, "b2.jpg", BLUE)) == "blue"
+    assert np.allclose(recolour.which(c, _hook(tmp_path, "r2.jpg", RED)), c["red"])
+    assert np.allclose(recolour.which(c, _hook(tmp_path, "b2.jpg", BLUE)), c["blue"])
 
 
 def test_lineup_shows_no_single_colour(tmp_path, monkeypatch):
@@ -85,3 +85,11 @@ def test_grey_parts_are_not_recoloured(tmp_path, monkeypatch):
     _setup(monkeypatch)
     c = recolour.carriers({"red": _hook(tmp_path, "r.jpg", RED), "grey": _hook(tmp_path, "g.jpg", (30, 30, 30))})
     assert recolour.recolour(_hook(tmp_path, "g2.jpg", (30, 30, 30)), c["grey"], c["red"], tmp_path / "o.jpg") is None
+
+
+def test_same_colour_in_two_sizes_still_has_a_colour_part(tmp_path, monkeypatch):
+    _setup(monkeypatch)
+    c = recolour.carriers({"red-s": _hook(tmp_path, "r1.jpg", RED), "red-l": _hook(tmp_path, "r2.jpg", RED),
+                           "blue-s": _hook(tmp_path, "b1.jpg", BLUE)})
+    assert set(c) == {"red-s", "red-l", "blue-s"}
+    assert np.allclose(recolour.which(c, _hook(tmp_path, "r3.jpg", RED)), c["red-s"], atol=3)

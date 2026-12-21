@@ -39,8 +39,8 @@ def carriers(own):
     parts = {v: ps for v, (ps, one) in ((v, _parts(p)) for v, p in own.items()) if one}
     out = {}
     for v, ps in parts.items():
-        others = [c for w, qs in parts.items() if w != v for _, c in qs]
-        changed = [c for _, c in ps if others and all(_dist(c, o) > TOL for o in others)]
+        others = [[c for _, c in qs] for w, qs in parts.items() if w != v]
+        changed = [c for _, c in ps if any(all(_dist(c, o) > TOL for o in cs) for cs in others)]
         if changed:
             out[v] = changed[0]
     return out
@@ -49,10 +49,15 @@ def carriers(own):
 def which(carriers, path):
     a, lab = _lab(path)
     mask = images.product_mask(Image.fromarray(a))
-    shares = {v: float((mask & (_dist(lab, c) < TOL)).sum() / max(1, mask.sum())) for v, c in carriers.items()}
-    shown = [v for v, s in shares.items() if s >= 0.2]
-    if len(shown) == 1 and all(s < 0.05 for v, s in shares.items() if v != shown[0]):
-        return shown[0]
+    total = max(1, mask.sum())
+    colours = []  # one entry per distinct colour; siblings of the same colour count once
+    for c in carriers.values():
+        if all(_dist(c, k) > TOL for k in colours):
+            colours.append(c)
+    shares = [float((mask & (_dist(lab, c) < TOL)).sum() / total) for c in colours]
+    shown = [i for i, s in enumerate(shares) if s >= 0.2]
+    if len(shown) == 1 and all(s < 0.05 for i, s in enumerate(shares) if i != shown[0]):
+        return colours[shown[0]]
     return None
 
 
