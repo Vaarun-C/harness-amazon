@@ -4,7 +4,7 @@ from datetime import date, timedelta
 
 from mcp.server.mcpserver import MCPServer
 
-from harness import amazon, bets, funnel, images, judge, keepa, nayaglobal, rules as rulebook
+from harness import amazon, bets, funnel, images, judge, keepa, nayaglobal, usage, rules as rulebook
 from harness.config import ROOT
 
 mcp = MCPServer("bets")
@@ -180,6 +180,19 @@ def enhance_bet(sku: str, product_type: str, patches: list[dict], notes: str) ->
 def bets_find(text: str) -> list[dict]:
     """Find bets by number, variant id, SKU, ASIN or title words."""
     return bets.find(bets.load(), text)
+
+
+@mcp.tool()
+def claude_usage() -> list[list]:
+    """Claude tokens and USD per day from this folder's local Claude Code logs, as Sheet rows for the tracker's usage tab."""
+    live = sum(b["state"] in judge.JUDGED for b in bets.load())
+    rows = [["day", "requests", "usd", "cache_read_m", "cache_write_m", "output_m", "live_bets", "top_tools"]]
+    for r in usage.report():
+        t = r["tokens"]
+        top = ", ".join(f"{k} {n}" for k, n in sorted(r["tools"].items(), key=lambda x: -x[1])[:5])
+        rows.append([r["day"], r["requests"], r["usd"], round(t["cache_read"] / 1e6, 1),
+                     round((t["cache_5m"] + t["cache_1h"]) / 1e6, 1), round(t["output"] / 1e6, 2), live, top])
+    return rows
 
 
 @mcp.tool()

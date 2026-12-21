@@ -47,3 +47,10 @@ Its page source is `tracker-page/index.html` (stored in the artifact as `files/i
 "Amazon bets tracker data" (id 1XS7y0285o8jWimUzfMWV_Vm23jPoIyqHND8KQ62xHGM, tab `bets`) live. To refresh it:
 `uv run python nightly.py` writes `tracker/sheet.json` (header row + one row per bet); with the Google Sheets
 connector clear `bets!A2:O5000`, then `update_values` `bets!A1` with those rows.
+
+## Claude usage (keep it low)
+At the end of a working session call `claude_usage` and write its rows to the Sheet's `usage` tab (clear `usage!A1:H2000`,
+then `update_values` at `usage!A1`); the tracker shows spend per day and per live bet from it. Ways to spend less:
+- Do bulk work in scripts, not one tool call per product: Claude should only look at photo sheets and decide.
+- Start a fresh session per batch of about 50 variants; a long conversation re-reads its whole history on every request.
+- Use Sonnet for selection batches; keep Opus for design and reviews.

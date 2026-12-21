@@ -127,6 +127,31 @@
     <p class="bt-empty" data-draw="allEmpty">—</p>
   </section>
 
+  <section class="bt-card" id="claude-usage" data-embeddable>
+    <h2 class="bt-h">Claude usage</h2>
+    <p class="bt-label">Tokens and cost of the Claude Code sessions in this harness's folder, priced at Anthropic's list prices. Cloud nightly runs are not counted.</p>
+    <div class="bt-tiles">
+      <div class="bt-card" id="tile-spend">
+        <p class="bt-label">Spent to date (USD)</p>
+        <p class="bt-big" data-draw="spend" data-source="usage_total" data-field="usd" data-row="0">—</p>
+      </div>
+      <div class="bt-card" id="tile-per-bet">
+        <p class="bt-label">Per live bet (USD)</p>
+        <p class="bt-big" data-draw="perbet" data-source="usage_total" data-field="per_live_bet" data-row="0">—</p>
+      </div>
+    </div>
+    <div class="bt-scroll">
+      <table class="bt-table" data-source="usage" data-row-key="day">
+        <thead><tr>
+          <th data-field="day">Day</th><th data-field="requests" class="bt-num">Requests</th><th data-field="usd" class="bt-num">USD</th>
+          <th data-field="cache_read_m" class="bt-num">Cache read (M tokens)</th><th data-field="output_m" class="bt-num">Output (M tokens)</th>
+          <th data-field="top_tools">Most used tools</th>
+        </tr></thead>
+        <tbody data-draw="usageRows"></tbody>
+      </table>
+    </div>
+  </section>
+
   <details>
     <summary class="bt-label">What the states mean</summary>
     <p class="bt-sub">Queued: passed photo and demand checks, not on Amazon yet. Live: just published. Waiting: live under 30 days with no order yet. Winning: at least one order that wasn't cancelled; the harness then bets on up to 3 similar products. Flagged: live 30 days or more with no order. Failed: Amazon refused the listing or the product left Nayaglobal. Visits are Amazon sessions over the last 30 days. Updated nightly from Amazon's Selling Partner API.</p>
@@ -143,17 +168,31 @@
     cell: (tr, text, cls) => { const td = document.createElement('td'); td.textContent = text; if (cls) td.className = cls; tr.appendChild(td); return td; },
   };
 
+  const sheetRows = (numbers) => ({ answer }) => {
+    if (!answer || !Array.isArray(answer.values)) throw new Error('The Sheet answered without values');
+    const [head, ...body] = answer.values;
+    const rows = body.filter((r) => r.length).map((r) => Object.fromEntries(head.map((h, i) => {
+      const v = r[i] ?? '';
+      return [h, numbers.includes(h) ? (v === '' ? null : +String(v).replace(/,/g, '')) : v];
+    })));
+    return { data: rows, columns: head };
+  };
   dash.loader('bets', {
     description: 'Turns the Sheet\'s rows of cells into one row per bet, using the header row for names; number columns become numbers.',
-    fn: ({ answer }) => {
-      if (!answer || !Array.isArray(answer.values)) throw new Error('The Sheet answered without values');
-      const [head, ...body] = answer.values;
-      const numbers = ['bet', 'asp', 'days_live', 'visits', 'orders', 'cancels'];
-      const rows = body.filter((r) => r.length).map((r) => Object.fromEntries(head.map((h, i) => {
-        const v = r[i] ?? '';
-        return [h, numbers.includes(h) ? (v === '' ? null : +String(v).replace(/,/g, '')) : v];
-      })));
-      return { data: rows, columns: head };
+    fn: sheetRows(['bet', 'asp', 'days_live', 'visits', 'orders', 'cancels']),
+  });
+  dash.loader('usage', {
+    description: 'Turns the Sheet\'s usage tab into one row per day, using the header row for names; number columns become numbers.',
+    fn: sheetRows(['requests', 'usd', 'cache_read_m', 'cache_write_m', 'output_m', 'live_bets']),
+  });
+  dash.calc('usage_total', {
+    title: 'Claude spend to date',
+    description: 'Sum of daily USD, and that sum divided by the live bets on the latest day.',
+    inputs: ['usage'],
+    fn: (usage) => {
+      const usd = d3.sum(usage, (d) => d.usd);
+      const live = usage.length ? usage[usage.length - 1].live_bets : 0;
+      return [{ usd: Math.round(usd * 100) / 100, per_live_bet: live ? Math.round(usd / live * 100) / 100 : null }];
     },
   });
 
@@ -209,6 +248,24 @@
   dash.draw('winning', one('winning', d3.format(',')));
   dash.draw('waiting', one('waiting', d3.format(',')));
   dash.draw('flagged', one('flagged', d3.format(',')));
+  const money = (field) => (el) => {
+    const c = dash.data('usage_total');
+    el.classList.toggle('dash-skeleton', c.status === 'loading');
+    const v = c.status === 'ok' && c.data && c.data[0] ? c.data[0][field] : null;
+    el.textContent = v == null ? '—' : d3.format(',.2f')(v);
+  };
+  dash.draw('spend', money('usd'));
+  dash.draw('perbet', money('per_live_bet'));
+  dash.draw('usageRows', (el) => {
+    el.replaceChildren();
+    const d = dash.data('usage');
+    (d.status === 'ok' ? d.data : []).slice().reverse().forEach((u) => {
+      const tr = document.createElement('tr'); tr.dataset.key = u.day;
+      BT.cell(tr, u.day); BT.cell(tr, BT.num(u.requests), 'bt-num'); BT.cell(tr, d3.format(',.2f')(u.usd || 0), 'bt-num');
+      BT.cell(tr, BT.num(u.cache_read_m), 'bt-num'); BT.cell(tr, BT.num(u.output_m), 'bt-num'); BT.cell(tr, u.top_tools || '', 'bt-notes');
+      el.appendChild(tr);
+    });
+  });
   dash.draw('goal', (el) => { el.textContent = d3.format(',')(BT.GOAL); });
 
   dash.draw('lede', (el) => {
