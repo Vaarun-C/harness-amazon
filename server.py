@@ -36,6 +36,21 @@ def candidates(start: int = 0, count: int = 50) -> list[dict]:
 
 
 @mcp.tool()
+def next_batch(queries: list[str], size: int = 50) -> list[dict]:
+    """Fetch the next untried Nayaglobal variants for a category's search terms, price and filter them, remember every
+    one in runs/tried.json, and return only the survivors, each with its photos and one numbered sheet to look at."""
+    kept = funnel.next_batch(queries, size)
+    known = {v["id"]: v for v in _kept()} | {v["id"]: v for v in kept}
+    LATEST.write_text(json.dumps({"kept": list(known.values())}, ensure_ascii=False))
+    out = []
+    for v in kept:
+        paths = images.fetch(v)
+        out.append({k: v.get(k) for k in ("id", "title", "options", "asp", "kg", "check_logo", "weight_doubt")}
+                   | {"sheet": images.sheet(paths), "photos": paths, "already_white": [p for p in paths if images.is_white(p)]})
+    return out
+
+
+@mcp.tool()
 def variant_photos(variant_id: str) -> dict:
     """Download a candidate's photos; returns their paths, one numbered collage to look at, and which are already on white."""
     paths = images.fetch(_variant(variant_id))

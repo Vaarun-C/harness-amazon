@@ -1,3 +1,4 @@
+import json
 import pytest
 
 from harness import funnel, nayaglobal
@@ -93,3 +94,14 @@ def test_rate_limit_waits_and_retries(monkeypatch):
     monkeypatch.setattr(nayaglobal, "env", lambda n: "k")
     monkeypatch.setattr(nayaglobal.time, "sleep", waits.append)
     assert nayaglobal.call("/products/detail", {"product_id": "P"}) == {"ok": 1} and waits
+
+
+def test_next_batch_skips_tried_and_remembers(fake, tmp_path):
+    tried = tmp_path / "tried.json"
+    first = funnel.next_batch(["x"], size=2, existing=[], tried_path=tried)
+    assert [v["id"] for v in first] == ["V6", "V4"]
+    state = json.loads(tried.read_text())
+    assert state["variants"]["V1"] == "asp>=3000" and state["variants"]["V6"] == "sent"
+    second = funnel.next_batch(["x"], size=2, existing=[], tried_path=tried)
+    assert [v["id"] for v in second] == ["V5"]
+    assert funnel.next_batch(["x"], size=2, existing=[], tried_path=tried) == []

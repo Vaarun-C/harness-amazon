@@ -7,18 +7,20 @@ listing work. Code style: KISS, DRY, no docstrings, short comments only where no
 
 ## Keeping bets.json in step
 `git pull --rebase` before any work that changes bets, and commit and push `bets.json` after each batch of
-`list_bet`, `enhance_bet` or `save_*` calls. The nightly task commits it too.
+`list_bet`, `enhance_bet`, `save_*` or `next_batch` calls (with `runs/tried.json`). The nightly task commits it too.
 
 ## Answering "how's my bet doing?"
 `bets_find` (number, variant id, SKU, ASIN or title words) or `bets_summary`. Report state, days live, visits,
 orders, cancels and the notes saying why we bet. Don't guess numbers; they come from SP-API nightly.
 
 ## A selection run (always end with 500 or more viable bets, never fewer)
-1. Pick categories and search terms; write why in `runs/<date>-plan.md`.
-2. `cheap_funnel(terms, 5000)` drops price (ASP < 3000), weight, banned kinds, protected brands, existing bets.
-3. `candidates` pages through the rest. Text check against the rules: drop what breaks one (batteries, wireless,
-   mains without BIS, worn jewellery, famous designs, children's toys; pet toys are fine).
-4. Photos, per variant: `variant_photos`, then look at the sheet (Read the image).
+1. Pick a category and its search terms; write why in `runs/<date>-plan.md`.
+2. `next_batch(terms, 50)`: the script skips every variant in `runs/tried.json`, fetches the next ones, prices them,
+   drops price (ASP >= 3000), weight, banned kinds, protected brands and existing bets, records every variant it saw
+   in `runs/tried.json`, and returns only the survivors, each with a photo sheet. Commit `runs/tried.json` with bets.json.
+3. Text check each survivor against the rules: drop what breaks one (batteries, wireless, mains without BIS, worn
+   jewellery, famous designs, children's toys; pet toys are fine).
+4. Photos, per variant: look at the sheet `next_batch` returned (Read the image).
    - Any brand logo (including `check_logo`'s name) on product, print or packaging: drop the product.
    - Photos don't show this variant: drop the variant. Chinese printed on the product itself: drop.
    - Chinese text elsewhere: `photo_grid`, then `prep_photo` with inpaint boxes or a crop, or drop that photo.

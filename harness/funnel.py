@@ -53,3 +53,46 @@ def cheap(queries, target=5000, existing=None, per_query=None):
     result = {"kept": kept, "dropped": dict(dropped)}
     (RUNS / f"{date.today()}-cheap.json").write_text(json.dumps(result, ensure_ascii=False))
     return result
+
+
+TRIED = RUNS / "tried.json"
+
+
+def next_batch(queries, size=50, existing=None, tried_path=None):
+    path = tried_path or TRIED
+    state = json.loads(path.read_text()) if path.exists() else {"products": [], "variants": {}, "pages": {}}
+    done, tried = set(state["products"]), state["variants"]
+    taken = {b["variant_id"] for b in (bets.load() if existing is None else existing)}
+    kept = []
+    for query in queries:
+        while len(kept) < size and state["pages"].get(query, 1):
+            page = state["pages"].get(query, 1)
+            products, more = nayaglobal.search(query, page)
+            for row in products:
+                if len(kept) >= size:
+                    break
+                if row["id"] in done:
+                    continue
+                try:
+                    found = nayaglobal.variants(row["id"])
+                except nayaglobal.Gone:
+                    found = []
+                for v in found:
+                    if v["id"] in tried:
+                        continue
+                    if len(kept) >= size:
+                        break
+                    reason = "already a bet" if v["id"] in taken else reject(v)
+                    tried[v["id"]] = reason or "sent"
+                    if not reason:
+                        v["weight_doubt"] = v["weight_kg"] == 0.05
+                        v["check_logo"] = supplier_brand(v)
+                        kept.append(v)
+                if all(v["id"] in tried for v in found):
+                    done.add(row["id"])
+            if all(r["id"] in done for r in products):
+                state["pages"][query] = page + 1 if more else 0
+    state["products"] = sorted(done)
+    path.parent.mkdir(exist_ok=True)
+    path.write_text(json.dumps(state, indent=0))
+    return kept

@@ -5,3 +5,6 @@ __pycache__/
 .superpowers/
 runs/*-cheap.json
 tracker/
+work/
+snapshots/
+logs/
