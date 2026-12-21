@@ -1,0 +1,11 @@
+[project]
+name = "harness-amazon"
+version = "0.1.0"
+requires-python = ">=3.12,<3.13"
+dependencies = ["httpx", "mcp", "boto3", "opencv-python-headless", "rembg", "onnxruntime", "pillow", "numpy"]
+
+[dependency-groups]
+dev = ["pytest"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
