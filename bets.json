@@ -490,5 +490,145 @@
   "variant_id": "101000048427800017",
   "visits": 0,
   "weight_kg": 0.15
+ },
+ {
+  "asp": 678,
+  "brand": "BLUEGEARS",
+  "cancels": 0,
+  "category": "Sports, Fitness & Outdoors",
+  "created": "2026-12-21",
+  "history": [],
+  "kg": 0.12,
+  "kind": "new",
+  "last_errors": [],
+  "listed_title": "BLUEGEARS Bike Chain Cleaning Brush, Three-Sided Bristle Head with Bristle Tip, 24.5 cm, Blue - Chain, Gear and Sprocket Cleaner for Bicycles and Motorcycles",
+  "live_on": "2026-12-21",
+  "n": 17,
+  "notes": "Sells big: 'bike chain cleaning brush' on Amazon.in has 20 sellers, about 5,050 units a month across the top 20, best rank 28, median price Rs 149. Our ASP Rs 678-1,145 is above theirs; we bet the kind sells enough for a three-sided brush to find buyers.",
+  "orders": 0,
+  "photo_notes": "Photos: main is the supplier's own photo of this colour on white; size image is this colour's row cut from the supplier's photo with 5 x 24.5 cm marked; features and box drawn from the main. Dropped: the lineup with other products, and a recoloured chain-washer photo (wrong product, two shades).",
+  "photos": [
+   "/Users/varun/base/harness-amazon/work/101000058346100001/main.jpg",
+   "/Users/varun/base/harness-amazon/work/101000058346100001/size.jpg",
+   "/Users/varun/base/harness-amazon/work/101000058346100001/features.jpg",
+   "/Users/varun/base/harness-amazon/work/101000058346100001/box.jpg"
+  ],
+  "product_id": "1010000583461",
+  "sku": "101000058346100001",
+  "state": "live",
+  "title": "Motorcycle and bicycle chain brush bicycle cleaning chain brush accessories car cleaning square hair",
+  "variant_id": "101000058346100001",
+  "visits": 0,
+  "weight_kg": 0.12
+ },
+ {
+  "asp": 1145,
+  "brand": "BLUEGEARS",
+  "cancels": 0,
+  "category": "Sports, Fitness & Outdoors",
+  "created": "2026-12-21",
+  "history": [],
+  "kg": 0.311,
+  "kind": "new",
+  "last_errors": [],
+  "listed_title": "BLUEGEARS Bike Chain Cleaning Brush, Three-Sided Bristle Head with Bristle Tip, 24.5 cm, Red - Chain, Gear and Sprocket Cleaner for Bicycles and Motorcycles",
+  "live_on": "2026-12-21",
+  "n": 18,
+  "notes": "Sells big: 'bike chain cleaning brush' on Amazon.in has 20 sellers, about 5,050 units a month across the top 20, best rank 28, median price Rs 149. Our ASP Rs 678-1,145 is above theirs; we bet the kind sells enough for a three-sided brush to find buyers.",
+  "orders": 0,
+  "photo_notes": "Photos: main is the supplier's own photo of this colour on white; size image is this colour's row cut from the supplier's photo with 5 x 24.5 cm marked; features and box drawn from the main. Dropped: the lineup with other products, and a recoloured chain-washer photo (wrong product, two shades).",
+  "photos": [
+   "/Users/varun/base/harness-amazon/work/101000058346100002/main.jpg",
+   "/Users/varun/base/harness-amazon/work/101000058346100002/size.jpg",
+   "/Users/varun/base/harness-amazon/work/101000058346100002/features.jpg",
+   "/Users/varun/base/harness-amazon/work/101000058346100002/box.jpg"
+  ],
+  "product_id": "1010000583461",
+  "sku": "101000058346100002",
+  "state": "live",
+  "title": "Motorcycle and bicycle chain brush bicycle cleaning chain brush accessories car cleaning square hair",
+  "variant_id": "101000058346100002",
+  "visits": 0,
+  "weight_kg": 0.118
+ },
+ {
+  "asp": 1095,
+  "brand": "BLUEGEARS",
+  "cancels": 0,
+  "category": "Sports, Fitness & Outdoors",
+  "created": "2026-12-21",
+  "history": [],
+  "kg": 0.292,
+  "kind": "new",
+  "last_errors": [],
+  "listed_title": "BLUEGEARS Bike Chain Cleaning Brush, Three-Sided Bristle Head with Bristle Tip, 24.5 cm, Black - Chain, Gear and Sprocket Cleaner for Bicycles and Motorcycles",
+  "live_on": "2026-12-21",
+  "n": 19,
+  "notes": "Sells big: 'bike chain cleaning brush' on Amazon.in has 20 sellers, about 5,050 units a month across the top 20, best rank 28, median price Rs 149. Our ASP Rs 678-1,145 is above theirs; we bet the kind sells enough for a three-sided brush to find buyers.",
+  "orders": 0,
+  "photo_notes": "Photos: main is the supplier's own photo of this colour on white; size image is this colour's row cut from the supplier's photo with 5 x 24.5 cm marked; features and box drawn from the main. Dropped: the lineup with other products, and a recoloured chain-washer photo (wrong product, two shades).",
+  "photos": [
+   "/Users/varun/base/harness-amazon/work/101000058346100003/main.jpg",
+   "/Users/varun/base/harness-amazon/work/101000058346100003/size.jpg",
+   "/Users/varun/base/harness-amazon/work/101000058346100003/features.jpg",
+   "/Users/varun/base/harness-amazon/work/101000058346100003/box.jpg"
+  ],
+  "product_id": "1010000583461",
+  "sku": "101000058346100003",
+  "state": "live",
+  "title": "Motorcycle and bicycle chain brush bicycle cleaning chain brush accessories car cleaning square hair",
+  "variant_id": "101000058346100003",
+  "visits": 0,
+  "weight_kg": 0.067
+ },
+ {
+  "asp": 1000,
+  "cancels": 0,
+  "category": null,
+  "created": "2026-12-21",
+  "history": [],
+  "kg": 0.18,
+  "kind": "new",
+  "last_errors": [
+   {
+    "attributeNames": [
+     "pattern"
+    ],
+    "categories": [
+     "MISSING_ATTRIBUTE"
+    ],
+    "code": "90220",
+    "message": "'Pattern' is required but missing.",
+    "severity": "ERROR"
+   },
+   {
+    "attributeNames": [
+     "item_length_width"
+    ],
+    "categories": [
+     "MISSING_ATTRIBUTE"
+    ],
+    "code": "90220",
+    "message": "'Item Width Unit' is required but missing.",
+    "severity": "ERROR"
+   }
+  ],
+  "n": 20,
+  "notes": "Sells big: 'inflatable neck pillow' on Amazon.in has 20 sellers, about 7,550 units a month across the top 20, best rank 5, median price Rs 273 ('car neck pillow' as a whole: 17,750 a month). Our ASP Rs 1,000 is well above; we bet a press-to-inflate pump pillow at 85 g stands out among blow-up ones.",
+  "orders": 0,
+  "photo_notes": "Photos: main is the supplier's light grey photo on white; two real light grey photos (one on beige, one held in a hand with '85g'); features (pump, snaps) and box drawn from the main. Other colours had one photo each and were dropped. No size image: no measured size in the listing data.",
+  "photos": [
+   "/Users/varun/base/harness-amazon/work/101000030180900002/main.jpg",
+   "work/1010000301809/clean/8fb4f009aa61.jpg",
+   "work/1010000301809/clean/6199c3d224d4.jpg",
+   "/Users/varun/base/harness-amazon/work/101000030180900002/features.jpg",
+   "/Users/varun/base/harness-amazon/work/101000030180900002/box.jpg"
+  ],
+  "product_id": "1010000301809",
+  "state": "queued",
+  "title": "Outdoor Inflatable U-shaped Pillow Travel Portable Neck Pillow Car Aircraft Press U-shaped Pillow Head Neck Protection Travel Artifact",
+  "variant_id": "101000030180900002",
+  "visits": 0,
+  "weight_kg": 0.18
  }
 ]
