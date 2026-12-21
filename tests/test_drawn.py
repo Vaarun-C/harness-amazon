@@ -84,3 +84,20 @@ def test_clear_parts_are_kept_whole(tmp_path, monkeypatch):
     Image.fromarray(a).save(tmp_path / "clear.jpg")
     im = drawn._cut(str(tmp_path / "clear.jpg"))
     assert im.size[0] >= 195 and im.size[1] >= 195
+
+
+def test_feature_rows_alternate_sides(tmp_path, monkeypatch):
+    _setup(monkeypatch)
+    items = [{"photo": _photo(tmp_path, "a.jpg"), "crop": [0, 0.2, 1, 0.8], "title": "Thick rim", "text": "Easy to hold"},
+             {"photo": _photo(tmp_path, "b.jpg", (30, 30, 200)), "title": "Wipes clean", "text": "Smooth plastic"}]
+    a = np.asarray(Image.open(drawn.features_image(items, tmp_path / "f.jpg"))).astype(int)
+    red, blue = np.where((a[..., 0] - a[..., 2]) > 100), np.where((a[..., 2] - a[..., 0]) > 100)
+    assert red[1].mean() < 800 < blue[1].mean() and red[0].mean() < blue[0].mean()
+
+
+def test_wrap_keeps_every_line_inside_the_width():
+    from PIL import ImageDraw
+    draw = ImageDraw.Draw(Image.new("RGB", (10, 10)))
+    lines = drawn.wrap(draw, "Holds the ground coffee and wipes clean easily after every single use", drawn._font(46), 500)
+    assert len(lines) > 1 and all(draw.textlength(l, font=drawn._font(46)) <= 500 for l in lines)
+    assert " ".join(lines) == "Holds the ground coffee and wipes clean easily after every single use"

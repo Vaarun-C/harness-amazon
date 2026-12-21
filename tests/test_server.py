@@ -8,7 +8,7 @@ from harness import amazon, bets, images, nayaglobal
 
 TOOLS = {"cheap_funnel", "candidates", "variant_photos", "photo_grid", "prep_photo", "check_main", "ai_edit",
          "save_photo_verdict", "demand", "save_demand", "rules", "product_type", "list_bet", "enhance_candidates",
-         "enhance_bet", "bets_find", "bets_summary", "claude_usage", "next_batch", "size_photo", "box_photo"}
+         "enhance_bet", "bets_find", "bets_summary", "claude_usage", "next_batch", "size_photo", "box_photo", "features_photo"}
 
 DRAFT = {"title": "BlueSailor Box", "bullets": ["a"] * 5, "description": "d", "keywords": "k", "hsn": "1",
          "weight_g": 100, "product_type": "HOME"}
@@ -161,3 +161,11 @@ def test_size_and_box_photos_go_in_the_variant_folder(tmp_path, monkeypatch):
     monkeypatch.setattr(drawn, "box_image", lambda items, out: str(out))
     assert server.size_photo("v1", "a.jpg", [13.7, 10, 4.5], 13.7) == str(tmp_path / "v1" / "size.jpg")
     assert server.box_photo("v1", [{"photo": "a.jpg", "count": 1, "name": "Bowl"}]) == str(tmp_path / "v1" / "box.jpg")
+
+
+def test_features_photo_goes_in_the_variant_folder(tmp_path, monkeypatch):
+    from harness import drawn
+    monkeypatch.setattr(images, "WORK", tmp_path)
+    monkeypatch.setattr(drawn, "features_image", lambda items, out: str(out))
+    items = [{"photo": "a.jpg", "title": "Rim", "text": "Thick"}]
+    assert server.features_photo("v1", items) == str(tmp_path / "v1" / "features.jpg")

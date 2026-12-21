@@ -83,3 +83,33 @@ def box_image(items, out):
         canvas.paste(im, (round(left + (tw - im.width) / 2), round(top + (th - 120 - im.height) / 2)))
         draw.text((left + tw / 2, top + th - 70), f"{item['count']} x {item['name']}", fill=colour, font=_font(58), anchor="mm")
     return _save(canvas, out)
+
+
+def wrap(draw, text, font, width):
+    lines = []
+    for word in text.split():
+        if lines and draw.textlength(lines[-1] + " " + word, font=font) <= width:
+            lines[-1] += " " + word
+        else:
+            lines.append(word)
+    return lines
+
+
+def features_image(items, out):
+    colour = accent(items[0]["photo"])
+    canvas = Image.new("RGB", (SIZE, SIZE), "white")
+    draw = ImageDraw.Draw(canvas)
+    rh = (SIZE - 80) / len(items)
+    for i, item in enumerate(items):
+        top, left = 40 + i * rh, i % 2 == 0
+        im = _fit(_cut(item["photo"], item.get("crop")), 700, rh - 40)
+        px = 70 if left else SIZE - 70 - im.width
+        canvas.paste(im, (round(px), round(top + (rh - im.height) / 2)))
+        tx = px + im.width + 60 if left else 70
+        tw = SIZE - 70 - tx if left else px - 60 - 70
+        lines = wrap(draw, item["text"], _font(46), tw)
+        y = top + rh / 2 - (80 + 56 * len(lines)) / 2
+        draw.text((tx, y), item["title"], fill=colour, font=_font(62))
+        for n, line in enumerate(lines):
+            draw.text((tx, y + 86 + 56 * n), line, fill=(90, 90, 90), font=_font(46))
+    return _save(canvas, out)

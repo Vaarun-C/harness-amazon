@@ -40,7 +40,9 @@ orders, cancels and the notes saying why we bet. Don't guess numbers; they come 
      pad it and say "AI-edited image" in the notes. The spend cap stops it at $10.)
    - Short of 4 good images (`short`): draw more from real data. `size_photo` with dimensions you checked (the
      description's 尺寸, a figure on a photo; the API's are often the package), the height arrow only on a side-on
-     photo. `box_photo` with what the description says is in the box. Look at both. Still fewer than 4: drop.
+     photo. `box_photo` with what the description says is in the box. `features_photo`: 2-4 close-ups cropped from
+     the real photos, each framing one whole detail (not a straight cut across the product), captioned only with what
+     the photos or description back up. Look at each. Still fewer than 4: drop.
      Otherwise `save_photo_verdict(variant_id, [main, ...], notes)`.
 5. Demand, last and only for survivors (Keepa is slow: one search per product, share terms across similar ones):
    `demand(term)`. Our formula prices us above competitors, so "cheaper" is never the reason. Bet when it fills a

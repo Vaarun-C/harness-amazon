@@ -97,6 +97,14 @@ def box_photo(variant_id: str, items: list[dict]) -> str:
 
 
 @mcp.tool()
+def features_photo(variant_id: str, items: list[dict]) -> str:
+    """Draw a feature image: 2-4 rows of {photo, crop (optional), title, text}, each a close-up cropped from a real photo
+    with a short caption. Only claims the photos or description back up."""
+    (images.WORK / variant_id).mkdir(parents=True, exist_ok=True)
+    return drawn.features_image(items, images.WORK / variant_id / "features.jpg")
+
+
+@mcp.tool()
 def check_main(path: str) -> list[str]:
     """Automatic main-image check: empty list means it passes."""
     return images.qa_main(path)
