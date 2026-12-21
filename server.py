@@ -164,6 +164,18 @@ def save_demand(variant_ids: list[str], notes: str) -> dict:
 
 
 @mcp.tool()
+def check_bet(variant_ids: list[str], note: str) -> dict:
+    """Flag bets for Varun to check on the tracker (estimated dimensions, weight or price doubt, near-duplicates, unsure
+    pack count). Doesn't change the listing."""
+    with bets.edit() as items:
+        for vid in variant_ids:
+            b = bets.update(items, vid)
+            if b and note not in b.setdefault("checks", []):
+                b["checks"].append(note)
+    return {"flagged": variant_ids}
+
+
+@mcp.tool()
 def rules() -> str:
     """The team's listing rules. Read before judging photos or writing a listing."""
     return rulebook.rules_text()

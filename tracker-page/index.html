@@ -77,6 +77,21 @@
     <div class="bt-chart" data-draw="categories" data-source="categories">—</div>
   </section>
 
+  <section class="bt-card" id="to-check">
+    <h2 class="bt-h">To check</h2>
+    <p class="bt-label">Doubts Claude found while listing: estimated dimensions, weight or price doubts, near-duplicates, unsure pack counts. The listings are live; these are for you to look at.</p>
+    <div class="bt-scroll">
+      <table class="bt-table" data-source="bets" data-row-key="bet">
+        <thead><tr>
+          <th data-field="bet">Bet</th><th data-field="title">Product</th><th data-field="state">State</th>
+          <th data-field="asp" class="bt-num">Price ₹</th><th data-field="checks">To check</th>
+        </tr></thead>
+        <tbody data-draw="checkRows"></tbody>
+      </table>
+    </div>
+    <p class="bt-empty" data-draw="checkEmpty">—</p>
+  </section>
+
   <section class="bt-card" id="flagged-bets">
     <h2 class="bt-h">Flagged bets to review</h2>
     <p class="bt-label">Live 30 days or more with no order that wasn't cancelled. Nobody kills a bet; these are the lessons.</p>
@@ -316,6 +331,30 @@
       .call((a) => a.select('.domain').style('stroke', 'var(--cds-chart-axis)')).call((a) => a.selectAll('line').style('stroke', 'var(--cds-chart-axis)'));
   });
 
+  BT.titleCell = (tr, b) => {
+    const t = BT.cell(tr, '');
+    if (b.asin && /^[A-Z0-9]{10}$/.test(b.asin)) {
+      const a = document.createElement('a'); a.href = 'https://www.amazon.in/dp/' + b.asin; a.target = '_blank'; a.rel = 'noopener'; a.textContent = b.title || b.asin; t.appendChild(a);
+    } else t.textContent = b.title || '';
+  };
+  dash.draw('checkRows', (el) => {
+    el.replaceChildren();
+    BT.rows().filter((b) => b.checks).forEach((b) => {
+      const tr = document.createElement('tr'); tr.dataset.key = String(b.bet);
+      BT.cell(tr, '#' + b.bet); BT.titleCell(tr, b);
+      BT.cell(tr, BT.stateWord[b.state] || b.state, 'bt-state bt-state-' + b.state); BT.cell(tr, BT.num(b.asp), 'bt-num');
+      const c = BT.cell(tr, '', 'bt-notes');
+      b.checks.split('; ').forEach((x) => { const li = document.createElement('div'); li.textContent = '• ' + x; c.appendChild(li); });
+      el.appendChild(tr);
+    });
+  });
+  dash.draw('checkEmpty', (el) => {
+    const d = dash.data('bets');
+    const any = d.status === 'ok' && d.data.some((b) => b.checks);
+    el.className = d.status === 'error' ? 'bt-error' : 'bt-empty';
+    el.textContent = d.status === 'error' ? 'This table could not load the bets file.' : any ? '' : d.status === 'ok' ? 'Nothing to check.' : '—';
+  });
+
   dash.draw('flaggedRows', (el) => {
     el.replaceChildren();
     BT.rows().filter((b) => b.state === 'flagged').sort((a, b) => (b.days_live || 0) - (a.days_live || 0)).forEach((b) => {
@@ -341,10 +380,7 @@
     list.forEach((b) => {
       const tr = document.createElement('tr'); tr.dataset.key = String(b.bet);
       BT.cell(tr, '#' + b.bet);
-      const t = BT.cell(tr, '');
-      if (b.asin && /^[A-Z0-9]{10}$/.test(b.asin)) {
-        const a = document.createElement('a'); a.href = 'https://www.amazon.in/dp/' + b.asin; a.target = '_blank'; a.rel = 'noopener'; a.textContent = b.title || b.asin; t.appendChild(a);
-      } else t.textContent = b.title || '';
+      BT.titleCell(tr, b);
       BT.cell(tr, b.kind === 'enhance' ? 'Enhance' : 'New');
       BT.cell(tr, BT.stateWord[b.state] || b.state, 'bt-state bt-state-' + b.state);
       BT.cell(tr, BT.num(b.asp), 'bt-num'); BT.cell(tr, BT.num(b.days_live), 'bt-num'); BT.cell(tr, BT.num(b.visits), 'bt-num');

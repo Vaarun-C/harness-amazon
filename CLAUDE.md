@@ -51,6 +51,9 @@ orders, cancels and the notes saying why we bet. Don't guess numbers; they come 
      the photos or description back up. Look at each. Still fewer than 4: drop. No dimensions anywhere is never a
      reason to drop: skip the size image and list with the weight.
      Otherwise `save_photo_verdict(variant_id, [main, ...], notes)`.
+   - Anything Varun should look at (estimated dimensions, weight or price doubt, near-duplicate listings, unsure
+     pack count): `check_bet(ids, note)`. It shows under "To check" on the tracker. Estimate missing dimensions from
+     the photos and flag them; never drop for it.
 5. Demand, last and only for survivors (Keepa is slow: one search per product, share terms across similar ones; the
    batch term's figures cover products that match it; search again only when a product is a different kind):
    `demand(term)`. Our formula prices us above competitors, so "cheaper" is never the reason. Bet when the kind sells
@@ -72,7 +75,7 @@ Dashboard artifact https://claude.ai/artifact/AZf9YBjBQYTjq1SJSpwgK9 (slug 4d718
 Its page source is `tracker-page/index.html` (stored in the artifact as `files/index.html`). It reads the Google Sheet
 "Amazon bets tracker data" (id 1XS7y0285o8jWimUzfMWV_Vm23jPoIyqHND8KQ62xHGM, tab `bets`) live. To refresh it:
 `uv run python nightly.py` writes `tracker/sheet.json` (header row + one row per bet); with the Google Sheets
-connector clear `bets!A2:O5000`, then `update_values` `bets!A1` with those rows.
+connector clear `bets!A2:P5000`, then `update_values` `bets!A1` with those rows.
 
 ## Claude usage (keep it low)
 At the end of a working session call `claude_usage` and write its rows to the Sheet's `usage` tab (clear `usage!A1:H2000`,
