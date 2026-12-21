@@ -132,3 +132,21 @@ def test_ai_edit_not_implemented_without_key(monkeypatch):
     monkeypatch.delenv("OPENROUTER_API_KEY", raising=False)
     monkeypatch.setattr(images, "ai_edit", lambda *a: pytest.fail("no AI call expected"))
     assert "not implemented yet" in server.ai_edit("make it red", [], "o.png")["refused"]
+
+
+def test_next_batch_returns_cleaned_photos_and_translated_text(tmp_path, monkeypatch):
+    from harness import funnel, images, photos, translate
+    v = {"id": "v1", "title": "Bowl", "options": "Red", "asp": 499, "kg": 0.3, "check_logo": "Meng", "weight_doubt": False}
+    monkeypatch.setattr(server, "LATEST", tmp_path / "latest.json")
+    monkeypatch.setattr(funnel, "next_batch", lambda q, size: [v])
+    monkeypatch.setattr(images, "fetch", lambda v: ["a.jpg", "b.jpg"])
+    monkeypatch.setattr(images, "sheet", lambda paths: "sheet.jpg")
+    monkeypatch.setattr(images, "is_white", lambda p: p.endswith("a.jpg"))
+    monkeypatch.setattr(photos, "clean", lambda paths, folder: {
+        "kept": ["clean/a.jpg"], "dropped": [{"photo": "b.jpg", "why": "mostly text"}], "text": ["包邮", "ACME"]})
+    monkeypatch.setattr(translate, "english", lambda texts: {t: "free shipping" for t in texts})
+    [r] = server.next_batch(["bowl"], 1)
+    assert r["photos"] == ["clean/a.jpg"] and r["already_white"] == ["clean/a.jpg"]
+    assert r["dropped"] == [{"photo": "b.jpg", "why": "mostly text"}]
+    assert r["text"] == ["包邮 = free shipping", "ACME"]
+    assert r["short"] is True

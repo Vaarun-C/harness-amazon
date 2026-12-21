@@ -17,13 +17,19 @@ orders, cancels and the notes saying why we bet. Don't guess numbers; they come 
 1. Pick a category and its search terms; write why in `runs/<date>-plan.md`.
 2. `next_batch(terms, 50)`: the script skips every variant in `runs/tried.json`, fetches the next ones, prices them,
    drops price (ASP >= 3000), weight, banned kinds, protected brands and existing bets, records every variant it saw
-   in `runs/tried.json`, and returns only the survivors, each with a photo sheet. Commit `runs/tried.json` with bets.json.
+   in `runs/tried.json`, and returns only the survivors. Their photos come back cleaned: mostly-text pictures dropped,
+   Chinese off the product painted out, photos with Chinese on the product dropped (`dropped` says why), everything
+   upscaled to 1600 px. `text` is all text read off the photos, Chinese with its English. `short` means fewer than 4
+   photos are left. Commit `runs/tried.json` with bets.json.
 3. Text check each survivor against the rules: drop what breaks one (batteries, wireless, mains without BIS, worn
-   jewellery, famous designs, children's toys; pet toys are fine).
+   jewellery, famous designs, children's toys; pet toys are fine). Read `text` for brand names (the supplier's, a
+   protected brand, `check_logo`): one there drops the product. If `dropped` shows Chinese on the main photo's product,
+   look: Chinese printed on the product itself drops it.
 4. Photos, per variant: look at the sheet `next_batch` returned (Read the image).
    - Any brand logo (including `check_logo`'s name) on product, print or packaging: drop the product.
    - Photos don't show this variant: drop the variant. Chinese printed on the product itself: drop.
-   - Chinese text elsewhere: `photo_grid`, then `prep_photo` with inpaint boxes or a crop, or drop that photo.
+   - Chinese the cleaning missed, or a smudge where it painted text out: `photo_grid`, then `prep_photo` with
+     inpaint boxes or a crop, or drop that photo.
    - Main: a photo in `already_white` goes through `prep_photo(mode="pad")`; otherwise `mode="cutout"`.
      `check_main` must return []. Look at every built image yourself.
    - No real photo of the sold colour: drop the variant. (`ai_edit` recolouring is not implemented yet: no

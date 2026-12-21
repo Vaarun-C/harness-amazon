@@ -4,7 +4,7 @@ from datetime import date, timedelta
 
 from mcp.server.mcpserver import MCPServer
 
-from harness import amazon, bets, funnel, images, judge, keepa, nayaglobal, usage, rules as rulebook
+from harness import amazon, bets, chinese, funnel, images, judge, keepa, nayaglobal, photos, translate, usage, rules as rulebook
 from harness.config import ROOT
 
 mcp = MCPServer("bets")
@@ -38,15 +38,21 @@ def candidates(start: int = 0, count: int = 50) -> list[dict]:
 @mcp.tool()
 def next_batch(queries: list[str], size: int = 50) -> list[dict]:
     """Fetch the next untried Nayaglobal variants for a category's search terms, price and filter them, remember every
-    one in runs/tried.json, and return only the survivors, each with its photos and one numbered sheet to look at."""
+    one in runs/tried.json, clean their photos (drop mostly-text ones, paint out Chinese off the product, upscale) and
+    return only the survivors, each with its cleaned photos, one sheet to look at and the text found on the photos."""
     kept = funnel.next_batch(queries, size)
     known = {v["id"]: v for v in _kept()} | {v["id"]: v for v in kept}
     LATEST.write_text(json.dumps({"kept": list(known.values())}, ensure_ascii=False))
     out = []
     for v in kept:
-        paths = images.fetch(v)
+        r = photos.clean(images.fetch(v), images.WORK / v["id"] / "clean")
         out.append({k: v.get(k) for k in ("id", "title", "options", "asp", "kg", "check_logo", "weight_doubt")}
-                   | {"sheet": images.sheet(paths), "photos": paths, "already_white": [p for p in paths if images.is_white(p)]})
+                   | {"sheet": images.sheet(r["kept"]) if r["kept"] else None, "photos": r["kept"],
+                      "already_white": [p for p in r["kept"] if images.is_white(p)], "dropped": r["dropped"],
+                      "text": r["text"], "short": len(r["kept"]) < 4})
+    english = translate.english([t for o in out for t in o["text"] if chinese.HAN.search(t)])
+    for o in out:
+        o["text"] = [f"{t} = {english[t]}" if t in english else t for t in o["text"]]
     return out
 
 

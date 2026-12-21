@@ -85,11 +85,19 @@ def _px(box, w, h):
     return int(box[0] * w), int(box[1] * h), int(box[2] * w), int(box[3] * h)
 
 
-def _cutout(im):
+def _remove(im):
     global _session
     from rembg import new_session, remove
     _session = _session or new_session("isnet-general-use")
-    rgba = np.array(remove(im, session=_session, post_process_mask=True))
+    return np.array(remove(im, session=_session, post_process_mask=True))
+
+
+def product_mask(im):
+    return _remove(im)[:, :, 3] > 20
+
+
+def _cutout(im):
+    rgba = _remove(im)
     solid = (rgba[:, :, 3] > 20).astype(np.uint8)
     n, labels, stats, _ = cv2.connectedComponentsWithStats(solid, 8)
     if n > 2:  # drop stray blobs (dimension text, arrows) unless big or inside the product's outline
