@@ -160,7 +160,7 @@ def test_magnifying_glass_not_breakable():
   - `images.sheet(paths: list[str]) -> str` (one numbered collage of all photos, so Claude reviews a variant in one look)
   - `images.grid(path: str) -> str` (10% labelled grid overlay, so Claude reads crop and inpaint boxes as fractions)
   - `images.prep(src: str, out: str, mode: str = "cutout", crop: list[float] | None = None, inpaint: list[list[float]] = []) -> dict` (Telea inpaint of fraction boxes, then `pad` for a photo already on white, or `cutout` with rembg `isnet-general-use` and stray-blob removal; 1600×1600, 85% fill; returns `border_pure_white`, `upscale`, warnings). Nayaglobal often has a white-background shot as photo 4 or 5: that one becomes the main with `mode="pad"` before any cutout is tried.
-  - `images.qa_main(path: str) -> list[str]` (issues: `cut_off`, `tight`, `small`, `flat_cut_*`, `ragged_edge`, `not_white`; empty list = pass)
+  - `images.qa_main(path: str) -> list[str]` (issues: `cut_off`, `tight`, `small`, `ragged_edge`, `not_white`; empty list = pass)
   - `images.ai_edit(prompt: str, refs: list[str], out: str) -> dict` (adapted from their `ai_image.py`: OpenRouter image edit grounded on real photos, default model `google/gemini-3.1-flash-image`, key `OPENROUTER_API_KEY`; every call logged to `logs/ai_image.jsonl` with cost; refuses once the logged total would pass `AI_IMAGE_CAP_USD`, default 10). Used for recolouring when no real photo of the sold colour exists; the result goes through `prep(mode="pad")` and the bet's notes say the image is AI-edited.
   - `images.upload(paths: list[str]) -> list[str]` (S3 put + 7-day presigned URLs)
   - `amazon.call(method, path, params=None, json=None) -> dict | None` (LWA token cache, 429 retry)

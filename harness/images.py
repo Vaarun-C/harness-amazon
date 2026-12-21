@@ -157,14 +157,6 @@ def prep(src, out, mode="cutout", crop=None, inpaint=(), fill=0.85, size=1600):
             "warn": "enlarged over 2.5x: lower fill or crop less (R69)" if scale > 2.5 else ""}
 
 
-def _longest_flat(profile):
-    best = run = 0
-    for i in range(1, len(profile)):
-        run = run + 1 if profile[i] == profile[i - 1] >= 0 else 0
-        best = max(best, run)
-    return best
-
-
 def qa_main(path):
     a = np.asarray(_rgb(path).resize((400, 400)))
     issues = []
@@ -183,14 +175,6 @@ def qa_main(path):
         issues.append("tight")
     if max(fw, fh) < 0.45:
         issues.append("small")
-    cols, rows = range(x0, x1 + 1), range(y0, y1 + 1)
-    edge = lambda line, f: int(f(np.where(line)[0])) if line.any() else -1
-    profiles = {"bottom": ([edge(m[:, c], np.max) for c in cols], x1 - x0), "top": ([edge(m[:, c], np.min) for c in cols], x1 - x0),
-                "left": ([edge(m[r], np.min) for r in rows], y1 - y0), "right": ([edge(m[r], np.max) for r in rows], y1 - y0)}
-    for name, (profile, span) in profiles.items():
-        run = _longest_flat(profile)
-        if 40 <= run < 0.97 * span:  # a straight run through the product is a crop line; full width is a box shape
-            issues.append(f"flat_cut_{name}")
     opened = cv2.morphologyEx(m.astype(np.uint8), cv2.MORPH_OPEN, np.ones((3, 3), np.uint8)).astype(bool)
     if (m & ~opened).sum() > 0.012 * m.sum():
         issues.append("ragged_edge")

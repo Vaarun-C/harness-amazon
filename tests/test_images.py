@@ -2,7 +2,7 @@ import json
 
 import numpy as np
 import pytest
-from PIL import Image
+from PIL import Image, ImageDraw
 
 from harness import images
 
@@ -63,3 +63,13 @@ def test_ai_edit_stops_at_cap(tmp_path, monkeypatch):
     monkeypatch.setattr(images.httpx, "post", lambda *a, **k: pytest.fail("no HTTP call expected"))
     with pytest.raises(RuntimeError, match="cap"):
         images.ai_edit("make it red", [], str(tmp_path / "o.png"))
+
+
+def test_qa_main_passes_straight_edged_product(tmp_path):
+    p = tmp_path / "glove.png"
+    im = Image.new("RGB", (1600, 1600), "white")
+    d = ImageDraw.Draw(im)
+    d.rectangle((300, 200, 1300, 1300), fill=(150, 150, 200))
+    d.polygon([(700, 1300), (900, 1300), (800, 1400)], fill=(150, 150, 200))
+    im.save(p)
+    assert images.qa_main(str(p)) == []
