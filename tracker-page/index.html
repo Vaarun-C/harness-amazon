@@ -143,6 +143,20 @@
     cell: (tr, text, cls) => { const td = document.createElement('td'); td.textContent = text; if (cls) td.className = cls; tr.appendChild(td); return td; },
   };
 
+  dash.loader('bets', {
+    description: 'Turns the Sheet\'s rows of cells into one row per bet, using the header row for names; number columns become numbers.',
+    fn: ({ answer }) => {
+      if (!answer || !Array.isArray(answer.values)) throw new Error('The Sheet answered without values');
+      const [head, ...body] = answer.values;
+      const numbers = ['bet', 'asp', 'days_live', 'visits', 'orders', 'cancels'];
+      const rows = body.filter((r) => r.length).map((r) => Object.fromEntries(head.map((h, i) => {
+        const v = r[i] ?? '';
+        return [h, numbers.includes(h) ? (v === '' ? null : +String(v).replace(/,/g, '')) : v];
+      })));
+      return { data: rows, columns: head };
+    },
+  });
+
   dash.calc('counts', {
     title: 'Bet counts and orders per day',
     description: 'Bets by state, and orders that were not cancelled in the 30 days up to the last nightly update, divided by 30.',

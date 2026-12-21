@@ -43,7 +43,7 @@ is there (R79), keep the listing's brand (R94), then `enhance_bet(sku, product_t
 
 ## The tracker
 Dashboard artifact https://claude.ai/artifact/AZf9YBjBQYTjq1SJSpwgK9 (slug 4d718ec0-b48f-45b3-8d85-093b9a15a458).
-Its page source is `tracker-page/index.html` (stored in the artifact as `files/index.html`). Its one data source is
-`datasets/bets`, an attached JSON file. To refresh it: `uv run python nightly.py` writes `tracker/bets.json`, then
-upload that file to the artifact (upload_asset), `update` `datasets/bets` with the new `source.url` and
-`updated: {at: <now, ISO with Z>, by: "nightly routine"}`, and delete the previous file's asset.
+Its page source is `tracker-page/index.html` (stored in the artifact as `files/index.html`). It reads the Google Sheet
+"Amazon bets tracker data" (id 1XS7y0285o8jWimUzfMWV_Vm23jPoIyqHND8KQ62xHGM, tab `bets`) live. To refresh it:
+`uv run python nightly.py` writes `tracker/sheet.json` (header row + one row per bet); with the Google Sheets
+connector clear `bets!A2:O5000`, then `update_values` `bets!A1` with those rows.

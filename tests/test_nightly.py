@@ -31,3 +31,6 @@ def test_nightly_updates_and_writes_tracker(tmp_path, monkeypatch):
                        "live_on": "2027-01-20", "days_live": 11, "visits": 12, "orders": 1, "cancels": 0,
                        "asin": "B0V1", "notes": "niche", "order_dates": ["2027-01-30"], "updated": "2027-01-31"}
     assert rows[2]["days_live"] is None
+    sheet = json.loads((tmp_path / "tracker" / "sheet.json").read_text())
+    assert sheet[0][:3] == ["bet", "title", "kind"] and len(sheet) == 4
+    assert sheet[1][13] == '["2027-01-30"]' and sheet[3][7] == ""

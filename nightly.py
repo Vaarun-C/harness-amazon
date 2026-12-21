@@ -30,6 +30,9 @@ def run(today=None):
     TRACKER.mkdir(exist_ok=True)
     rows = [row(b, today) for b in items]
     (TRACKER / "bets.json").write_text(json.dumps({"rows": rows}, ensure_ascii=False))
+    cell = lambda v: json.dumps(v) if isinstance(v, list) else "" if v is None else v
+    sheet = [list(rows[0])] + [[cell(v) for v in r.values()] for r in rows] if rows else []
+    (TRACKER / "sheet.json").write_text(json.dumps(sheet, ensure_ascii=False))
     return {"winners": [b for b in items if b["state"] == "winning"], "flagged": [b for b in items if b["state"] == "flagged"]}
 
 
