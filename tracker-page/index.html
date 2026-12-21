@@ -1,0 +1,290 @@
+<meta name="dash-one-writer">
+<meta name="dash-form" content="dashboard">
+<style>
+  .bt { display: grid; gap: var(--cds-gap-lg); font-family: var(--font-anthropic-sans); color: var(--color-fg); }
+  .bt-title { font-family: var(--font-anthropic-serif); font-weight: 400; font-size: var(--cds-font-size-title); margin: 0; }
+  .bt-lede { color: var(--color-fg-muted); margin: var(--cds-gap-xs) 0 0; }
+  .bt-tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: var(--cds-gap-md); }
+  .bt-card { background: var(--color-panel); border: 1px solid var(--color-border-line); border-radius: var(--cds-radius); padding: var(--cds-pad-lg); }
+  .bt-label { font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); margin: 0; }
+  .bt-big { font-family: var(--font-anthropic-serif); font-weight: 400; font-size: var(--cds-font-size-title); font-variant-numeric: tabular-nums; margin: var(--cds-gap-xs) 0 0; }
+  .bt-sub { font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); margin: var(--cds-gap-xs) 0 0; }
+  .bt-h { font-size: var(--cds-font-size-heading); font-weight: var(--cds-font-weight-medium); margin: 0 0 var(--cds-gap-xs); }
+  .bt-chart { position: relative; min-height: 120px; }
+  .bt-chart svg { display: block; width: 100%; }
+  .bt-chart text { fill: var(--cds-text-secondary); font-size: var(--cds-font-size-caption); }
+  .bt-legend { display: flex; flex-wrap: wrap; gap: var(--cds-gap-md); font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); margin: var(--cds-gap-sm) 0; }
+  .bt-sw { display: inline-block; width: 10px; height: 10px; border-radius: 2px; margin-right: 6px; vertical-align: -1px; }
+  .bt-tip { position: absolute; pointer-events: none; background: var(--cds-surface-popover); border: 1px solid var(--cds-border); box-shadow: var(--cds-shadow-popover); border-radius: var(--cds-radius); padding: var(--cds-pad-xs) var(--cds-pad-sm); font-size: var(--cds-font-size-caption); white-space: nowrap; }
+  .bt-scroll { overflow-x: auto; }
+  .bt-table { width: 100%; border-collapse: collapse; font-size: var(--cds-font-size-caption); font-variant-numeric: tabular-nums; }
+  .bt-table th, .bt-table td { text-align: left; padding: var(--cds-pad-xs) var(--cds-pad-sm); border-bottom: 1px solid var(--color-border-line); vertical-align: top; }
+  .bt-table th { color: var(--color-fg-muted); font-weight: var(--cds-font-weight-medium); white-space: nowrap; }
+  .bt-table th button { all: unset; cursor: pointer; }
+  .bt-table th button:focus-visible { outline: 2px solid var(--color-fg); }
+  .bt-num { text-align: right !important; }
+  .bt-notes { max-width: 360px; color: var(--color-fg-muted); }
+  .bt-state { white-space: nowrap; font-weight: var(--cds-font-weight-medium); }
+  .bt-state-winning { color: var(--color-ok); }
+  .bt-state-flagged { color: var(--color-bad); }
+  .bt-bar { display: flex; gap: var(--cds-gap-sm); align-items: center; flex-wrap: wrap; margin-bottom: var(--cds-gap-sm); }
+  .bt-empty { color: var(--color-fg-muted); margin: 0; }
+  .bt-error { color: var(--color-bad); margin: 0; }
+</style>
+
+<div class="bt">
+  <header id="top">
+    <h1 class="bt-title">Amazon bets</h1>
+    <p class="bt-lede" data-draw="lede">—</p>
+  </header>
+
+  <section class="bt-tiles" id="tiles" aria-label="Headline numbers">
+    <div class="bt-card" id="tile-orders" data-embeddable>
+      <p class="bt-label">Orders per day from bets, last 30 days</p>
+      <p class="bt-big" data-draw="perday" data-source="counts" data-field="per_day" data-row="0">—</p>
+      <p class="bt-sub">Goal: <span data-draw="goal">—</span> a day by February</p>
+    </div>
+    <div class="bt-card" id="tile-bets">
+      <p class="bt-label">Bets placed</p>
+      <p class="bt-big" data-draw="total" data-source="counts" data-field="bets" data-row="0">—</p>
+      <p class="bt-sub"><span data-draw="live" data-source="counts" data-field="live" data-row="0">—</span> live on Amazon</p>
+    </div>
+    <div class="bt-card" id="tile-winning">
+      <p class="bt-label">Winning</p>
+      <p class="bt-big" data-draw="winning" data-source="counts" data-field="winning" data-row="0">—</p>
+      <p class="bt-sub">At least one order not cancelled</p>
+    </div>
+    <div class="bt-card" id="tile-waiting">
+      <p class="bt-label">Waiting</p>
+      <p class="bt-big" data-draw="waiting" data-source="counts" data-field="waiting" data-row="0">—</p>
+      <p class="bt-sub">Live under 30 days, no order yet</p>
+    </div>
+    <div class="bt-card" id="tile-flagged">
+      <p class="bt-label">Flagged</p>
+      <p class="bt-big" data-draw="flagged" data-source="counts" data-field="flagged" data-row="0">—</p>
+      <p class="bt-sub">Live 30+ days with no order</p>
+    </div>
+  </section>
+
+  <section class="bt-card" id="by-category" data-embeddable>
+    <h2 class="bt-h">Bets by category and state</h2>
+    <div class="bt-legend">
+      <span><i class="bt-sw" style="background: var(--color-ok)"></i>Winning</span>
+      <span><i class="bt-sw" style="background: var(--cds-chart-muted)"></i>Waiting</span>
+      <span><i class="bt-sw" style="background: var(--color-bad)"></i>Flagged</span>
+      <span><i class="bt-sw" style="background: var(--cds-chart-grid)"></i>Not live yet or failed</span>
+    </div>
+    <div class="bt-chart" data-draw="categories" data-source="categories">—</div>
+  </section>
+
+  <section class="bt-card" id="flagged-bets">
+    <h2 class="bt-h">Flagged bets to review</h2>
+    <p class="bt-label">Live 30 days or more with no order that wasn't cancelled. Nobody kills a bet; these are the lessons.</p>
+    <div class="bt-scroll">
+      <table class="bt-table" data-source="bets" data-row-key="bet">
+        <thead><tr>
+          <th data-field="bet">Bet</th><th data-field="title">Product</th><th data-field="category">Category</th>
+          <th data-field="days_live" class="bt-num">Days live</th><th data-field="visits" class="bt-num">Visits (30d)</th>
+          <th data-field="cancels" class="bt-num">Cancelled</th><th data-field="notes">Why we bet</th>
+        </tr></thead>
+        <tbody data-draw="flaggedRows"></tbody>
+      </table>
+    </div>
+    <p class="bt-empty" data-draw="flaggedEmpty">—</p>
+  </section>
+
+  <section class="bt-card" id="all-bets">
+    <h2 class="bt-h">All bets</h2>
+    <div class="bt-bar">
+      <label class="bt-label" for="bt-state">State</label>
+      <select class="dash-select" id="bt-state" aria-label="Filter by state">
+        <option value="">All states</option>
+        <option value="winning">Winning</option>
+        <option value="waiting">Waiting</option>
+        <option value="flagged">Flagged</option>
+        <option value="live">Live, not judged yet</option>
+        <option value="queued">Queued</option>
+        <option value="failed">Failed</option>
+      </select>
+    </div>
+    <div class="bt-scroll">
+      <table class="bt-table" data-source="bets" data-row-key="bet">
+        <thead><tr>
+          <th data-field="bet"><button data-sort="bet">Bet</button></th>
+          <th data-field="title"><button data-sort="title">Product</button></th>
+          <th data-field="kind"><button data-sort="kind">Kind</button></th>
+          <th data-field="state"><button data-sort="state">State</button></th>
+          <th data-field="asp" class="bt-num"><button data-sort="asp">Price ₹</button></th>
+          <th data-field="days_live" class="bt-num"><button data-sort="days_live">Days live</button></th>
+          <th data-field="visits" class="bt-num"><button data-sort="visits">Visits (30d)</button></th>
+          <th data-field="orders" class="bt-num"><button data-sort="orders">Orders</button></th>
+          <th data-field="cancels" class="bt-num"><button data-sort="cancels">Cancelled</button></th>
+          <th data-field="notes">Why we bet</th>
+        </tr></thead>
+        <tbody data-draw="allRows"></tbody>
+      </table>
+    </div>
+    <p class="bt-empty" data-draw="allEmpty">—</p>
+  </section>
+
+  <details>
+    <summary class="bt-label">What the states mean</summary>
+    <p class="bt-sub">Queued: passed photo and demand checks, not on Amazon yet. Live: just published. Waiting: live under 30 days with no order yet. Winning: at least one order that wasn't cancelled; the harness then bets on up to 3 similar products. Flagged: live 30 days or more with no order. Failed: Amazon refused the listing or the product left Nayaglobal. Visits are Amazon sessions over the last 30 days. Updated nightly from Amazon's Selling Partner API.</p>
+  </details>
+</div>
+
+<script>
+  window.BT = {
+    GOAL: 100,
+    view: { state: '', sort: 'bet', desc: false },
+    rows: () => { const d = dash.data('bets'); return d.status === 'ok' ? d.data : []; },
+    num: (v) => v == null || v === '' ? '—' : d3.format(',')(v),
+    stateWord: { winning: 'Winning', waiting: 'Waiting', flagged: 'Flagged', live: 'Live', queued: 'Queued', failed: 'Failed' },
+    cell: (tr, text, cls) => { const td = document.createElement('td'); td.textContent = text; if (cls) td.className = cls; tr.appendChild(td); return td; },
+  };
+
+  dash.calc('counts', {
+    title: 'Bet counts and orders per day',
+    description: 'Bets by state, and orders that were not cancelled in the 30 days up to the last nightly update, divided by 30.',
+    inputs: ['bets'],
+    fn: (bets) => {
+      const by = (s) => bets.filter((b) => b.state === s).length;
+      const last = d3.max(bets, (b) => b.updated);
+      const since = last ? d3.utcFormat('%Y-%m-%d')(d3.utcDay.offset(new Date(last + 'T00:00:00Z'), -30)) : '';
+      const dates = (b) => (typeof b.order_dates === 'string' ? JSON.parse(b.order_dates || '[]') : b.order_dates || []);
+      const orders = d3.sum(bets, (b) => dates(b).filter((d) => d >= since).length);
+      return [{ bets: bets.length, live: bets.filter((b) => ['live', 'waiting', 'winning', 'flagged'].includes(b.state)).length,
+        winning: by('winning'), waiting: by('waiting'), flagged: by('flagged'), queued: by('queued'), failed: by('failed'),
+        per_day: Math.round((orders / 30) * 100) / 100 }];
+    },
+  });
+
+  dash.calc('categories', {
+    title: 'Bets by category and state',
+    description: 'Number of bets in each category, split by state.',
+    inputs: ['bets'],
+    fn: (bets) => d3.rollups(bets, (g) => ({
+      winning: g.filter((b) => b.state === 'winning').length,
+      waiting: g.filter((b) => b.state === 'waiting' || b.state === 'live').length,
+      flagged: g.filter((b) => b.state === 'flagged').length,
+      other: g.filter((b) => b.state === 'queued' || b.state === 'failed').length,
+    }), (b) => b.category || 'Uncategorised')
+      .map(([category, c]) => ({ category, ...c, total: c.winning + c.waiting + c.flagged + c.other }))
+      .sort((a, b) => b.total - a.total),
+  });
+
+  document.querySelectorAll('#bt-state').forEach((sel) => sel.addEventListener('change', () => {
+    BT.view.state = sel.value; dash.draw('allRows'); dash.draw('allEmpty');
+  }));
+  document.querySelectorAll('[data-sort]').forEach((btn) => btn.addEventListener('click', () => {
+    const key = btn.dataset.sort;
+    BT.view.desc = BT.view.sort === key ? !BT.view.desc : key !== 'bet' && key !== 'title';
+    BT.view.sort = key; dash.draw('allRows');
+  }));
+</script>
+
+<script>
+  const one = (field, fmt) => (el) => {
+    const c = dash.data('counts');
+    el.classList.toggle('dash-skeleton', c.status === 'loading');
+    el.textContent = c.status === 'ok' && c.data && c.data[0] ? fmt(c.data[0][field]) : '—';
+  };
+  dash.draw('perday', one('per_day', d3.format(',.2~f')));
+  dash.draw('total', one('bets', d3.format(',')));
+  dash.draw('live', one('live', d3.format(',')));
+  dash.draw('winning', one('winning', d3.format(',')));
+  dash.draw('waiting', one('waiting', d3.format(',')));
+  dash.draw('flagged', one('flagged', d3.format(',')));
+  dash.draw('goal', (el) => { el.textContent = d3.format(',')(BT.GOAL); });
+
+  dash.draw('lede', (el) => {
+    const c = dash.data('counts');
+    if (c.status !== 'ok' || !c.data || !c.data[0]) { el.textContent = c.status === 'error' ? 'The bets file could not be read.' : '—'; return; }
+    const k = c.data[0];
+    if (!k.bets) { el.textContent = 'No bets yet. Ask Claude in the harness to make bets, and they appear here after the next nightly update.'; return; }
+    el.textContent = `${d3.format(',')(k.live)} of ${d3.format(',')(k.bets)} bets are live. ${d3.format(',')(k.winning)} are winning and ${d3.format(',')(k.flagged)} are flagged, at ${d3.format(',.2~f')(k.per_day)} orders a day against a goal of ${BT.GOAL}.`;
+  });
+
+  dash.draw('categories', (el) => {
+    const c = dash.data('categories');
+    el.classList.toggle('dash-skeleton', c.status === 'loading');
+    if (c.status === 'error') { el.replaceChildren(Object.assign(document.createElement('p'), { className: 'bt-error', textContent: 'This chart could not load the bets file.' })); return; }
+    if (c.status !== 'ok' || !c.data) { el.textContent = '—'; return; }
+    if (!c.data.length) { el.replaceChildren(Object.assign(document.createElement('p'), { className: 'bt-empty', textContent: 'No bets yet.' })); return; }
+    const rows = c.data.slice(0, 15);
+    const keys = [['winning', 'var(--color-ok)'], ['waiting', 'var(--cds-chart-muted)'], ['flagged', 'var(--color-bad)'], ['other', 'var(--cds-chart-grid)']];
+    el.replaceChildren();
+    const width = el.clientWidth, bar = 22, top = 4;
+    const svg = d3.select(el).append('svg').attr('role', 'img').attr('aria-label', 'Bets by category, split into winning, waiting, flagged and not live');
+    const probe = svg.append('g');
+    const labelW = Math.min(width * 0.4, d3.max(rows, (r) => probe.append('text').text(r.category).node().getComputedTextLength()) + 12);
+    probe.remove();
+    const x = d3.scaleLinear().domain([0, d3.max(rows, (r) => r.total)]).nice().range([labelW, width - 36]);
+    const y = d3.scaleBand().domain(rows.map((r) => r.category)).range([top, top + rows.length * (bar + 8)]).padding(0.25);
+    svg.attr('height', y.range()[1] + 22);
+    const tip = d3.select(el).append('div').attr('class', 'bt-tip').style('display', 'none');
+    const g = svg.append('g');
+    rows.forEach((r) => {
+      let start = 0;
+      keys.forEach(([k, color]) => {
+        if (!r[k]) return;
+        g.append('rect').attr('x', x(start)).attr('y', y(r.category)).attr('width', Math.max(1, x(start + r[k]) - x(start)))
+          .attr('height', y.bandwidth()).style('fill', color)
+          .on('mousemove', (ev) => {
+            const [mx, my] = d3.pointer(ev, el);
+            tip.style('display', null).style('left', Math.min(mx + 12, width - 160) + 'px').style('top', (my + 12) + 'px')
+              .text(`${r.category}: ${r[k]} ${k === 'other' ? 'not live or failed' : k}`);
+          })
+          .on('mouseleave', () => tip.style('display', 'none'));
+        start += r[k];
+      });
+      svg.append('text').attr('x', labelW - 8).attr('y', y(r.category) + y.bandwidth() / 2).attr('dy', '0.35em').attr('text-anchor', 'end').text(r.category);
+      svg.append('text').attr('x', x(r.total) + 6).attr('y', y(r.category) + y.bandwidth() / 2).attr('dy', '0.35em').text(r.total);
+    });
+    svg.append('g').attr('transform', `translate(0,${y.range()[1]})`).call(d3.axisBottom(x).ticks(Math.max(2, Math.floor((width - labelW) / 80))).tickFormat(d3.format('d')))
+      .call((a) => a.select('.domain').style('stroke', 'var(--cds-chart-axis)')).call((a) => a.selectAll('line').style('stroke', 'var(--cds-chart-axis)'));
+  });
+
+  dash.draw('flaggedRows', (el) => {
+    el.replaceChildren();
+    BT.rows().filter((b) => b.state === 'flagged').sort((a, b) => (b.days_live || 0) - (a.days_live || 0)).forEach((b) => {
+      const tr = document.createElement('tr'); tr.dataset.key = String(b.bet);
+      BT.cell(tr, '#' + b.bet); BT.cell(tr, b.title || ''); BT.cell(tr, b.category || '');
+      BT.cell(tr, BT.num(b.days_live), 'bt-num'); BT.cell(tr, BT.num(b.visits), 'bt-num'); BT.cell(tr, BT.num(b.cancels), 'bt-num');
+      BT.cell(tr, b.notes || '', 'bt-notes');
+      el.appendChild(tr);
+    });
+  });
+  dash.draw('flaggedEmpty', (el) => {
+    const d = dash.data('bets');
+    const any = d.status === 'ok' && d.data.some((b) => b.state === 'flagged');
+    el.className = d.status === 'error' ? 'bt-error' : 'bt-empty';
+    el.textContent = d.status === 'error' ? 'This table could not load the bets file.' : any ? '' : d.status === 'ok' ? 'No flagged bets.' : '—';
+  });
+
+  dash.draw('allRows', (el) => {
+    el.replaceChildren();
+    const { state, sort, desc } = BT.view;
+    const list = BT.rows().filter((b) => !state || b.state === state)
+      .sort((a, b) => { const r = d3.ascending(a[sort] ?? -Infinity, b[sort] ?? -Infinity); return desc ? -r : r; });
+    list.forEach((b) => {
+      const tr = document.createElement('tr'); tr.dataset.key = String(b.bet);
+      BT.cell(tr, '#' + b.bet);
+      const t = BT.cell(tr, '');
+      if (b.asin && /^[A-Z0-9]{10}$/.test(b.asin)) {
+        const a = document.createElement('a'); a.href = 'https://www.amazon.in/dp/' + b.asin; a.target = '_blank'; a.rel = 'noopener'; a.textContent = b.title || b.asin; t.appendChild(a);
+      } else t.textContent = b.title || '';
+      BT.cell(tr, b.kind === 'enhance' ? 'Enhance' : 'New');
+      BT.cell(tr, BT.stateWord[b.state] || b.state, 'bt-state bt-state-' + b.state);
+      BT.cell(tr, BT.num(b.asp), 'bt-num'); BT.cell(tr, BT.num(b.days_live), 'bt-num'); BT.cell(tr, BT.num(b.visits), 'bt-num');
+      BT.cell(tr, BT.num(b.orders), 'bt-num'); BT.cell(tr, BT.num(b.cancels), 'bt-num'); BT.cell(tr, b.notes || '', 'bt-notes');
+      el.appendChild(tr);
+    });
+  });
+  dash.draw('allEmpty', (el) => {
+    const d = dash.data('bets');
+    const shown = BT.rows().filter((b) => !BT.view.state || b.state === BT.view.state).length;
+    el.className = d.status === 'error' ? 'bt-error' : 'bt-empty';
+    el.textContent = d.status === 'error' ? 'This table could not load the bets file.' : d.status === 'ok' && shown ? '' : d.status === 'ok' ? (BT.rows().length ? 'No bets in this state.' : 'No bets yet. Ask Claude in the harness to make bets.') : '—';
+  });
+</script>

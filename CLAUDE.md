@@ -35,3 +35,10 @@ orders, cancels and the notes saying why we bet. Don't guess numbers; they come 
 ## Enhance bets
 `enhance_candidates` lists listings with visits but no orders. Rebuild from the Nayaglobal photos when the product
 is there (R79), keep the listing's brand (R94), then `enhance_bet(sku, product_type, patches, notes)`.
+
+## The tracker
+Dashboard artifact https://claude.ai/artifact/AZf9YBjBQYTjq1SJSpwgK9 (slug 4d718ec0-b48f-45b3-8d85-093b9a15a458).
+Its page source is `tracker-page/index.html` (stored in the artifact as `files/index.html`). Its one data source is
+`datasets/bets`, an attached JSON file. To refresh it: `uv run python nightly.py` writes `tracker/bets.json`, then
+upload that file to the artifact (upload_asset), `update` `datasets/bets` with the new `source.url` and
+`updated: {at: <now, ISO with Z>, by: "nightly routine"}`, and delete the previous file's asset.
