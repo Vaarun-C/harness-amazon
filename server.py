@@ -23,7 +23,7 @@ def _variant(variant_id):
 @mcp.tool()
 def cheap_funnel(queries: list[str], target: int = 5000) -> dict:
     """Pull Nayaglobal variants for search terms and drop those failing price, weight, banned kinds, brands or already bet."""
-    result = funnel.cheap(queries, target)
+    result = funnel.cheap(queries, target, per_query=max(50, 2 * target // len(queries)))
     LATEST.write_text(json.dumps(result, ensure_ascii=False))
     return {"kept": len(result["kept"]), "dropped": result["dropped"], "file": str(LATEST)}
 

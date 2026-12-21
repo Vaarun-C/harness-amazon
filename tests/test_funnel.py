@@ -74,3 +74,8 @@ def test_404_with_html_body_is_gone(monkeypatch):
     monkeypatch.setattr(nayaglobal, "env", lambda n: "k")
     with pytest.raises(nayaglobal.Gone):
         nayaglobal.call("/products/detail", {"product_id": "P"})
+
+
+def test_cheap_caps_each_query(fake):
+    result = funnel.cheap(["x", "y"], target=100, existing=[], per_query=2)
+    assert [v["id"] for v in result["kept"]] == ["V6", "V4"]

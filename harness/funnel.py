@@ -23,16 +23,16 @@ def reject(variant):
     return rules.text_reject(variant["title"] + " " + " ".join(map(str, variant["options"].values())))
 
 
-def cheap(queries, target=5000, existing=None):
+def cheap(queries, target=5000, existing=None, per_query=None):
     taken = {b["variant_id"] for b in (bets.load() if existing is None else existing)}
     kept, dropped, seen = [], Counter(), set()
     for query in queries:
-        page, more = 1, True
-        while more and len(kept) < target:
+        page, more, stop = 1, True, min(target, len(kept) + (per_query or target))
+        while more and len(kept) < stop:
             products, more = nayaglobal.search(query, page)
             page += 1
             for row in products:
-                if len(kept) >= target:
+                if len(kept) >= stop:
                     break
                 if row["id"] in seen:
                     continue
@@ -45,7 +45,7 @@ def cheap(queries, target=5000, existing=None):
                     reason = "already a bet" if v["id"] in taken else reject(v)
                     if reason:
                         dropped[reason] += 1
-                    elif len(kept) < target:
+                    elif len(kept) < stop:
                         v["weight_doubt"] = v["weight_kg"] == 0.05
                         v["check_logo"] = supplier_brand(v)
                         kept.append(v)
