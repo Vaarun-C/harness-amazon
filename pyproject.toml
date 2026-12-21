@@ -12,6 +12,10 @@ dependencies = [
     "pillow",
     "numpy",
     "rapidocr>=3.10.1",
+    "modal>=1.7.1",
+    "ctranslate2>=4.9.4",
+    "sentencepiece>=0.2.3",
+    "huggingface-hub>=2.8.0",
 ]
 
 [dependency-groups]
