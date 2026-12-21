@@ -88,7 +88,8 @@ R29 (supplier questions). Where Varun decided otherwise for this harness, his de
 - R67 Read crop and inpaint boxes off the grid as fractions [left, top, right, bottom], 0.02 margin, inpaint boxes
   a little larger than the text.
 - R68 Look at every built image; the code can't see leftovers of neighbouring products.
-- R84 A colour with no photo showing it whole: drop it. (AI recolour is not implemented yet, Varun 21 Dec 2026.)
+- R84 A colour with no photo showing it whole: drop it. (AI recolour is not implemented yet, Varun 21 Dec 2026. Plain
+  parts are recoloured locally from photos of another colour, Pradyun's approach, Varun 21 Dec 2026.)
 - R14/R16 Recolour: say exactly which part carries the colour in the prompt and check the result against the
   real photos. Flag every AI-touched image in the bet's notes.
 - R9 Local tools first; paid AI only where they can't. (Varun, 21 Dec 2026: spend cap $10 total, in code.)

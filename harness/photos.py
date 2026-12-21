@@ -1,4 +1,4 @@
-import io
+import hashlib
 import os
 from pathlib import Path
 
@@ -6,7 +6,7 @@ import cv2
 import numpy as np
 from PIL import Image
 
-from . import chinese, images
+from . import chinese, images, recolour
 
 MOSTLY_TEXT = 10  # Chinese text pieces; a product photo with banners has fewer
 ON_PRODUCT = 0.3
@@ -36,9 +36,10 @@ def upscale(paths):
 
 def _clean_one(path, out):
     pieces = chinese.read(path)
+    text = [x["text"] for x in pieces]
     han = [p for p in pieces if p["han"]]
     if len(han) >= MOSTLY_TEXT:
-        return {"why": "mostly text"}, pieces
+        return {"out": None, "why": "mostly text", "text": text}
     a = np.array(images._rgb(path))
     h, w = a.shape[:2]
     if han:
@@ -46,27 +47,50 @@ def _clean_one(path, out):
         boxes = [images._px(p["box"], w, h) for p in han]
         on = [p["text"] for p, (x0, y0, x1, y1) in zip(han, boxes) if product[y0:y1, x0:x1].mean() > ON_PRODUCT]
         if on:
-            return {"why": "Chinese on the product: " + " | ".join(on)}, pieces
+            return {"out": None, "why": "Chinese on the product: " + " | ".join(on), "text": text}
         mask = np.zeros((h, w), np.uint8)
         pad = max(4, w // 100)
         for x0, y0, x1, y1 in boxes:
             mask[max(0, y0 - pad):y1 + pad, max(0, x0 - pad):x1 + pad] = 255
         a = cv2.inpaint(a, mask, 7, cv2.INPAINT_TELEA)
     Image.fromarray(a).save(out, quality=95)
-    return None, pieces
+    return {"out": str(out), "why": None, "text": text}
 
 
 def clean(paths, folder):
     folder = Path(folder)
     folder.mkdir(parents=True, exist_ok=True)
-    kept, dropped, text = [], [], []
+    done, by_hash = {}, {}
     for p in paths:
-        out = str(folder / Path(p).name)
-        drop, pieces = _clean_one(p, out)
-        text += [x["text"] for x in pieces]
-        if drop:
-            dropped.append({"photo": str(p)} | drop)
-        else:
-            kept.append(out)
-    upscale(kept)
-    return {"kept": kept, "dropped": dropped, "text": list(dict.fromkeys(text))}
+        key = hashlib.md5(Path(p).read_bytes()).hexdigest()[:12]
+        if key not in by_hash:
+            by_hash[key] = _clean_one(p, folder / f"{key}.jpg")
+        done[p] = by_hash[key]
+    upscale([r["out"] for r in by_hash.values() if r["out"]])
+    return done
+
+
+def for_product(variants):
+    paths = {v["id"]: images.fetch(v) for v in variants}
+    done = clean([p for ps in paths.values() for p in ps], images.WORK / variants[0]["product_id"] / "clean")
+    colours = recolour.carriers({vid: ps[0] for vid, ps in paths.items()})
+    out = {}
+    for vid, ps in paths.items():
+        kept, dropped, recoloured = [], [], []
+        for i, p in enumerate(ps):
+            r = done[p]
+            shows = recolour.which(colours, r["out"]) if r["out"] and i and vid in colours else None
+            if r["why"]:
+                dropped.append({"photo": p, "why": r["why"]})
+            elif shows and shows != vid:
+                new = recolour.recolour(r["out"], colours[shows], colours[vid], images.WORK / vid / f"recoloured_{i + 1:02d}.jpg")
+                if new:
+                    kept.append(new)
+                    recoloured.append(new)
+                else:
+                    dropped.append({"photo": p, "why": "shows another colour only"})
+            else:
+                kept.append(r["out"])
+        text = list(dict.fromkeys(t for p in ps for t in done[p]["text"]))
+        out[vid] = {"kept": kept, "dropped": dropped, "recoloured": recoloured, "text": text}
+    return out

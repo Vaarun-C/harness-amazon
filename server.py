@@ -38,18 +38,22 @@ def candidates(start: int = 0, count: int = 50) -> list[dict]:
 @mcp.tool()
 def next_batch(queries: list[str], size: int = 50) -> list[dict]:
     """Fetch the next untried Nayaglobal variants for a category's search terms, price and filter them, remember every
-    one in runs/tried.json, clean their photos (drop mostly-text ones, paint out Chinese off the product, upscale) and
-    return only the survivors, each with its cleaned photos, one sheet to look at and the text found on the photos."""
+    one in runs/tried.json, clean their photos (drop text pages, paint out Chinese off the product, recolour photos of
+    another colour, upscale) and return the survivors with their photos, one sheet and the text found on the photos."""
     kept = funnel.next_batch(queries, size)
     known = {v["id"]: v for v in _kept()} | {v["id"]: v for v in kept}
     LATEST.write_text(json.dumps({"kept": list(known.values())}, ensure_ascii=False))
+    by_product = {}
+    for v in kept:
+        by_product.setdefault(v["product_id"], []).append(v)
+    done = {vid: r for vs in by_product.values() for vid, r in photos.for_product(vs).items()}
     out = []
     for v in kept:
-        r = photos.clean(images.fetch(v), images.WORK / v["id"] / "clean")
+        r = done[v["id"]]
         out.append({k: v.get(k) for k in ("id", "title", "options", "asp", "kg", "check_logo", "weight_doubt")}
                    | {"sheet": images.sheet(r["kept"]) if r["kept"] else None, "photos": r["kept"],
                       "already_white": [p for p in r["kept"] if images.is_white(p)], "dropped": r["dropped"],
-                      "text": r["text"], "short": len(r["kept"]) < 4})
+                      "recoloured": r["recoloured"], "text": r["text"], "short": len(r["kept"]) < 4})
     english = translate.english([t for o in out for t in o["text"] if chinese.HAN.search(t)])
     for o in out:
         o["text"] = [f"{t} = {english[t]}" if t in english else t for t in o["text"]]

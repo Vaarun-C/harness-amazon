@@ -18,8 +18,9 @@ orders, cancels and the notes saying why we bet. Don't guess numbers; they come 
 2. `next_batch(terms, 50)`: the script skips every variant in `runs/tried.json`, fetches the next ones, prices them,
    drops price (ASP >= 3000), weight, banned kinds, protected brands and existing bets, records every variant it saw
    in `runs/tried.json`, and returns only the survivors. Their photos come back cleaned: mostly-text pictures dropped,
-   Chinese off the product painted out, photos with Chinese on the product dropped (`dropped` says why), everything
-   upscaled to 1600 px. `text` is all text read off the photos, Chinese with its English. `short` means fewer than 4
+   Chinese off the product painted out, photos with Chinese on the product dropped (`dropped` says why), photos
+   showing only another variant's colour recoloured locally to this variant's colour (`recoloured`; plain parts only,
+   or dropped), everything upscaled to 1600 px. `text` is all text read off the photos, Chinese with its English. `short` means fewer than 4
    photos are left. Commit `runs/tried.json` with bets.json.
 3. Text check each survivor against the rules: drop what breaks one (batteries, wireless, mains without BIS, worn
    jewellery, famous designs, children's toys; pet toys are fine). Read `text` for brand names (the supplier's, a
@@ -32,7 +33,9 @@ orders, cancels and the notes saying why we bet. Don't guess numbers; they come 
      inpaint boxes or a crop, or drop that photo.
    - Main: a photo in `already_white` goes through `prep_photo(mode="pad")`; otherwise `mode="cutout"`.
      `check_main` must return []. Look at every built image yourself.
-   - No real photo of the sold colour: drop the variant. (`ai_edit` recolouring is not implemented yet: no
+   - `recoloured` photos: compare each with the variant's own photo. The same part must carry the colour, with no
+     trace of the old colour (shadows, edges); drop any that look off. Say "recoloured image" in the notes (R14/R16).
+   - No real or recoloured photo of the sold colour: drop the variant. (`ai_edit` recolouring is not implemented yet: no
      OpenRouter key. When it is, use it from the real photos, say which part carries the colour, then
      pad it and say "AI-edited image" in the notes. The spend cap stops it at $10.)
    - Fewer than 4 good images: drop. Otherwise `save_photo_verdict(variant_id, [main, ...], notes)`.
