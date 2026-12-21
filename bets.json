@@ -1,11 +1,20 @@
 [
  {
+  "asin": "B0HX4KDB7G",
   "asp": 742,
   "brand": "BlueSailor",
   "cancels": 0,
   "category": "Storage Furniture",
   "created": "2026-12-21",
-  "history": [],
+  "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-21",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   }
+  ],
   "kg": 0.15,
   "kind": "new",
   "last_errors": [],
@@ -13,6 +22,9 @@
   "live_on": "2026-12-21",
   "n": 1,
   "notes": "Sells big: 'silicone dish washing gloves' on Amazon.in has 20 sellers, about 27,600 units a month across the top 20, best rank 5 (Robustt rubber gloves, 10,000/month; VALITUDO silicone scrub gloves, 4,000/month at Rs 189). Our ASP Rs 742-828 against their Rs 118-279: we bet the kind sells big enough that bristled silicone gloves in four sizes find buyers anyway.",
+  "order_dates": [],
+  "order_day": {},
+  "order_status": {},
   "orders": 0,
   "photo_notes": "Photos: main is the supplier's own sky blue photo on white; the straight bottom edge is the glove's real cuff (checked by eye against the source photo). Size image uses the description's 尺寸 for this weight; features and box images drawn from the real photo. No recoloured images. Dropped: the lineup photo (smudged where text was painted out, shows all colours) and the mixed-colour collage.",
   "photos": [
@@ -23,19 +35,28 @@
   ],
   "product_id": "1010000484278",
   "sku": "101000048427800003",
-  "state": "live",
+  "state": "waiting",
   "title": "Silicone Gloves Washing Dish Gloves Kitchen Gloves Cleaning Gloves Silicone Gloves Brush Bowl Pet Bathing Dogs Gloves",
   "variant_id": "101000048427800003",
   "visits": 0,
   "weight_kg": 0.15
  },
  {
+  "asin": "B0HX4C3H5X",
   "asp": 750,
   "brand": "BlueSailor",
   "cancels": 0,
   "category": "Storage Furniture",
   "created": "2026-12-21",
-  "history": [],
+  "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-21",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   }
+  ],
   "kg": 0.15,
   "kind": "new",
   "last_errors": [],
@@ -43,6 +64,9 @@
   "live_on": "2026-12-21",
   "n": 2,
   "notes": "Sells big: 'silicone dish washing gloves' on Amazon.in has 20 sellers, about 27,600 units a month across the top 20, best rank 5 (Robustt rubber gloves, 10,000/month; VALITUDO silicone scrub gloves, 4,000/month at Rs 189). Our ASP Rs 742-828 against their Rs 118-279: we bet the kind sells big enough that bristled silicone gloves in four sizes find buyers anyway.",
+  "order_dates": [],
+  "order_day": {},
+  "order_status": {},
   "orders": 0,
   "photo_notes": "Photos: main is the supplier's own sky blue photo on white; the straight bottom edge is the glove's real cuff (checked by eye against the source photo). Size image uses the description's 尺寸 for this weight; features and box images drawn from the real photo. No recoloured images. Dropped: the lineup photo (smudged where text was painted out, shows all colours) and the mixed-colour collage.",
   "photos": [
@@ -53,19 +77,28 @@
   ],
   "product_id": "1010000484278",
   "sku": "101000048427800004",
-  "state": "live",
+  "state": "waiting",
   "title": "Silicone Gloves Washing Dish Gloves Kitchen Gloves Cleaning Gloves Silicone Gloves Brush Bowl Pet Bathing Dogs Gloves",
   "variant_id": "101000048427800004",
   "visits": 0,
   "weight_kg": 0.15
  },
  {
+  "asin": "B0HX44KVTZ",
   "asp": 769,
   "brand": "BlueSailor",
   "cancels": 0,
   "category": "Storage Furniture",
   "created": "2026-12-21",
-  "history": [],
+  "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-21",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   }
+  ],
   "kg": 0.15,
   "kind": "new",
   "last_errors": [],
@@ -73,6 +106,9 @@
   "live_on": "2026-12-21",
   "n": 3,
   "notes": "Sells big: 'silicone dish washing gloves' on Amazon.in has 20 sellers, about 27,600 units a month across the top 20, best rank 5 (Robustt rubber gloves, 10,000/month; VALITUDO silicone scrub gloves, 4,000/month at Rs 189). Our ASP Rs 742-828 against their Rs 118-279: we bet the kind sells big enough that bristled silicone gloves in four sizes find buyers anyway.",
+  "order_dates": [],
+  "order_day": {},
+  "order_status": {},
   "orders": 0,
   "photo_notes": "Photos: main is the supplier's own sky blue photo on white; the straight bottom edge is the glove's real cuff (checked by eye against the source photo). Size image uses the description's 尺寸 for this weight; features and box images drawn from the real photo. No recoloured images. Dropped: the lineup photo (smudged where text was painted out, shows all colours) and the mixed-colour collage.",
   "photos": [
@@ -83,19 +119,28 @@
   ],
   "product_id": "1010000484278",
   "sku": "101000048427800011",
-  "state": "live",
+  "state": "waiting",
   "title": "Silicone Gloves Washing Dish Gloves Kitchen Gloves Cleaning Gloves Silicone Gloves Brush Bowl Pet Bathing Dogs Gloves",
   "variant_id": "101000048427800011",
   "visits": 0,
   "weight_kg": 0.15
  },
  {
+  "asin": "B0HX4CQQB6",
   "asp": 828,
   "brand": "BlueSailor",
   "cancels": 0,
   "category": "Storage Furniture",
   "created": "2026-12-21",
-  "history": [],
+  "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-21",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   }
+  ],
   "kg": 0.15,
   "kind": "new",
   "last_errors": [],
@@ -103,6 +148,9 @@
   "live_on": "2026-12-21",
   "n": 4,
   "notes": "Sells big: 'silicone dish washing gloves' on Amazon.in has 20 sellers, about 27,600 units a month across the top 20, best rank 5 (Robustt rubber gloves, 10,000/month; VALITUDO silicone scrub gloves, 4,000/month at Rs 189). Our ASP Rs 742-828 against their Rs 118-279: we bet the kind sells big enough that bristled silicone gloves in four sizes find buyers anyway.",
+  "order_dates": [],
+  "order_day": {},
+  "order_status": {},
   "orders": 0,
   "photo_notes": "Photos: main is the supplier's own sky blue photo on white; the straight bottom edge is the glove's real cuff (checked by eye against the source photo). Size image uses the description's 尺寸 for this weight; features and box images drawn from the real photo. No recoloured images. Dropped: the lineup photo (smudged where text was painted out, shows all colours) and the mixed-colour collage.",
   "photos": [
@@ -113,19 +161,28 @@
   ],
   "product_id": "1010000484278",
   "sku": "101000048427800016",
-  "state": "live",
+  "state": "waiting",
   "title": "Silicone Gloves Washing Dish Gloves Kitchen Gloves Cleaning Gloves Silicone Gloves Brush Bowl Pet Bathing Dogs Gloves",
   "variant_id": "101000048427800016",
   "visits": 0,
   "weight_kg": 0.15
  },
  {
+  "asin": "B0HX43X7TB",
   "asp": 742,
   "brand": "BlueSailor",
   "cancels": 0,
   "category": "Storage Furniture",
   "created": "2026-12-21",
-  "history": [],
+  "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-21",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   }
+  ],
   "kg": 0.15,
   "kind": "new",
   "last_errors": [],
@@ -133,6 +190,9 @@
   "live_on": "2026-12-21",
   "n": 5,
   "notes": "Sells big: 'silicone dish washing gloves' on Amazon.in has 20 sellers, about 27,600 units a month across the top 20, best rank 5 (Robustt rubber gloves, 10,000/month; VALITUDO silicone scrub gloves, 4,000/month at Rs 189). Our ASP Rs 742-828 against their Rs 118-279: we bet the kind sells big enough that bristled silicone gloves in four sizes find buyers anyway.",
+  "order_dates": [],
+  "order_day": {},
+  "order_status": {},
   "orders": 0,
   "photo_notes": "Photos: main is the supplier's own violet photo on white; the straight bottom edge is the glove's real cuff (checked by eye against the source photo). Size image uses the description's 尺寸 for this weight; features and box images drawn from the real photo. No recoloured images. Dropped: the lineup photo (smudged where text was painted out, shows all colours) and the mixed-colour collage.",
   "photos": [
@@ -144,19 +204,28 @@
   ],
   "product_id": "1010000484278",
   "sku": "101000048427800005",
-  "state": "live",
+  "state": "waiting",
   "title": "Silicone Gloves Washing Dish Gloves Kitchen Gloves Cleaning Gloves Silicone Gloves Brush Bowl Pet Bathing Dogs Gloves",
   "variant_id": "101000048427800005",
   "visits": 0,
   "weight_kg": 0.15
  },
  {
+  "asin": "B0HX3ZV66B",
   "asp": 750,
   "brand": "BlueSailor",
   "cancels": 0,
   "category": "Storage Furniture",
   "created": "2026-12-21",
-  "history": [],
+  "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-21",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   }
+  ],
   "kg": 0.15,
   "kind": "new",
   "last_errors": [],
@@ -164,6 +233,9 @@
   "live_on": "2026-12-21",
   "n": 6,
   "notes": "Sells big: 'silicone dish washing gloves' on Amazon.in has 20 sellers, about 27,600 units a month across the top 20, best rank 5 (Robustt rubber gloves, 10,000/month; VALITUDO silicone scrub gloves, 4,000/month at Rs 189). Our ASP Rs 742-828 against their Rs 118-279: we bet the kind sells big enough that bristled silicone gloves in four sizes find buyers anyway.",
+  "order_dates": [],
+  "order_day": {},
+  "order_status": {},
   "orders": 0,
   "photo_notes": "Photos: main is the supplier's own violet photo on white; the straight bottom edge is the glove's real cuff (checked by eye against the source photo). Size image uses the description's 尺寸 for this weight; features and box images drawn from the real photo. No recoloured images. Dropped: the lineup photo (smudged where text was painted out, shows all colours) and the mixed-colour collage.",
   "photos": [
@@ -175,19 +247,28 @@
   ],
   "product_id": "1010000484278",
   "sku": "101000048427800006",
-  "state": "live",
+  "state": "waiting",
   "title": "Silicone Gloves Washing Dish Gloves Kitchen Gloves Cleaning Gloves Silicone Gloves Brush Bowl Pet Bathing Dogs Gloves",
   "variant_id": "101000048427800006",
   "visits": 0,
   "weight_kg": 0.15
  },
  {
+  "asin": "B0HX3WRZQ2",
   "asp": 769,
   "brand": "BlueSailor",
   "cancels": 0,
   "category": "Storage Furniture",
   "created": "2026-12-21",
-  "history": [],
+  "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-21",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   }
+  ],
   "kg": 0.15,
   "kind": "new",
   "last_errors": [],
@@ -195,6 +276,9 @@
   "live_on": "2026-12-21",
   "n": 7,
   "notes": "Sells big: 'silicone dish washing gloves' on Amazon.in has 20 sellers, about 27,600 units a month across the top 20, best rank 5 (Robustt rubber gloves, 10,000/month; VALITUDO silicone scrub gloves, 4,000/month at Rs 189). Our ASP Rs 742-828 against their Rs 118-279: we bet the kind sells big enough that bristled silicone gloves in four sizes find buyers anyway.",
+  "order_dates": [],
+  "order_day": {},
+  "order_status": {},
   "orders": 0,
   "photo_notes": "Photos: main is the supplier's own violet photo on white; the straight bottom edge is the glove's real cuff (checked by eye against the source photo). Size image uses the description's 尺寸 for this weight; features and box images drawn from the real photo. No recoloured images. Dropped: the lineup photo (smudged where text was painted out, shows all colours) and the mixed-colour collage.",
   "photos": [
@@ -206,19 +290,28 @@
   ],
   "product_id": "1010000484278",
   "sku": "101000048427800013",
-  "state": "live",
+  "state": "waiting",
   "title": "Silicone Gloves Washing Dish Gloves Kitchen Gloves Cleaning Gloves Silicone Gloves Brush Bowl Pet Bathing Dogs Gloves",
   "variant_id": "101000048427800013",
   "visits": 0,
   "weight_kg": 0.15
  },
  {
+  "asin": "B0HX48YBS9",
   "asp": 828,
   "brand": "BlueSailor",
   "cancels": 0,
   "category": "Storage Furniture",
   "created": "2026-12-21",
-  "history": [],
+  "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-21",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   }
+  ],
   "kg": 0.15,
   "kind": "new",
   "last_errors": [],
@@ -226,6 +319,9 @@
   "live_on": "2026-12-21",
   "n": 8,
   "notes": "Sells big: 'silicone dish washing gloves' on Amazon.in has 20 sellers, about 27,600 units a month across the top 20, best rank 5 (Robustt rubber gloves, 10,000/month; VALITUDO silicone scrub gloves, 4,000/month at Rs 189). Our ASP Rs 742-828 against their Rs 118-279: we bet the kind sells big enough that bristled silicone gloves in four sizes find buyers anyway.",
+  "order_dates": [],
+  "order_day": {},
+  "order_status": {},
   "orders": 0,
   "photo_notes": "Photos: main is the supplier's own violet photo on white; the straight bottom edge is the glove's real cuff (checked by eye against the source photo). Size image uses the description's 尺寸 for this weight; features and box images drawn from the real photo. No recoloured images. Dropped: the lineup photo (smudged where text was painted out, shows all colours) and the mixed-colour collage.",
   "photos": [
@@ -237,19 +333,28 @@
   ],
   "product_id": "1010000484278",
   "sku": "101000048427800018",
-  "state": "live",
+  "state": "waiting",
   "title": "Silicone Gloves Washing Dish Gloves Kitchen Gloves Cleaning Gloves Silicone Gloves Brush Bowl Pet Bathing Dogs Gloves",
   "variant_id": "101000048427800018",
   "visits": 0,
   "weight_kg": 0.15
  },
  {
+  "asin": "B0HX3XC74F",
   "asp": 742,
   "brand": "BlueSailor",
   "cancels": 0,
   "category": "Storage Furniture",
   "created": "2026-12-21",
-  "history": [],
+  "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-21",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   }
+  ],
   "kg": 0.15,
   "kind": "new",
   "last_errors": [],
@@ -257,6 +362,9 @@
   "live_on": "2026-12-21",
   "n": 9,
   "notes": "Sells big: 'silicone dish washing gloves' on Amazon.in has 20 sellers, about 27,600 units a month across the top 20, best rank 5 (Robustt rubber gloves, 10,000/month; VALITUDO silicone scrub gloves, 4,000/month at Rs 189). Our ASP Rs 742-828 against their Rs 118-279: we bet the kind sells big enough that bristled silicone gloves in four sizes find buyers anyway.",
+  "order_dates": [],
+  "order_day": {},
+  "order_status": {},
   "orders": 0,
   "photo_notes": "Photos: main is the supplier's own girly pink photo on white; the straight bottom edge is the glove's real cuff (checked by eye against the source photo). Size image uses the description's 尺寸 for this weight; features and box images drawn from the real photo. No recoloured images. Dropped: the lineup photo (smudged where text was painted out, shows all colours) and the mixed-colour collage.",
   "photos": [
@@ -268,19 +376,28 @@
   ],
   "product_id": "1010000484278",
   "sku": "101000048427800007",
-  "state": "live",
+  "state": "waiting",
   "title": "Silicone Gloves Washing Dish Gloves Kitchen Gloves Cleaning Gloves Silicone Gloves Brush Bowl Pet Bathing Dogs Gloves",
   "variant_id": "101000048427800007",
   "visits": 0,
   "weight_kg": 0.15
  },
  {
+  "asin": "B0HX4J7SQY",
   "asp": 750,
   "brand": "BlueSailor",
   "cancels": 0,
   "category": "Storage Furniture",
   "created": "2026-12-21",
-  "history": [],
+  "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-21",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   }
+  ],
   "kg": 0.15,
   "kind": "new",
   "last_errors": [],
@@ -288,6 +405,9 @@
   "live_on": "2026-12-21",
   "n": 10,
   "notes": "Sells big: 'silicone dish washing gloves' on Amazon.in has 20 sellers, about 27,600 units a month across the top 20, best rank 5 (Robustt rubber gloves, 10,000/month; VALITUDO silicone scrub gloves, 4,000/month at Rs 189). Our ASP Rs 742-828 against their Rs 118-279: we bet the kind sells big enough that bristled silicone gloves in four sizes find buyers anyway.",
+  "order_dates": [],
+  "order_day": {},
+  "order_status": {},
   "orders": 0,
   "photo_notes": "Photos: main is the supplier's own girly pink photo on white; the straight bottom edge is the glove's real cuff (checked by eye against the source photo). Size image uses the description's 尺寸 for this weight; features and box images drawn from the real photo. No recoloured images. Dropped: the lineup photo (smudged where text was painted out, shows all colours) and the mixed-colour collage.",
   "photos": [
@@ -299,19 +419,28 @@
   ],
   "product_id": "1010000484278",
   "sku": "101000048427800008",
-  "state": "live",
+  "state": "waiting",
   "title": "Silicone Gloves Washing Dish Gloves Kitchen Gloves Cleaning Gloves Silicone Gloves Brush Bowl Pet Bathing Dogs Gloves",
   "variant_id": "101000048427800008",
   "visits": 0,
   "weight_kg": 0.15
  },
  {
+  "asin": "B0HX4KT87S",
   "asp": 769,
   "brand": "BlueSailor",
   "cancels": 0,
   "category": "Storage Furniture",
   "created": "2026-12-21",
-  "history": [],
+  "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-21",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   }
+  ],
   "kg": 0.15,
   "kind": "new",
   "last_errors": [],
@@ -319,6 +448,9 @@
   "live_on": "2026-12-21",
   "n": 11,
   "notes": "Sells big: 'silicone dish washing gloves' on Amazon.in has 20 sellers, about 27,600 units a month across the top 20, best rank 5 (Robustt rubber gloves, 10,000/month; VALITUDO silicone scrub gloves, 4,000/month at Rs 189). Our ASP Rs 742-828 against their Rs 118-279: we bet the kind sells big enough that bristled silicone gloves in four sizes find buyers anyway.",
+  "order_dates": [],
+  "order_day": {},
+  "order_status": {},
   "orders": 0,
   "photo_notes": "Photos: main is the supplier's own girly pink photo on white; the straight bottom edge is the glove's real cuff (checked by eye against the source photo). Size image uses the description's 尺寸 for this weight; features and box images drawn from the real photo. No recoloured images. Dropped: the lineup photo (smudged where text was painted out, shows all colours) and the mixed-colour collage.",
   "photos": [
@@ -330,19 +462,28 @@
   ],
   "product_id": "1010000484278",
   "sku": "101000048427800014",
-  "state": "live",
+  "state": "waiting",
   "title": "Silicone Gloves Washing Dish Gloves Kitchen Gloves Cleaning Gloves Silicone Gloves Brush Bowl Pet Bathing Dogs Gloves",
   "variant_id": "101000048427800014",
   "visits": 0,
   "weight_kg": 0.15
  },
  {
+  "asin": "B0HX4JBSGJ",
   "asp": 828,
   "brand": "BlueSailor",
   "cancels": 0,
   "category": "Storage Furniture",
   "created": "2026-12-21",
-  "history": [],
+  "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-21",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   }
+  ],
   "kg": 0.15,
   "kind": "new",
   "last_errors": [],
@@ -350,6 +491,9 @@
   "live_on": "2026-12-21",
   "n": 12,
   "notes": "Sells big: 'silicone dish washing gloves' on Amazon.in has 20 sellers, about 27,600 units a month across the top 20, best rank 5 (Robustt rubber gloves, 10,000/month; VALITUDO silicone scrub gloves, 4,000/month at Rs 189). Our ASP Rs 742-828 against their Rs 118-279: we bet the kind sells big enough that bristled silicone gloves in four sizes find buyers anyway.",
+  "order_dates": [],
+  "order_day": {},
+  "order_status": {},
   "orders": 0,
   "photo_notes": "Photos: main is the supplier's own girly pink photo on white; the straight bottom edge is the glove's real cuff (checked by eye against the source photo). Size image uses the description's 尺寸 for this weight; features and box images drawn from the real photo. No recoloured images. Dropped: the lineup photo (smudged where text was painted out, shows all colours) and the mixed-colour collage.",
   "photos": [
@@ -361,19 +505,28 @@
   ],
   "product_id": "1010000484278",
   "sku": "101000048427800019",
-  "state": "live",
+  "state": "waiting",
   "title": "Silicone Gloves Washing Dish Gloves Kitchen Gloves Cleaning Gloves Silicone Gloves Brush Bowl Pet Bathing Dogs Gloves",
   "variant_id": "101000048427800019",
   "visits": 0,
   "weight_kg": 0.15
  },
  {
+  "asin": "B0HX47WNQ7",
   "asp": 742,
   "brand": "BlueSailor",
   "cancels": 0,
   "category": "Storage Furniture",
   "created": "2026-12-21",
-  "history": [],
+  "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-21",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   }
+  ],
   "kg": 0.15,
   "kind": "new",
   "last_errors": [],
@@ -381,6 +534,9 @@
   "live_on": "2026-12-21",
   "n": 13,
   "notes": "Sells big: 'silicone dish washing gloves' on Amazon.in has 20 sellers, about 27,600 units a month across the top 20, best rank 5 (Robustt rubber gloves, 10,000/month; VALITUDO silicone scrub gloves, 4,000/month at Rs 189). Our ASP Rs 742-828 against their Rs 118-279: we bet the kind sells big enough that bristled silicone gloves in four sizes find buyers anyway.",
+  "order_dates": [],
+  "order_day": {},
+  "order_status": {},
   "orders": 0,
   "photo_notes": "Photos: main is the supplier's own smoke gray photo on white; the straight bottom edge is the glove's real cuff (checked by eye against the source photo). Size image uses the description's 尺寸 for this weight; features and box images drawn from the real photo. No recoloured images. Dropped: the lineup photo (smudged where text was painted out, shows all colours) and the mixed-colour collage.",
   "photos": [
@@ -392,19 +548,28 @@
   ],
   "product_id": "1010000484278",
   "sku": "101000048427800001",
-  "state": "live",
+  "state": "waiting",
   "title": "Silicone Gloves Washing Dish Gloves Kitchen Gloves Cleaning Gloves Silicone Gloves Brush Bowl Pet Bathing Dogs Gloves",
   "variant_id": "101000048427800001",
   "visits": 0,
   "weight_kg": 0.15
  },
  {
+  "asin": "B0HX43Z4XD",
   "asp": 750,
   "brand": "BlueSailor",
   "cancels": 0,
   "category": "Storage Furniture",
   "created": "2026-12-21",
-  "history": [],
+  "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-21",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   }
+  ],
   "kg": 0.15,
   "kind": "new",
   "last_errors": [],
@@ -412,6 +577,9 @@
   "live_on": "2026-12-21",
   "n": 14,
   "notes": "Sells big: 'silicone dish washing gloves' on Amazon.in has 20 sellers, about 27,600 units a month across the top 20, best rank 5 (Robustt rubber gloves, 10,000/month; VALITUDO silicone scrub gloves, 4,000/month at Rs 189). Our ASP Rs 742-828 against their Rs 118-279: we bet the kind sells big enough that bristled silicone gloves in four sizes find buyers anyway.",
+  "order_dates": [],
+  "order_day": {},
+  "order_status": {},
   "orders": 0,
   "photo_notes": "Photos: main is the supplier's own smoke gray photo on white; the straight bottom edge is the glove's real cuff (checked by eye against the source photo). Size image uses the description's 尺寸 for this weight; features and box images drawn from the real photo. No recoloured images. Dropped: the lineup photo (smudged where text was painted out, shows all colours) and the mixed-colour collage.",
   "photos": [
@@ -423,19 +591,28 @@
   ],
   "product_id": "1010000484278",
   "sku": "101000048427800002",
-  "state": "live",
+  "state": "waiting",
   "title": "Silicone Gloves Washing Dish Gloves Kitchen Gloves Cleaning Gloves Silicone Gloves Brush Bowl Pet Bathing Dogs Gloves",
   "variant_id": "101000048427800002",
   "visits": 0,
   "weight_kg": 0.15
  },
  {
+  "asin": "B0HX4DPNT3",
   "asp": 769,
   "brand": "BlueSailor",
   "cancels": 0,
   "category": "Storage Furniture",
   "created": "2026-12-21",
-  "history": [],
+  "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-21",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   }
+  ],
   "kg": 0.15,
   "kind": "new",
   "last_errors": [],
@@ -443,6 +620,9 @@
   "live_on": "2026-12-21",
   "n": 15,
   "notes": "Sells big: 'silicone dish washing gloves' on Amazon.in has 20 sellers, about 27,600 units a month across the top 20, best rank 5 (Robustt rubber gloves, 10,000/month; VALITUDO silicone scrub gloves, 4,000/month at Rs 189). Our ASP Rs 742-828 against their Rs 118-279: we bet the kind sells big enough that bristled silicone gloves in four sizes find buyers anyway.",
+  "order_dates": [],
+  "order_day": {},
+  "order_status": {},
   "orders": 0,
   "photo_notes": "Photos: main is the supplier's own smoke gray photo on white; the straight bottom edge is the glove's real cuff (checked by eye against the source photo). Size image uses the description's 尺寸 for this weight; features and box images drawn from the real photo. No recoloured images. Dropped: the lineup photo (smudged where text was painted out, shows all colours) and the mixed-colour collage.",
   "photos": [
@@ -454,19 +634,28 @@
   ],
   "product_id": "1010000484278",
   "sku": "101000048427800012",
-  "state": "live",
+  "state": "waiting",
   "title": "Silicone Gloves Washing Dish Gloves Kitchen Gloves Cleaning Gloves Silicone Gloves Brush Bowl Pet Bathing Dogs Gloves",
   "variant_id": "101000048427800012",
   "visits": 0,
   "weight_kg": 0.15
  },
  {
+  "asin": "B0HX46NJN1",
   "asp": 828,
   "brand": "BlueSailor",
   "cancels": 0,
   "category": "Storage Furniture",
   "created": "2026-12-21",
-  "history": [],
+  "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-21",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   }
+  ],
   "kg": 0.15,
   "kind": "new",
   "last_errors": [],
@@ -474,6 +663,9 @@
   "live_on": "2026-12-21",
   "n": 16,
   "notes": "Sells big: 'silicone dish washing gloves' on Amazon.in has 20 sellers, about 27,600 units a month across the top 20, best rank 5 (Robustt rubber gloves, 10,000/month; VALITUDO silicone scrub gloves, 4,000/month at Rs 189). Our ASP Rs 742-828 against their Rs 118-279: we bet the kind sells big enough that bristled silicone gloves in four sizes find buyers anyway.",
+  "order_dates": [],
+  "order_day": {},
+  "order_status": {},
   "orders": 0,
   "photo_notes": "Photos: main is the supplier's own smoke gray photo on white; the straight bottom edge is the glove's real cuff (checked by eye against the source photo). Size image uses the description's 尺寸 for this weight; features and box images drawn from the real photo. No recoloured images. Dropped: the lineup photo (smudged where text was painted out, shows all colours) and the mixed-colour collage.",
   "photos": [
@@ -485,19 +677,28 @@
   ],
   "product_id": "1010000484278",
   "sku": "101000048427800017",
-  "state": "live",
+  "state": "waiting",
   "title": "Silicone Gloves Washing Dish Gloves Kitchen Gloves Cleaning Gloves Silicone Gloves Brush Bowl Pet Bathing Dogs Gloves",
   "variant_id": "101000048427800017",
   "visits": 0,
   "weight_kg": 0.15
  },
  {
+  "asin": "B0HX4CP8WY",
   "asp": 678,
   "brand": "BLUEGEARS",
   "cancels": 0,
   "category": "Sports, Fitness & Outdoors",
   "created": "2026-12-21",
-  "history": [],
+  "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-21",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   }
+  ],
   "kg": 0.12,
   "kind": "new",
   "last_errors": [],
@@ -505,6 +706,9 @@
   "live_on": "2026-12-21",
   "n": 17,
   "notes": "Sells big: 'bike chain cleaning brush' on Amazon.in has 20 sellers, about 5,050 units a month across the top 20, best rank 28, median price Rs 149. Our ASP Rs 678-1,145 is above theirs; we bet the kind sells enough for a three-sided brush to find buyers.",
+  "order_dates": [],
+  "order_day": {},
+  "order_status": {},
   "orders": 0,
   "photo_notes": "Photos: main is the supplier's own photo of this colour on white; size image is this colour's row cut from the supplier's photo with 5 x 24.5 cm marked; features and box drawn from the main. Dropped: the lineup with other products, and a recoloured chain-washer photo (wrong product, two shades).",
   "photos": [
@@ -515,19 +719,28 @@
   ],
   "product_id": "1010000583461",
   "sku": "101000058346100001",
-  "state": "live",
+  "state": "waiting",
   "title": "Motorcycle and bicycle chain brush bicycle cleaning chain brush accessories car cleaning square hair",
   "variant_id": "101000058346100001",
   "visits": 0,
   "weight_kg": 0.12
  },
  {
+  "asin": "B0HX4KQMVW",
   "asp": 1145,
   "brand": "BLUEGEARS",
   "cancels": 0,
   "category": "Sports, Fitness & Outdoors",
   "created": "2026-12-21",
-  "history": [],
+  "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-21",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   }
+  ],
   "kg": 0.311,
   "kind": "new",
   "last_errors": [],
@@ -535,6 +748,9 @@
   "live_on": "2026-12-21",
   "n": 18,
   "notes": "Sells big: 'bike chain cleaning brush' on Amazon.in has 20 sellers, about 5,050 units a month across the top 20, best rank 28, median price Rs 149. Our ASP Rs 678-1,145 is above theirs; we bet the kind sells enough for a three-sided brush to find buyers.",
+  "order_dates": [],
+  "order_day": {},
+  "order_status": {},
   "orders": 0,
   "photo_notes": "Photos: main is the supplier's own photo of this colour on white; size image is this colour's row cut from the supplier's photo with 5 x 24.5 cm marked; features and box drawn from the main. Dropped: the lineup with other products, and a recoloured chain-washer photo (wrong product, two shades).",
   "photos": [
@@ -545,19 +761,28 @@
   ],
   "product_id": "1010000583461",
   "sku": "101000058346100002",
-  "state": "live",
+  "state": "waiting",
   "title": "Motorcycle and bicycle chain brush bicycle cleaning chain brush accessories car cleaning square hair",
   "variant_id": "101000058346100002",
   "visits": 0,
   "weight_kg": 0.118
  },
  {
+  "asin": "B0HX4MXTZR",
   "asp": 1095,
   "brand": "BLUEGEARS",
   "cancels": 0,
   "category": "Sports, Fitness & Outdoors",
   "created": "2026-12-21",
-  "history": [],
+  "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-21",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   }
+  ],
   "kg": 0.292,
   "kind": "new",
   "last_errors": [],
@@ -565,6 +790,9 @@
   "live_on": "2026-12-21",
   "n": 19,
   "notes": "Sells big: 'bike chain cleaning brush' on Amazon.in has 20 sellers, about 5,050 units a month across the top 20, best rank 28, median price Rs 149. Our ASP Rs 678-1,145 is above theirs; we bet the kind sells enough for a three-sided brush to find buyers.",
+  "order_dates": [],
+  "order_day": {},
+  "order_status": {},
   "orders": 0,
   "photo_notes": "Photos: main is the supplier's own photo of this colour on white; size image is this colour's row cut from the supplier's photo with 5 x 24.5 cm marked; features and box drawn from the main. Dropped: the lineup with other products, and a recoloured chain-washer photo (wrong product, two shades).",
   "photos": [
@@ -575,7 +803,7 @@
   ],
   "product_id": "1010000583461",
   "sku": "101000058346100003",
-  "state": "live",
+  "state": "waiting",
   "title": "Motorcycle and bicycle chain brush bicycle cleaning chain brush accessories car cleaning square hair",
   "variant_id": "101000058346100003",
   "visits": 0,
@@ -632,12 +860,21 @@
   "weight_kg": 0.18
  },
  {
+  "asin": "B0HX4W8LYM",
   "asp": 1415,
   "brand": "BlueSailor",
   "cancels": 0,
   "category": "Storage Furniture",
   "created": "2026-12-21",
-  "history": [],
+  "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-21",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   }
+  ],
   "kg": 0.4,
   "kind": "new",
   "last_errors": [],
@@ -645,6 +882,9 @@
   "live_on": "2026-12-21",
   "n": 21,
   "notes": "Sells big enough: 'shoe rack organizer' on Amazon.in has 20 sellers, about 6,100 units a month across the top 20, best rank 364, median price Rs 599. Our ASP Rs 1,415; adjustable double-layer slots that double shelf space.",
+  "order_dates": [],
+  "order_day": {},
+  "order_status": {},
   "orders": 0,
   "photo_notes": "Photos: main is the supplier's white photo on white; 4 real photos of the same white slot (one white-background, two in a shoe cabinet, one with close-up circles). Dropped one with a smudge where text was painted out. Grey and apricot variants had one photo each with measurement lines on it, so dropped.",
   "photos": [
@@ -656,19 +896,28 @@
   ],
   "product_id": "1010000240825",
   "sku": "101000024082500001",
-  "state": "live",
+  "state": "waiting",
   "title": "Shoe Rack Storage Artifact Space-Saving Double-Layer Adjustable Shoe Support Shoe Cabinet Layered Partition Organizer Shoe Storage Rack",
   "variant_id": "101000024082500001",
   "visits": 0,
   "weight_kg": 0.202
  },
  {
+  "asin": "B0HX45YMF2",
   "asp": 2474,
   "brand": "BlueSailor",
   "cancels": 0,
   "category": "Storage Furniture",
   "created": "2026-12-21",
-  "history": [],
+  "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-21",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   }
+  ],
   "kg": 0.6,
   "kind": "new",
   "last_errors": [],
@@ -676,6 +925,9 @@
   "live_on": "2026-12-21",
   "n": 22,
   "notes": "Sells big enough: 'shoe rack organizer' on Amazon.in has 20 sellers, about 6,100 units a month, best rank 364, median Rs 599. Our ASP Rs 2,474; an under-shelf rack that hooks into a cabinet is a less common design.",
+  "order_dates": [],
+  "order_day": {},
+  "order_status": {},
   "orders": 0,
   "photo_notes": "Photos: main is the supplier's black rack on white; 4 real photos of the black rack in a cabinet, one marked 12.5 cm and 20 cm. White variant had one photo, dropped.",
   "photos": [
@@ -687,19 +939,28 @@
   ],
   "product_id": "1010000371401",
   "sku": "101000037140100001",
-  "state": "live",
+  "state": "waiting",
   "title": "Retractable Shoe Rack Household Shoe Cabinet Layered Partition Shoe Holder Hanging Basket Storage Rack Space-saving Organize Shoe Bracket",
   "variant_id": "101000037140100001",
   "visits": 0,
   "weight_kg": 0.6
  },
  {
+  "asin": "B0HX4MM377",
   "asp": 1087,
   "brand": "BlueSailor",
   "cancels": 0,
   "category": "Storage Furniture",
   "created": "2026-12-21",
-  "history": [],
+  "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-21",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   }
+  ],
   "kg": 0.2,
   "kind": "new",
   "last_errors": [],
@@ -707,6 +968,9 @@
   "live_on": "2026-12-21",
   "n": 23,
   "notes": "Sells big: 'lint roller' on Amazon.in has 20 sellers, about 29,650 units a month across the top 20, best rank 12, median Rs 249. Our ASP Rs 1,087; a pocket-size cloud-shaped tear-off lint remover with 30 refill sheets.",
+  "order_dates": [],
+  "order_day": {},
+  "order_status": {},
   "orders": 0,
   "photo_notes": "Photos: main is a cutout of the blue cloud from a real photo; the same photo with its Chinese colour label painted out; two real photos (held against a coat, hung beside a pink one). Dropped the photo with a badge on a child's bag.",
   "photos": [
@@ -717,7 +981,7 @@
   ],
   "product_id": "1010000244572",
   "sku": "101000024457200002",
-  "state": "live",
+  "state": "waiting",
   "title": "Creative Cloud-Shaped Tear-Off Lint Remover for Home Use, Portable Sticky Roller for Clothes and Pet Hair, Lint Roller for Dust Removal",
   "variant_id": "101000024457200002",
   "visits": 0,
