@@ -11,3 +11,4 @@ data/
 *.log
 .lock
 runs/current.json
+.DS_Store
