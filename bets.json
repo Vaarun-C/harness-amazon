@@ -1959,15 +1959,18 @@
   "order_day": {},
   "order_status": {},
   "orders": 0,
-  "photo_notes": "Real photos of the lake blue pair only. Main cropped from the white photo (caption and reflection removed). Black and dark blue variants dropped: one real photo each.",
+  "photo_notes": "Real photos of the lake blue pair only. Main cropped from the white photo (caption and reflection removed). Black and dark blue variants dropped: one real photo each. Added 2 images: Nayaglobal in-use photos (how-it-works + lifestyle)",
   "photos": [
    "/private/tmp/claude-501/s/227104299381/scratchpad/pets/out/v_lake_main.jpg",
    "/Users/varun/base/harness-amazon/work/1020000001972/clean/97f0e5b1b88c.jpg",
    "/Users/varun/base/harness-amazon/work/1020000001972/clean/fe4d95f218dd.jpg",
    "/Users/varun/base/harness-amazon/work/1020000001972/clean/358983667f17.jpg",
-   "/Users/varun/base/harness-amazon/work/1020000001972/clean/63ed0236a7e8.jpg"
+   "/Users/varun/base/harness-amazon/work/1020000001972/clean/63ed0236a7e8.jpg",
+   "/Users/varun/base/harness-amazon/work/102000000197200003/steps.jpg",
+   "/Users/varun/base/harness-amazon/work/102000000197200003/inuse1.jpg"
   ],
   "product_id": "1020000001972",
+  "product_type": "HAIR_BRUSH",
   "sku": "102000000197200003",
   "state": "waiting",
   "title": "Pet Grooming Glove Silicone Bath Massage Brush For Dogs And Cats Gentle Deshedding Cleaning Tool",
@@ -8238,12 +8241,13 @@
   "order_day": {},
   "order_status": {},
   "orders": 0,
-  "photo_notes": "Real photos; main padded with the gloves inset painted out; 3 images are supplier photos with Chinese rewritten in English (checked), box image drawn from real photos. No dimensions in data: no size image. API weight 0.001 kg is a placeholder (weight doubt).",
+  "photo_notes": "Real photos; main padded with the gloves inset painted out; 3 images are supplier photos with Chinese rewritten in English (checked), box image drawn from real photos. No dimensions in data: no size image. API weight 0.001 kg is a placeholder (weight doubt). Added 1 images: Nayaglobal photo 13c5ad29179e (how-to-use photo, 3 panels cropped).",
   "photos": [
    "/Users/varun/base/harness-amazon/work/101000001250000001/final/01.jpg",
    "/Users/varun/base/harness-amazon/work/101000001250000001/final/02.jpg",
    "/Users/varun/base/harness-amazon/work/101000001250000001/final/03.jpg",
-   "/Users/varun/base/harness-amazon/work/101000001250000001/box.jpg"
+   "/Users/varun/base/harness-amazon/work/101000001250000001/box.jpg",
+   "/Users/varun/base/harness-amazon/work/101000001250000001/steps.jpg"
   ],
   "product_id": "1010000012500",
   "product_type": "HAND_STRENGTHENER",
@@ -8642,14 +8646,16 @@
   "order_day": {},
   "order_status": {},
   "orders": 0,
-  "photo_notes": "Main is the supplier's white-background photo of the kraft top-coil sketchbook (Chinese watermark already painted out; a faint smudge remains near the bottom right corner). 2 is the supplier lifestyle photo cropped above its banner (shows all four sizes, this size included), 3 is a drawn size image from the API dimensions, 4 a close-up of the paper pages. Same main photo for every size, sizes differ in size image, title and weight.",
+  "photo_notes": "Main is the supplier's white-background photo of the kraft top-coil sketchbook (Chinese watermark already painted out; a faint smudge remains near the bottom right corner). 2 is the supplier lifestyle photo cropped above its banner (shows all four sizes, this size included), 3 is a drawn size image from the API dimensions, 4 a close-up of the paper pages. Same main photo for every size, sizes differ in size image, title and weight. Added 1 images: Nayaglobal in-use photos (how-it-works + lifestyle)",
   "photos": [
    "/Users/varun/base/harness-amazon/work/101000057840000005/final/01.jpg",
    "/Users/varun/base/harness-amazon/work/101000057840000005/final/02.jpg",
    "/Users/varun/base/harness-amazon/work/101000057840000005/size.jpg",
-   "/Users/varun/base/harness-amazon/work/101000057840000005/final/04.jpg"
+   "/Users/varun/base/harness-amazon/work/101000057840000005/final/04.jpg",
+   "/Users/varun/base/harness-amazon/work/101000057840000005/inuse1.jpg"
   ],
   "product_id": "1010000578400",
+  "product_type": "ART_MEDIA_PAPER",
   "sku": "101000057840000005",
   "state": "waiting",
   "title": "A4 Coil Sketch Book Art Student Picture Book A5 Toddler Sketch Book Wholesale 8K Watercolor Painting Book Gouache Paper",
@@ -9190,14 +9196,18 @@
   "order_day": {},
   "order_status": {},
   "orders": 0,
-  "photo_notes": "Black suction cup telescopic towel rod. Own photo 1 has smears where Chinese text was erased, so it was left out; main is the shared white-background photo (one length shown). Milky white variants (4-6) skipped: only the smeared own photo shows white. Lengths 30-60 / 50-100 / 65-130 cm from the option text; main shows one length for all three.",
+  "photo_notes": "Black suction cup telescopic towel rod. Own photo 1 has smears where Chinese text was erased, so it was left out; main is the shared white-background photo (one length shown). Milky white variants (4-6) skipped: only the smeared own photo shows white. Lengths 30-60 / 50-100 / 65-130 cm from the option text; main shows one length for all three. Added 3 images: Nayaglobal in-use photos (how-it-works + lifestyle)",
   "photos": [
    "/Users/varun/base/harness-amazon/work/101000051978200001/final/01.jpg",
    "/Users/varun/base/harness-amazon/work/1010000519782/clean/34de07c74c29.jpg",
    "/Users/varun/base/harness-amazon/work/1010000519782/clean/878325f5ed62.jpg",
-   "/Users/varun/base/harness-amazon/work/101000051978200001/features.jpg"
+   "/Users/varun/base/harness-amazon/work/101000051978200001/features.jpg",
+   "/Users/varun/base/harness-amazon/work/101000051978200001/steps.jpg",
+   "/Users/varun/base/harness-amazon/work/101000051978200001/inuse1.jpg",
+   "/Users/varun/base/harness-amazon/work/101000051978200001/inuse2.jpg"
   ],
   "product_id": "1010000519782",
+  "product_type": "TOWEL_HOLDER",
   "sku": "101000051978200001",
   "state": "waiting",
   "title": "Suction Cup Towel Rack Toilet Non-perforated Bathroom Telescopic Towel Rack Toilet Bath Towel Storage Rack",
@@ -9242,14 +9252,18 @@
   "order_day": {},
   "order_status": {},
   "orders": 0,
-  "photo_notes": "Black suction cup telescopic towel rod. Own photo 1 has smears where Chinese text was erased, so it was left out; main is the shared white-background photo (one length shown). Milky white variants (4-6) skipped: only the smeared own photo shows white. Lengths 30-60 / 50-100 / 65-130 cm from the option text; main shows one length for all three.",
+  "photo_notes": "Black suction cup telescopic towel rod. Own photo 1 has smears where Chinese text was erased, so it was left out; main is the shared white-background photo (one length shown). Milky white variants (4-6) skipped: only the smeared own photo shows white. Lengths 30-60 / 50-100 / 65-130 cm from the option text; main shows one length for all three. Added 3 images: Nayaglobal in-use photos (how-it-works + lifestyle)",
   "photos": [
    "/Users/varun/base/harness-amazon/work/101000051978200002/final/01.jpg",
    "/Users/varun/base/harness-amazon/work/1010000519782/clean/34de07c74c29.jpg",
    "/Users/varun/base/harness-amazon/work/1010000519782/clean/878325f5ed62.jpg",
-   "/Users/varun/base/harness-amazon/work/101000051978200002/features.jpg"
+   "/Users/varun/base/harness-amazon/work/101000051978200002/features.jpg",
+   "/Users/varun/base/harness-amazon/work/101000051978200002/steps.jpg",
+   "/Users/varun/base/harness-amazon/work/101000051978200002/inuse1.jpg",
+   "/Users/varun/base/harness-amazon/work/101000051978200002/inuse2.jpg"
   ],
   "product_id": "1010000519782",
+  "product_type": "TOWEL_HOLDER",
   "sku": "101000051978200002",
   "state": "waiting",
   "title": "Suction Cup Towel Rack Toilet Non-perforated Bathroom Telescopic Towel Rack Toilet Bath Towel Storage Rack",
@@ -9294,14 +9308,18 @@
   "order_day": {},
   "order_status": {},
   "orders": 0,
-  "photo_notes": "Black suction cup telescopic towel rod. Own photo 1 has smears where Chinese text was erased, so it was left out; main is the shared white-background photo (one length shown). Milky white variants (4-6) skipped: only the smeared own photo shows white. Lengths 30-60 / 50-100 / 65-130 cm from the option text; main shows one length for all three.",
+  "photo_notes": "Black suction cup telescopic towel rod. Own photo 1 has smears where Chinese text was erased, so it was left out; main is the shared white-background photo (one length shown). Milky white variants (4-6) skipped: only the smeared own photo shows white. Lengths 30-60 / 50-100 / 65-130 cm from the option text; main shows one length for all three. Added 3 images: Nayaglobal in-use photos (how-it-works + lifestyle)",
   "photos": [
    "/Users/varun/base/harness-amazon/work/101000051978200003/final/01.jpg",
    "/Users/varun/base/harness-amazon/work/1010000519782/clean/34de07c74c29.jpg",
    "/Users/varun/base/harness-amazon/work/1010000519782/clean/878325f5ed62.jpg",
-   "/Users/varun/base/harness-amazon/work/101000051978200003/features.jpg"
+   "/Users/varun/base/harness-amazon/work/101000051978200003/features.jpg",
+   "/Users/varun/base/harness-amazon/work/101000051978200003/steps.jpg",
+   "/Users/varun/base/harness-amazon/work/101000051978200003/inuse1.jpg",
+   "/Users/varun/base/harness-amazon/work/101000051978200003/inuse2.jpg"
   ],
   "product_id": "1010000519782",
+  "product_type": "TOWEL_HOLDER",
   "sku": "101000051978200003",
   "state": "waiting",
   "title": "Suction Cup Towel Rack Toilet Non-perforated Bathroom Telescopic Towel Rack Toilet Bath Towel Storage Rack",
@@ -9745,12 +9763,14 @@
   "order_day": {},
   "order_status": {},
   "orders": 0,
-  "photo_notes": "Stainless extendable sink basket. Main, front view and size image are cropped from the supplier's white photos (text and smudge cropped off). Image 2 is the supplier's countertop photo with a smudge of text inpainted. Size 34 x 25 x 11 cm from the supplier's dimension photo (extends to about 45 cm). API weight exactly 50 g: weight estimated.",
+  "photo_notes": "Stainless extendable sink basket. Main, front view and size image are cropped from the supplier's white photos (text and smudge cropped off). Image 2 is the supplier's countertop photo with a smudge of text inpainted. Size 34 x 25 x 11 cm from the supplier's dimension photo (extends to about 45 cm). API weight exactly 50 g: weight estimated. Added 2 images: Nayaglobal in-use photos (how-it-works + lifestyle)",
   "photos": [
    "/Users/varun/base/harness-amazon/work/101000051138100001/final/01.jpg",
    "/Users/varun/base/harness-amazon/work/101000051138100001/final/02.jpg",
    "/Users/varun/base/harness-amazon/work/101000051138100001/final/03.jpg",
-   "/Users/varun/base/harness-amazon/work/101000051138100001/size.jpg"
+   "/Users/varun/base/harness-amazon/work/101000051138100001/size.jpg",
+   "/Users/varun/base/harness-amazon/work/101000051138100001/inuse1.jpg",
+   "/Users/varun/base/harness-amazon/work/101000051138100001/inuse2.jpg"
   ],
   "product_id": "1010000511381",
   "product_type": "DRYING_RACK",
@@ -9949,14 +9969,16 @@
   "order_day": {},
   "order_status": {},
   "orders": 0,
-  "photo_notes": "Silver wire dishwashing glove, single. Main: the variant own white-background photo of one glove (pad). Image 2 what is in the box (1 glove, cut from the same photo). Image 3 in-use photo (supplier promo banners were removed by cleaning); image 4 pair of gloves on white.",
+  "photo_notes": "Silver wire dishwashing glove, single. Main: the variant own white-background photo of one glove (pad). Image 2 what is in the box (1 glove, cut from the same photo). Image 3 in-use photo (supplier promo banners were removed by cleaning); image 4 pair of gloves on white. Added 1 images: Nayaglobal photos c0ff8a5576e1 + 3a63d4d21d55 (how it works).",
   "photos": [
    "/Users/varun/base/harness-amazon/work/101000035439700002/main.jpg",
    "/Users/varun/base/harness-amazon/work/101000035439700002/box.jpg",
    "/Users/varun/base/harness-amazon/work/1010000354397/clean/81eb7d8c5812.jpg",
-   "/Users/varun/base/harness-amazon/work/1010000354397/clean/1f96654dc4d0.jpg"
+   "/Users/varun/base/harness-amazon/work/1010000354397/clean/1f96654dc4d0.jpg",
+   "/Users/varun/base/harness-amazon/work/101000035439700002/steps.jpg"
   ],
   "product_id": "1010000354397",
+  "product_type": "PROTECTIVE_GLOVE",
   "sku": "101000035439700002",
   "state": "waiting",
   "title": "Steel wire dishwashing gloves kitchen cleaning gloves oil-free waterproof oil-free stainless steel bowl brush gloves",
@@ -11035,14 +11057,18 @@
   "order_day": {},
   "order_status": {},
   "orders": 0,
-  "photo_notes": "Yellow household rubber gloves, size S, thin version. Main is the supplier's white photo (pad) with a small embossed mark on each cuff inpainted out; images 2-4 are the supplier's use photos. The supplier's photos are shared by all six size/thickness variants and show no measurements.",
+  "photo_notes": "Yellow household rubber gloves, size S, thin version. Main is the supplier's white photo (pad) with a small embossed mark on each cuff inpainted out; images 2-4 are the supplier's use photos. The supplier's photos are shared by all six size/thickness variants and show no measurements. Added 3 images: Nayaglobal in-use photos (how-it-works + lifestyle)",
   "photos": [
    "/Users/varun/base/harness-amazon/work/101000035730900002/final/01.jpg",
    "/Users/varun/base/harness-amazon/work/1010000357309/clean/bd86e7e7daf1.jpg",
    "/Users/varun/base/harness-amazon/work/1010000357309/clean/7662c4ae7ae5.jpg",
-   "/Users/varun/base/harness-amazon/work/1010000357309/clean/993007ece6c5.jpg"
+   "/Users/varun/base/harness-amazon/work/1010000357309/clean/993007ece6c5.jpg",
+   "/Users/varun/base/harness-amazon/work/101000035730900002/steps.jpg",
+   "/Users/varun/base/harness-amazon/work/101000035730900002/inuse1.jpg",
+   "/Users/varun/base/harness-amazon/work/101000035730900002/inuse2.jpg"
   ],
   "product_id": "1010000357309",
+  "product_type": "PROTECTIVE_GLOVE",
   "sku": "101000035730900002",
   "state": "waiting",
   "title": "Manmiao beef tendon dishwashing gloves rubber latex gloves work laundry waterproof anti-scald rubber household kitchen labor protection",
@@ -11080,14 +11106,18 @@
   "order_day": {},
   "order_status": {},
   "orders": 0,
-  "photo_notes": "Yellow household rubber gloves, size M, thin version. Main is the supplier's white photo (pad) with a small embossed mark on each cuff inpainted out; images 2-4 are the supplier's use photos. The supplier's photos are shared by all six size/thickness variants and show no measurements.",
+  "photo_notes": "Yellow household rubber gloves, size M, thin version. Main is the supplier's white photo (pad) with a small embossed mark on each cuff inpainted out; images 2-4 are the supplier's use photos. The supplier's photos are shared by all six size/thickness variants and show no measurements. Added 3 images: Nayaglobal in-use photos (how-it-works + lifestyle)",
   "photos": [
    "/Users/varun/base/harness-amazon/work/101000035730900003/final/01.jpg",
    "/Users/varun/base/harness-amazon/work/1010000357309/clean/bd86e7e7daf1.jpg",
    "/Users/varun/base/harness-amazon/work/1010000357309/clean/7662c4ae7ae5.jpg",
-   "/Users/varun/base/harness-amazon/work/1010000357309/clean/993007ece6c5.jpg"
+   "/Users/varun/base/harness-amazon/work/1010000357309/clean/993007ece6c5.jpg",
+   "/Users/varun/base/harness-amazon/work/101000035730900003/steps.jpg",
+   "/Users/varun/base/harness-amazon/work/101000035730900003/inuse1.jpg",
+   "/Users/varun/base/harness-amazon/work/101000035730900003/inuse2.jpg"
   ],
   "product_id": "1010000357309",
+  "product_type": "PROTECTIVE_GLOVE",
   "sku": "101000035730900003",
   "state": "waiting",
   "title": "Manmiao beef tendon dishwashing gloves rubber latex gloves work laundry waterproof anti-scald rubber household kitchen labor protection",
@@ -11125,14 +11155,18 @@
   "order_day": {},
   "order_status": {},
   "orders": 0,
-  "photo_notes": "Yellow household rubber gloves, size L, thin version. Main is the supplier's white photo (pad) with a small embossed mark on each cuff inpainted out; images 2-4 are the supplier's use photos. The supplier's photos are shared by all six size/thickness variants and show no measurements.",
+  "photo_notes": "Yellow household rubber gloves, size L, thin version. Main is the supplier's white photo (pad) with a small embossed mark on each cuff inpainted out; images 2-4 are the supplier's use photos. The supplier's photos are shared by all six size/thickness variants and show no measurements. Added 3 images: Nayaglobal in-use photos (how-it-works + lifestyle)",
   "photos": [
    "/Users/varun/base/harness-amazon/work/101000035730900004/final/01.jpg",
    "/Users/varun/base/harness-amazon/work/1010000357309/clean/bd86e7e7daf1.jpg",
    "/Users/varun/base/harness-amazon/work/1010000357309/clean/7662c4ae7ae5.jpg",
-   "/Users/varun/base/harness-amazon/work/1010000357309/clean/993007ece6c5.jpg"
+   "/Users/varun/base/harness-amazon/work/1010000357309/clean/993007ece6c5.jpg",
+   "/Users/varun/base/harness-amazon/work/101000035730900004/steps.jpg",
+   "/Users/varun/base/harness-amazon/work/101000035730900004/inuse1.jpg",
+   "/Users/varun/base/harness-amazon/work/101000035730900004/inuse2.jpg"
   ],
   "product_id": "1010000357309",
+  "product_type": "PROTECTIVE_GLOVE",
   "sku": "101000035730900004",
   "state": "waiting",
   "title": "Manmiao beef tendon dishwashing gloves rubber latex gloves work laundry waterproof anti-scald rubber household kitchen labor protection",
@@ -11170,14 +11204,18 @@
   "order_day": {},
   "order_status": {},
   "orders": 0,
-  "photo_notes": "Yellow household rubber gloves, size S, thick version. Main is the supplier's white photo (pad) with a small embossed mark on each cuff inpainted out; images 2-4 are the supplier's use photos. The supplier's photos are shared by all six size/thickness variants and show no measurements.",
+  "photo_notes": "Yellow household rubber gloves, size S, thick version. Main is the supplier's white photo (pad) with a small embossed mark on each cuff inpainted out; images 2-4 are the supplier's use photos. The supplier's photos are shared by all six size/thickness variants and show no measurements. Added 3 images: Nayaglobal in-use photos (how-it-works + lifestyle)",
   "photos": [
    "/Users/varun/base/harness-amazon/work/101000035730900005/final/01.jpg",
    "/Users/varun/base/harness-amazon/work/1010000357309/clean/bd86e7e7daf1.jpg",
    "/Users/varun/base/harness-amazon/work/1010000357309/clean/7662c4ae7ae5.jpg",
-   "/Users/varun/base/harness-amazon/work/1010000357309/clean/993007ece6c5.jpg"
+   "/Users/varun/base/harness-amazon/work/1010000357309/clean/993007ece6c5.jpg",
+   "/Users/varun/base/harness-amazon/work/101000035730900005/steps.jpg",
+   "/Users/varun/base/harness-amazon/work/101000035730900005/inuse1.jpg",
+   "/Users/varun/base/harness-amazon/work/101000035730900005/inuse2.jpg"
   ],
   "product_id": "1010000357309",
+  "product_type": "PROTECTIVE_GLOVE",
   "sku": "101000035730900005",
   "state": "waiting",
   "title": "Manmiao beef tendon dishwashing gloves rubber latex gloves work laundry waterproof anti-scald rubber household kitchen labor protection",
@@ -11215,14 +11253,18 @@
   "order_day": {},
   "order_status": {},
   "orders": 0,
-  "photo_notes": "Yellow household rubber gloves, size M, thick version. Main is the supplier's white photo (pad) with a small embossed mark on each cuff inpainted out; images 2-4 are the supplier's use photos. The supplier's photos are shared by all six size/thickness variants and show no measurements.",
+  "photo_notes": "Yellow household rubber gloves, size M, thick version. Main is the supplier's white photo (pad) with a small embossed mark on each cuff inpainted out; images 2-4 are the supplier's use photos. The supplier's photos are shared by all six size/thickness variants and show no measurements. Added 3 images: Nayaglobal in-use photos (how-it-works + lifestyle)",
   "photos": [
    "/Users/varun/base/harness-amazon/work/101000035730900006/final/01.jpg",
    "/Users/varun/base/harness-amazon/work/1010000357309/clean/bd86e7e7daf1.jpg",
    "/Users/varun/base/harness-amazon/work/1010000357309/clean/7662c4ae7ae5.jpg",
-   "/Users/varun/base/harness-amazon/work/1010000357309/clean/993007ece6c5.jpg"
+   "/Users/varun/base/harness-amazon/work/1010000357309/clean/993007ece6c5.jpg",
+   "/Users/varun/base/harness-amazon/work/101000035730900006/steps.jpg",
+   "/Users/varun/base/harness-amazon/work/101000035730900006/inuse1.jpg",
+   "/Users/varun/base/harness-amazon/work/101000035730900006/inuse2.jpg"
   ],
   "product_id": "1010000357309",
+  "product_type": "PROTECTIVE_GLOVE",
   "sku": "101000035730900006",
   "state": "waiting",
   "title": "Manmiao beef tendon dishwashing gloves rubber latex gloves work laundry waterproof anti-scald rubber household kitchen labor protection",
@@ -11260,14 +11302,18 @@
   "order_day": {},
   "order_status": {},
   "orders": 0,
-  "photo_notes": "Yellow household rubber gloves, size L, thick version. Main is the supplier's white photo (pad) with a small embossed mark on each cuff inpainted out; images 2-4 are the supplier's use photos. The supplier's photos are shared by all six size/thickness variants and show no measurements.",
+  "photo_notes": "Yellow household rubber gloves, size L, thick version. Main is the supplier's white photo (pad) with a small embossed mark on each cuff inpainted out; images 2-4 are the supplier's use photos. The supplier's photos are shared by all six size/thickness variants and show no measurements. Added 3 images: Nayaglobal in-use photos (how-it-works + lifestyle)",
   "photos": [
    "/Users/varun/base/harness-amazon/work/101000035730900007/final/01.jpg",
    "/Users/varun/base/harness-amazon/work/1010000357309/clean/bd86e7e7daf1.jpg",
    "/Users/varun/base/harness-amazon/work/1010000357309/clean/7662c4ae7ae5.jpg",
-   "/Users/varun/base/harness-amazon/work/1010000357309/clean/993007ece6c5.jpg"
+   "/Users/varun/base/harness-amazon/work/1010000357309/clean/993007ece6c5.jpg",
+   "/Users/varun/base/harness-amazon/work/101000035730900007/steps.jpg",
+   "/Users/varun/base/harness-amazon/work/101000035730900007/inuse1.jpg",
+   "/Users/varun/base/harness-amazon/work/101000035730900007/inuse2.jpg"
   ],
   "product_id": "1010000357309",
+  "product_type": "PROTECTIVE_GLOVE",
   "sku": "101000035730900007",
   "state": "waiting",
   "title": "Manmiao beef tendon dishwashing gloves rubber latex gloves work laundry waterproof anti-scald rubber household kitchen labor protection",
@@ -11353,14 +11399,18 @@
   "order_day": {},
   "order_status": {},
   "orders": 0,
-  "photo_notes": "Yellow-topped shoe brush with red textured handle. Main: own white-background photo (pad). Image 2 close-ups cut from it; image 3 the brushes beside a shoe (this one included); image 4 the four-colour group on white. Blue-only and in-hand photos left out (other variants alone). Six pastel siblings (Nordic green/blue/powder) dropped: one low-res photo each, no dimensions.",
+  "photo_notes": "Yellow-topped shoe brush with red textured handle. Main: own white-background photo (pad). Image 2 close-ups cut from it; image 3 the brushes beside a shoe (this one included); image 4 the four-colour group on white. Blue-only and in-hand photos left out (other variants alone). Six pastel siblings (Nordic green/blue/powder) dropped: one low-res photo each, no dimensions. Added 3 images: Nayaglobal in-use photos (how-it-works + lifestyle); shown in blue and red",
   "photos": [
    "/Users/varun/base/harness-amazon/work/101000037094900008/main.jpg",
    "/Users/varun/base/harness-amazon/work/101000037094900008/features.jpg",
    "/Users/varun/base/harness-amazon/work/1010000370949/clean/0d786cc25def.jpg",
-   "/Users/varun/base/harness-amazon/work/1010000370949/clean/b5ada9fe7b2c.jpg"
+   "/Users/varun/base/harness-amazon/work/1010000370949/clean/b5ada9fe7b2c.jpg",
+   "/Users/varun/base/harness-amazon/work/101000037094900008/steps.jpg",
+   "/Users/varun/base/harness-amazon/work/101000037094900008/inuse1.jpg",
+   "/Users/varun/base/harness-amazon/work/101000037094900008/inuse2.jpg"
   ],
   "product_id": "1010000370949",
+  "product_type": "CLEANING_BRUSH",
   "sku": "101000037094900008",
   "state": "waiting",
   "title": "Nano Shoe Brush, Multi-Functional, Non-Damaging, Household Clothes, Play Brush, Laundry, Shoe Cleaning Board, Household Soft Bristles",
@@ -12406,14 +12456,15 @@
   "n": 212,
   "notes": "Demand (Keepa, 22 Dec 2026): multi-layer trouser rack 3,250 a month on Amazon.in, best rank 1,231, median Rs 300, 20 sellers; pants hanger 3,850 a month, median Rs 456. Our ASP Rs 690 is above the median for a single hanger, but the kind sells well and colours/shapes vary: a bet.",
   "orders": 0,
-  "photo_notes": "Real photos of the green hanger: main padded from the supplier's white-background shot, in use on a rod, size image drawn from the white shot (estimated size), group shot with green in front, close-up of the stacked bars, hook close-up. The supplier's recoloured hook photo is left out (green still showing at the bottom).",
+  "photo_notes": "Real photos of the green hanger: main padded from the supplier's white-background shot, in use on a rod, size image drawn from the white shot (estimated size), group shot with green in front, close-up of the stacked bars, hook close-up. The supplier's recoloured hook photo is left out (green still showing at the bottom). Added 1 images: Nayaglobal photos b909f810b999 + f2c174f42531 (how it works). Shown in pink and blue.",
   "photos": [
    "/Users/varun/base/harness-amazon/work/101000033711100005/final/01.jpg",
    "/Users/varun/base/harness-amazon/work/1010000337111/clean/994fd1000995.jpg",
    "/Users/varun/base/harness-amazon/work/101000033711100005/size.jpg",
    "/Users/varun/base/harness-amazon/work/1010000337111/clean/e71a3fb94bb6.jpg",
    "/Users/varun/base/harness-amazon/work/1010000337111/clean/74f0061340b1.jpg",
-   "/Users/varun/base/harness-amazon/work/1010000337111/clean/cbce816b098b.jpg"
+   "/Users/varun/base/harness-amazon/work/1010000337111/clean/cbce816b098b.jpg",
+   "/Users/varun/base/harness-amazon/work/101000033711100005/steps.jpg"
   ],
   "product_id": "1010000337111",
   "product_type": "CLOTHES_HANGER",
@@ -12444,13 +12495,14 @@
   "n": 213,
   "notes": "Demand (Keepa, 22 Dec 2026): multi-layer trouser rack 3,250 a month on Amazon.in, best rank 1,231, median Rs 300, 20 sellers; pants hanger 3,850 a month, median Rs 456. Our ASP Rs 690 is above the median for a single hanger, but the kind sells well and colours/shapes vary: a bet.",
   "orders": 0,
-  "photo_notes": "Real photos of the blue hanger: main is a cutout of its own photo on a rod (hook looks natural, no residue), in use photo, size image drawn from the cutout (estimated size), group shot, close-up of stacked bars. Supplier's recoloured hook photo left out.",
+  "photo_notes": "Real photos of the blue hanger: main is a cutout of its own photo on a rod (hook looks natural, no residue), in use photo, size image drawn from the cutout (estimated size), group shot, close-up of stacked bars. Supplier's recoloured hook photo left out. Added 1 images: Nayaglobal photos b909f810b999 + f2c174f42531 (how it works). Shown in pink.",
   "photos": [
    "/Users/varun/base/harness-amazon/work/101000033711100004/final/01.jpg",
    "/Users/varun/base/harness-amazon/work/1010000337111/clean/926828f48473.jpg",
    "/Users/varun/base/harness-amazon/work/101000033711100004/size.jpg",
    "/Users/varun/base/harness-amazon/work/1010000337111/clean/e71a3fb94bb6.jpg",
-   "/Users/varun/base/harness-amazon/work/1010000337111/clean/74f0061340b1.jpg"
+   "/Users/varun/base/harness-amazon/work/1010000337111/clean/74f0061340b1.jpg",
+   "/Users/varun/base/harness-amazon/work/101000033711100004/steps.jpg"
   ],
   "product_id": "1010000337111",
   "product_type": "CLOTHES_HANGER",
@@ -12819,12 +12871,14 @@
   "n": 223,
   "notes": "Keepa 'underwear storage box': 20 sellers, 8,350 units/month, best rank 394, median Rs 299. Our ASP Rs 864 is about 3x the median; relaxed bar (1,000+/month) passes.",
   "orders": 0,
-  "photo_notes": "Black 7-grid mesh drawer box. Main: the supplier's white-background photo of the black box (padded). Image 2: in-use photo, text smudge cropped off. Size from the description's size diagram (32 x 12 x 12 cm). Dropped: grey-edged drawer photo (other colour), red 'manufacturer' promo photo, beige/set photos.",
+  "photo_notes": "Black 7-grid mesh drawer box. Main: the supplier's white-background photo of the black box (padded). Image 2: in-use photo, text smudge cropped off. Size from the description's size diagram (32 x 12 x 12 cm). Dropped: grey-edged drawer photo (other colour), red 'manufacturer' promo photo, beige/set photos. Added 2 images: Nayaglobal photos a58ba1a21b93 + 7b949a6792b8 (how it works), 27ed182e5525 (lifestyle).",
   "photos": [
    "/Users/varun/base/harness-amazon/work/101000028667200010/final/01.jpg",
    "/Users/varun/base/harness-amazon/work/101000028667200010/final/02.jpg",
    "/Users/varun/base/harness-amazon/work/101000028667200010/size.jpg",
-   "/Users/varun/base/harness-amazon/work/101000028667200010/box.jpg"
+   "/Users/varun/base/harness-amazon/work/101000028667200010/box.jpg",
+   "/Users/varun/base/harness-amazon/work/101000028667200010/steps.jpg",
+   "/Users/varun/base/harness-amazon/work/101000028667200010/inuse1.jpg"
   ],
   "product_id": "1010000286672",
   "product_type": "CADDY",
@@ -12854,12 +12908,14 @@
   "n": 224,
   "notes": "Keepa 'bird feeder' 22 Dec 2026: 20 sellers, 5,850 units/month, best rank 233, median Rs 298; ours Rs 572. Passes the relaxed 500/month bar (cage drinkers are a steady pet-shop kind).",
   "orders": 0,
-  "photo_notes": "Main: the variant's own photo (already on white, dimension lines and dots whitened out), padded; size/features/box drawn from it. Supplier's other photos show other colours on black and carry a 1688 URL, so left out. Height 12.5 cm from the supplier photo; width 6.3 cm estimated from its proportions.",
+  "photo_notes": "Main: the variant's own photo (already on white, dimension lines and dots whitened out), padded; size/features/box drawn from it. Supplier's other photos show other colours on black and carry a 1688 URL, so left out. Height 12.5 cm from the supplier photo; width 6.3 cm estimated from its proportions. Added 2 images: Nayaglobal in-use photos (how-it-works + lifestyle); shown in white and lime",
   "photos": [
    "/Users/varun/base/harness-amazon/work/101000044656400003/final/01.jpg",
    "/Users/varun/base/harness-amazon/work/101000044656400003/size.jpg",
    "/Users/varun/base/harness-amazon/work/101000044656400003/features.jpg",
-   "/Users/varun/base/harness-amazon/work/101000044656400003/box.jpg"
+   "/Users/varun/base/harness-amazon/work/101000044656400003/box.jpg",
+   "/Users/varun/base/harness-amazon/work/101000044656400003/steps.jpg",
+   "/Users/varun/base/harness-amazon/work/101000044656400003/inuse1.jpg"
   ],
   "product_id": "1010000446564",
   "product_type": "PET_FEEDER",
@@ -12889,12 +12945,14 @@
   "n": 225,
   "notes": "Keepa 'bird feeder' 22 Dec 2026: 20 sellers, 5,850 units/month, best rank 233, median Rs 298; ours Rs 572. Passes the relaxed 500/month bar (cage drinkers are a steady pet-shop kind).",
   "orders": 0,
-  "photo_notes": "Main: the variant's own photo (already on white, dimension lines and dots whitened out), padded; size/features/box drawn from it. Supplier's other photos show other colours on black and carry a 1688 URL, so left out. Height 12.5 cm from the supplier photo; width 6.3 cm estimated from its proportions.",
+  "photo_notes": "Main: the variant's own photo (already on white, dimension lines and dots whitened out), padded; size/features/box drawn from it. Supplier's other photos show other colours on black and carry a 1688 URL, so left out. Height 12.5 cm from the supplier photo; width 6.3 cm estimated from its proportions. Added 2 images: Nayaglobal in-use photos (how-it-works + lifestyle); shown in white and lime",
   "photos": [
    "/Users/varun/base/harness-amazon/work/101000044656400007/final/01.jpg",
    "/Users/varun/base/harness-amazon/work/101000044656400007/size.jpg",
    "/Users/varun/base/harness-amazon/work/101000044656400007/features.jpg",
-   "/Users/varun/base/harness-amazon/work/101000044656400007/box.jpg"
+   "/Users/varun/base/harness-amazon/work/101000044656400007/box.jpg",
+   "/Users/varun/base/harness-amazon/work/101000044656400007/steps.jpg",
+   "/Users/varun/base/harness-amazon/work/101000044656400007/inuse1.jpg"
   ],
   "product_id": "1010000446564",
   "product_type": "PET_FEEDER",
@@ -13429,12 +13487,14 @@
   "n": 239,
   "notes": "Keepa 'faucet splitter' 22 Dec 2026: 20 sellers, 1,500 units/month, best rank 377, median Rs 469; ours Rs 670. Garden hose splitters are a steady kind; passes the relaxed bar.",
   "orders": 0,
-  "photo_notes": "Main: the supplier's own white-background photo, padded. Images 2-3: real photos with their captions translated (tap in use, independent valves). Photo with '4 minutes / 6 minutes' (mistranslation of 4-point/6-point) left out; the 20 / 25 mm thread sizes are said in the bullets instead. Box image drawn from the main.",
+  "photo_notes": "Main: the supplier's own white-background photo, padded. Images 2-3: real photos with their captions translated (tap in use, independent valves). Photo with '4 minutes / 6 minutes' (mistranslation of 4-point/6-point) left out; the 20 / 25 mm thread sizes are said in the bullets instead. Box image drawn from the main. Added 2 images: Nayaglobal in-use photos (how-it-works + lifestyle)",
   "photos": [
    "/Users/varun/base/harness-amazon/work/101000017973800001/final/01.jpg",
    "/Users/varun/base/harness-amazon/work/1010000179738/clean/ff8d91248570.jpg",
    "/Users/varun/base/harness-amazon/work/1010000179738/clean/f94e82883987.jpg",
-   "/Users/varun/base/harness-amazon/work/101000017973800001/box.jpg"
+   "/Users/varun/base/harness-amazon/work/101000017973800001/box.jpg",
+   "/Users/varun/base/harness-amazon/work/101000017973800001/steps.jpg",
+   "/Users/varun/base/harness-amazon/work/101000017973800001/inuse1.jpg"
   ],
   "product_id": "1010000179738",
   "product_type": "HOSE_PIPE_FITTING",
@@ -14051,12 +14111,13 @@
   "n": 256,
   "notes": "Keepa whiteboard marker: 20 sellers, 7,900 units/month, best rank 123, median Rs 186. Ours is a single pen at Rs 562-665 (8-pen set Rs 665), well above competitors, but the kind sells far above the 500/month bar (relaxed demand rule).",
   "orders": 0,
-  "photo_notes": "Main: own photo with the Chinese caption painted out, cut onto white (grey outline R42 for the white body). Size 11.5 x 1.2 cm is the figure printed on the supplier photo; the pen is cropped from the 8-colour group photo. Group photo and close-ups are real photos (Chinese-free).",
+  "photo_notes": "Main: own photo with the Chinese caption painted out, cut onto white (grey outline R42 for the white body). Size 11.5 x 1.2 cm is the figure printed on the supplier photo; the pen is cropped from the 8-colour group photo. Group photo and close-ups are real photos (Chinese-free). Added 1 images: Nayaglobal in-use photos (how-it-works + lifestyle)",
   "photos": [
    "/Users/varun/base/harness-amazon/work/101000056480600003/final/01.jpg",
    "/Users/varun/base/harness-amazon/work/101000056480600003/size.jpg",
    "/Users/varun/base/harness-amazon/work/1010000564806/clean/822acb8b105f.jpg",
-   "/Users/varun/base/harness-amazon/work/101000056480600003/features.jpg"
+   "/Users/varun/base/harness-amazon/work/101000056480600003/features.jpg",
+   "/Users/varun/base/harness-amazon/work/101000056480600003/inuse1.jpg"
   ],
   "product_id": "1010000564806",
   "product_type": "MARKING_PEN",
@@ -14086,12 +14147,13 @@
   "n": 257,
   "notes": "Keepa whiteboard marker: 20 sellers, 7,900 units/month, best rank 123, median Rs 186. Ours is a single pen at Rs 562-665 (8-pen set Rs 665), well above competitors, but the kind sells far above the 500/month bar (relaxed demand rule).",
   "orders": 0,
-  "photo_notes": "Main: own photo with the Chinese caption painted out, cut onto white (grey outline R42 for the white body). Size 11.5 x 1.2 cm is the figure printed on the supplier photo; the pen is cropped from the 8-colour group photo. Group photo and close-ups are real photos (Chinese-free).",
+  "photo_notes": "Main: own photo with the Chinese caption painted out, cut onto white (grey outline R42 for the white body). Size 11.5 x 1.2 cm is the figure printed on the supplier photo; the pen is cropped from the 8-colour group photo. Group photo and close-ups are real photos (Chinese-free). Added 1 images: Nayaglobal in-use photos (how-it-works + lifestyle)",
   "photos": [
    "/Users/varun/base/harness-amazon/work/101000056480600005/final/01.jpg",
    "/Users/varun/base/harness-amazon/work/101000056480600005/size.jpg",
    "/Users/varun/base/harness-amazon/work/1010000564806/clean/822acb8b105f.jpg",
-   "/Users/varun/base/harness-amazon/work/101000056480600005/features.jpg"
+   "/Users/varun/base/harness-amazon/work/101000056480600005/features.jpg",
+   "/Users/varun/base/harness-amazon/work/101000056480600005/inuse1.jpg"
   ],
   "product_id": "1010000564806",
   "product_type": "MARKING_PEN",
@@ -14121,12 +14183,13 @@
   "n": 258,
   "notes": "Keepa whiteboard marker: 20 sellers, 7,900 units/month, best rank 123, median Rs 186. Ours is a single pen at Rs 562-665 (8-pen set Rs 665), well above competitors, but the kind sells far above the 500/month bar (relaxed demand rule).",
   "orders": 0,
-  "photo_notes": "Main: own photo with the Chinese caption painted out, cut onto white (grey outline R42 for the white body). Size 11.5 x 1.2 cm is the figure printed on the supplier photo; the pen is cropped from the 8-colour group photo. Group photo and close-ups are real photos (Chinese-free).",
+  "photo_notes": "Main: own photo with the Chinese caption painted out, cut onto white (grey outline R42 for the white body). Size 11.5 x 1.2 cm is the figure printed on the supplier photo; the pen is cropped from the 8-colour group photo. Group photo and close-ups are real photos (Chinese-free). Added 1 images: Nayaglobal in-use photos (how-it-works + lifestyle)",
   "photos": [
    "/Users/varun/base/harness-amazon/work/101000056480600006/final/01.jpg",
    "/Users/varun/base/harness-amazon/work/101000056480600006/size.jpg",
    "/Users/varun/base/harness-amazon/work/1010000564806/clean/822acb8b105f.jpg",
-   "/Users/varun/base/harness-amazon/work/101000056480600006/features.jpg"
+   "/Users/varun/base/harness-amazon/work/101000056480600006/features.jpg",
+   "/Users/varun/base/harness-amazon/work/101000056480600006/inuse1.jpg"
   ],
   "product_id": "1010000564806",
   "product_type": "MARKING_PEN",
@@ -14157,12 +14220,13 @@
   "n": 259,
   "notes": "Keepa whiteboard marker: 20 sellers, 7,900 units/month, best rank 123, median Rs 186. Ours is a single pen at Rs 562-665 (8-pen set Rs 665), well above competitors, but the kind sells far above the 500/month bar (relaxed demand rule).",
   "orders": 0,
-  "photo_notes": "Main: real 8-pen photo already on white. Image 2 is a closer real photo of the same set, 3 close-ups cropped from the real lifestyle photo, 4 what is in the box (8 pens). Size 11.5 x 1.2 cm from the supplier figure.",
+  "photo_notes": "Main: real 8-pen photo already on white. Image 2 is a closer real photo of the same set, 3 close-ups cropped from the real lifestyle photo, 4 what is in the box (8 pens). Size 11.5 x 1.2 cm from the supplier figure. Added 1 images: Nayaglobal in-use photos (how-it-works + lifestyle)",
   "photos": [
    "/Users/varun/base/harness-amazon/work/101000056480600007/final/01.jpg",
    "/Users/varun/base/harness-amazon/work/1010000564806/clean/822acb8b105f.jpg",
    "/Users/varun/base/harness-amazon/work/101000056480600007/features.jpg",
-   "/Users/varun/base/harness-amazon/work/101000056480600007/box.jpg"
+   "/Users/varun/base/harness-amazon/work/101000056480600007/box.jpg",
+   "/Users/varun/base/harness-amazon/work/101000056480600007/inuse1.jpg"
   ],
   "product_id": "1010000564806",
   "product_type": "MARKING_PEN",
@@ -14306,12 +14370,14 @@
   "n": 263,
   "notes": "Keepa 'dog squeaky toy' / 'dog ball toy' (22 Dec): 20 sellers, 3,900 and 5,800 units/month, best rank 116-118, median Rs 250; our ASP Rs 759 is above theirs but the kind sells far over the 500/month bar.",
   "orders": 0,
-  "photo_notes": "Own-colour (red) real photo cut out (bell and whole ball visible, checked); size (9 cm from the options) and what's in the box drawn from it; the dog photo shows red, blue and green balls with English caption. Recoloured photo and the other colour's photos not used. Other colours (purple, yellow, orange) and ball-in-ball variants not listed (no own-colour photos besides the main).",
+  "photo_notes": "Own-colour (red) real photo cut out (bell and whole ball visible, checked); size (9 cm from the options) and what's in the box drawn from it; the dog photo shows red, blue and green balls with English caption. Recoloured photo and the other colour's photos not used. Other colours (purple, yellow, orange) and ball-in-ball variants not listed (no own-colour photos besides the main). Added 2 images: Nayaglobal in-use photos (how-it-works + lifestyle); shown in blue",
   "photos": [
    "/Users/varun/base/harness-amazon/work/101000058936500002/final/01.jpg",
    "/Users/varun/base/harness-amazon/work/101000058936500002/size.jpg",
    "/Users/varun/base/harness-amazon/work/101000058936500002/box.jpg",
-   "/Users/varun/base/harness-amazon/work/1010000589365/clean/36e089e9dc0a.jpg"
+   "/Users/varun/base/harness-amazon/work/1010000589365/clean/36e089e9dc0a.jpg",
+   "/Users/varun/base/harness-amazon/work/101000058936500002/steps.jpg",
+   "/Users/varun/base/harness-amazon/work/101000058936500002/inuse1.jpg"
   ],
   "product_id": "1010000589365",
   "product_type": "PET_TOY",
@@ -14341,12 +14407,14 @@
   "n": 264,
   "notes": "Keepa 'dog squeaky toy' / 'dog ball toy' (22 Dec): 20 sellers, 3,900 and 5,800 units/month, best rank 116-118, median Rs 250; our ASP Rs 759 is above theirs but the kind sells far over the 500/month bar.",
   "orders": 0,
-  "photo_notes": "Own-colour (blue) real photo cut out (bell and whole ball visible, checked); size (9 cm from the options) and what's in the box drawn from it; the dog photo shows red, blue and green balls with English caption. Recoloured photo and the other colour's photos not used. Other colours (purple, yellow, orange) and ball-in-ball variants not listed (no own-colour photos besides the main).",
+  "photo_notes": "Own-colour (blue) real photo cut out (bell and whole ball visible, checked); size (9 cm from the options) and what's in the box drawn from it; the dog photo shows red, blue and green balls with English caption. Recoloured photo and the other colour's photos not used. Other colours (purple, yellow, orange) and ball-in-ball variants not listed (no own-colour photos besides the main). Added 2 images: Nayaglobal in-use photos (how-it-works + lifestyle)",
   "photos": [
    "/Users/varun/base/harness-amazon/work/101000058936500008/final/01.jpg",
    "/Users/varun/base/harness-amazon/work/101000058936500008/size.jpg",
    "/Users/varun/base/harness-amazon/work/101000058936500008/box.jpg",
-   "/Users/varun/base/harness-amazon/work/1010000589365/clean/36e089e9dc0a.jpg"
+   "/Users/varun/base/harness-amazon/work/1010000589365/clean/36e089e9dc0a.jpg",
+   "/Users/varun/base/harness-amazon/work/101000058936500008/steps.jpg",
+   "/Users/varun/base/harness-amazon/work/101000058936500008/inuse1.jpg"
   ],
   "product_id": "1010000589365",
   "product_type": "PET_TOY",
@@ -14376,12 +14444,14 @@
   "n": 265,
   "notes": "Keepa 'dog squeaky toy' / 'dog ball toy' (22 Dec): 20 sellers, 3,900 and 5,800 units/month, best rank 116-118, median Rs 250; our ASP Rs 759 is above theirs but the kind sells far over the 500/month bar.",
   "orders": 0,
-  "photo_notes": "Own-colour (green) real photo cut out (bell and whole ball visible, checked); size (9 cm from the options) and what's in the box drawn from it; the dog photo shows red, blue and green balls with English caption. Recoloured photo and the other colour's photos not used. Other colours (purple, yellow, orange) and ball-in-ball variants not listed (no own-colour photos besides the main).",
+  "photo_notes": "Own-colour (green) real photo cut out (bell and whole ball visible, checked); size (9 cm from the options) and what's in the box drawn from it; the dog photo shows red, blue and green balls with English caption. Recoloured photo and the other colour's photos not used. Other colours (purple, yellow, orange) and ball-in-ball variants not listed (no own-colour photos besides the main). Added 2 images: Nayaglobal in-use photos (how-it-works + lifestyle); shown in blue",
   "photos": [
    "/Users/varun/base/harness-amazon/work/101000058936500010/final/01.jpg",
    "/Users/varun/base/harness-amazon/work/101000058936500010/size.jpg",
    "/Users/varun/base/harness-amazon/work/101000058936500010/box.jpg",
-   "/Users/varun/base/harness-amazon/work/1010000589365/clean/36e089e9dc0a.jpg"
+   "/Users/varun/base/harness-amazon/work/1010000589365/clean/36e089e9dc0a.jpg",
+   "/Users/varun/base/harness-amazon/work/101000058936500010/steps.jpg",
+   "/Users/varun/base/harness-amazon/work/101000058936500010/inuse1.jpg"
   ],
   "product_id": "1010000589365",
   "product_type": "PET_TOY",
@@ -14596,12 +14666,13 @@
   "n": 271,
   "notes": "Keepa whiteboard marker: 20 sellers, 7,900 units/month, best rank 123, median Rs 186; ours Rs 562 for one pen (above competitors, relaxed bar).",
   "orders": 0,
-  "photo_notes": "Main: own photo with the Chinese caption and the inset painted out, cut onto white with grey outline. Size 11.5 x 1.2 cm from the supplier photo figure. Group photo and close-ups are real photos.",
+  "photo_notes": "Main: own photo with the Chinese caption and the inset painted out, cut onto white with grey outline. Size 11.5 x 1.2 cm from the supplier photo figure. Group photo and close-ups are real photos. Added 1 images: Nayaglobal in-use photos (how-it-works + lifestyle)",
   "photos": [
    "/Users/varun/base/harness-amazon/work/101000056480600008/final/01.jpg",
    "/Users/varun/base/harness-amazon/work/101000056480600008/size.jpg",
    "/Users/varun/base/harness-amazon/work/1010000564806/clean/822acb8b105f.jpg",
-   "/Users/varun/base/harness-amazon/work/101000056480600008/features.jpg"
+   "/Users/varun/base/harness-amazon/work/101000056480600008/features.jpg",
+   "/Users/varun/base/harness-amazon/work/101000056480600008/inuse1.jpg"
   ],
   "product_id": "1010000564806",
   "product_type": "MARKING_PEN",
