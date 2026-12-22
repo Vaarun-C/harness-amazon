@@ -12924,16 +12924,21 @@
   "weight_kg": 0.055
  },
  {
-  "asp": 539,
+  "asp": 593,
+  "brand": "BlueSailor",
   "cancels": 0,
   "category": null,
   "checks": [
-   "Size 21 x 9.5 cm is estimated from the photo (supplier gives none, free size); weight 56 g is the supplier figure. \"YOGA SPORTS\" is printed on the sole (generic words, but look). ASP Rs 539 against competitors at about Rs 325. Only one own-colour photo, other images drawn from it."
+   "Size 21 x 9.5 cm is estimated from the photo (supplier gives none, free size); weight 56 g is the supplier figure. \"YOGA SPORTS\" is printed on the sole (generic words, but look). ASP Rs 539 against competitors at about Rs 325. Only one own-colour photo, other images drawn from it.",
+   "priced on 0.056 kg (estimated weight); Nayaglobal said 0.055 kg"
   ],
   "created": "2026-12-22",
   "history": [],
-  "kg": 0.055,
+  "kg": 0.056,
   "kind": "new",
+  "last_errors": [],
+  "listed_title": "BlueSailor Light Blue Yoga Socks | Non-Slip Grip Sole Mid-Tube Cotton Socks | Striped Ribbed Cuff | Free Size | for Yoga, Pilates and Gym",
+  "live_on": "2026-12-22",
   "n": 236,
   "notes": "Non-slip yoga socks: Keepa 20 sellers, 3,150/month, best rank 1,626, median Rs 325; our ASP Rs 539 is above theirs, kind sells well above the 500/month bar.",
   "orders": 0,
@@ -12945,23 +12950,32 @@
    "/Users/varun/base/harness-amazon/work/101000052942000005/box.jpg"
   ],
   "product_id": "1010000529420",
-  "state": "queued",
+  "product_type": "SOCKS",
+  "sku": "101000052942000005",
+  "state": "live",
+  "supplier_asp": 590,
+  "supplier_kg": 0.055,
   "title": "Yoga socks children's mid-tube socks cotton non-slip silicone indoor fitness towel bottom socks Pilates women's sports socks",
   "variant_id": "101000052942000005",
   "visits": 0,
   "weight_kg": 0.055
  },
  {
-  "asp": 539,
+  "asp": 593,
+  "brand": "BlueSailor",
   "cancels": 0,
   "category": null,
   "checks": [
-   "Size 21 x 9.5 cm is estimated from the photo (supplier gives none, free size); weight 56 g is the supplier figure. \"YOGA SPORTS\" is printed on the sole (generic words, but look). ASP Rs 539 against competitors at about Rs 325. Only one own-colour photo, other images drawn from it."
+   "Size 21 x 9.5 cm is estimated from the photo (supplier gives none, free size); weight 56 g is the supplier figure. \"YOGA SPORTS\" is printed on the sole (generic words, but look). ASP Rs 539 against competitors at about Rs 325. Only one own-colour photo, other images drawn from it.",
+   "priced on 0.056 kg (estimated weight); Nayaglobal said 0.055 kg"
   ],
   "created": "2026-12-22",
   "history": [],
-  "kg": 0.055,
+  "kg": 0.056,
   "kind": "new",
+  "last_errors": [],
+  "listed_title": "BlueSailor Light Green Yoga Socks | Non-Slip Grip Sole Mid-Tube Cotton Socks | Striped Ribbed Cuff | Free Size | for Yoga, Pilates and Gym",
+  "live_on": "2026-12-22",
   "n": 237,
   "notes": "Non-slip yoga socks: Keepa 20 sellers, 3,150/month, best rank 1,626, median Rs 325; our ASP Rs 539 is above theirs, kind sells well above the 500/month bar.",
   "orders": 0,
@@ -12973,7 +12987,11 @@
    "/Users/varun/base/harness-amazon/work/101000052942000007/box.jpg"
   ],
   "product_id": "1010000529420",
-  "state": "queued",
+  "product_type": "SOCKS",
+  "sku": "101000052942000007",
+  "state": "live",
+  "supplier_asp": 590,
+  "supplier_kg": 0.055,
   "title": "Yoga socks children's mid-tube socks cotton non-slip silicone indoor fitness towel bottom socks Pilates women's sports socks",
   "variant_id": "101000052942000007",
   "visits": 0,
@@ -13188,6 +13206,7 @@
  },
  {
   "asp": 625,
+  "brand": "BlueSailor",
   "cancels": 0,
   "category": "Luggage & Bags",
   "checks": [
@@ -13197,6 +13216,9 @@
   "history": [],
   "kg": 0.085,
   "kind": "new",
+  "last_errors": [],
+  "listed_title": "BlueSailor Running Waist Belt Bag | Lime Green Phone Pouch with Zip Pocket and Reflective Strip | Adjustable Belt | Pocket 20 x 10 cm",
+  "live_on": "2026-12-22",
   "n": 244,
   "notes": "Keepa 22 Dec 2026, 'waist bag': 20 sellers, 9,750/month, best rank 3, median Rs 449. Ours Rs 625 (above median; relaxed bar, kind sells ~10x the bar).",
   "orders": 0,
@@ -13208,7 +13230,9 @@
    "/Users/varun/base/harness-amazon/work/101000000003700001/box.jpg"
   ],
   "product_id": "1010000000037",
-  "state": "queued",
+  "product_type": "WAIST_PACK",
+  "sku": "101000000003700001",
+  "state": "live",
   "title": "Creative Sports and Leisure Waist Bag, Waterproof and Shockproof, Close-Fitting Mobile Phone Bag, a Must-Have for Outdoor Cycling and Runnin",
   "variant_id": "101000000003700001",
   "visits": 0,
@@ -13252,6 +13276,7 @@
  },
  {
   "asp": 625,
+  "brand": "BlueSailor",
   "cancels": 0,
   "category": "Luggage & Bags",
   "checks": [
@@ -13261,6 +13286,9 @@
   "history": [],
   "kg": 0.085,
   "kind": "new",
+  "last_errors": [],
+  "listed_title": "BlueSailor Running Waist Belt Bag | Rose Red Phone Pouch with Zip Pocket and Reflective Strip | Adjustable Belt | Pocket 20 x 10 cm",
+  "live_on": "2026-12-22",
   "n": 246,
   "notes": "Keepa 22 Dec 2026, 'waist bag': 20 sellers, 9,750/month, best rank 3, median Rs 449. Ours Rs 625 (above median; relaxed bar, kind sells ~10x the bar).",
   "orders": 0,
@@ -13274,7 +13302,9 @@
    "/Users/varun/base/harness-amazon/work/101000000003700004/box.jpg"
   ],
   "product_id": "1010000000037",
-  "state": "queued",
+  "product_type": "WAIST_PACK",
+  "sku": "101000000003700004",
+  "state": "live",
   "title": "Creative Sports and Leisure Waist Bag, Waterproof and Shockproof, Close-Fitting Mobile Phone Bag, a Must-Have for Outdoor Cycling and Runnin",
   "variant_id": "101000000003700004",
   "visits": 0,
@@ -13282,6 +13312,7 @@
  },
  {
   "asp": 625,
+  "brand": "BlueSailor",
   "cancels": 0,
   "category": "Luggage & Bags",
   "checks": [
@@ -13291,6 +13322,9 @@
   "history": [],
   "kg": 0.085,
   "kind": "new",
+  "last_errors": [],
+  "listed_title": "BlueSailor Running Waist Belt Bag | Orange Phone Pouch with Zip Pocket and Reflective Strip | Adjustable Belt | Pocket 20 x 10 cm",
+  "live_on": "2026-12-22",
   "n": 247,
   "notes": "Keepa 22 Dec 2026, 'waist bag': 20 sellers, 9,750/month, best rank 3, median Rs 449. Ours Rs 625 (above median; relaxed bar, kind sells ~10x the bar).",
   "orders": 0,
@@ -13303,7 +13337,9 @@
    "/Users/varun/base/harness-amazon/work/101000000003700005/box.jpg"
   ],
   "product_id": "1010000000037",
-  "state": "queued",
+  "product_type": "WAIST_PACK",
+  "sku": "101000000003700005",
+  "state": "live",
   "title": "Creative Sports and Leisure Waist Bag, Waterproof and Shockproof, Close-Fitting Mobile Phone Bag, a Must-Have for Outdoor Cycling and Runnin",
   "variant_id": "101000000003700005",
   "visits": 0,
@@ -13509,7 +13545,8 @@
   "weight_kg": 0.175
  },
  {
-  "asp": 1176,
+  "asp": 1232,
+  "brand": "BlueSailor",
   "cancels": 0,
   "category": "Shoes & Handbags",
   "checks": [
@@ -13519,6 +13556,9 @@
   "history": [],
   "kg": 0.227,
   "kind": "new",
+  "last_errors": [],
+  "listed_title": "BlueSailor Stainless Steel Shoe Horn | Long Lasting Metal Shoe Horn with Cow Leather Cover | Easy Shoe Wear | 16 cm",
+  "live_on": "2026-12-22",
   "n": 255,
   "notes": "Demand (Keepa, 22 Dec 2026): shoe horn 2,650 a month on Amazon.in, best rank 865, median Rs 179, 20 sellers. Our ASP is far above the median for a 16 cm steel horn, but the kind sells steadily: a bet.",
   "orders": 0,
@@ -13530,7 +13570,9 @@
    "/Users/varun/base/harness-amazon/work/1010000597694/clean/d12de24127ca.jpg"
   ],
   "product_id": "1010000597694",
-  "state": "queued",
+  "product_type": "SHOE_ACCESSORY",
+  "sku": "101000059769400001",
+  "state": "live",
   "title": "Cowhide Stainless Steel Shoehorn Artifact Shoehorn Shoehorn Household Shoe Wear Non-Slip Portable Lightweight Removable Foldableing",
   "variant_id": "101000059769400001",
   "visits": 0,
