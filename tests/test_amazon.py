@@ -6,7 +6,7 @@ IN = "A21TJRUUN4KGV"
 def test_offer_attributes():
     a = amazon.offer_attributes(2239)
     stock = a["fulfillment_availability"][0]
-    assert stock["quantity"] == 1 and stock["lead_time_to_ship_max_days"] == 25
+    assert stock["quantity"] == 1 and stock["lead_time_to_ship_max_days"] == 21
     offer = a["purchasable_offer"][0]
     assert offer["marketplace_id"] == IN and offer["currency"] == "INR"
     assert offer["our_price"][0]["schedule"][0]["value_with_tax"] == 2239

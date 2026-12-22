@@ -108,7 +108,7 @@ def _text(v):
 def offer_attributes(asp):
     price = lambda: [{"schedule": [{"value_with_tax": asp}]}]
     return {"purchasable_offer": [{"marketplace_id": IN, "currency": "INR", "our_price": price(), "maximum_retail_price": price()}],
-            "fulfillment_availability": [{"fulfillment_channel_code": "DEFAULT", "quantity": 1, "lead_time_to_ship_max_days": 25}]}
+            "fulfillment_availability": [{"fulfillment_channel_code": "DEFAULT", "quantity": 1, "lead_time_to_ship_max_days": 21}]}
 
 
 def listing_attributes(sku, draft, brand_name, asp, image_urls):
