@@ -5,6 +5,7 @@ import hashlib
 import json
 import mimetypes
 import os
+from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime
 from pathlib import Path
 
@@ -25,13 +26,11 @@ def fetch(variant):
     folder = WORK / variant["id"]
     folder.mkdir(parents=True, exist_ok=True)
     urls = list(dict.fromkeys([variant.get("image")] + list(variant.get("images") or [])))
-    paths = []
-    for i, url in enumerate(u for u in urls if u):
-        path = folder / f"{i + 1:02d}.jpg"
-        if not path.exists():
-            path.write_bytes(httpx.get(url, timeout=60, follow_redirects=True).content)
-        paths.append(str(path))
-    return paths
+    paths = [folder / f"{i + 1:02d}.jpg" for i in range(len([u for u in urls if u]))]
+    get = lambda pu: pu[0].exists() or pu[0].write_bytes(httpx.get(pu[1], timeout=60, follow_redirects=True).content)
+    with ThreadPoolExecutor(8) as pool:  # one at a time took ~1.5 s a photo
+        list(pool.map(get, zip(paths, [u for u in urls if u])))
+    return [str(p) for p in paths]
 
 
 def _rgb(path):
@@ -88,13 +87,42 @@ def _px(box, w, h):
 
 def _remove(im):
     global _session
+    import onnxruntime
     from rembg import new_session, remove
-    _session = _session or new_session("isnet-general-use")
+    if not _session:
+        opts = onnxruntime.SessionOptions()
+        opts.intra_op_num_threads = 2  # parallel batches oversubscribed the Mac with one thread per core each
+        _session = new_session("isnet-general-use", sess_opts=opts)
     return np.array(remove(im, session=_session, post_process_mask=True))
 
 
+_masks = {}  # md5 of the RGB pixels -> product mask
+
+
+def _mask_key(im):
+    return hashlib.md5(np.asarray(im.convert("RGB")).tobytes()).hexdigest()
+
+
+def prefetch_masks(paths):
+    todo = {_mask_key(_rgb(p)): p for p in dict.fromkeys(paths)}
+    todo = {k: p for k, p in todo.items() if k not in _masks}
+    if not todo:
+        return
+    try:
+        os.environ.setdefault("MODAL_PROFILE", "flex4bois")
+        import modal
+        out = list(modal.Cls.from_name("harness-ocr", "Masker")().mask.map([Path(p).read_bytes() for p in todo.values()]))
+        for k, (shape, bits) in zip(todo, out):
+            _masks[k] = np.unpackbits(np.frombuffer(bits, np.uint8))[:shape[0] * shape[1]].reshape(shape).astype(bool)
+    except Exception as e:
+        print("Modal masks failed, removing backgrounds locally:", e)
+
+
 def product_mask(im):
-    return _remove(im)[:, :, 3] > 20
+    key = _mask_key(im)
+    if key not in _masks:
+        _masks[key] = _remove(im)[:, :, 3] > 20
+    return _masks[key]
 
 
 def _cutout(im):

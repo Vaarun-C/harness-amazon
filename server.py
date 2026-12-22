@@ -1,6 +1,8 @@
 import json
+import logging
 import os
 import shutil
+from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 from datetime import date, timedelta
 
@@ -8,6 +10,8 @@ from mcp.server.mcpserver import MCPServer
 
 from harness import amazon, bets, chinese, drawn, funnel, images, judge, keepa, nayaglobal, photos, translate, usage, rules as rulebook
 from harness.config import ROOT
+
+logging.getLogger("httpx").setLevel(logging.WARNING)  # request URLs carry the Keepa key
 
 mcp = MCPServer("bets")
 SNAPSHOTS = ROOT / "snapshots"
@@ -70,11 +74,14 @@ def _demand_facts(r):
 
 
 def _with_photos(kept):
-    chinese.prefetch([p for v in kept for p in images.fetch(v)])  # one OCR pass on Modal for the whole batch
+    with ThreadPoolExecutor(4) as pool:
+        fetched = [p for ps in pool.map(images.fetch, kept) for p in ps]
+    chinese.prefetch(fetched)  # one OCR pass on Modal for the whole batch
     by_product = {}
     for v in kept:
         by_product.setdefault(v["product_id"], []).append(v)
-    done = {vid: r for vs in by_product.values() for vid, r in photos.for_product(vs).items()}
+    with ThreadPoolExecutor(4) as pool:  # Modal calls dominate, so products overlap well
+        done = {vid: r for rs in pool.map(photos.for_product, by_product.values()) for vid, r in rs.items()}
     out = []
     for v in kept:
         r = done[v["id"]]

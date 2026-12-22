@@ -26,6 +26,8 @@ def _dist(lab, c):
 def _parts(path, k=3):
     a, lab = _lab(path)
     px = lab[images.product_mask(Image.fromarray(a))]
+    if len(px) < k:
+        return [], False
     sample = px[::max(1, len(px) // 20000)]
     crit = (cv2.TERM_CRITERIA_EPS + cv2.TERM_CRITERIA_MAX_ITER, 20, 0.5)
     _, labels, centres = cv2.kmeans(sample, k, None, crit, 3, cv2.KMEANS_PP_CENTERS)

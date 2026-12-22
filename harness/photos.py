@@ -84,7 +84,9 @@ def clean(paths, folder):
     folder = Path(folder)
     folder.mkdir(parents=True, exist_ok=True)
     chinese.prefetch(paths)
-    translate.english([x["text"] for p in paths for x in chinese.read(p) if x["han"]])
+    han = {p: [x["text"] for x in chinese.read(p) if x["han"]] for p in paths}
+    translate.english([t for ts in han.values() for t in ts])
+    images.prefetch_masks([p for p, ts in han.items() if ts])
     done, by_hash = {}, {}
     for p in paths:
         key = hashlib.md5(Path(p).read_bytes()).hexdigest()[:12]
@@ -98,6 +100,7 @@ def clean(paths, folder):
 def for_product(variants):
     paths = {v["id"]: images.fetch(v) for v in variants}
     done = clean([p for ps in paths.values() for p in ps], images.WORK / variants[0]["product_id"] / "clean")
+    images.prefetch_masks([ps[0] for ps in paths.values()] + [r["out"] for r in done.values() if r["out"]])
     colours = recolour.carriers({vid: ps[0] for vid, ps in paths.items()})
     out = {}
     for vid, ps in paths.items():
