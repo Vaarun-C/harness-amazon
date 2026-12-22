@@ -65,3 +65,9 @@ Keepa: dog sweater 2,450/month (Rs 372), cat bed 4,200 (Rs 399, 14% within 2 day
 Listed: rabbit-print blanket mat 1010000840853 (S/M/L/XL, Rs 1,561-1,867). Dropped: 10 cm doll clothes with a REDnote
 watermark, cat repellent spray (no photos, brand), HEYU flannel blankets, blanket styles without photos of their own.
 Code learned: social-app watermarks count as brand; shared_photos flag.
+
+## Batches 5-9 (reruns of pet clothing terms, cat house, cat nest)
+Listed: harness coat 2XL (4), knitted sweaters No. 4/8/12/14/16 (35 more sizes), navy teddy duffle coat 1010000567632
+(XS-XL). Dropped: round cat nests and padded vests (one photo per print), cow onesie (character group shots), "drew"
+smiley sweatshirt and "Pomii" hoodie (brand copies), khaki teddy coat (no clean cutout), fleece coat (no size table),
+coat duplicates relabelled with other pet weights. Run total: 100 new bets (288-387).
