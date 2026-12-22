@@ -8960,14 +8960,21 @@
  },
  {
   "asp": 585,
+  "brand": "BlueSailor",
   "cancels": 0,
   "category": "Jewellery",
+  "checks": [
+   "Near-duplicates: 8 colours/shapes of one supplier clip (keel 11 cm x4, square 8.5 cm x4); titles and colours differ. Supplier lists material 'plush' (wrong for these hard matte clips); listed as matte plastic: check. Colour names come from the photos (supplier: off-white, beige, light/dark coffee). Group photo shows other designs too."
+  ],
   "created": "2026-12-22",
   "history": [],
   "kg": 0.044,
   "kind": "new",
+  "last_errors": [],
+  "listed_title": "BlueSailor Cream White Large Claw Clip | Long Curved Matte Hair Clip for Thick Hair | 11 cm Jaw Clip for Updo and Half-Up Styles",
+  "live_on": "2026-12-22",
   "n": 168,
-  "notes": "",
+  "notes": "Keepa 22 Dec 2026: 'shark clip' 20 sellers, about 6,000/month, best rank 13, median Rs 195; 'hair claw clip large' 5,000/month, rank 1,660, median Rs 199. Our ASP Rs 536-585 is above most single clips, but the kind sells far above the 500/month bar.",
   "orders": 0,
   "photo_notes": "Matte keel claw clip, Cream White (Nayaglobal 53110300). Main cut from the variant's own photo (crop below the photo-card prop). Image 2 real group photo with this design/colour in it; size drawn from API 11 x 4.3 x 4.7 cm; box drawn.",
   "photos": [
@@ -8977,7 +8984,8 @@
    "/Users/varun/base/harness-amazon/work/101000053110300002/box.jpg"
   ],
   "product_id": "1010000531103",
-  "state": "queued",
+  "sku": "101000053110300002",
+  "state": "live",
   "title": "Grab clip large shark clip yiwu accessories back head hair clip hair volume multi-grab hair clip headdress hair clip wholesale",
   "variant_id": "101000053110300002",
   "visits": 0,
@@ -8985,14 +8993,21 @@
  },
  {
   "asp": 585,
+  "brand": "BlueSailor",
   "cancels": 0,
   "category": "Jewellery",
+  "checks": [
+   "Near-duplicates: 8 colours/shapes of one supplier clip (keel 11 cm x4, square 8.5 cm x4); titles and colours differ. Supplier lists material 'plush' (wrong for these hard matte clips); listed as matte plastic: check. Colour names come from the photos (supplier: off-white, beige, light/dark coffee). Group photo shows other designs too."
+  ],
   "created": "2026-12-22",
   "history": [],
   "kg": 0.044,
   "kind": "new",
+  "last_errors": [],
+  "listed_title": "BlueSailor Sand Beige Large Claw Clip | Long Curved Matte Hair Clip for Thick Hair | 11 cm Jaw Clip for Updo and Half-Up Styles",
+  "live_on": "2026-12-22",
   "n": 169,
-  "notes": "",
+  "notes": "Keepa 22 Dec 2026: 'shark clip' 20 sellers, about 6,000/month, best rank 13, median Rs 195; 'hair claw clip large' 5,000/month, rank 1,660, median Rs 199. Our ASP Rs 536-585 is above most single clips, but the kind sells far above the 500/month bar.",
   "orders": 0,
   "photo_notes": "Matte keel claw clip, Sand Beige (Nayaglobal 53110300). Main cut from the variant's own photo (crop below the photo-card prop). Image 2 real group photo with this design/colour in it; size drawn from API 11 x 4.3 x 4.7 cm; box drawn.",
   "photos": [
@@ -9002,7 +9017,8 @@
    "/Users/varun/base/harness-amazon/work/101000053110300003/box.jpg"
   ],
   "product_id": "1010000531103",
-  "state": "queued",
+  "sku": "101000053110300003",
+  "state": "live",
   "title": "Grab clip large shark clip yiwu accessories back head hair clip hair volume multi-grab hair clip headdress hair clip wholesale",
   "variant_id": "101000053110300003",
   "visits": 0,
@@ -9010,14 +9026,21 @@
  },
  {
   "asp": 585,
+  "brand": "BlueSailor",
   "cancels": 0,
   "category": "Jewellery",
+  "checks": [
+   "Near-duplicates: 8 colours/shapes of one supplier clip (keel 11 cm x4, square 8.5 cm x4); titles and colours differ. Supplier lists material 'plush' (wrong for these hard matte clips); listed as matte plastic: check. Colour names come from the photos (supplier: off-white, beige, light/dark coffee). Group photo shows other designs too."
+  ],
   "created": "2026-12-22",
   "history": [],
   "kg": 0.044,
   "kind": "new",
+  "last_errors": [],
+  "listed_title": "BlueSailor Light Coffee Brown Large Claw Clip | Long Curved Matte Hair Clip for Thick Hair | 11 cm Jaw Clip for Updo and Half-Up Styles",
+  "live_on": "2026-12-22",
   "n": 170,
-  "notes": "",
+  "notes": "Keepa 22 Dec 2026: 'shark clip' 20 sellers, about 6,000/month, best rank 13, median Rs 195; 'hair claw clip large' 5,000/month, rank 1,660, median Rs 199. Our ASP Rs 536-585 is above most single clips, but the kind sells far above the 500/month bar.",
   "orders": 0,
   "photo_notes": "Matte keel claw clip, Light Coffee Brown (Nayaglobal 53110300). Main cut from the variant's own photo (crop below the photo-card prop). Image 2 real group photo with this design/colour in it; size drawn from API 11 x 4.3 x 4.7 cm; box drawn.",
   "photos": [
@@ -9027,10 +9050,528 @@
    "/Users/varun/base/harness-amazon/work/101000053110300004/box.jpg"
   ],
   "product_id": "1010000531103",
-  "state": "queued",
+  "sku": "101000053110300004",
+  "state": "live",
   "title": "Grab clip large shark clip yiwu accessories back head hair clip hair volume multi-grab hair clip headdress hair clip wholesale",
   "variant_id": "101000053110300004",
   "visits": 0,
   "weight_kg": 0.028
+ },
+ {
+  "asp": 585,
+  "brand": "BlueSailor",
+  "cancels": 0,
+  "category": "Jewellery",
+  "checks": [
+   "Near-duplicates: 8 colours/shapes of one supplier clip (keel 11 cm x4, square 8.5 cm x4); titles and colours differ. Supplier lists material 'plush' (wrong for these hard matte clips); listed as matte plastic: check. Colour names come from the photos (supplier: off-white, beige, light/dark coffee). Group photo shows other designs too."
+  ],
+  "created": "2026-12-22",
+  "history": [],
+  "kg": 0.044,
+  "kind": "new",
+  "last_errors": [],
+  "listed_title": "BlueSailor Dark Coffee Brown Large Claw Clip | Long Curved Matte Hair Clip for Thick Hair | 11 cm Jaw Clip for Updo and Half-Up Styles",
+  "live_on": "2026-12-22",
+  "n": 171,
+  "notes": "Keepa 22 Dec 2026: 'shark clip' 20 sellers, about 6,000/month, best rank 13, median Rs 195; 'hair claw clip large' 5,000/month, rank 1,660, median Rs 199. Our ASP Rs 536-585 is above most single clips, but the kind sells far above the 500/month bar.",
+  "orders": 0,
+  "photo_notes": "Matte keel claw clip, Dark Coffee Brown (Nayaglobal 53110300). Main cut from the variant's own photo (crop below the photo-card prop). Image 2 real group photo with this design/colour in it; size drawn from API 11 x 4.3 x 4.7 cm; box drawn.",
+  "photos": [
+   "/Users/varun/base/harness-amazon/work/101000053110300005/final/01.jpg",
+   "/Users/varun/base/harness-amazon/work/1010000531103/clean/00e4ecbfbf24.jpg",
+   "/Users/varun/base/harness-amazon/work/101000053110300005/size.jpg",
+   "/Users/varun/base/harness-amazon/work/101000053110300005/box.jpg"
+  ],
+  "product_id": "1010000531103",
+  "sku": "101000053110300005",
+  "state": "live",
+  "title": "Grab clip large shark clip yiwu accessories back head hair clip hair volume multi-grab hair clip headdress hair clip wholesale",
+  "variant_id": "101000053110300005",
+  "visits": 0,
+  "weight_kg": 0.029
+ },
+ {
+  "asp": 536,
+  "brand": "BlueSailor",
+  "cancels": 0,
+  "category": "Jewellery",
+  "checks": [
+   "Near-duplicates: 8 colours/shapes of one supplier clip (keel 11 cm x4, square 8.5 cm x4); titles and colours differ. Supplier lists material 'plush' (wrong for these hard matte clips); listed as matte plastic: check. Colour names come from the photos (supplier: off-white, beige, light/dark coffee). Group photo shows other designs too."
+  ],
+  "created": "2026-12-22",
+  "history": [],
+  "kg": 0.029,
+  "kind": "new",
+  "last_errors": [],
+  "listed_title": "BlueSailor Black Rectangular Claw Clip | Matte Square Hair Clip with Open Centre | 8.5 cm Jaw Clip for Medium and Thick Hair",
+  "live_on": "2026-12-22",
+  "n": 172,
+  "notes": "Keepa 22 Dec 2026: 'shark clip' 20 sellers, about 6,000/month, best rank 13, median Rs 195; 'hair claw clip large' 5,000/month, rank 1,660, median Rs 199. Our ASP Rs 536-585 is above most single clips, but the kind sells far above the 500/month bar.",
+  "orders": 0,
+  "photo_notes": "Matte square claw clip, Black (Nayaglobal 53110300). Main cut from the variant's own photo (crop below the photo-card prop). Image 2 real group photo with this design/colour in it; size drawn from API 8.5 x 3.8 x 4.5 cm; box drawn.",
+  "photos": [
+   "/Users/varun/base/harness-amazon/work/101000053110300007/final/01.jpg",
+   "/Users/varun/base/harness-amazon/work/1010000531103/clean/bddcad496e42.jpg",
+   "/Users/varun/base/harness-amazon/work/101000053110300007/size.jpg",
+   "/Users/varun/base/harness-amazon/work/101000053110300007/box.jpg"
+  ],
+  "product_id": "1010000531103",
+  "sku": "101000053110300007",
+  "state": "live",
+  "title": "Grab clip large shark clip yiwu accessories back head hair clip hair volume multi-grab hair clip headdress hair clip wholesale",
+  "variant_id": "101000053110300007",
+  "visits": 0,
+  "weight_kg": 0.025
+ },
+ {
+  "asp": 536,
+  "brand": "BlueSailor",
+  "cancels": 0,
+  "category": "Jewellery",
+  "checks": [
+   "Near-duplicates: 8 colours/shapes of one supplier clip (keel 11 cm x4, square 8.5 cm x4); titles and colours differ. Supplier lists material 'plush' (wrong for these hard matte clips); listed as matte plastic: check. Colour names come from the photos (supplier: off-white, beige, light/dark coffee). Group photo shows other designs too."
+  ],
+  "created": "2026-12-22",
+  "history": [],
+  "kg": 0.029,
+  "kind": "new",
+  "last_errors": [],
+  "listed_title": "BlueSailor Cream White Rectangular Claw Clip | Matte Square Hair Clip with Open Centre | 8.5 cm Jaw Clip for Medium and Thick Hair",
+  "live_on": "2026-12-22",
+  "n": 173,
+  "notes": "Keepa 22 Dec 2026: 'shark clip' 20 sellers, about 6,000/month, best rank 13, median Rs 195; 'hair claw clip large' 5,000/month, rank 1,660, median Rs 199. Our ASP Rs 536-585 is above most single clips, but the kind sells far above the 500/month bar.",
+  "orders": 0,
+  "photo_notes": "Matte square claw clip, Cream White (Nayaglobal 53110300). Main cut from the variant's own photo (crop below the photo-card prop). Image 2 real group photo with this design/colour in it; size drawn from API 8.5 x 3.8 x 4.5 cm; box drawn.",
+  "photos": [
+   "/Users/varun/base/harness-amazon/work/101000053110300008/final/01.jpg",
+   "/Users/varun/base/harness-amazon/work/1010000531103/clean/bddcad496e42.jpg",
+   "/Users/varun/base/harness-amazon/work/101000053110300008/size.jpg",
+   "/Users/varun/base/harness-amazon/work/101000053110300008/box.jpg"
+  ],
+  "product_id": "1010000531103",
+  "sku": "101000053110300008",
+  "state": "live",
+  "title": "Grab clip large shark clip yiwu accessories back head hair clip hair volume multi-grab hair clip headdress hair clip wholesale",
+  "variant_id": "101000053110300008",
+  "visits": 0,
+  "weight_kg": 0.026
+ },
+ {
+  "asp": 536,
+  "brand": "BlueSailor",
+  "cancels": 0,
+  "category": "Jewellery",
+  "checks": [
+   "Near-duplicates: 8 colours/shapes of one supplier clip (keel 11 cm x4, square 8.5 cm x4); titles and colours differ. Supplier lists material 'plush' (wrong for these hard matte clips); listed as matte plastic: check. Colour names come from the photos (supplier: off-white, beige, light/dark coffee). Group photo shows other designs too.",
+   "Supplier names the 8.5 cm square clips beige/light coffee; photos show sand beige and olive-khaki brown; named after the photo."
+  ],
+  "created": "2026-12-22",
+  "history": [],
+  "kg": 0.029,
+  "kind": "new",
+  "last_errors": [],
+  "listed_title": "BlueSailor Sand Beige Rectangular Claw Clip | Matte Square Hair Clip with Open Centre | 8.5 cm Jaw Clip for Medium and Thick Hair",
+  "live_on": "2026-12-22",
+  "n": 174,
+  "notes": "Keepa 22 Dec 2026: 'shark clip' 20 sellers, about 6,000/month, best rank 13, median Rs 195; 'hair claw clip large' 5,000/month, rank 1,660, median Rs 199. Our ASP Rs 536-585 is above most single clips, but the kind sells far above the 500/month bar.",
+  "orders": 0,
+  "photo_notes": "Matte square claw clip, Sand Beige (Nayaglobal 53110300). Main cut from the variant's own photo (crop below the photo-card prop). Image 2 real group photo with this design/colour in it; size drawn from API 8.5 x 3.8 x 4.5 cm; box drawn.",
+  "photos": [
+   "/Users/varun/base/harness-amazon/work/101000053110300009/final/01.jpg",
+   "/Users/varun/base/harness-amazon/work/1010000531103/clean/bddcad496e42.jpg",
+   "/Users/varun/base/harness-amazon/work/101000053110300009/size.jpg",
+   "/Users/varun/base/harness-amazon/work/101000053110300009/box.jpg"
+  ],
+  "product_id": "1010000531103",
+  "sku": "101000053110300009",
+  "state": "live",
+  "title": "Grab clip large shark clip yiwu accessories back head hair clip hair volume multi-grab hair clip headdress hair clip wholesale",
+  "variant_id": "101000053110300009",
+  "visits": 0,
+  "weight_kg": 0.027
+ },
+ {
+  "asp": 536,
+  "brand": "BlueSailor",
+  "cancels": 0,
+  "category": "Jewellery",
+  "checks": [
+   "Near-duplicates: 8 colours/shapes of one supplier clip (keel 11 cm x4, square 8.5 cm x4); titles and colours differ. Supplier lists material 'plush' (wrong for these hard matte clips); listed as matte plastic: check. Colour names come from the photos (supplier: off-white, beige, light/dark coffee). Group photo shows other designs too.",
+   "Supplier names the 8.5 cm square clips beige/light coffee; photos show sand beige and olive-khaki brown; named after the photo."
+  ],
+  "created": "2026-12-22",
+  "history": [],
+  "kg": 0.029,
+  "kind": "new",
+  "last_errors": [],
+  "listed_title": "BlueSailor Khaki Brown Rectangular Claw Clip | Matte Square Hair Clip with Open Centre | 8.5 cm Jaw Clip for Medium and Thick Hair",
+  "live_on": "2026-12-22",
+  "n": 175,
+  "notes": "Keepa 22 Dec 2026: 'shark clip' 20 sellers, about 6,000/month, best rank 13, median Rs 195; 'hair claw clip large' 5,000/month, rank 1,660, median Rs 199. Our ASP Rs 536-585 is above most single clips, but the kind sells far above the 500/month bar.",
+  "orders": 0,
+  "photo_notes": "Matte square claw clip, Khaki Brown (Nayaglobal 53110300). Main cut from the variant's own photo (crop below the photo-card prop). Image 2 real group photo with this design/colour in it; size drawn from API 8.5 x 3.8 x 4.5 cm; box drawn.",
+  "photos": [
+   "/Users/varun/base/harness-amazon/work/101000053110300010/final/01.jpg",
+   "/Users/varun/base/harness-amazon/work/1010000531103/clean/bddcad496e42.jpg",
+   "/Users/varun/base/harness-amazon/work/101000053110300010/size.jpg",
+   "/Users/varun/base/harness-amazon/work/101000053110300010/box.jpg"
+  ],
+  "product_id": "1010000531103",
+  "sku": "101000053110300010",
+  "state": "live",
+  "title": "Grab clip large shark clip yiwu accessories back head hair clip hair volume multi-grab hair clip headdress hair clip wholesale",
+  "variant_id": "101000053110300010",
+  "visits": 0,
+  "weight_kg": 0.028
+ },
+ {
+  "asp": 343,
+  "cancels": 0,
+  "category": "Office Products",
+  "checks": [
+   "Pack count: price and API suggest 1 balloon per variant (0.02 kg), listed as 1; competitors sell packs of 10. Size 45 cm is the nominal 18 inch, the real heart width was not measured. Near-duplicate: 6 colour variants of one product."
+  ],
+  "created": "2026-12-22",
+  "history": [],
+  "kg": 0.02,
+  "kind": "new",
+  "last_errors": [
+   {
+    "attributeNames": [
+     "externally_assigned_product_identifier"
+    ],
+    "categories": [
+     "INVALID_ATTRIBUTE",
+     "MISSING_ATTRIBUTE"
+    ],
+    "code": "8560",
+    "message": "Your product details aren't complete enough to find a matching ASIN or create a new one. To fix this, verify your product identifiers (UPCs should have 12 digits, EANs 13 digits, and ISBNs 10 digits) are correct and include all required product information. You can then either search for your ASIN again or create a new one.",
+    "severity": "ERROR"
+   }
+  ],
+  "n": 176,
+  "notes": "Keepa 'heart foil balloon' 22 Dec 2026: 20 sellers, about 1,750 units/month, best rank 8,799, prices Rs 84-417; the leaders are packs of 10-12 red hearts at Rs 179-215 (about 600/month for the top one). Ours is a single pastel matte heart at ASP 343, so above the packs per piece, but the kind clears the 500/month bar and the muted retro colours (cream, caramel, sage) are scarcer than red and silver.",
+  "orders": 0,
+  "photo_notes": "Own cream photo on white (padded main); size, features and box images drawn from it. Supplier's shared lifestyle photos show other colours (and a Marshall speaker) so not used.",
+  "photos": [
+   "/Users/varun/base/harness-amazon/work/101000036791600003/final/01.jpg",
+   "/Users/varun/base/harness-amazon/work/101000036791600003/size.jpg",
+   "/Users/varun/base/harness-amazon/work/101000036791600003/features.jpg",
+   "/Users/varun/base/harness-amazon/work/101000036791600003/box.jpg"
+  ],
+  "product_id": "1010000367916",
+  "state": "queued",
+  "title": "Wedding party layout 18 inch Love birthday aluminum film balloon party supplies party decoration aluminum foil balloon",
+  "variant_id": "101000036791600003",
+  "visits": 0,
+  "weight_kg": 0.02
+ },
+ {
+  "asp": 343,
+  "cancels": 0,
+  "category": "Office Products",
+  "checks": [
+   "Pack count: price and API suggest 1 balloon per variant (0.02 kg), listed as 1; competitors sell packs of 10. Size 45 cm is the nominal 18 inch, the real heart width was not measured. Near-duplicate: 6 colour variants of one product."
+  ],
+  "created": "2026-12-22",
+  "history": [],
+  "kg": 0.02,
+  "kind": "new",
+  "n": 177,
+  "notes": "Keepa 'heart foil balloon' 22 Dec 2026: 20 sellers, about 1,750 units/month, best rank 8,799, prices Rs 84-417; the leaders are packs of 10-12 red hearts at Rs 179-215 (about 600/month for the top one). Ours is a single pastel matte heart at ASP 343, so above the packs per piece, but the kind clears the 500/month bar and the muted retro colours (cream, caramel, sage) are scarcer than red and silver.",
+  "orders": 0,
+  "photo_notes": "Own chocolate photo on white (padded main); size, features and box images drawn from it. Supplier's shared lifestyle photos show other colours (and a Marshall speaker) so not used.",
+  "photos": [
+   "/Users/varun/base/harness-amazon/work/101000036791600004/final/01.jpg",
+   "/Users/varun/base/harness-amazon/work/101000036791600004/size.jpg",
+   "/Users/varun/base/harness-amazon/work/101000036791600004/features.jpg",
+   "/Users/varun/base/harness-amazon/work/101000036791600004/box.jpg"
+  ],
+  "product_id": "1010000367916",
+  "state": "queued",
+  "title": "Wedding party layout 18 inch Love birthday aluminum film balloon party supplies party decoration aluminum foil balloon",
+  "variant_id": "101000036791600004",
+  "visits": 0,
+  "weight_kg": 0.02
+ },
+ {
+  "asp": 343,
+  "cancels": 0,
+  "category": "Office Products",
+  "checks": [
+   "Pack count: price and API suggest 1 balloon per variant (0.02 kg), listed as 1; competitors sell packs of 10. Size 45 cm is the nominal 18 inch, the real heart width was not measured. Near-duplicate: 6 colour variants of one product."
+  ],
+  "created": "2026-12-22",
+  "history": [],
+  "kg": 0.02,
+  "kind": "new",
+  "n": 178,
+  "notes": "Keepa 'heart foil balloon' 22 Dec 2026: 20 sellers, about 1,750 units/month, best rank 8,799, prices Rs 84-417; the leaders are packs of 10-12 red hearts at Rs 179-215 (about 600/month for the top one). Ours is a single pastel matte heart at ASP 343, so above the packs per piece, but the kind clears the 500/month bar and the muted retro colours (cream, caramel, sage) are scarcer than red and silver.",
+  "orders": 0,
+  "photo_notes": "Own caramel photo on white (padded main); size, features and box images drawn from it. Supplier's shared lifestyle photos show other colours (and a Marshall speaker) so not used.",
+  "photos": [
+   "/Users/varun/base/harness-amazon/work/101000036791600005/final/01.jpg",
+   "/Users/varun/base/harness-amazon/work/101000036791600005/size.jpg",
+   "/Users/varun/base/harness-amazon/work/101000036791600005/features.jpg",
+   "/Users/varun/base/harness-amazon/work/101000036791600005/box.jpg"
+  ],
+  "product_id": "1010000367916",
+  "state": "queued",
+  "title": "Wedding party layout 18 inch Love birthday aluminum film balloon party supplies party decoration aluminum foil balloon",
+  "variant_id": "101000036791600005",
+  "visits": 0,
+  "weight_kg": 0.02
+ },
+ {
+  "asp": 343,
+  "cancels": 0,
+  "category": "Office Products",
+  "checks": [
+   "Pack count: price and API suggest 1 balloon per variant (0.02 kg), listed as 1; competitors sell packs of 10. Size 45 cm is the nominal 18 inch, the real heart width was not measured. Near-duplicate: 6 colour variants of one product."
+  ],
+  "created": "2026-12-22",
+  "history": [],
+  "kg": 0.02,
+  "kind": "new",
+  "n": 179,
+  "notes": "Keepa 'heart foil balloon' 22 Dec 2026: 20 sellers, about 1,750 units/month, best rank 8,799, prices Rs 84-417; the leaders are packs of 10-12 red hearts at Rs 179-215 (about 600/month for the top one). Ours is a single pastel matte heart at ASP 343, so above the packs per piece, but the kind clears the 500/month bar and the muted retro colours (cream, caramel, sage) are scarcer than red and silver.",
+  "orders": 0,
+  "photo_notes": "Own green photo on white (padded main); size, features and box images drawn from it. Supplier's shared lifestyle photos show other colours (and a Marshall speaker) so not used.",
+  "photos": [
+   "/Users/varun/base/harness-amazon/work/101000036791600006/final/01.jpg",
+   "/Users/varun/base/harness-amazon/work/101000036791600006/size.jpg",
+   "/Users/varun/base/harness-amazon/work/101000036791600006/features.jpg",
+   "/Users/varun/base/harness-amazon/work/101000036791600006/box.jpg"
+  ],
+  "product_id": "1010000367916",
+  "state": "queued",
+  "title": "Wedding party layout 18 inch Love birthday aluminum film balloon party supplies party decoration aluminum foil balloon",
+  "variant_id": "101000036791600006",
+  "visits": 0,
+  "weight_kg": 0.02
+ },
+ {
+  "asp": 343,
+  "cancels": 0,
+  "category": "Office Products",
+  "checks": [
+   "Pack count: price and API suggest 1 balloon per variant (0.02 kg), listed as 1; competitors sell packs of 10. Size 45 cm is the nominal 18 inch, the real heart width was not measured. Near-duplicate: 6 colour variants of one product."
+  ],
+  "created": "2026-12-22",
+  "history": [],
+  "kg": 0.02,
+  "kind": "new",
+  "n": 180,
+  "notes": "Keepa 'heart foil balloon' 22 Dec 2026: 20 sellers, about 1,750 units/month, best rank 8,799, prices Rs 84-417; the leaders are packs of 10-12 red hearts at Rs 179-215 (about 600/month for the top one). Ours is a single pastel matte heart at ASP 343, so above the packs per piece, but the kind clears the 500/month bar and the muted retro colours (cream, caramel, sage) are scarcer than red and silver.",
+  "orders": 0,
+  "photo_notes": "Own pink photo on white (padded main); size, features and box images drawn from it. Supplier's shared lifestyle photos show other colours (and a Marshall speaker) so not used.",
+  "photos": [
+   "/Users/varun/base/harness-amazon/work/101000036791600007/final/01.jpg",
+   "/Users/varun/base/harness-amazon/work/101000036791600007/size.jpg",
+   "/Users/varun/base/harness-amazon/work/101000036791600007/features.jpg",
+   "/Users/varun/base/harness-amazon/work/101000036791600007/box.jpg"
+  ],
+  "product_id": "1010000367916",
+  "state": "queued",
+  "title": "Wedding party layout 18 inch Love birthday aluminum film balloon party supplies party decoration aluminum foil balloon",
+  "variant_id": "101000036791600007",
+  "visits": 0,
+  "weight_kg": 0.02
+ },
+ {
+  "asp": 343,
+  "cancels": 0,
+  "category": "Office Products",
+  "checks": [
+   "Pack count: price and API suggest 1 balloon per variant (0.02 kg), listed as 1; competitors sell packs of 10. Size 45 cm is the nominal 18 inch, the real heart width was not measured. Near-duplicate: 6 colour variants of one product."
+  ],
+  "created": "2026-12-22",
+  "history": [],
+  "kg": 0.02,
+  "kind": "new",
+  "n": 181,
+  "notes": "Keepa 'heart foil balloon' 22 Dec 2026: 20 sellers, about 1,750 units/month, best rank 8,799, prices Rs 84-417; the leaders are packs of 10-12 red hearts at Rs 179-215 (about 600/month for the top one). Ours is a single pastel matte heart at ASP 343, so above the packs per piece, but the kind clears the 500/month bar and the muted retro colours (cream, caramel, sage) are scarcer than red and silver.",
+  "orders": 0,
+  "photo_notes": "Own blue photo on white (padded main); size, features and box images drawn from it. Supplier's shared lifestyle photos show other colours (and a Marshall speaker) so not used.",
+  "photos": [
+   "/Users/varun/base/harness-amazon/work/101000036791600008/final/01.jpg",
+   "/Users/varun/base/harness-amazon/work/101000036791600008/size.jpg",
+   "/Users/varun/base/harness-amazon/work/101000036791600008/features.jpg",
+   "/Users/varun/base/harness-amazon/work/101000036791600008/box.jpg"
+  ],
+  "product_id": "1010000367916",
+  "state": "queued",
+  "title": "Wedding party layout 18 inch Love birthday aluminum film balloon party supplies party decoration aluminum foil balloon",
+  "variant_id": "101000036791600008",
+  "visits": 0,
+  "weight_kg": 0.02
+ },
+ {
+  "asp": 638,
+  "cancels": 0,
+  "category": "Storage Furniture",
+  "checks": [
+   "Six size/thickness variants of one glove product share the same photos (near-duplicate listings, titles differ by size and thickness). Material in doubt: option names say PVC, the supplier title says rubber latex; listed as rubber. No glove measurements anywhere: sizes S/M/L only, length estimated at about 30 cm."
+  ],
+  "created": "2026-12-22",
+  "history": [],
+  "kg": 0.06,
+  "kind": "new",
+  "n": 182,
+  "notes": "Term dishwashing gloves (Keepa, 22 Dec 2026): 20 sellers, 28,700/month, best rank 6, median Rs 168; our ASPs Rs 638-723 sit above competitors, kind sells far above 500/month.",
+  "orders": 0,
+  "photo_notes": "Yellow household rubber gloves, size S, thin version. Main is the supplier's white photo (pad) with a small embossed mark on each cuff inpainted out; images 2-4 are the supplier's use photos. The supplier's photos are shared by all six size/thickness variants and show no measurements.",
+  "photos": [
+   "/Users/varun/base/harness-amazon/work/101000035730900002/final/01.jpg",
+   "/Users/varun/base/harness-amazon/work/1010000357309/clean/bd86e7e7daf1.jpg",
+   "/Users/varun/base/harness-amazon/work/1010000357309/clean/7662c4ae7ae5.jpg",
+   "/Users/varun/base/harness-amazon/work/1010000357309/clean/993007ece6c5.jpg"
+  ],
+  "product_id": "1010000357309",
+  "state": "queued",
+  "title": "Manmiao beef tendon dishwashing gloves rubber latex gloves work laundry waterproof anti-scald rubber household kitchen labor protection",
+  "variant_id": "101000035730900002",
+  "visits": 0,
+  "weight_kg": 0.06
+ },
+ {
+  "asp": 638,
+  "cancels": 0,
+  "category": "Storage Furniture",
+  "checks": [
+   "Six size/thickness variants of one glove product share the same photos (near-duplicate listings, titles differ by size and thickness). Material in doubt: option names say PVC, the supplier title says rubber latex; listed as rubber. No glove measurements anywhere: sizes S/M/L only, length estimated at about 30 cm."
+  ],
+  "created": "2026-12-22",
+  "history": [],
+  "kg": 0.06,
+  "kind": "new",
+  "n": 183,
+  "notes": "Term dishwashing gloves (Keepa, 22 Dec 2026): 20 sellers, 28,700/month, best rank 6, median Rs 168; our ASPs Rs 638-723 sit above competitors, kind sells far above 500/month.",
+  "orders": 0,
+  "photo_notes": "Yellow household rubber gloves, size M, thin version. Main is the supplier's white photo (pad) with a small embossed mark on each cuff inpainted out; images 2-4 are the supplier's use photos. The supplier's photos are shared by all six size/thickness variants and show no measurements.",
+  "photos": [
+   "/Users/varun/base/harness-amazon/work/101000035730900003/final/01.jpg",
+   "/Users/varun/base/harness-amazon/work/1010000357309/clean/bd86e7e7daf1.jpg",
+   "/Users/varun/base/harness-amazon/work/1010000357309/clean/7662c4ae7ae5.jpg",
+   "/Users/varun/base/harness-amazon/work/1010000357309/clean/993007ece6c5.jpg"
+  ],
+  "product_id": "1010000357309",
+  "state": "queued",
+  "title": "Manmiao beef tendon dishwashing gloves rubber latex gloves work laundry waterproof anti-scald rubber household kitchen labor protection",
+  "variant_id": "101000035730900003",
+  "visits": 0,
+  "weight_kg": 0.06
+ },
+ {
+  "asp": 638,
+  "cancels": 0,
+  "category": "Storage Furniture",
+  "checks": [
+   "Six size/thickness variants of one glove product share the same photos (near-duplicate listings, titles differ by size and thickness). Material in doubt: option names say PVC, the supplier title says rubber latex; listed as rubber. No glove measurements anywhere: sizes S/M/L only, length estimated at about 30 cm."
+  ],
+  "created": "2026-12-22",
+  "history": [],
+  "kg": 0.06,
+  "kind": "new",
+  "n": 184,
+  "notes": "Term dishwashing gloves (Keepa, 22 Dec 2026): 20 sellers, 28,700/month, best rank 6, median Rs 168; our ASPs Rs 638-723 sit above competitors, kind sells far above 500/month.",
+  "orders": 0,
+  "photo_notes": "Yellow household rubber gloves, size L, thin version. Main is the supplier's white photo (pad) with a small embossed mark on each cuff inpainted out; images 2-4 are the supplier's use photos. The supplier's photos are shared by all six size/thickness variants and show no measurements.",
+  "photos": [
+   "/Users/varun/base/harness-amazon/work/101000035730900004/final/01.jpg",
+   "/Users/varun/base/harness-amazon/work/1010000357309/clean/bd86e7e7daf1.jpg",
+   "/Users/varun/base/harness-amazon/work/1010000357309/clean/7662c4ae7ae5.jpg",
+   "/Users/varun/base/harness-amazon/work/1010000357309/clean/993007ece6c5.jpg"
+  ],
+  "product_id": "1010000357309",
+  "state": "queued",
+  "title": "Manmiao beef tendon dishwashing gloves rubber latex gloves work laundry waterproof anti-scald rubber household kitchen labor protection",
+  "variant_id": "101000035730900004",
+  "visits": 0,
+  "weight_kg": 0.06
+ },
+ {
+  "asp": 723,
+  "cancels": 0,
+  "category": "Storage Furniture",
+  "checks": [
+   "Six size/thickness variants of one glove product share the same photos (near-duplicate listings, titles differ by size and thickness). Material in doubt: option names say PVC, the supplier title says rubber latex; listed as rubber. No glove measurements anywhere: sizes S/M/L only, length estimated at about 30 cm."
+  ],
+  "created": "2026-12-22",
+  "history": [],
+  "kg": 0.085,
+  "kind": "new",
+  "n": 185,
+  "notes": "Term dishwashing gloves (Keepa, 22 Dec 2026): 20 sellers, 28,700/month, best rank 6, median Rs 168; our ASPs Rs 638-723 sit above competitors, kind sells far above 500/month.",
+  "orders": 0,
+  "photo_notes": "Yellow household rubber gloves, size S, thick version. Main is the supplier's white photo (pad) with a small embossed mark on each cuff inpainted out; images 2-4 are the supplier's use photos. The supplier's photos are shared by all six size/thickness variants and show no measurements.",
+  "photos": [
+   "/Users/varun/base/harness-amazon/work/101000035730900005/final/01.jpg",
+   "/Users/varun/base/harness-amazon/work/1010000357309/clean/bd86e7e7daf1.jpg",
+   "/Users/varun/base/harness-amazon/work/1010000357309/clean/7662c4ae7ae5.jpg",
+   "/Users/varun/base/harness-amazon/work/1010000357309/clean/993007ece6c5.jpg"
+  ],
+  "product_id": "1010000357309",
+  "state": "queued",
+  "title": "Manmiao beef tendon dishwashing gloves rubber latex gloves work laundry waterproof anti-scald rubber household kitchen labor protection",
+  "variant_id": "101000035730900005",
+  "visits": 0,
+  "weight_kg": 0.085
+ },
+ {
+  "asp": 723,
+  "cancels": 0,
+  "category": "Storage Furniture",
+  "checks": [
+   "Six size/thickness variants of one glove product share the same photos (near-duplicate listings, titles differ by size and thickness). Material in doubt: option names say PVC, the supplier title says rubber latex; listed as rubber. No glove measurements anywhere: sizes S/M/L only, length estimated at about 30 cm."
+  ],
+  "created": "2026-12-22",
+  "history": [],
+  "kg": 0.085,
+  "kind": "new",
+  "n": 186,
+  "notes": "Term dishwashing gloves (Keepa, 22 Dec 2026): 20 sellers, 28,700/month, best rank 6, median Rs 168; our ASPs Rs 638-723 sit above competitors, kind sells far above 500/month.",
+  "orders": 0,
+  "photo_notes": "Yellow household rubber gloves, size M, thick version. Main is the supplier's white photo (pad) with a small embossed mark on each cuff inpainted out; images 2-4 are the supplier's use photos. The supplier's photos are shared by all six size/thickness variants and show no measurements.",
+  "photos": [
+   "/Users/varun/base/harness-amazon/work/101000035730900006/final/01.jpg",
+   "/Users/varun/base/harness-amazon/work/1010000357309/clean/bd86e7e7daf1.jpg",
+   "/Users/varun/base/harness-amazon/work/1010000357309/clean/7662c4ae7ae5.jpg",
+   "/Users/varun/base/harness-amazon/work/1010000357309/clean/993007ece6c5.jpg"
+  ],
+  "product_id": "1010000357309",
+  "state": "queued",
+  "title": "Manmiao beef tendon dishwashing gloves rubber latex gloves work laundry waterproof anti-scald rubber household kitchen labor protection",
+  "variant_id": "101000035730900006",
+  "visits": 0,
+  "weight_kg": 0.085
+ },
+ {
+  "asp": 723,
+  "cancels": 0,
+  "category": "Storage Furniture",
+  "checks": [
+   "Six size/thickness variants of one glove product share the same photos (near-duplicate listings, titles differ by size and thickness). Material in doubt: option names say PVC, the supplier title says rubber latex; listed as rubber. No glove measurements anywhere: sizes S/M/L only, length estimated at about 30 cm."
+  ],
+  "created": "2026-12-22",
+  "history": [],
+  "kg": 0.085,
+  "kind": "new",
+  "n": 187,
+  "notes": "Term dishwashing gloves (Keepa, 22 Dec 2026): 20 sellers, 28,700/month, best rank 6, median Rs 168; our ASPs Rs 638-723 sit above competitors, kind sells far above 500/month.",
+  "orders": 0,
+  "photo_notes": "Yellow household rubber gloves, size L, thick version. Main is the supplier's white photo (pad) with a small embossed mark on each cuff inpainted out; images 2-4 are the supplier's use photos. The supplier's photos are shared by all six size/thickness variants and show no measurements.",
+  "photos": [
+   "/Users/varun/base/harness-amazon/work/101000035730900007/final/01.jpg",
+   "/Users/varun/base/harness-amazon/work/1010000357309/clean/bd86e7e7daf1.jpg",
+   "/Users/varun/base/harness-amazon/work/1010000357309/clean/7662c4ae7ae5.jpg",
+   "/Users/varun/base/harness-amazon/work/1010000357309/clean/993007ece6c5.jpg"
+  ],
+  "product_id": "1010000357309",
+  "state": "queued",
+  "title": "Manmiao beef tendon dishwashing gloves rubber latex gloves work laundry waterproof anti-scald rubber household kitchen labor protection",
+  "variant_id": "101000035730900007",
+  "visits": 0,
+  "weight_kg": 0.085
  }
 ]
