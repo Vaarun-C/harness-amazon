@@ -1,8 +1,12 @@
 import json
+import re
 from collections import Counter, defaultdict
 from pathlib import Path
 
-LOGS = Path.home() / ".claude/projects/-Users-varun-base-harness-amazon"
+from harness.config import ROOT
+
+# Claude Code keeps a project's logs under its path with every other character made "-" (C:\x -> C--x on Windows)
+LOGS = Path.home() / ".claude" / "projects" / re.sub(r"[^A-Za-z0-9]", "-", str(ROOT))
 # USD per million tokens, from platform.claude.com/docs/en/about-claude/pricing (21 Dec 2026)
 PRICES = {
     "claude-opus-5-5": {"input": 4, "output": 20, "cache_5m": 5, "cache_1h": 8, "cache_read": 0.2},

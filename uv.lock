@@ -445,10 +445,11 @@ wheels = [
 [[package]]
 name = "harness-amazon"
 version = "0.1.0"
-source = { virtual = "." }
+source = { editable = "." }
 dependencies = [
     { name = "boto3", extra = ["crt"] },
     { name = "ctranslate2" },
+    { name = "filelock" },
     { name = "httpx" },
     { name = "huggingface-hub" },
     { name = "jsonschema" },
@@ -472,6 +473,7 @@ dev = [
 requires-dist = [
     { name = "boto3", extras = ["crt"] },
     { name = "ctranslate2", specifier = ">=4.9.4" },
+    { name = "filelock" },
     { name = "httpx" },
     { name = "huggingface-hub", specifier = ">=2.8.0" },
     { name = "jsonschema", specifier = ">=4.26.0" },

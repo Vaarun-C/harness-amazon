@@ -1,5 +1,5 @@
 {
   "mcpServers": {
-    "bets": {"command": "sh", "args": ["-c", "cd \"$(git rev-parse --show-toplevel)\" && exec uv run python server.py"]}
+    "bets": {"command": "uv", "args": ["run", "bets-server"]}
   }
 }

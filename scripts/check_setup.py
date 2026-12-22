@@ -38,6 +38,7 @@ def modal_spend():
 
 
 checks = {
+    "UTF-8 mode": lambda: None if sys.platform != "win32" or sys.flags.utf8_mode else "run setx PYTHONUTF8 1, then reopen the terminal",
     ".env keys present": lambda: [k for k in KEYS if not os.environ.get(k)] or None,
     "Nayaglobal": lambda: nayaglobal.product(bet["product_id"]) and None,
     "Keepa": lambda: None if "tokensLeft" in httpx.get("https://api.keepa.com/token", params={"key": env("KEEPA_API_KEY")}, timeout=30).json() else "no token reply",

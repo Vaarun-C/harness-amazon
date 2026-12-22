@@ -1,8 +1,9 @@
-import fcntl
 import json
 from collections import Counter
 from contextlib import contextmanager
 from datetime import date, timedelta
+
+from filelock import FileLock
 
 from .config import ROOT
 
@@ -23,8 +24,7 @@ def save(items, path=None):
 @contextmanager
 def locked():
     # parallel batch workers share bets.json, runs/tried.json and runs/latest-cheap.json
-    with open(ROOT / ".lock", "w") as f:
-        fcntl.flock(f, fcntl.LOCK_EX)
+    with FileLock(ROOT / ".lock"):
         yield
 
 

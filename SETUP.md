@@ -1,4 +1,4 @@
-# Setting up the bets harness on another laptop
+# Setting up the bets harness on another laptop (Mac or Windows)
 
 About 20 minutes. You need the old laptop (or your password manager) for the keys in step 3.
 
@@ -19,7 +19,7 @@ must change nothing outside this laptop, except deploying the harness's Modal ap
   the Google Sheet or the tracker artifact; edit `bets.json`, `runs/` or `CLAUDE.md`; `git commit`, `git push` or
   change the git remote; create or change scheduled tasks. The only commands that reach outside this laptop are
   step 4's `setup_modal.py` and the read-only checks in step 6.
-- **Install only what step 1 lists** (with Homebrew). No other packages, globally or in the project: `uv sync`
+- **Install only what step 1 lists** (with Homebrew on a Mac, winget on Windows). No other packages, globally or in the project: `uv sync`
   installs the project's own.
 - When step 6 shows all OK, setup is done: say so, and stop. Selling work starts only when the person asks, and
   then follows `CLAUDE.md` (it begins with `run_options`).
@@ -31,6 +31,14 @@ must change nothing outside this laptop, except deploying the harness's Modal ap
   artifact and the Google Sheets connector all come with the account.
 - **AWS CLI** (`brew install awscli`), for uploading listing images to S3.
 
+On **Windows**, in PowerShell, instead:
+```powershell
+winget install Git.Git GitHub.cli astral-sh.uv Amazon.AWSCLI
+setx PYTHONUTF8 1   # Python reads and writes the harness's files (Chinese text) as UTF-8
+```
+Then close and reopen the terminal, `gh auth login`, and install Claude Code (it uses the Git Bash that Git brings).
+Run the commands below in PowerShell; `~/base` is `$HOME\base` there.
+
 ## 2. Get the code
 ```sh
 mkdir -p ~/base && cd ~/base
@@ -40,7 +48,7 @@ uv sync
 ```
 
 ## 3. Copy the keys
-Copy `.env` from the old laptop (`~/base/harness-amazon/.env`) by AirDrop or your password manager, never by
+Copy `.env` from the old laptop (`~/base/harness-amazon/.env`, also on Windows) by AirDrop or your password manager, never by
 email, chat or git. It is git-ignored. It holds:
 
 | Key | What it is |
@@ -68,7 +76,7 @@ email, chat or git. It is git-ignored. It holds:
 ```sh
 cd ~/base/harness-amazon && claude
 ```
-- Approve the `bets` MCP server when asked (`.mcp.json` starts it with `uv run python server.py`).
+- Approve the `bets` MCP server when asked (`.mcp.json` starts it with `uv run bets-server`).
 - In claude.ai's connector settings, the **Google Sheets** connector must be connected (it refreshes the tracker).
 - `CLAUDE.md` holds the whole process; the first harness call of every session is `run_options` (source, Modal
   spend under $30, destination).
@@ -79,7 +87,7 @@ uv run pytest -q                                   # all tests pass, no network 
 uv run python scripts/check_setup.py               # read-only: keys, Nayaglobal, Keepa, Amazon, S3, Modal
 ```
 `check_setup.py` changes nothing and prints no key, only OK or FAIL per service. Every line should be OK. A FAIL on
-Modal apps means step 4's `setup_modal.py` wasn't run on this account. A FAIL on a key means it's missing or wrong in
+Modal apps means step 4's `setup_modal.py` wasn't run on this account. A FAIL on UTF-8 mode (Windows only) means `setx PYTHONUTF8 1` wasn't run or the terminal wasn't reopened. A FAIL on a key means it's missing or wrong in
 `.env`: the person fixes it (step 3), then run the check again.
 
 ## What you don't need to copy
