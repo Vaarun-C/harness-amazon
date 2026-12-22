@@ -2,8 +2,12 @@
 import json
 import logging
 import os
+import sys
+from pathlib import Path
 
 import httpx
+
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent))  # run as a script, harness/ is one level up
 
 from harness import amazon, judge, nayaglobal, run
 from harness.config import ROOT, env
