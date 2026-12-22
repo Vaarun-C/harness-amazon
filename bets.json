@@ -9408,6 +9408,7 @@
  },
  {
   "asp": 638,
+  "brand": "BlueSailor",
   "cancels": 0,
   "category": "Storage Furniture",
   "checks": [
@@ -9417,19 +9418,9 @@
   "history": [],
   "kg": 0.06,
   "kind": "new",
-  "last_errors": [
-   {
-    "attributeNames": [
-     "net_content_count"
-    ],
-    "categories": [
-     "MISSING_ATTRIBUTE"
-    ],
-    "code": "90220",
-    "message": "'Net Content Count Unit' is required but missing.",
-    "severity": "ERROR"
-   }
-  ],
+  "last_errors": [],
+  "listed_title": "BlueSailor Rubber Dishwashing Gloves | Yellow Household Cleaning Gloves with Ribbed Fingers | Standard Pair | Size S (Small)",
+  "live_on": "2026-12-22",
   "n": 182,
   "notes": "Term dishwashing gloves (Keepa, 22 Dec 2026): 20 sellers, 28,700/month, best rank 6, median Rs 168; our ASPs Rs 638-723 sit above competitors, kind sells far above 500/month.",
   "orders": 0,
@@ -9441,7 +9432,8 @@
    "/Users/varun/base/harness-amazon/work/1010000357309/clean/993007ece6c5.jpg"
   ],
   "product_id": "1010000357309",
-  "state": "queued",
+  "sku": "101000035730900002",
+  "state": "live",
   "title": "Manmiao beef tendon dishwashing gloves rubber latex gloves work laundry waterproof anti-scald rubber household kitchen labor protection",
   "variant_id": "101000035730900002",
   "visits": 0,
@@ -9449,6 +9441,7 @@
  },
  {
   "asp": 638,
+  "brand": "BlueSailor",
   "cancels": 0,
   "category": "Storage Furniture",
   "checks": [
@@ -9458,19 +9451,9 @@
   "history": [],
   "kg": 0.06,
   "kind": "new",
-  "last_errors": [
-   {
-    "attributeNames": [
-     "net_content_count"
-    ],
-    "categories": [
-     "MISSING_ATTRIBUTE"
-    ],
-    "code": "90220",
-    "message": "'Net Content Count Unit' is required but missing.",
-    "severity": "ERROR"
-   }
-  ],
+  "last_errors": [],
+  "listed_title": "BlueSailor Rubber Dishwashing Gloves | Yellow Household Cleaning Gloves with Ribbed Fingers | Standard Pair | Size M (Medium)",
+  "live_on": "2026-12-22",
   "n": 183,
   "notes": "Term dishwashing gloves (Keepa, 22 Dec 2026): 20 sellers, 28,700/month, best rank 6, median Rs 168; our ASPs Rs 638-723 sit above competitors, kind sells far above 500/month.",
   "orders": 0,
@@ -9482,7 +9465,8 @@
    "/Users/varun/base/harness-amazon/work/1010000357309/clean/993007ece6c5.jpg"
   ],
   "product_id": "1010000357309",
-  "state": "queued",
+  "sku": "101000035730900003",
+  "state": "live",
   "title": "Manmiao beef tendon dishwashing gloves rubber latex gloves work laundry waterproof anti-scald rubber household kitchen labor protection",
   "variant_id": "101000035730900003",
   "visits": 0,
@@ -9490,6 +9474,7 @@
  },
  {
   "asp": 638,
+  "brand": "BlueSailor",
   "cancels": 0,
   "category": "Storage Furniture",
   "checks": [
@@ -9499,19 +9484,9 @@
   "history": [],
   "kg": 0.06,
   "kind": "new",
-  "last_errors": [
-   {
-    "attributeNames": [
-     "net_content_count"
-    ],
-    "categories": [
-     "MISSING_ATTRIBUTE"
-    ],
-    "code": "90220",
-    "message": "'Net Content Count Unit' is required but missing.",
-    "severity": "ERROR"
-   }
-  ],
+  "last_errors": [],
+  "listed_title": "BlueSailor Rubber Dishwashing Gloves | Yellow Household Cleaning Gloves with Ribbed Fingers | Standard Pair | Size L (Large)",
+  "live_on": "2026-12-22",
   "n": 184,
   "notes": "Term dishwashing gloves (Keepa, 22 Dec 2026): 20 sellers, 28,700/month, best rank 6, median Rs 168; our ASPs Rs 638-723 sit above competitors, kind sells far above 500/month.",
   "orders": 0,
@@ -9523,7 +9498,8 @@
    "/Users/varun/base/harness-amazon/work/1010000357309/clean/993007ece6c5.jpg"
   ],
   "product_id": "1010000357309",
-  "state": "queued",
+  "sku": "101000035730900004",
+  "state": "live",
   "title": "Manmiao beef tendon dishwashing gloves rubber latex gloves work laundry waterproof anti-scald rubber household kitchen labor protection",
   "variant_id": "101000035730900004",
   "visits": 0,
@@ -9531,6 +9507,7 @@
  },
  {
   "asp": 723,
+  "brand": "BlueSailor",
   "cancels": 0,
   "category": "Storage Furniture",
   "checks": [
@@ -9540,19 +9517,9 @@
   "history": [],
   "kg": 0.085,
   "kind": "new",
-  "last_errors": [
-   {
-    "attributeNames": [
-     "net_content_count"
-    ],
-    "categories": [
-     "MISSING_ATTRIBUTE"
-    ],
-    "code": "90220",
-    "message": "'Net Content Count Unit' is required but missing.",
-    "severity": "ERROR"
-   }
-  ],
+  "last_errors": [],
+  "listed_title": "BlueSailor Rubber Dishwashing Gloves | Yellow Household Cleaning Gloves with Ribbed Fingers | Thickened Pair | Size S (Small)",
+  "live_on": "2026-12-22",
   "n": 185,
   "notes": "Term dishwashing gloves (Keepa, 22 Dec 2026): 20 sellers, 28,700/month, best rank 6, median Rs 168; our ASPs Rs 638-723 sit above competitors, kind sells far above 500/month.",
   "orders": 0,
@@ -9564,7 +9531,8 @@
    "/Users/varun/base/harness-amazon/work/1010000357309/clean/993007ece6c5.jpg"
   ],
   "product_id": "1010000357309",
-  "state": "queued",
+  "sku": "101000035730900005",
+  "state": "live",
   "title": "Manmiao beef tendon dishwashing gloves rubber latex gloves work laundry waterproof anti-scald rubber household kitchen labor protection",
   "variant_id": "101000035730900005",
   "visits": 0,
@@ -9572,6 +9540,7 @@
  },
  {
   "asp": 723,
+  "brand": "BlueSailor",
   "cancels": 0,
   "category": "Storage Furniture",
   "checks": [
@@ -9581,19 +9550,9 @@
   "history": [],
   "kg": 0.085,
   "kind": "new",
-  "last_errors": [
-   {
-    "attributeNames": [
-     "net_content_count"
-    ],
-    "categories": [
-     "MISSING_ATTRIBUTE"
-    ],
-    "code": "90220",
-    "message": "'Net Content Count Unit' is required but missing.",
-    "severity": "ERROR"
-   }
-  ],
+  "last_errors": [],
+  "listed_title": "BlueSailor Rubber Dishwashing Gloves | Yellow Household Cleaning Gloves with Ribbed Fingers | Thickened Pair | Size M (Medium)",
+  "live_on": "2026-12-22",
   "n": 186,
   "notes": "Term dishwashing gloves (Keepa, 22 Dec 2026): 20 sellers, 28,700/month, best rank 6, median Rs 168; our ASPs Rs 638-723 sit above competitors, kind sells far above 500/month.",
   "orders": 0,
@@ -9605,7 +9564,8 @@
    "/Users/varun/base/harness-amazon/work/1010000357309/clean/993007ece6c5.jpg"
   ],
   "product_id": "1010000357309",
-  "state": "queued",
+  "sku": "101000035730900006",
+  "state": "live",
   "title": "Manmiao beef tendon dishwashing gloves rubber latex gloves work laundry waterproof anti-scald rubber household kitchen labor protection",
   "variant_id": "101000035730900006",
   "visits": 0,
@@ -9613,6 +9573,7 @@
  },
  {
   "asp": 723,
+  "brand": "BlueSailor",
   "cancels": 0,
   "category": "Storage Furniture",
   "checks": [
@@ -9622,19 +9583,9 @@
   "history": [],
   "kg": 0.085,
   "kind": "new",
-  "last_errors": [
-   {
-    "attributeNames": [
-     "net_content_count"
-    ],
-    "categories": [
-     "MISSING_ATTRIBUTE"
-    ],
-    "code": "90220",
-    "message": "'Net Content Count Unit' is required but missing.",
-    "severity": "ERROR"
-   }
-  ],
+  "last_errors": [],
+  "listed_title": "BlueSailor Rubber Dishwashing Gloves | Yellow Household Cleaning Gloves with Ribbed Fingers | Thickened Pair | Size L (Large)",
+  "live_on": "2026-12-22",
   "n": 187,
   "notes": "Term dishwashing gloves (Keepa, 22 Dec 2026): 20 sellers, 28,700/month, best rank 6, median Rs 168; our ASPs Rs 638-723 sit above competitors, kind sells far above 500/month.",
   "orders": 0,
@@ -9646,7 +9597,8 @@
    "/Users/varun/base/harness-amazon/work/1010000357309/clean/993007ece6c5.jpg"
   ],
   "product_id": "1010000357309",
-  "state": "queued",
+  "sku": "101000035730900007",
+  "state": "live",
   "title": "Manmiao beef tendon dishwashing gloves rubber latex gloves work laundry waterproof anti-scald rubber household kitchen labor protection",
   "variant_id": "101000035730900007",
   "visits": 0,
@@ -9654,6 +9606,7 @@
  },
  {
   "asp": 718,
+  "brand": "BlueSailor",
   "cancels": 0,
   "category": "Food Service Equipment & Supplies",
   "checks": [
@@ -9663,6 +9616,9 @@
   "history": [],
   "kg": 0.06,
   "kind": "new",
+  "last_errors": [],
+  "listed_title": "BlueSailor Silicone Egg Ring | Red Round Egg Mold for Frying Eggs and Pancakes | Non Stick Omelette Shaper with Folding Handle | 10.5 cm",
+  "live_on": "2026-12-22",
   "n": 188,
   "notes": "Term egg poacher (Keepa, 22 Dec 2026): 20 sellers, 46,300/month, best rank 28, median Rs 429; our ASP Rs 718 is above the median but the kind sells far above 500/month.",
   "orders": 0,
@@ -9675,7 +9631,8 @@
    "/Users/varun/base/harness-amazon/work/101000059116500005/box.jpg"
   ],
   "product_id": "1010000591165",
-  "state": "queued",
+  "sku": "101000059116500005",
+  "state": "live",
   "title": "Tianlin Thickeneded Silicone Omelette Round Silicone Omelette Ring Ring Pancake Mold Poached Egg Baking Mold High Temperature Resistance",
   "variant_id": "101000059116500005",
   "visits": 0,
@@ -9774,6 +9731,7 @@
  },
  {
   "asp": 562,
+  "brand": "BlueSailor",
   "cancels": 0,
   "category": null,
   "checks": [
@@ -9785,6 +9743,9 @@
   "history": [],
   "kg": 0.05,
   "kind": "new",
+  "last_errors": [],
+  "listed_title": "BlueSailor Light Purple 3D Brick Wall Sticker | Self-Adhesive PE Foam Wallpaper Panel | 77 x 70 cm, 4.5 mm Thick | for Bedroom and Living Room",
+  "live_on": "2026-12-22",
   "n": 192,
   "notes": "Keepa '3D brick wall sticker' 22 Dec 2026: 20 sellers, about 2,550 units/month, best rank 36, prices Rs 86-499 (PE foam brick sheets Rs 86-396, one wood-look panel Rs 1,299). Ours are Rs 562 (sheet), Rs 789 (3 m roll) and Rs 1,739 (10 m roll): above the field, but the kind sells far over 500/month and pastel, red and blue brick colours are offered by few sellers.",
   "orders": 0,
@@ -9796,7 +9757,8 @@
    "/Users/varun/base/harness-amazon/work/101000044618300003/box.jpg"
   ],
   "product_id": "1010000446183",
-  "state": "queued",
+  "sku": "101000044618300003",
+  "state": "live",
   "title": "Factory Direct Sales 3D Stereo Wall Stickers Self-Adhesive Waterproof and Anti-Collision Small Size Brick Pattern Wallpaper Wallpaper Cross-",
   "variant_id": "101000044618300003",
   "visits": 0,
@@ -9804,6 +9766,7 @@
  },
  {
   "asp": 562,
+  "brand": "BlueSailor",
   "cancels": 0,
   "category": null,
   "checks": [
@@ -9815,6 +9778,9 @@
   "history": [],
   "kg": 0.05,
   "kind": "new",
+  "last_errors": [],
+  "listed_title": "BlueSailor Red 3D Brick Wall Sticker | Self-Adhesive PE Foam Wallpaper Panel | 77 x 70 cm, 4.5 mm Thick | for Bedroom and Living Room",
+  "live_on": "2026-12-22",
   "n": 193,
   "notes": "Keepa '3D brick wall sticker' 22 Dec 2026: 20 sellers, about 2,550 units/month, best rank 36, prices Rs 86-499 (PE foam brick sheets Rs 86-396, one wood-look panel Rs 1,299). Ours are Rs 562 (sheet), Rs 789 (3 m roll) and Rs 1,739 (10 m roll): above the field, but the kind sells far over 500/month and pastel, red and blue brick colours are offered by few sellers.",
   "orders": 0,
@@ -9826,7 +9792,8 @@
    "/Users/varun/base/harness-amazon/work/101000044618300004/box.jpg"
   ],
   "product_id": "1010000446183",
-  "state": "queued",
+  "sku": "101000044618300004",
+  "state": "live",
   "title": "Factory Direct Sales 3D Stereo Wall Stickers Self-Adhesive Waterproof and Anti-Collision Small Size Brick Pattern Wallpaper Wallpaper Cross-",
   "variant_id": "101000044618300004",
   "visits": 0,
@@ -9894,6 +9861,7 @@
  },
  {
   "asp": 562,
+  "brand": "BlueSailor",
   "cancels": 0,
   "category": null,
   "checks": [
@@ -9905,6 +9873,9 @@
   "history": [],
   "kg": 0.05,
   "kind": "new",
+  "last_errors": [],
+  "listed_title": "BlueSailor White 3D Brick Wall Sticker | Self-Adhesive PE Foam Wallpaper Panel | 77 x 70 cm, 4.5 mm Thick | for Bedroom and Living Room",
+  "live_on": "2026-12-22",
   "n": 196,
   "notes": "Keepa '3D brick wall sticker' 22 Dec 2026: 20 sellers, about 2,550 units/month, best rank 36, prices Rs 86-499 (PE foam brick sheets Rs 86-396, one wood-look panel Rs 1,299). Ours are Rs 562 (sheet), Rs 789 (3 m roll) and Rs 1,739 (10 m roll): above the field, but the kind sells far over 500/month and pastel, red and blue brick colours are offered by few sellers.",
   "orders": 0,
@@ -9917,7 +9888,8 @@
    "/Users/varun/base/harness-amazon/work/101000044618300007/box.jpg"
   ],
   "product_id": "1010000446183",
-  "state": "queued",
+  "sku": "101000044618300007",
+  "state": "live",
   "title": "Factory Direct Sales 3D Stereo Wall Stickers Self-Adhesive Waterproof and Anti-Collision Small Size Brick Pattern Wallpaper Wallpaper Cross-",
   "variant_id": "101000044618300007",
   "visits": 0,
