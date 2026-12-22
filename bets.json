@@ -9699,8 +9699,9 @@
    "/Users/varun/base/harness-amazon/work/101000044618300001/box.jpg"
   ],
   "product_id": "1010000446183",
+  "reason": "off sale (stock 0), Varun's call 22 Dec 2026: priced over the Rs 3,000 cap at its real weight (~1.5 kg)",
   "sku": "101000044618300001",
-  "state": "live",
+  "state": "failed",
   "title": "Factory Direct Sales 3D Stereo Wall Stickers Self-Adhesive Waterproof and Anti-Collision Small Size Brick Pattern Wallpaper Wallpaper Cross-",
   "variant_id": "101000044618300001",
   "visits": 0,

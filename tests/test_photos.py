@@ -19,6 +19,7 @@ def _setup(monkeypatch, pieces):
     monkeypatch.setattr(images, "product_mask", lambda im: np.asarray(im)[:, :, 0] - np.asarray(im)[:, :, 1].astype(int) > 100)
     monkeypatch.setattr(photos, "upscale", lambda paths: None)
     monkeypatch.setattr(chinese, "prefetch", lambda paths: None)
+    monkeypatch.setattr(images, "prefetch_masks", lambda paths: None)
     monkeypatch.setattr(translate, "english", lambda texts: {t: "free shipping" for t in texts})
 
 

@@ -43,8 +43,12 @@ def variants(product_id):
     return [{**v, **shared} for v in p["variants"]]
 
 
-def still_there(product_id, variant_id):
+def current(product_id, variant_id):
     try:
-        return any(v["id"] == variant_id for v in product(product_id)["variants"])
+        return next((v for v in product(product_id)["variants"] if v["id"] == variant_id), None)
     except Gone:
-        return False
+        return None
+
+
+def still_there(product_id, variant_id):
+    return current(product_id, variant_id) is not None

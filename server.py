@@ -8,7 +8,7 @@ from datetime import date, timedelta
 
 from mcp.server.mcpserver import MCPServer
 
-from harness import amazon, bets, chinese, drawn, funnel, images, judge, keepa, nayaglobal, photos, translate, usage, rules as rulebook
+from harness import amazon, bets, chinese, drawn, funnel, images, judge, keepa, nayaglobal, photos, price, translate, usage, rules as rulebook
 from harness.config import ROOT
 
 logging.getLogger("httpx").setLevel(logging.WARNING)  # request URLs carry the Keepa key
@@ -241,13 +241,19 @@ def list_bet(variant_id: str, draft: dict) -> dict:
     issues = images.qa_main(bet["photos"][0])
     if issues:
         return {"refused": "main image: " + ", ".join(issues)}
-    if not nayaglobal.still_there(bet["product_id"], variant_id):
+    supplied = nayaglobal.current(bet["product_id"], variant_id)
+    if not supplied:
         with bets.edit() as items:
             bets.update(items, variant_id, state="failed", reason="gone from Nayaglobal")
         return {"state": "failed", "reason": "gone from Nayaglobal"}
     draft.setdefault("weight_g", round((bet.get("weight_kg") or bet["kg"]) * 1000))
+    # the draft's weight is a checked figure: reprice with it, since Nayaglobal's is often a 50 g placeholder
+    kg = round(max(bet["kg"], draft["weight_g"] / 1000), 3)
+    asp = price.asp(supplied["price"]["amount"], kg)
+    if asp >= price.MAX_ASP or kg >= price.MAX_KG:
+        return {"refused": f"Rs {asp} at {kg} kg chargeable is over the Rs {price.MAX_ASP} / {price.MAX_KG} kg caps"}
     brand = draft.get("brand") or amazon.brand({"top": bet.get("category", "")}, bet["title"])
-    attributes = amazon.listing_attributes(variant_id, draft, brand, bet["asp"], images.upload(bet["photos"]))
+    attributes = amazon.listing_attributes(variant_id, draft, brand, asp, images.upload(bet["photos"]))
     errors = amazon.errors(amazon.put_listing(variant_id, draft["product_type"], attributes, preview=True))
     if errors:
         with bets.edit() as items:
@@ -256,7 +262,7 @@ def list_bet(variant_id: str, draft: dict) -> dict:
     errors = amazon.errors(amazon.put_listing(variant_id, draft["product_type"], attributes))
     state = "failed" if errors else "live"
     with bets.edit() as items:
-        bets.update(items, variant_id, state=state, last_errors=errors, brand=brand, sku=variant_id,
+        bets.update(items, variant_id, state=state, last_errors=errors, brand=brand, sku=variant_id, asp=asp, kg=kg,
                     listed_title=draft["title"], live_on=date.today().isoformat())
     return {"state": state, "errors": errors}
 

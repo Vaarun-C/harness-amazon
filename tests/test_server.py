@@ -4,7 +4,7 @@ import json
 import pytest
 
 import server
-from harness import amazon, bets, images, keepa, nayaglobal
+from harness import amazon, bets, images, keepa, nayaglobal, price
 
 TOOLS = {"cheap_funnel", "check_bet", "candidates", "variant_photos", "photo_grid", "prep_photo", "check_main", "ai_edit",
          "save_photo_verdict", "demand", "save_demand", "rules", "product_type", "list_bet", "enhance_candidates",
@@ -21,7 +21,7 @@ def store(tmp_path, monkeypatch):
     monkeypatch.setattr(bets, "PATH", path)
     monkeypatch.setattr(server, "SNAPSHOTS", tmp_path / "snapshots")
     sent = []
-    monkeypatch.setattr(nayaglobal, "still_there", lambda p, v: True)
+    monkeypatch.setattr(nayaglobal, "current", lambda p, v: {"id": v, "price": {"amount": 1.0}})
     monkeypatch.setattr(images, "qa_main", lambda p: [])
     monkeypatch.setattr(images, "upload", lambda paths: ["https://x/" + p for p in paths])
     monkeypatch.setattr(server, "_variant", lambda vid: {"V1": {"id": "V1", "product_id": "P1", "title": "Box", "asp": 499, "kg": 0.2, "category": {}}}.get(vid))
@@ -69,7 +69,7 @@ def test_list_bet_stops_on_preview_errors(store, monkeypatch):
 
 def test_list_bet_fails_gone_variant(store, monkeypatch):
     path, _ = store
-    monkeypatch.setattr(nayaglobal, "still_there", lambda p, v: False)
+    monkeypatch.setattr(nayaglobal, "current", lambda p, v: None)
     server.save_photo_verdict("V1", ["main.jpg"], "clean")
     server.save_demand(["V1"], "big sales")
     server.list_bet("V1", DRAFT)
@@ -222,3 +222,12 @@ def test_photo_verdict_keeps_scratch_images_in_work(store, tmp_path, monkeypatch
 def test_search_check_shows_titles(monkeypatch):
     monkeypatch.setattr(server.nayaglobal, "search", lambda q, page: ([{"title": "Dog poop bag holder"}], True))
     assert server.search_check(["poop bag"]) == {"poop bag": {"results": "1+", "titles": ["Dog poop bag holder"]}}
+
+
+def test_list_bet_reprices_with_the_drafts_weight_and_refuses_over_the_cap(store):
+    path, sent = store
+    server.save_photo_verdict("V1", ["main.jpg"], "clean")
+    server.save_demand(["V1"], "sells")
+    assert "over the Rs 3000" in server.list_bet("V1", DRAFT | {"weight_g": 1500})["refused"]
+    assert server.list_bet("V1", DRAFT | {"weight_g": 400})["state"] == "live"
+    assert saved(path)[0]["kg"] == 0.4 and saved(path)[0]["asp"] == price.asp(1.0, 0.4)
