@@ -147,6 +147,13 @@ def variant_photos(variant_id: str) -> dict:
 
 
 @mcp.tool()
+def description_photos(variant_id: str) -> dict:
+    """The supplier's description images (size table, measurements, details) as one numbered sheet to look at."""
+    paths = images.description_photos(_variant(variant_id))
+    return {"photos": paths, "sheet": images.sheet(paths, out=images.WORK / variant_id / "description_sheet.jpg") if paths else None}
+
+
+@mcp.tool()
 def photo_grid(path: str) -> str:
     """Draw a labelled grid over a photo to read crop and inpaint boxes as fractions."""
     return images.grid(path)

@@ -1,5 +1,6 @@
 # Adapted from Pradyun's listing_tools (alaiy-tech/ai-native-alaiy-commerce): prep_image, grid, contact_sheet,
 # qa_mains and ai_image.
+import re
 import base64
 import hashlib
 import json
@@ -32,6 +33,15 @@ def fetch(variant):
     with ThreadPoolExecutor(8) as pool:  # one at a time took ~1.5 s a photo
         list(pool.map(get, zip(paths, [u for u in urls if u])))
     return [str(p) for p in paths]
+
+
+def description_photos(variant, limit=12):
+    """The supplier's description images (size tables, details), skipping shop banners' thumbnails."""
+    urls = [u.split("?")[0] for u in re.findall(r'src="([^"]+)"', variant.get("description") or "")
+            if "310x310" not in u and "gview" not in u][:limit]
+    folder = WORK / variant["id"] / "description"
+    folder.mkdir(parents=True, exist_ok=True)
+    return fetch({"id": f"{variant['id']}/description", "images": urls})
 
 
 def _rgb(path):

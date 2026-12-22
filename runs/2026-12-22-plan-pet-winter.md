@@ -47,3 +47,12 @@ photos), quilted vest ("sunnyday come" label on the product, shop watermark), Pi
 optionless velvet vest, jute scratching boards (61x40x9 cm: 4.4 kg by volume), SUNEAST cat corner brush (logo),
 black fleece coat (S/M only, no size table).
 Code learned: brand on photos and sizes on photos over 2 kg by volume now drop automatically; size_chart_photo tool.
+
+## Batch 3: dog sweatshirt, pet cotton coat, cat sweater (dog pajamas skipped, 250/month)
+Keepa: dog sweatshirt 1,000/month (Rs 398), pet cotton coat 4,350 (Rs 379), cat sweater 4,000 (Rs 299).
+Listed: sherpa tribal-stripe pullover 1010000021307 (bets 304-309, XS-2XL, Rs 728-1,281, size chart from the
+description table) and knitted Christmas sweaters 1010000021306 (bets 310-323, 7 designs x No. 6 / No. 10, Rs 1,809 /
+1,866 on Nayaglobal's 0.5 kg; on the table's 40-64 g they would be Rs 685 / 771: asked Varun). Pink strawberry design
+dropped (white collar blends into the background). Frog hoodie family made (COLOR/SIZE, all accepted).
+Auto-dropped: 7 variants with brand on the photos.
+Code learned: description_photos tool (size tables live in the description images).
