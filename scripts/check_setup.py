@@ -32,6 +32,11 @@ def modal_apps():
             return f"{app} not deployed in this account yet (the first photo batch deploys it)"
 
 
+def modal_spend():
+    usd = run.modal_spend()
+    return f"${usd} (limit ${run.MODAL_LIMIT_USD})", usd < run.MODAL_LIMIT_USD
+
+
 checks = {
     ".env keys present": lambda: [k for k in KEYS if not os.environ.get(k)] or None,
     "Nayaglobal": lambda: nayaglobal.product(bet["product_id"]) and None,
@@ -39,12 +44,13 @@ checks = {
     "Amazon SP-API (eshwar)": lambda: None if amazon.listing(judge.sku(bet)).get("summaries") else "listing not readable",
     "S3 image bucket": s3,
     "Modal apps": modal_apps,
-    "Modal spend this month": lambda: f"${run.modal_spend()} (limit ${run.MODAL_LIMIT_USD})",
+    "Modal spend this month": modal_spend,
 }
 for name, check in checks.items():
     try:
         result = check()
-        label = "OK  " if not result or name.startswith("Modal spend") else "NOTE" if name == "Modal apps" else "FAIL"
+        result, ok = result if isinstance(result, tuple) else (result, not result)
+        label = "OK  " if ok else "NOTE" if name == "Modal apps" else "FAIL"
         print(f"{label} {name}{': ' + str(result) if result else ''}")
     except Exception as e:
         print(f"FAIL {name}: {type(e).__name__}")
