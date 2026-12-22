@@ -38,6 +38,16 @@ def candidates(start: int = 0, count: int = 50) -> list[dict]:
 
 
 @mcp.tool()
+def search_check(terms: list[str]) -> dict:
+    """Page 1 of Nayaglobal's results per term: how many and their titles, to see a term finds the right kind of product before next_batch."""
+    out = {}
+    for t in terms:
+        rows, more = nayaglobal.search(t, 1)
+        out[t] = {"results": f"{len(rows)}{'+' if more else ''}", "titles": [r["title"][:90] for r in rows[:25]]}
+    return out
+
+
+@mcp.tool()
 def next_batch(queries: list[str], size: int = 50, min_monthly: int = 1000) -> dict:
     """Check each search term's Amazon.in demand with Keepa and skip terms selling under min_monthly a month; share
     size across the rest; fetch the next untried Nayaglobal variants, price and filter them (fewer than 3 photos

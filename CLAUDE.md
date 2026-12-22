@@ -18,6 +18,8 @@ orders, cancels and the notes saying why we bet. Don't guess numbers; they come 
 ## A selection run (always end with 500 or more viable bets, never fewer)
 1. Pick a category and its search terms; write why in `runs/<date>-plan.md`. One term per kind of product
    ("car cleaning brush", not "car accessories"), kinds that sell big on Amazon.in.
+   `search_check(terms)` first: drop a term whose titles are mostly other kinds of product (Nayaglobal's search is
+   loose) or that finds only a handful; try a more specific wording instead.
 2. `next_batch(terms, 50)`: the script checks each term with Keepa first and skips terms selling under `min_monthly`
    (1,000) a month (`terms` and `skipped` say why), shares the 50 across the rest, skips every variant in
    `runs/tried.json`, fetches the next ones, prices them (a size in the options like "55*15*28" counts for weight),

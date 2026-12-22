@@ -9,7 +9,7 @@ from harness import amazon, bets, images, keepa, nayaglobal
 TOOLS = {"cheap_funnel", "check_bet", "candidates", "variant_photos", "photo_grid", "prep_photo", "check_main", "ai_edit",
          "save_photo_verdict", "demand", "save_demand", "rules", "product_type", "list_bet", "enhance_candidates",
          "enhance_bet", "bets_find", "bets_summary", "claude_usage", "next_batch", "size_photo", "box_photo", "features_photo",
-         "required_attributes"}
+         "required_attributes", "search_check"}
 
 DRAFT = {"title": "BlueSailor Box", "bullets": ["a"] * 5, "description": "d" * 1000, "keywords": "k", "hsn": "1",
          "weight_g": 100, "product_type": "HOME"}
@@ -217,3 +217,8 @@ def test_photo_verdict_keeps_scratch_images_in_work(store, tmp_path, monkeypatch
     server.save_photo_verdict("V1", [str(scratch)], "ok")
     [kept] = bets.load()[0]["photos"]
     assert kept == str(tmp_path / "work" / "V1" / "final" / "01.jpg") and open(kept, "rb").read() == b"jpg"
+
+
+def test_search_check_shows_titles(monkeypatch):
+    monkeypatch.setattr(server.nayaglobal, "search", lambda q, page: ([{"title": "Dog poop bag holder"}], True))
+    assert server.search_check(["poop bag"]) == {"poop bag": {"results": "1+", "titles": ["Dog poop bag holder"]}}
