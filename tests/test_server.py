@@ -9,7 +9,7 @@ from harness import amazon, bets, images, keepa, nayaglobal, price
 TOOLS = {"cheap_funnel", "check_bet", "candidates", "variant_photos", "photo_grid", "prep_photo", "check_main", "ai_edit",
          "save_photo_verdict", "demand", "save_demand", "rules", "product_type", "list_bet", "enhance_candidates",
          "enhance_bet", "bets_find", "bets_summary", "claude_usage", "next_batch", "size_photo", "box_photo", "features_photo",
-         "required_attributes", "search_check"}
+         "required_attributes", "search_check", "revert_price"}
 
 DRAFT = {"title": "BlueSailor Box", "bullets": ["a"] * 5, "description": "d" * 1000, "keywords": "k", "hsn": "1",
          "weight_g": 100, "product_type": "HOME"}
@@ -230,4 +230,19 @@ def test_list_bet_reprices_with_the_drafts_weight_and_refuses_over_the_cap(store
     server.save_demand(["V1"], "sells")
     assert "over the Rs 3000" in server.list_bet("V1", DRAFT | {"weight_g": 1500})["refused"]
     assert server.list_bet("V1", DRAFT | {"weight_g": 400})["state"] == "live"
-    assert saved(path)[0]["kg"] == 0.4 and saved(path)[0]["asp"] == price.asp(1.0, 0.4)
+    bet = saved(path)[0]
+    assert (bet["kg"], bet["asp"], bet["supplier_kg"], bet["supplier_asp"]) == (0.4, price.asp(1.0, 0.4), 0.2, price.asp(1.0, 0.2))
+
+
+def test_revert_price_goes_back_to_nayaglobals_weight(store, monkeypatch):
+    path, sent = store
+    patched = []
+    monkeypatch.setattr(amazon, "patch_listing", lambda sku, pt, patches, preview=False: patched.append((pt, patches)) or {"status": "ACCEPTED", "issues": []})
+    server.save_photo_verdict("V1", ["main.jpg"], "clean")
+    server.save_demand(["V1"], "sells")
+    server.list_bet("V1", DRAFT | {"weight_g": 400})
+    n = saved(path)[0]["n"]
+    assert server.revert_price([n]) == [{"bet": n, "asp": price.asp(1.0, 0.2)}]
+    assert patched[0][0] == "HOME" and patched[0][1][0]["value"][0]["our_price"][0]["schedule"][0]["value_with_tax"] == price.asp(1.0, 0.2)
+    assert saved(path)[0]["kg"] == 0.2 and "Nayaglobal" in saved(path)[0]["checks"][-1]
+    assert "no price override" in server.revert_price([n + 1])[0]["refused"]

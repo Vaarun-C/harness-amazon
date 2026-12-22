@@ -30,6 +30,9 @@
   .bt-bar { display: flex; gap: var(--cds-gap-sm); align-items: center; flex-wrap: wrap; margin-bottom: var(--cds-gap-sm); }
   .bt-empty { color: var(--color-fg-muted); margin: 0; }
   .bt-error { color: var(--color-bad); margin: 0; }
+  .bt-btn { font: inherit; font-size: var(--cds-font-size-caption); color: var(--color-fg); background: var(--color-panel); border: 1px solid var(--color-border-line); border-radius: var(--cds-radius); padding: 2px var(--cds-pad-sm); cursor: pointer; white-space: nowrap; }
+  .bt-btn:hover { border-color: var(--color-fg-muted); }
+  .bt-btn:disabled { opacity: 0.5; cursor: default; }
 </style>
 
 <div class="bt">
@@ -90,6 +93,24 @@
       </table>
     </div>
     <p class="bt-empty" data-draw="checkEmpty">—</p>
+  </section>
+
+  <section class="bt-card" id="price-overrides">
+    <h2 class="bt-h">Prices Claude changed</h2>
+    <p class="bt-label">Nayaglobal's weight looked wrong (often a 50 g placeholder), so Claude priced these on its own estimate. Press "Use Nayaglobal weight" to put a listing back on the supplier's weight and price; the harness applies it on Amazon at its next run.</p>
+    <div class="bt-scroll">
+      <table class="bt-table" data-source="bets" data-row-key="bet">
+        <thead><tr>
+          <th data-field="bet">Bet</th><th data-field="title">Product</th>
+          <th data-field="nayaglobal_kg" class="bt-num">Nayaglobal kg</th><th data-field="kg" class="bt-num">Claude's kg</th>
+          <th data-field="nayaglobal_asp" class="bt-num">Nayaglobal price ₹</th><th data-field="asp" class="bt-num">Our price ₹</th>
+          <th>Revert</th>
+        </tr></thead>
+        <tbody data-draw="overrideRows"></tbody>
+      </table>
+    </div>
+    <p class="bt-empty" data-draw="overrideEmpty">—</p>
+    <p class="bt-error" id="revert-unsaved" hidden>That wasn't saved: only editors of this page can ask for a revert.</p>
   </section>
 
   <section class="bt-card" id="flagged-bets">
@@ -194,7 +215,7 @@
   };
   dash.loader('bets', {
     description: 'Turns the Sheet\'s rows of cells into one row per bet, using the header row for names; number columns become numbers.',
-    fn: sheetRows(['bet', 'asp', 'days_live', 'visits', 'orders', 'cancels']),
+    fn: sheetRows(['bet', 'asp', 'days_live', 'visits', 'orders', 'cancels', 'kg', 'nayaglobal_kg', 'nayaglobal_asp']),
   });
   dash.loader('usage', {
     description: 'Turns the Sheet\'s usage tab into one row per day, using the header row for names; number columns become numbers.',
@@ -353,6 +374,45 @@
     const any = d.status === 'ok' && d.data.some((b) => b.checks);
     el.className = d.status === 'error' ? 'bt-error' : 'bt-empty';
     el.textContent = d.status === 'error' ? 'This table could not load the bets file.' : any ? '' : d.status === 'ok' ? 'Nothing to check.' : '—';
+  });
+
+  BT.askRevert = async (b, btn) => {
+    btn.disabled = true;
+    let saved = true;
+    try {
+      const db = await claude.use('db');
+      if (!db) throw new Error('no store');
+      await db.doc('data/price_reverts/' + b.bet).set({ bet: b.bet, asked_at: new Date().toISOString() });
+    } catch { saved = false; btn.disabled = false; }
+    document.querySelectorAll('#revert-unsaved').forEach((p) => { p.hidden = saved; });
+  };
+  const overridden = () => BT.rows().filter((b) => b.nayaglobal_kg != null && b.nayaglobal_asp != null);
+  dash.draw('overrideRows', (el) => {
+    el.replaceChildren();
+    const r = dash.data('reverts');
+    const asked = new Map((r.status === 'ok' ? r.data : []).filter((x) => !x.done).map((x) => [String(x.id), x]));
+    overridden().forEach((b) => {
+      const tr = document.createElement('tr'); tr.dataset.key = String(b.bet);
+      BT.cell(tr, '#' + b.bet); BT.titleCell(tr, b);
+      BT.cell(tr, BT.num(b.nayaglobal_kg), 'bt-num'); BT.cell(tr, BT.num(b.kg), 'bt-num');
+      BT.cell(tr, BT.num(b.nayaglobal_asp), 'bt-num'); BT.cell(tr, BT.num(b.asp), 'bt-num');
+      const c = BT.cell(tr, '');
+      const req = asked.get(String(b.bet));
+      if (b.kg === b.nayaglobal_kg) c.textContent = 'Back on Nayaglobal\'s weight';
+      else if (req) c.textContent = 'Asked ' + String(req.asked_at || '').slice(0, 10) + ', applies at the next harness run';
+      else {
+        const btn = document.createElement('button');
+        btn.type = 'button'; btn.className = 'bt-btn'; btn.textContent = 'Use Nayaglobal weight';
+        btn.addEventListener('click', () => BT.askRevert(b, btn));
+        c.appendChild(btn);
+      }
+      el.appendChild(tr);
+    });
+  });
+  dash.draw('overrideEmpty', (el) => {
+    const d = dash.data('bets');
+    el.className = d.status === 'error' ? 'bt-error' : 'bt-empty';
+    el.textContent = d.status === 'error' ? 'This table could not load the bets file.' : overridden().length ? '' : d.status === 'ok' ? 'Claude has not changed any prices.' : '—';
   });
 
   dash.draw('flaggedRows', (el) => {

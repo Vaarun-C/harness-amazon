@@ -250,6 +250,8 @@ def list_bet(variant_id: str, draft: dict) -> dict:
     # the draft's weight is a checked figure: reprice with it, since Nayaglobal's is often a 50 g placeholder
     kg = round(max(bet["kg"], draft["weight_g"] / 1000), 3)
     asp = price.asp(supplied["price"]["amount"], kg)
+    # the tracker shows this override and lets Varun go back to Nayaglobal's figure (revert_price)
+    override = {"supplier_kg": bet["kg"], "supplier_asp": price.asp(supplied["price"]["amount"], bet["kg"])} if kg > bet["kg"] else {}
     if asp >= price.MAX_ASP or kg >= price.MAX_KG:
         return {"refused": f"Rs {asp} at {kg} kg chargeable is over the Rs {price.MAX_ASP} / {price.MAX_KG} kg caps"}
     brand = draft.get("brand") or amazon.brand({"top": bet.get("category", "")}, bet["title"])
@@ -262,9 +264,35 @@ def list_bet(variant_id: str, draft: dict) -> dict:
     errors = amazon.errors(amazon.put_listing(variant_id, draft["product_type"], attributes))
     state = "failed" if errors else "live"
     with bets.edit() as items:
-        bets.update(items, variant_id, state=state, last_errors=errors, brand=brand, sku=variant_id, asp=asp, kg=kg,
+        bets.update(items, variant_id, state=state, last_errors=errors, brand=brand, sku=variant_id, asp=asp, kg=kg, product_type=draft["product_type"], **override,
                     listed_title=draft["title"], live_on=date.today().isoformat())
     return {"state": state, "errors": errors}
+
+
+@mcp.tool()
+def revert_price(bets_numbers: list[int]) -> list[dict]:
+    """Put live bets back on the price from Nayaglobal's own weight, undoing a weight Claude estimated (Varun asks for
+    this from the tracker's "Prices Claude changed" table)."""
+    out = []
+    for n in bets_numbers:
+        bet = next((b for b in bets.load() if b["n"] == n), None)
+        if not bet or not bet.get("supplier_kg"):
+            out.append({"bet": n, "refused": "no price override to undo"})
+            continue
+        supplied = nayaglobal.current(bet["product_id"], bet["variant_id"])
+        asp = price.asp(supplied["price"]["amount"], bet["supplier_kg"]) if supplied else bet["supplier_asp"]
+        ptype = bet.get("product_type") or ((amazon.listing(bet["sku"]) or {}).get("summaries") or [{}])[0].get("productType")
+        offer = amazon.offer_attributes(asp)["purchasable_offer"]
+        errors = amazon.errors(amazon.patch_listing(bet["sku"], ptype, [{"op": "replace", "path": "/attributes/purchasable_offer", "value": offer}]))
+        if errors:
+            out.append({"bet": n, "errors": errors})
+            continue
+        with bets.edit() as items:
+            cur = next(b for b in items if b["n"] == n)
+            bets.update(items, cur["variant_id"], asp=asp, kg=cur["supplier_kg"], reverted_on=date.today().isoformat(),
+                        checks=cur.get("checks", []) + [f"Varun put the price back on Nayaglobal's {cur['supplier_kg']} kg: Rs {asp}"])
+        out.append({"bet": n, "asp": asp})
+    return out
 
 
 @mcp.tool()

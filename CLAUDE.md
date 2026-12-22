@@ -79,7 +79,11 @@ Dashboard artifact https://claude.ai/artifact/AZf9YBjBQYTjq1SJSpwgK9 (slug 4d718
 Its page source is `tracker-page/index.html` (stored in the artifact as `files/index.html`). It reads the Google Sheet
 "Amazon bets tracker data" (id 1XS7y0285o8jWimUzfMWV_Vm23jPoIyqHND8KQ62xHGM, tab `bets`) live. To refresh it:
 `uv run python nightly.py` writes `tracker/sheet.json` (header row + one row per bet); with the Google Sheets
-connector clear `bets!A2:P5000`, then `update_values` `bets!A1` with those rows.
+connector clear `bets!A2:S5000`, then `update_values` `bets!A1` with those rows.
+
+Price reverts: the tracker's "Prices Claude changed" table lets Varun ask to put a bet back on Nayaglobal's weight. At
+the start of a working session, `db_list` the tracker (slug above) collection `data/price_reverts`; for each document
+without `done`, call `revert_price([bet])`, then `db_write` merge `{"done": "<date>"}` on it.
 
 ## Claude usage (keep it low)
 At the end of a working session call `claude_usage` and write its rows to the Sheet's `usage` tab (clear `usage!A1:H2000`,

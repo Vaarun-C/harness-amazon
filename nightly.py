@@ -13,7 +13,8 @@ def row(bet, today):
             "category": bet.get("category", ""), "state": bet["state"], "asp": bet.get("asp"), "live_on": live,
             "days_live": (today - date.fromisoformat(live)).days if live else None, "visits": bet["visits"],
             "orders": bet["orders"], "cancels": bet["cancels"], "asin": bet.get("asin"), "notes": bet.get("notes", ""),
-            "order_dates": bet.get("order_dates", []), "updated": today.isoformat(), "checks": "; ".join(bet.get("checks", []))}
+            "order_dates": bet.get("order_dates", []), "updated": today.isoformat(), "checks": "; ".join(bet.get("checks", [])),
+            "kg": bet.get("kg"), "nayaglobal_kg": bet.get("supplier_kg"), "nayaglobal_asp": bet.get("supplier_asp")}
 
 
 def run(today=None):
