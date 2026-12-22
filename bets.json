@@ -4799,8 +4799,8 @@
   "cancels": 0,
   "category": "Packaging & Shipping Supplies",
   "cost": {
-   "claude_tokens": 3261129,
-   "claude_usd": 0.8069,
+   "claude_tokens": 4997869,
+   "claude_usd": 1.4318,
    "fields": {},
    "modal_usd": null
   },
@@ -4976,8 +4976,8 @@
   "cancels": 0,
   "category": "Packaging & Shipping Supplies",
   "cost": {
-   "claude_tokens": 3307751,
-   "claude_usd": 0.9628,
+   "claude_tokens": 4094416,
+   "claude_usd": 1.2351,
    "fields": {},
    "modal_usd": null
   },
@@ -7481,8 +7481,8 @@
    "estimated dimensions: rope width 1 cm from photos (lengths from options)"
   ],
   "cost": {
-   "claude_tokens": 657109,
-   "claude_usd": 0.1574,
+   "claude_tokens": 2081196,
+   "claude_usd": 0.6257,
    "fields": {},
    "modal_usd": null
   },
@@ -8736,7 +8736,7 @@
    "claude_tokens": 1057729,
    "claude_usd": 0.2365,
    "fields": {},
-   "modal_usd": null
+   "modal_usd": 0.0
   },
   "created": "2026-12-21",
   "history": [
@@ -8910,7 +8910,7 @@
    "claude_tokens": 623936,
    "claude_usd": 0.1507,
    "fields": {},
-   "modal_usd": null
+   "modal_usd": 0.0
   },
   "created": "2026-12-21",
   "history": [
@@ -9084,10 +9084,10 @@
   "cancels": 0,
   "category": "Sports, Fitness & Outdoors",
   "cost": {
-   "claude_tokens": 667794,
-   "claude_usd": 0.1572,
+   "claude_tokens": 1487274,
+   "claude_usd": 0.4436,
    "fields": {},
-   "modal_usd": null
+   "modal_usd": 0.0
   },
   "created": "2026-12-21",
   "history": [
@@ -9798,7 +9798,7 @@
    "claude_tokens": 687392,
    "claude_usd": 0.1603,
    "fields": {},
-   "modal_usd": null
+   "modal_usd": 0.0
   },
   "created": "2026-12-21",
   "history": [
@@ -10330,7 +10330,7 @@
    "claude_tokens": 667794,
    "claude_usd": 0.1572,
    "fields": {},
-   "modal_usd": null
+   "modal_usd": 0.0
   },
   "created": "2026-12-21",
   "history": [
@@ -10862,7 +10862,7 @@
    "claude_tokens": 716319,
    "claude_usd": 0.1756,
    "fields": {},
-   "modal_usd": null
+   "modal_usd": 0.0
   },
   "created": "2026-12-21",
   "history": [
@@ -11037,10 +11037,10 @@
   "cancels": 0,
   "category": "Sports, Fitness & Outdoors",
   "cost": {
-   "claude_tokens": 760177,
-   "claude_usd": 0.1821,
+   "claude_tokens": 1724943,
+   "claude_usd": 0.5609,
    "fields": {},
-   "modal_usd": null
+   "modal_usd": 0.0
   },
   "created": "2026-12-21",
   "history": [
@@ -12120,10 +12120,10 @@
   "cancels": 0,
   "category": "Sports, Fitness & Outdoors",
   "cost": {
-   "claude_tokens": 1278769,
-   "claude_usd": 0.2811,
+   "claude_tokens": 1975872,
+   "claude_usd": 0.5472,
    "fields": {},
-   "modal_usd": null
+   "modal_usd": 0.0
   },
   "created": "2026-12-21",
   "history": [
@@ -22903,8 +22903,8 @@
    "ASP Rs 2,453 is about 6.6x the median (Rs 369). Size 72 x 36 cm from the supplier option text; weight 592 g from the API. Only the green variant listed: other 5 colours have no white-background photo of their colour."
   ],
   "cost": {
-   "claude_tokens": 1250689,
-   "claude_usd": 0.2552,
+   "claude_tokens": 2411345,
+   "claude_usd": 0.6733,
    "fields": {},
    "modal_usd": null
   },
@@ -26995,8 +26995,8 @@
    "Near-duplicates: 8 colours/shapes of one supplier clip (keel 11 cm x4, square 8.5 cm x4); titles and colours differ. Supplier lists material 'plush' (wrong for these hard matte clips); listed as matte plastic: check. Colour names come from the photos (supplier: off-white, beige, light/dark coffee). Group photo shows other designs too."
   ],
   "cost": {
-   "claude_tokens": 857958,
-   "claude_usd": 0.1883,
+   "claude_tokens": 2222595,
+   "claude_usd": 0.6764,
    "fields": {},
    "modal_usd": null
   },
@@ -27604,8 +27604,8 @@
    "Near-duplicates: 8 colours/shapes of one supplier clip (keel 11 cm x4, square 8.5 cm x4); titles and colours differ. Supplier lists material 'plush' (wrong for these hard matte clips); listed as matte plastic: check. Colour names come from the photos (supplier: off-white, beige, light/dark coffee). Group photo shows other designs too."
   ],
   "cost": {
-   "claude_tokens": 1313778,
-   "claude_usd": 0.2903,
+   "claude_tokens": 2717264,
+   "claude_usd": 0.7216,
    "fields": {},
    "modal_usd": null
   },
@@ -34300,8 +34300,8 @@
    "Packed dimensions in the listing (45x30x65 cm M, 36x25x55 cm S) are my estimates from the suitcase sizes; no dimensions on the photos."
   ],
   "cost": {
-   "claude_tokens": 2069043,
-   "claude_usd": 0.3919,
+   "claude_tokens": 3471574,
+   "claude_usd": 0.9333,
    "fields": {},
    "modal_usd": null
   },
@@ -34884,8 +34884,8 @@
    "Packed dimensions in the listing (45x30x65 cm M, 36x25x55 cm S) are my estimates from the suitcase sizes; no dimensions on the photos."
   ],
   "cost": {
-   "claude_tokens": 1755961,
-   "claude_usd": 0.3608,
+   "claude_tokens": 2477081,
+   "claude_usd": 0.624,
    "fields": {},
    "modal_usd": null
   },
@@ -40325,8 +40325,8 @@
    "Design look-alike: geodesic hollow dog ball is a common shape (similar to JW Hol-ee Roller); no logo or name used. Near-duplicate: three colours listed. Weight 146 g per Nayaglobal; dimensions 9 cm from option text."
   ],
   "cost": {
-   "claude_tokens": 2260929,
-   "claude_usd": 0.5363,
+   "claude_tokens": 3319331,
+   "claude_usd": 0.9134,
    "fields": {},
    "modal_usd": null
   },
@@ -43403,8 +43403,8 @@
    "Item dimensions estimated from the photos (about 11 x 7.5 x 0.8 cm per pad); not in the supplier data."
   ],
   "cost": {
-   "claude_tokens": 4975368,
-   "claude_usd": 1.7602,
+   "claude_tokens": 5090366,
+   "claude_usd": 1.8221,
    "fields": {
     "attributes": 570,
     "bullets": 869,
@@ -43526,8 +43526,8 @@
    "Pack count unsure: Nayaglobal sells these by the piece, listed as 1 bag. Competitors often sell 5-10 packs at Rs 249, so one bag at Rs 345-361 may look dear."
   ],
   "cost": {
-   "claude_tokens": 4101824,
-   "claude_usd": 1.4001,
+   "claude_tokens": 4216822,
+   "claude_usd": 1.4621,
    "fields": {
     "attributes": 192,
     "bullets": 267,
@@ -43647,8 +43647,8 @@
    "Pack count unsure: Nayaglobal sells these by the piece, listed as 1 bag. Competitors often sell 5-10 packs at Rs 249, so one bag at Rs 345-361 may look dear."
   ],
   "cost": {
-   "claude_tokens": 1430282,
-   "claude_usd": 0.4755,
+   "claude_tokens": 1545280,
+   "claude_usd": 0.5375,
    "fields": {
     "attributes": 192,
     "bullets": 269,
@@ -43768,8 +43768,8 @@
    "Pack count unsure: Nayaglobal sells these by the piece, listed as 1 bag. Competitors often sell 5-10 packs at Rs 249, so one bag at Rs 345-361 may look dear."
   ],
   "cost": {
-   "claude_tokens": 1430282,
-   "claude_usd": 0.4755,
+   "claude_tokens": 1545280,
+   "claude_usd": 0.5375,
    "fields": {
     "attributes": 192,
     "bullets": 267,
@@ -43890,8 +43890,8 @@
    "Fabric listed as Polyester is an estimate from the photos (supplier does not say); item dimensions are the flat garment (back length x half chest)"
   ],
   "cost": {
-   "claude_tokens": 2999569,
-   "claude_usd": 0.986,
+   "claude_tokens": 3114567,
+   "claude_usd": 1.048,
    "fields": {
     "attributes": 230,
     "bullets": 326,
@@ -44007,8 +44007,8 @@
    "Fabric listed as Polyester is an estimate from the photos (supplier does not say); item dimensions are the flat garment (back length x half chest)"
   ],
   "cost": {
-   "claude_tokens": 1330516,
-   "claude_usd": 0.4614,
+   "claude_tokens": 1445514,
+   "claude_usd": 0.5234,
    "fields": {
     "attributes": 238,
     "bullets": 338,
@@ -44124,8 +44124,8 @@
    "Fabric listed as Polyester is an estimate from the photos (supplier does not say); item dimensions are the flat garment (back length x half chest)"
   ],
   "cost": {
-   "claude_tokens": 1330516,
-   "claude_usd": 0.4614,
+   "claude_tokens": 1445514,
+   "claude_usd": 0.5234,
    "fields": {
     "attributes": 237,
     "bullets": 339,
@@ -44241,8 +44241,8 @@
    "Fabric listed as Polyester is an estimate from the photos (supplier does not say); item dimensions are the flat garment (back length x half chest)"
   ],
   "cost": {
-   "claude_tokens": 1330516,
-   "claude_usd": 0.4614,
+   "claude_tokens": 1445514,
+   "claude_usd": 0.5234,
    "fields": {
     "attributes": 238,
     "bullets": 338,
@@ -44358,8 +44358,8 @@
    "Fabric listed as Polyester is an estimate from the photos (supplier does not say); item dimensions are the flat garment (back length x half chest)"
   ],
   "cost": {
-   "claude_tokens": 1583726,
-   "claude_usd": 0.5217,
+   "claude_tokens": 1698724,
+   "claude_usd": 0.5837,
    "fields": {
     "attributes": 238,
     "bullets": 338,
@@ -44475,8 +44475,8 @@
    "Weight: Nayaglobal says 50 g (a placeholder) and no image shows a weight; priced on Nayaglobal's packed size, 0.304 kg by volume (Rs 1,360)"
   ],
   "cost": {
-   "claude_tokens": 2291955,
-   "claude_usd": 0.7545,
+   "claude_tokens": 2406952,
+   "claude_usd": 0.8165,
    "fields": {},
    "modal_usd": 0.0
   },
@@ -44565,8 +44565,8 @@
    "Weight: Nayaglobal says 50 g (a placeholder) and no image shows a weight; priced on Nayaglobal's packed size, 0.304 kg by volume (Rs 1,360)"
   ],
   "cost": {
-   "claude_tokens": 1050104,
-   "claude_usd": 0.3574,
+   "claude_tokens": 1165101,
+   "claude_usd": 0.4194,
    "fields": {},
    "modal_usd": 0.0
   },
@@ -44655,8 +44655,8 @@
    "Weight: Nayaglobal says 50 g (a placeholder) and no image shows a weight; priced on Nayaglobal's packed size, 0.304 kg by volume (Rs 1,360)"
   ],
   "cost": {
-   "claude_tokens": 1229387,
-   "claude_usd": 0.4214,
+   "claude_tokens": 1344384,
+   "claude_usd": 0.4834,
    "fields": {},
    "modal_usd": 0.0
   },
@@ -44745,8 +44745,8 @@
    "Weight: Nayaglobal says 50 g (a placeholder) and no image shows a weight; priced on Nayaglobal's packed size, 0.304 kg by volume (Rs 1,360)"
   ],
   "cost": {
-   "claude_tokens": 1050104,
-   "claude_usd": 0.3574,
+   "claude_tokens": 1165101,
+   "claude_usd": 0.4194,
    "fields": {},
    "modal_usd": 0.0
   },
@@ -44835,8 +44835,8 @@
    "Weight: Nayaglobal says 50 g (a placeholder) and no image shows a weight; priced on Nayaglobal's packed size, 0.304 kg by volume (Rs 1,360)"
   ],
   "cost": {
-   "claude_tokens": 1050104,
-   "claude_usd": 0.3574,
+   "claude_tokens": 1165101,
+   "claude_usd": 0.4194,
    "fields": {},
    "modal_usd": 0.0
   },
@@ -44925,8 +44925,8 @@
    "Weight: Nayaglobal says 50 g (a placeholder) and no image shows a weight; priced on Nayaglobal's packed size, 0.304 kg by volume (Rs 1,360)"
   ],
   "cost": {
-   "claude_tokens": 1050104,
-   "claude_usd": 0.3574,
+   "claude_tokens": 1165101,
+   "claude_usd": 0.4194,
    "fields": {},
    "modal_usd": 0.0
   },
@@ -45015,8 +45015,8 @@
    "Weight: Nayaglobal says 50 g (a placeholder) and no image shows a weight; priced on Nayaglobal's packed size, 0.304 kg by volume (Rs 1,360)"
   ],
   "cost": {
-   "claude_tokens": 1894811,
-   "claude_usd": 0.6247,
+   "claude_tokens": 2009809,
+   "claude_usd": 0.6867,
    "fields": {},
    "modal_usd": 0.0
   },
@@ -45105,8 +45105,8 @@
    "Weight: Nayaglobal says 50 g (a placeholder) and no image shows a weight; priced on Nayaglobal's packed size, 0.304 kg by volume (Rs 1,360)"
   ],
   "cost": {
-   "claude_tokens": 1050104,
-   "claude_usd": 0.3574,
+   "claude_tokens": 1165101,
+   "claude_usd": 0.4194,
    "fields": {},
    "modal_usd": 0.0
   },
@@ -45195,8 +45195,8 @@
    "Weight: Nayaglobal says 50 g (a placeholder) and no image shows a weight; priced on Nayaglobal's packed size, 0.304 kg by volume (Rs 1,360)"
   ],
   "cost": {
-   "claude_tokens": 1050104,
-   "claude_usd": 0.3574,
+   "claude_tokens": 1165101,
+   "claude_usd": 0.4194,
    "fields": {},
    "modal_usd": 0.0
   },
@@ -45285,8 +45285,8 @@
    "Weight: Nayaglobal says 50 g (a placeholder) and no image shows a weight; priced on Nayaglobal's packed size, 0.304 kg by volume (Rs 1,360)"
   ],
   "cost": {
-   "claude_tokens": 1050104,
-   "claude_usd": 0.3574,
+   "claude_tokens": 1165101,
+   "claude_usd": 0.4194,
    "fields": {},
    "modal_usd": 0.0
   },
@@ -45375,8 +45375,8 @@
    "Weight: Nayaglobal says 50 g (a placeholder) and no image shows a weight; priced on Nayaglobal's packed size, 0.304 kg by volume (Rs 1,360)"
   ],
   "cost": {
-   "claude_tokens": 1050104,
-   "claude_usd": 0.3574,
+   "claude_tokens": 1165101,
+   "claude_usd": 0.4194,
    "fields": {},
    "modal_usd": 0.0
   },
@@ -45465,8 +45465,8 @@
    "priced on 0.034 kg (estimated weight); Nayaglobal said 0.033 kg"
   ],
   "cost": {
-   "claude_tokens": 3027537,
-   "claude_usd": 0.9236,
+   "claude_tokens": 3142534,
+   "claude_usd": 0.9856,
    "fields": {},
    "modal_usd": 0.0
   },
@@ -45988,8 +45988,8 @@
    "priced on 0.06 kg (supplier's size table on the description images says 40 g, plus 20 g for the bag): Rs 685"
   ],
   "cost": {
-   "claude_tokens": 1127464,
-   "claude_usd": 0.4019,
+   "claude_tokens": 1242462,
+   "claude_usd": 0.4639,
    "fields": {},
    "modal_usd": 0.0
   },
@@ -46081,8 +46081,8 @@
    "priced on 0.085 kg (supplier's size table on the description images says 64 g, plus 20 g for the bag): Rs 771"
   ],
   "cost": {
-   "claude_tokens": 2279068,
-   "claude_usd": 1.5481,
+   "claude_tokens": 2394066,
+   "claude_usd": 1.61,
    "fields": {},
    "modal_usd": 0.0
   },
@@ -47252,8 +47252,8 @@
    "Price doubt: ASP Rs 2,488-2,864 is about 7x the Rs 330-380 shoppers pay for dog coats (dearer check); the supplier's cost is high, weights are real (163-232 g from its table)"
   ],
   "cost": {
-   "claude_tokens": 1815640,
-   "claude_usd": 0.6063,
+   "claude_tokens": 1930638,
+   "claude_usd": 0.6683,
    "fields": {},
    "modal_usd": 0.0
   },
@@ -48282,8 +48282,8 @@
    "Price doubt: ASP Rs 2,488-2,864 is about 7x the Rs 330-380 shoppers pay for dog coats (dearer check); the supplier's cost is high, weights are real (163-232 g from its table)"
   ],
   "cost": {
-   "claude_tokens": 1308681,
-   "claude_usd": 0.4779,
+   "claude_tokens": 1423679,
+   "claude_usd": 0.5399,
    "fields": {},
    "modal_usd": 0.0
   },
@@ -48756,8 +48756,8 @@
    "Price doubt: ASP Rs 1,561-1,867 against about Rs 400 shoppers pay for pet blankets (dearer check); weight 0.4 kg is Nayaglobal's, the same for every size"
   ],
   "cost": {
-   "claude_tokens": 3023095,
-   "claude_usd": 0.9076,
+   "claude_tokens": 4168299,
+   "claude_usd": 1.3323,
    "fields": {},
    "modal_usd": 0.0
   },
@@ -49119,8 +49119,8 @@
    "priced on 0.056 kg (supplier's size table on the description images says 36 g, plus 20 g for the bag): Rs 654"
   ],
   "cost": {
-   "claude_tokens": 1135363,
-   "claude_usd": 0.3715,
+   "claude_tokens": 1250361,
+   "claude_usd": 0.4335,
    "fields": {},
    "modal_usd": 0.0
   },
@@ -49654,8 +49654,8 @@
    "priced on 0.07 kg (supplier's size table on the description images says 49 g, plus 20 g for the bag): Rs 746"
   ],
   "cost": {
-   "claude_tokens": 1135363,
-   "claude_usd": 0.3715,
+   "claude_tokens": 1250361,
+   "claude_usd": 0.4335,
    "fields": {},
    "modal_usd": 0.0
   },
@@ -50189,8 +50189,8 @@
    "priced on 0.09 kg (supplier's size table on the description images says 70 g, plus 20 g for the bag): Rs 825"
   ],
   "cost": {
-   "claude_tokens": 1135363,
-   "claude_usd": 0.3715,
+   "claude_tokens": 1250361,
+   "claude_usd": 0.4335,
    "fields": {},
    "modal_usd": 0.0
   },
@@ -51788,8 +51788,8 @@
    "Varun put the price back on Nayaglobal's 0.05 kg: Rs 1139"
   ],
   "cost": {
-   "claude_tokens": 2266236,
-   "claude_usd": 0.7747,
+   "claude_tokens": 2591149,
+   "claude_usd": 0.895,
    "fields": {},
    "modal_usd": 0.0
   },
@@ -52172,6 +52172,12 @@
   "checks": [
    "Weight doubt: Nayaglobal gives 0.4 kg for every size (XS 35x28 to XXL 105x70 cm); no image shows a weight, kept on Nayaglobal's figure"
   ],
+  "cost": {
+   "claude_tokens": 695929,
+   "claude_usd": 0.2576,
+   "fields": {},
+   "modal_usd": 0.0
+  },
   "created": "2026-12-22",
   "history": [],
   "kg": 0.4,
@@ -52207,6 +52213,12 @@
   "checks": [
    "Weight doubt: Nayaglobal gives 0.4 kg for every size (XS 35x28 to XXL 105x70 cm); no image shows a weight, kept on Nayaglobal's figure"
   ],
+  "cost": {
+   "claude_tokens": 1041470,
+   "claude_usd": 0.3685,
+   "fields": {},
+   "modal_usd": 0.0
+  },
   "created": "2026-12-22",
   "history": [],
   "kg": 0.4,
@@ -52242,6 +52254,9 @@
   "checks": [
    "Weight doubt: priced on Nayaglobal's 50 g for every length and set; a rope leash with collar or harness is likely 150-350 g, so probably underpriced. No image shows a weight."
   ],
+  "cost": {
+   "modal_usd": 0.0
+  },
   "created": "2026-12-22",
   "history": [],
   "kg": 0.05,
@@ -52276,6 +52291,9 @@
   "checks": [
    "Weight doubt: priced on Nayaglobal's 50 g for every length and set; a rope leash with collar or harness is likely 150-350 g, so probably underpriced. No image shows a weight."
   ],
+  "cost": {
+   "modal_usd": 0.0
+  },
   "created": "2026-12-22",
   "history": [],
   "kg": 0.05,
@@ -52310,6 +52328,9 @@
   "checks": [
    "Weight doubt: priced on Nayaglobal's 50 g for every length and set; a rope leash with collar or harness is likely 150-350 g, so probably underpriced. No image shows a weight."
   ],
+  "cost": {
+   "modal_usd": 0.0
+  },
   "created": "2026-12-22",
   "history": [],
   "kg": 0.05,
@@ -52344,6 +52365,9 @@
   "checks": [
    "Weight doubt: priced on Nayaglobal's 50 g for every length and set; a rope leash with collar or harness is likely 150-350 g, so probably underpriced. No image shows a weight."
   ],
+  "cost": {
+   "modal_usd": 0.0
+  },
   "created": "2026-12-22",
   "history": [],
   "kg": 0.05,
@@ -52378,6 +52402,9 @@
   "checks": [
    "Weight doubt: priced on Nayaglobal's 50 g for every length and set; a rope leash with collar or harness is likely 150-350 g, so probably underpriced. No image shows a weight."
   ],
+  "cost": {
+   "modal_usd": 0.0
+  },
   "created": "2026-12-22",
   "history": [],
   "kg": 0.05,
@@ -52412,6 +52439,12 @@
   "checks": [
    "Weight doubt: priced on Nayaglobal's 50 g for every length and set; a rope leash with collar or harness is likely 150-350 g, so probably underpriced. No image shows a weight."
   ],
+  "cost": {
+   "claude_tokens": 763102,
+   "claude_usd": 0.2639,
+   "fields": {},
+   "modal_usd": 0.0
+  },
   "created": "2026-12-22",
   "history": [],
   "kg": 0.05,
@@ -52447,6 +52480,9 @@
   "checks": [
    "Weight doubt: priced on Nayaglobal's 50 g for every length and set; a rope leash with collar or harness is likely 150-350 g, so probably underpriced. No image shows a weight."
   ],
+  "cost": {
+   "modal_usd": 0.0
+  },
   "created": "2026-12-22",
   "history": [],
   "kg": 0.05,
@@ -52482,6 +52518,9 @@
   "checks": [
    "Weight doubt: priced on Nayaglobal's 50 g for every length and set; a rope leash with collar or harness is likely 150-350 g, so probably underpriced. No image shows a weight."
   ],
+  "cost": {
+   "modal_usd": 0.0
+  },
   "created": "2026-12-22",
   "history": [],
   "kg": 0.05,
@@ -52517,6 +52556,9 @@
   "checks": [
    "Weight doubt: priced on Nayaglobal's 50 g for every length and set; a rope leash with collar or harness is likely 150-350 g, so probably underpriced. No image shows a weight."
   ],
+  "cost": {
+   "modal_usd": 0.0
+  },
   "created": "2026-12-22",
   "history": [],
   "kg": 0.05,
@@ -52552,6 +52594,12 @@
   "checks": [
    "Weight doubt: priced on Nayaglobal's 50 g for every length and set; a rope leash with collar or harness is likely 150-350 g, so probably underpriced. No image shows a weight."
   ],
+  "cost": {
+   "claude_tokens": 857766,
+   "claude_usd": 0.2906,
+   "fields": {},
+   "modal_usd": 0.0
+  },
   "created": "2026-12-22",
   "history": [],
   "kg": 0.05,
@@ -52587,6 +52635,12 @@
   "checks": [
    "Weight doubt: priced on Nayaglobal's 50 g for every length and set; a rope leash with collar or harness is likely 150-350 g, so probably underpriced. No image shows a weight."
   ],
+  "cost": {
+   "claude_tokens": 2077659,
+   "claude_usd": 0.6965,
+   "fields": {},
+   "modal_usd": 0.0
+  },
   "created": "2026-12-22",
   "history": [],
   "kg": 0.05,
@@ -52622,6 +52676,9 @@
   "checks": [
    "Weight doubt: priced on Nayaglobal's 50 g for every length and set; a rope leash with collar or harness is likely 150-350 g, so probably underpriced. No image shows a weight."
   ],
+  "cost": {
+   "modal_usd": 0.0
+  },
   "created": "2026-12-22",
   "history": [],
   "kg": 0.05,
@@ -52657,6 +52714,9 @@
   "checks": [
    "Weight doubt: priced on Nayaglobal's 50 g for every length and set; a rope leash with collar or harness is likely 150-350 g, so probably underpriced. No image shows a weight."
   ],
+  "cost": {
+   "modal_usd": 0.0
+  },
   "created": "2026-12-22",
   "history": [],
   "kg": 0.05,
@@ -52692,6 +52752,9 @@
   "checks": [
    "Weight doubt: priced on Nayaglobal's 50 g for every length and set; a rope leash with collar or harness is likely 150-350 g, so probably underpriced. No image shows a weight."
   ],
+  "cost": {
+   "modal_usd": 0.0
+  },
   "created": "2026-12-22",
   "history": [],
   "kg": 0.05,
@@ -52727,6 +52790,9 @@
   "checks": [
    "Weight doubt: priced on Nayaglobal's 50 g for every length and set; a rope leash with collar or harness is likely 150-350 g, so probably underpriced. No image shows a weight."
   ],
+  "cost": {
+   "modal_usd": 0.0
+  },
   "created": "2026-12-22",
   "history": [],
   "kg": 0.05,
@@ -52762,6 +52828,9 @@
   "checks": [
    "Weight doubt: priced on Nayaglobal's 50 g for every length and set; a rope leash with collar or harness is likely 150-350 g, so probably underpriced. No image shows a weight."
   ],
+  "cost": {
+   "modal_usd": 0.0
+  },
   "created": "2026-12-22",
   "history": [],
   "kg": 0.05,
@@ -52797,6 +52866,9 @@
   "checks": [
    "Weight doubt: priced on Nayaglobal's 50 g for every length and set; a rope leash with collar or harness is likely 150-350 g, so probably underpriced. No image shows a weight."
   ],
+  "cost": {
+   "modal_usd": 0.0
+  },
   "created": "2026-12-22",
   "history": [],
   "kg": 0.05,
@@ -52832,6 +52904,9 @@
   "checks": [
    "Weight doubt: priced on Nayaglobal's 50 g for every length and set; a rope leash with collar or harness is likely 150-350 g, so probably underpriced. No image shows a weight."
   ],
+  "cost": {
+   "modal_usd": 0.0
+  },
   "created": "2026-12-22",
   "history": [],
   "kg": 0.05,
@@ -52867,6 +52942,9 @@
   "checks": [
    "Weight doubt: priced on Nayaglobal's 50 g for every length and set; a rope leash with collar or harness is likely 150-350 g, so probably underpriced. No image shows a weight."
   ],
+  "cost": {
+   "modal_usd": 0.0
+  },
   "created": "2026-12-22",
   "history": [],
   "kg": 0.05,
@@ -52902,6 +52980,9 @@
   "checks": [
    "Weight doubt: priced on Nayaglobal's 50 g for every length and set; a rope leash with collar or harness is likely 150-350 g, so probably underpriced. No image shows a weight."
   ],
+  "cost": {
+   "modal_usd": 0.0
+  },
   "created": "2026-12-22",
   "history": [],
   "kg": 0.05,
@@ -52937,6 +53018,9 @@
   "checks": [
    "Weight doubt: priced on Nayaglobal's 50 g for every length and set; a rope leash with collar or harness is likely 150-350 g, so probably underpriced. No image shows a weight."
   ],
+  "cost": {
+   "modal_usd": 0.0
+  },
   "created": "2026-12-22",
   "history": [],
   "kg": 0.05,
@@ -52972,6 +53056,12 @@
   "checks": [
    "Weight doubt: priced on Nayaglobal's 50 g for every length and set; a rope leash with collar or harness is likely 150-350 g, so probably underpriced. No image shows a weight."
   ],
+  "cost": {
+   "claude_tokens": 919559,
+   "claude_usd": 0.3305,
+   "fields": {},
+   "modal_usd": 0.0
+  },
   "created": "2026-12-22",
   "history": [],
   "kg": 0.05,
@@ -53006,6 +53096,9 @@
   "checks": [
    "Weight doubt: priced on Nayaglobal's 50 g for every length and set; a rope leash with collar or harness is likely 150-350 g, so probably underpriced. No image shows a weight."
   ],
+  "cost": {
+   "modal_usd": 0.0
+  },
   "created": "2026-12-22",
   "history": [],
   "kg": 0.05,
@@ -53040,6 +53133,9 @@
   "checks": [
    "Weight doubt: priced on Nayaglobal's 50 g for every length and set; a rope leash with collar or harness is likely 150-350 g, so probably underpriced. No image shows a weight."
   ],
+  "cost": {
+   "modal_usd": 0.0
+  },
   "created": "2026-12-22",
   "history": [],
   "kg": 0.05,
@@ -53074,6 +53170,9 @@
   "checks": [
    "Weight doubt: priced on Nayaglobal's 50 g for every length and set; a rope leash with collar or harness is likely 150-350 g, so probably underpriced. No image shows a weight."
   ],
+  "cost": {
+   "modal_usd": 0.0
+  },
   "created": "2026-12-22",
   "history": [],
   "kg": 0.05,
@@ -53108,6 +53207,9 @@
   "checks": [
    "Weight doubt: priced on Nayaglobal's 50 g for every length and set; a rope leash with collar or harness is likely 150-350 g, so probably underpriced. No image shows a weight."
   ],
+  "cost": {
+   "modal_usd": 0.0
+  },
   "created": "2026-12-22",
   "history": [],
   "kg": 0.05,
@@ -53142,6 +53244,9 @@
   "checks": [
    "Weight doubt: priced on Nayaglobal's 50 g for every length and set; a rope leash with collar or harness is likely 150-350 g, so probably underpriced. No image shows a weight."
   ],
+  "cost": {
+   "modal_usd": 0.0
+  },
   "created": "2026-12-22",
   "history": [],
   "kg": 0.05,
@@ -53176,6 +53281,9 @@
   "checks": [
    "Weight doubt: priced on Nayaglobal's 50 g for every length and set; a rope leash with collar or harness is likely 150-350 g, so probably underpriced. No image shows a weight."
   ],
+  "cost": {
+   "modal_usd": 0.0
+  },
   "created": "2026-12-22",
   "history": [],
   "kg": 0.05,
@@ -53210,6 +53318,9 @@
   "checks": [
    "Weight doubt: priced on Nayaglobal's 50 g for every length and set; a rope leash with collar or harness is likely 150-350 g, so probably underpriced. No image shows a weight."
   ],
+  "cost": {
+   "modal_usd": 0.0
+  },
   "created": "2026-12-22",
   "history": [],
   "kg": 0.05,
@@ -53244,6 +53355,9 @@
   "checks": [
    "Weight doubt: priced on Nayaglobal's 50 g for every length and set; a rope leash with collar or harness is likely 150-350 g, so probably underpriced. No image shows a weight."
   ],
+  "cost": {
+   "modal_usd": 0.0
+  },
   "created": "2026-12-22",
   "history": [],
   "kg": 0.05,
@@ -53278,6 +53392,9 @@
   "checks": [
    "Weight doubt: priced on Nayaglobal's 50 g for every length and set; a rope leash with collar or harness is likely 150-350 g, so probably underpriced. No image shows a weight."
   ],
+  "cost": {
+   "modal_usd": 0.0
+  },
   "created": "2026-12-22",
   "history": [],
   "kg": 0.05,
@@ -53312,6 +53429,9 @@
   "checks": [
    "Weight doubt: priced on Nayaglobal's 50 g for every length and set; a rope leash with collar or harness is likely 150-350 g, so probably underpriced. No image shows a weight."
   ],
+  "cost": {
+   "modal_usd": 0.0
+  },
   "created": "2026-12-22",
   "history": [],
   "kg": 0.05,
@@ -53346,6 +53466,9 @@
   "checks": [
    "Weight doubt: priced on Nayaglobal's 50 g for every length and set; a rope leash with collar or harness is likely 150-350 g, so probably underpriced. No image shows a weight."
   ],
+  "cost": {
+   "modal_usd": 0.0
+  },
   "created": "2026-12-22",
   "history": [],
   "kg": 0.05,
@@ -53380,6 +53503,9 @@
   "checks": [
    "Weight doubt: priced on Nayaglobal's 50 g for every length and set; a rope leash with collar or harness is likely 150-350 g, so probably underpriced. No image shows a weight."
   ],
+  "cost": {
+   "modal_usd": 0.0
+  },
   "created": "2026-12-22",
   "history": [],
   "kg": 0.05,
@@ -53415,6 +53541,9 @@
   "checks": [
    "Weight doubt: priced on Nayaglobal's 50 g for every length and set; a rope leash with collar or harness is likely 150-350 g, so probably underpriced. No image shows a weight."
   ],
+  "cost": {
+   "modal_usd": 0.0
+  },
   "created": "2026-12-22",
   "history": [],
   "kg": 0.05,
@@ -53450,6 +53579,9 @@
   "checks": [
    "Weight doubt: priced on Nayaglobal's 50 g for every length and set; a rope leash with collar or harness is likely 150-350 g, so probably underpriced. No image shows a weight."
   ],
+  "cost": {
+   "modal_usd": 0.0
+  },
   "created": "2026-12-22",
   "history": [],
   "kg": 0.05,
@@ -53485,6 +53617,9 @@
   "checks": [
    "Weight doubt: priced on Nayaglobal's 50 g for every length and set; a rope leash with collar or harness is likely 150-350 g, so probably underpriced. No image shows a weight."
   ],
+  "cost": {
+   "modal_usd": 0.0
+  },
   "created": "2026-12-22",
   "history": [],
   "kg": 0.05,
@@ -53520,6 +53655,9 @@
   "checks": [
    "Weight doubt: priced on Nayaglobal's 50 g for every length and set; a rope leash with collar or harness is likely 150-350 g, so probably underpriced. No image shows a weight."
   ],
+  "cost": {
+   "modal_usd": 0.0
+  },
   "created": "2026-12-22",
   "history": [],
   "kg": 0.05,
@@ -53555,6 +53693,9 @@
   "checks": [
    "Weight doubt: priced on Nayaglobal's 50 g for every length and set; a rope leash with collar or harness is likely 150-350 g, so probably underpriced. No image shows a weight."
   ],
+  "cost": {
+   "modal_usd": 0.0
+  },
   "created": "2026-12-22",
   "history": [],
   "kg": 0.05,
@@ -53590,6 +53731,9 @@
   "checks": [
    "Weight doubt: priced on Nayaglobal's 50 g for every length and set; a rope leash with collar or harness is likely 150-350 g, so probably underpriced. No image shows a weight."
   ],
+  "cost": {
+   "modal_usd": 0.0
+  },
   "created": "2026-12-22",
   "history": [],
   "kg": 0.05,
@@ -53625,6 +53769,9 @@
   "checks": [
    "Weight doubt: priced on Nayaglobal's 50 g for every length and set; a rope leash with collar or harness is likely 150-350 g, so probably underpriced. No image shows a weight."
   ],
+  "cost": {
+   "modal_usd": 0.0
+  },
   "created": "2026-12-22",
   "history": [],
   "kg": 0.05,
@@ -53660,6 +53807,9 @@
   "checks": [
    "Weight doubt: priced on Nayaglobal's 50 g for every length and set; a rope leash with collar or harness is likely 150-350 g, so probably underpriced. No image shows a weight."
   ],
+  "cost": {
+   "modal_usd": 0.0
+  },
   "created": "2026-12-22",
   "history": [],
   "kg": 0.05,
@@ -53695,6 +53845,9 @@
   "checks": [
    "Weight doubt: priced on Nayaglobal's 50 g for every length and set; a rope leash with collar or harness is likely 150-350 g, so probably underpriced. No image shows a weight."
   ],
+  "cost": {
+   "modal_usd": 0.0
+  },
   "created": "2026-12-22",
   "history": [],
   "kg": 0.05,
@@ -53730,6 +53883,9 @@
   "checks": [
    "Weight doubt: priced on Nayaglobal's 50 g for every length and set; a rope leash with collar or harness is likely 150-350 g, so probably underpriced. No image shows a weight."
   ],
+  "cost": {
+   "modal_usd": 0.0
+  },
   "created": "2026-12-22",
   "history": [],
   "kg": 0.05,
@@ -53765,6 +53921,9 @@
   "checks": [
    "Weight doubt: priced on Nayaglobal's 50 g for every length and set; a rope leash with collar or harness is likely 150-350 g, so probably underpriced. No image shows a weight."
   ],
+  "cost": {
+   "modal_usd": 0.0
+  },
   "created": "2026-12-22",
   "history": [],
   "kg": 0.05,
@@ -53800,6 +53959,9 @@
   "checks": [
    "Weight doubt: priced on Nayaglobal's 50 g for every length and set; a rope leash with collar or harness is likely 150-350 g, so probably underpriced. No image shows a weight."
   ],
+  "cost": {
+   "modal_usd": 0.0
+  },
   "created": "2026-12-22",
   "history": [],
   "kg": 0.05,
@@ -53834,6 +53996,9 @@
   "checks": [
    "Weight doubt: priced on Nayaglobal's 50 g for every length and set; a rope leash with collar or harness is likely 150-350 g, so probably underpriced. No image shows a weight."
   ],
+  "cost": {
+   "modal_usd": 0.0
+  },
   "created": "2026-12-22",
   "history": [],
   "kg": 0.05,
@@ -53868,6 +54033,9 @@
   "checks": [
    "Weight doubt: priced on Nayaglobal's 50 g for every length and set; a rope leash with collar or harness is likely 150-350 g, so probably underpriced. No image shows a weight."
   ],
+  "cost": {
+   "modal_usd": 0.0
+  },
   "created": "2026-12-22",
   "history": [],
   "kg": 0.05,
@@ -53902,6 +54070,9 @@
   "checks": [
    "Weight doubt: priced on Nayaglobal's 50 g for every length and set; a rope leash with collar or harness is likely 150-350 g, so probably underpriced. No image shows a weight."
   ],
+  "cost": {
+   "modal_usd": 0.0
+  },
   "created": "2026-12-22",
   "history": [],
   "kg": 0.05,
@@ -53936,6 +54107,9 @@
   "checks": [
    "Weight doubt: priced on Nayaglobal's 50 g for every length and set; a rope leash with collar or harness is likely 150-350 g, so probably underpriced. No image shows a weight."
   ],
+  "cost": {
+   "modal_usd": 0.0
+  },
   "created": "2026-12-22",
   "history": [],
   "kg": 0.05,
@@ -53970,6 +54144,9 @@
   "checks": [
    "Weight doubt: priced on Nayaglobal's 50 g for every length and set; a rope leash with collar or harness is likely 150-350 g, so probably underpriced. No image shows a weight."
   ],
+  "cost": {
+   "modal_usd": 0.0
+  },
   "created": "2026-12-22",
   "history": [],
   "kg": 0.05,
@@ -54004,6 +54181,9 @@
   "checks": [
    "Weight doubt: priced on Nayaglobal's 50 g for every length and set; a rope leash with collar or harness is likely 150-350 g, so probably underpriced. No image shows a weight."
   ],
+  "cost": {
+   "modal_usd": 0.0
+  },
   "created": "2026-12-22",
   "history": [],
   "kg": 0.05,
@@ -54038,6 +54218,9 @@
   "checks": [
    "Weight doubt: priced on Nayaglobal's 50 g for every length and set; a rope leash with collar or harness is likely 150-350 g, so probably underpriced. No image shows a weight."
   ],
+  "cost": {
+   "modal_usd": 0.0
+  },
   "created": "2026-12-22",
   "history": [],
   "kg": 0.05,
@@ -54072,6 +54255,9 @@
   "checks": [
    "Weight doubt: priced on Nayaglobal's 50 g for every length and set; a rope leash with collar or harness is likely 150-350 g, so probably underpriced. No image shows a weight."
   ],
+  "cost": {
+   "modal_usd": 0.0
+  },
   "created": "2026-12-22",
   "history": [],
   "kg": 0.05,
@@ -54106,6 +54292,9 @@
   "checks": [
    "Weight doubt: priced on Nayaglobal's 50 g for every length and set; a rope leash with collar or harness is likely 150-350 g, so probably underpriced. No image shows a weight."
   ],
+  "cost": {
+   "modal_usd": 0.0
+  },
   "created": "2026-12-22",
   "history": [],
   "kg": 0.05,
@@ -54140,6 +54329,9 @@
   "checks": [
    "Weight doubt: priced on Nayaglobal's 50 g for every length and set; a rope leash with collar or harness is likely 150-350 g, so probably underpriced. No image shows a weight."
   ],
+  "cost": {
+   "modal_usd": 0.0
+  },
   "created": "2026-12-22",
   "history": [],
   "kg": 0.05,
@@ -54174,6 +54366,9 @@
   "checks": [
    "Weight doubt: priced on Nayaglobal's 50 g for every length and set; a rope leash with collar or harness is likely 150-350 g, so probably underpriced. No image shows a weight."
   ],
+  "cost": {
+   "modal_usd": 0.0
+  },
   "created": "2026-12-22",
   "history": [],
   "kg": 0.05,
@@ -54208,6 +54403,9 @@
   "checks": [
    "Weight doubt: priced on Nayaglobal's 50 g for every length and set; a rope leash with collar or harness is likely 150-350 g, so probably underpriced. No image shows a weight."
   ],
+  "cost": {
+   "modal_usd": 0.0
+  },
   "created": "2026-12-22",
   "history": [],
   "kg": 0.05,
@@ -54243,6 +54441,9 @@
   "checks": [
    "Weight doubt: priced on Nayaglobal's 50 g for every length and set; a rope leash with collar or harness is likely 150-350 g, so probably underpriced. No image shows a weight."
   ],
+  "cost": {
+   "modal_usd": 0.0
+  },
   "created": "2026-12-22",
   "history": [],
   "kg": 0.05,
@@ -54278,6 +54479,9 @@
   "checks": [
    "Weight doubt: priced on Nayaglobal's 50 g for every length and set; a rope leash with collar or harness is likely 150-350 g, so probably underpriced. No image shows a weight."
   ],
+  "cost": {
+   "modal_usd": 0.0
+  },
   "created": "2026-12-22",
   "history": [],
   "kg": 0.05,
@@ -54313,6 +54517,9 @@
   "checks": [
    "Weight doubt: priced on Nayaglobal's 50 g for every length and set; a rope leash with collar or harness is likely 150-350 g, so probably underpriced. No image shows a weight."
   ],
+  "cost": {
+   "modal_usd": 0.0
+  },
   "created": "2026-12-22",
   "history": [],
   "kg": 0.05,
@@ -54345,6 +54552,9 @@
   "brand": "BlueSailor",
   "cancels": 0,
   "category": "Packaging & Shipping Supplies",
+  "cost": {
+   "modal_usd": 0.0
+  },
   "created": "2026-12-22",
   "history": [],
   "kg": 0.02,
@@ -54376,6 +54586,9 @@
   "brand": "BlueSailor",
   "cancels": 0,
   "category": "Packaging & Shipping Supplies",
+  "cost": {
+   "modal_usd": 0.0
+  },
   "created": "2026-12-22",
   "history": [],
   "kg": 0.02,
@@ -54407,6 +54620,9 @@
   "brand": "BlueSailor",
   "cancels": 0,
   "category": "Packaging & Shipping Supplies",
+  "cost": {
+   "modal_usd": 0.0
+  },
   "created": "2026-12-22",
   "history": [],
   "kg": 0.02,
@@ -54438,6 +54654,9 @@
   "brand": "BlueSailor",
   "cancels": 0,
   "category": "Packaging & Shipping Supplies",
+  "cost": {
+   "modal_usd": 0.0
+  },
   "created": "2026-12-22",
   "history": [],
   "kg": 0.02,
@@ -54472,6 +54691,9 @@
   "checks": [
    "Weight doubt: priced on Nayaglobal's 50 g for every length and set; a rope leash with collar or harness is likely 150-350 g, so probably underpriced. No image shows a weight."
   ],
+  "cost": {
+   "modal_usd": 0.0
+  },
   "created": "2026-12-22",
   "history": [],
   "kg": 0.05,
@@ -54507,6 +54729,9 @@
   "checks": [
    "Weight doubt: priced on Nayaglobal's 50 g for every length and set; a rope leash with collar or harness is likely 150-350 g, so probably underpriced. No image shows a weight."
   ],
+  "cost": {
+   "modal_usd": 0.0
+  },
   "created": "2026-12-22",
   "history": [],
   "kg": 0.05,
@@ -54542,6 +54767,9 @@
   "checks": [
    "Weight doubt: priced on Nayaglobal's 50 g for every length and set; a rope leash with collar or harness is likely 150-350 g, so probably underpriced. No image shows a weight."
   ],
+  "cost": {
+   "modal_usd": 0.0
+  },
   "created": "2026-12-22",
   "history": [],
   "kg": 0.05,
@@ -54577,6 +54805,9 @@
   "checks": [
    "Weight doubt: priced on Nayaglobal's 50 g for every length and set; a rope leash with collar or harness is likely 150-350 g, so probably underpriced. No image shows a weight."
   ],
+  "cost": {
+   "modal_usd": 0.0
+  },
   "created": "2026-12-22",
   "history": [],
   "kg": 0.05,
@@ -54612,6 +54843,9 @@
   "checks": [
    "Weight doubt: priced on Nayaglobal's 50 g for every length and set; a rope leash with collar or harness is likely 150-350 g, so probably underpriced. No image shows a weight."
   ],
+  "cost": {
+   "modal_usd": 0.0
+  },
   "created": "2026-12-22",
   "history": [],
   "kg": 0.05,
@@ -54647,6 +54881,9 @@
   "checks": [
    "Weight doubt: priced on Nayaglobal's 50 g for every length and set; a rope leash with collar or harness is likely 150-350 g, so probably underpriced. No image shows a weight."
   ],
+  "cost": {
+   "modal_usd": 0.0
+  },
   "created": "2026-12-22",
   "history": [],
   "kg": 0.05,
@@ -54682,6 +54919,9 @@
   "checks": [
    "Weight doubt: priced on Nayaglobal's 50 g for every length and set; a rope leash with collar or harness is likely 150-350 g, so probably underpriced. No image shows a weight."
   ],
+  "cost": {
+   "modal_usd": 0.0
+  },
   "created": "2026-12-22",
   "history": [],
   "kg": 0.05,
@@ -54717,6 +54957,9 @@
   "checks": [
    "Weight doubt: priced on Nayaglobal's 50 g for every length and set; a rope leash with collar or harness is likely 150-350 g, so probably underpriced. No image shows a weight."
   ],
+  "cost": {
+   "modal_usd": 0.0
+  },
   "created": "2026-12-22",
   "history": [],
   "kg": 0.05,
@@ -54749,6 +54992,9 @@
   "brand": "BlueSailor",
   "cancels": 0,
   "category": "Packaging & Shipping Supplies",
+  "cost": {
+   "modal_usd": 0.0
+  },
   "created": "2026-12-22",
   "history": [],
   "kg": 0.02,
@@ -54780,6 +55026,9 @@
   "brand": "BlueSailor",
   "cancels": 0,
   "category": "Packaging & Shipping Supplies",
+  "cost": {
+   "modal_usd": 0.0
+  },
   "created": "2026-12-22",
   "history": [],
   "kg": 0.02,
@@ -54811,6 +55060,9 @@
   "brand": "BlueSailor",
   "cancels": 0,
   "category": "Packaging & Shipping Supplies",
+  "cost": {
+   "modal_usd": 0.0
+  },
   "created": "2026-12-22",
   "history": [],
   "kg": 0.02,
@@ -54842,6 +55094,9 @@
   "brand": "BlueSailor",
   "cancels": 0,
   "category": "Packaging & Shipping Supplies",
+  "cost": {
+   "modal_usd": 0.0
+  },
   "created": "2026-12-22",
   "history": [],
   "kg": 0.02,
@@ -54876,6 +55131,9 @@
   "checks": [
    "Weight doubt: priced on Nayaglobal's 50 g for every length and set; a rope leash with collar or harness is likely 150-350 g, so probably underpriced. No image shows a weight."
   ],
+  "cost": {
+   "modal_usd": 0.0
+  },
   "created": "2026-12-22",
   "history": [],
   "kg": 0.05,
@@ -54910,6 +55168,9 @@
   "checks": [
    "Weight doubt: priced on Nayaglobal's 50 g for every length and set; a rope leash with collar or harness is likely 150-350 g, so probably underpriced. No image shows a weight."
   ],
+  "cost": {
+   "modal_usd": 0.0
+  },
   "created": "2026-12-22",
   "history": [],
   "kg": 0.05,
@@ -54944,6 +55205,9 @@
   "checks": [
    "Weight doubt: priced on Nayaglobal's 50 g for every length and set; a rope leash with collar or harness is likely 150-350 g, so probably underpriced. No image shows a weight."
   ],
+  "cost": {
+   "modal_usd": 0.0
+  },
   "created": "2026-12-22",
   "history": [],
   "kg": 0.05,
@@ -54978,6 +55242,9 @@
   "checks": [
    "Weight doubt: priced on Nayaglobal's 50 g for every length and set; a rope leash with collar or harness is likely 150-350 g, so probably underpriced. No image shows a weight."
   ],
+  "cost": {
+   "modal_usd": 0.0
+  },
   "created": "2026-12-22",
   "history": [],
   "kg": 0.05,
@@ -55009,6 +55276,9 @@
   "brand": "BlueSailor",
   "cancels": 0,
   "category": "Packaging & Shipping Supplies",
+  "cost": {
+   "modal_usd": 0.0
+  },
   "created": "2026-12-22",
   "history": [],
   "kg": 0.02,
@@ -55040,6 +55310,12 @@
   "brand": "BlueSailor",
   "cancels": 0,
   "category": "Packaging & Shipping Supplies",
+  "cost": {
+   "claude_tokens": 785625,
+   "claude_usd": 0.2799,
+   "fields": {},
+   "modal_usd": 0.0
+  },
   "created": "2026-12-22",
   "history": [],
   "kg": 0.02,
@@ -55071,6 +55347,9 @@
   "brand": "BlueSailor",
   "cancels": 0,
   "category": "Packaging & Shipping Supplies",
+  "cost": {
+   "modal_usd": 0.0
+  },
   "created": "2026-12-22",
   "history": [],
   "kg": 0.02,
@@ -55105,6 +55384,9 @@
   "checks": [
    "Weight doubt: priced on Nayaglobal's 50 g for every length and set; a rope leash with collar or harness is likely 150-350 g, so probably underpriced. No image shows a weight."
   ],
+  "cost": {
+   "modal_usd": 0.0
+  },
   "created": "2026-12-22",
   "history": [],
   "kg": 0.05,
@@ -55136,6 +55418,9 @@
   "brand": "BlueSailor",
   "cancels": 0,
   "category": "Packaging & Shipping Supplies",
+  "cost": {
+   "modal_usd": 0.0
+  },
   "created": "2026-12-22",
   "history": [],
   "kg": 0.02,
@@ -55170,6 +55455,9 @@
   "checks": [
    "Weight doubt: priced on Nayaglobal's 50 g for every length and set; a rope leash with collar or harness is likely 150-350 g, so probably underpriced. No image shows a weight."
   ],
+  "cost": {
+   "modal_usd": 0.0
+  },
   "created": "2026-12-22",
   "history": [],
   "kg": 0.05,
@@ -55201,6 +55489,9 @@
   "brand": "BlueSailor",
   "cancels": 0,
   "category": "Packaging & Shipping Supplies",
+  "cost": {
+   "modal_usd": 0.0
+  },
   "created": "2026-12-22",
   "history": [],
   "kg": 0.02,
@@ -55232,6 +55523,9 @@
   "brand": "BlueSailor",
   "cancels": 0,
   "category": "Packaging & Shipping Supplies",
+  "cost": {
+   "modal_usd": 0.0
+  },
   "created": "2026-12-22",
   "history": [],
   "kg": 0.02,
@@ -55263,6 +55557,9 @@
   "brand": "BlueSailor",
   "cancels": 0,
   "category": "Packaging & Shipping Supplies",
+  "cost": {
+   "modal_usd": 0.0
+  },
   "created": "2026-12-22",
   "history": [],
   "kg": 0.02,
@@ -55297,6 +55594,9 @@
   "checks": [
    "Weight doubt: priced on Nayaglobal's 50 g for every length and set; a rope leash with collar or harness is likely 150-350 g, so probably underpriced. No image shows a weight."
   ],
+  "cost": {
+   "modal_usd": 0.0
+  },
   "created": "2026-12-22",
   "history": [],
   "kg": 0.05,
@@ -55331,6 +55631,9 @@
   "checks": [
    "Weight doubt: priced on Nayaglobal's 50 g for every length and set; a rope leash with collar or harness is likely 150-350 g, so probably underpriced. No image shows a weight."
   ],
+  "cost": {
+   "modal_usd": 0.0
+  },
   "created": "2026-12-22",
   "history": [],
   "kg": 0.05,
@@ -55365,6 +55668,9 @@
   "checks": [
    "Weight doubt: priced on Nayaglobal's 50 g for every length and set; a rope leash with collar or harness is likely 150-350 g, so probably underpriced. No image shows a weight."
   ],
+  "cost": {
+   "modal_usd": 0.0
+  },
   "created": "2026-12-22",
   "history": [],
   "kg": 0.05,
@@ -55399,6 +55705,9 @@
   "checks": [
    "Weight doubt: priced on Nayaglobal's 50 g for every length and set; a rope leash with collar or harness is likely 150-350 g, so probably underpriced. No image shows a weight."
   ],
+  "cost": {
+   "modal_usd": 0.0
+  },
   "created": "2026-12-22",
   "history": [],
   "kg": 0.05,
@@ -55430,6 +55739,9 @@
   "brand": "BlueSailor",
   "cancels": 0,
   "category": "Packaging & Shipping Supplies",
+  "cost": {
+   "modal_usd": 0.0
+  },
   "created": "2026-12-22",
   "history": [],
   "kg": 0.02,
@@ -55461,6 +55773,9 @@
   "brand": "BlueSailor",
   "cancels": 0,
   "category": "Packaging & Shipping Supplies",
+  "cost": {
+   "modal_usd": 0.0
+  },
   "created": "2026-12-22",
   "history": [],
   "kg": 0.02,
@@ -55492,6 +55807,9 @@
   "brand": "BlueSailor",
   "cancels": 0,
   "category": "Packaging & Shipping Supplies",
+  "cost": {
+   "modal_usd": 0.0
+  },
   "created": "2026-12-22",
   "history": [],
   "kg": 0.02,
@@ -55526,6 +55844,9 @@
   "checks": [
    "Weight doubt: priced on Nayaglobal's 50 g for every length and set; a rope leash with collar or harness is likely 150-350 g, so probably underpriced. No image shows a weight."
   ],
+  "cost": {
+   "modal_usd": 0.0
+  },
   "created": "2026-12-22",
   "history": [],
   "kg": 0.05,
@@ -55560,6 +55881,9 @@
   "checks": [
    "Weight doubt: priced on Nayaglobal's 50 g for every length and set; a rope leash with collar or harness is likely 150-350 g, so probably underpriced. No image shows a weight."
   ],
+  "cost": {
+   "modal_usd": 0.0
+  },
   "created": "2026-12-22",
   "history": [],
   "kg": 0.05,
@@ -55591,6 +55915,9 @@
   "brand": "BlueSailor",
   "cancels": 0,
   "category": "Packaging & Shipping Supplies",
+  "cost": {
+   "modal_usd": 0.0
+  },
   "created": "2026-12-22",
   "history": [],
   "kg": 0.02,
@@ -55622,6 +55949,9 @@
   "brand": "BlueSailor",
   "cancels": 0,
   "category": "Packaging & Shipping Supplies",
+  "cost": {
+   "modal_usd": 0.0
+  },
   "created": "2026-12-22",
   "history": [],
   "kg": 0.02,
@@ -55653,6 +55983,9 @@
   "brand": "BlueSailor",
   "cancels": 0,
   "category": "Packaging & Shipping Supplies",
+  "cost": {
+   "modal_usd": 0.0
+  },
   "created": "2026-12-22",
   "history": [],
   "kg": 0.02,
@@ -55687,6 +56020,9 @@
   "checks": [
    "Estimated dimensions: only the length comes from the supplier's option; width and height estimated from the photos (about 0.45 and 0.5 of the length)."
   ],
+  "cost": {
+   "modal_usd": 0.0
+  },
   "created": "2026-12-22",
   "history": [],
   "kg": 0.052,
@@ -55721,6 +56057,9 @@
   "checks": [
    "Estimated dimensions: only the length comes from the supplier's option; width and height estimated from the photos (about 0.45 and 0.5 of the length)."
   ],
+  "cost": {
+   "modal_usd": 0.0
+  },
   "created": "2026-12-22",
   "history": [],
   "kg": 0.052,
@@ -55755,6 +56094,9 @@
   "checks": [
    "Estimated dimensions: only the length comes from the supplier's option; width and height estimated from the photos (about 0.45 and 0.5 of the length)."
   ],
+  "cost": {
+   "modal_usd": 0.0
+  },
   "created": "2026-12-22",
   "history": [],
   "kg": 0.029,
@@ -55789,6 +56131,9 @@
   "checks": [
    "Estimated dimensions: only the length comes from the supplier's option; width and height estimated from the photos (about 0.45 and 0.5 of the length)."
   ],
+  "cost": {
+   "modal_usd": 0.0
+  },
   "created": "2026-12-22",
   "history": [],
   "kg": 0.052,
@@ -55823,6 +56168,9 @@
   "checks": [
    "Estimated dimensions: only the length comes from the supplier's option; width and height estimated from the photos (about 0.45 and 0.5 of the length)."
   ],
+  "cost": {
+   "modal_usd": 0.0
+  },
   "created": "2026-12-22",
   "history": [],
   "kg": 0.052,
@@ -55857,6 +56205,9 @@
   "checks": [
    "Estimated dimensions: only the length comes from the supplier's option; width and height estimated from the photos (about 0.45 and 0.5 of the length)."
   ],
+  "cost": {
+   "modal_usd": 0.0
+  },
   "created": "2026-12-22",
   "history": [],
   "kg": 0.052,
@@ -55891,6 +56242,9 @@
   "checks": [
    "Estimated dimensions: only the length comes from the supplier's option; width and height estimated from the photos (about 0.45 and 0.5 of the length)."
   ],
+  "cost": {
+   "modal_usd": 0.0
+  },
   "created": "2026-12-22",
   "history": [],
   "kg": 0.044,
@@ -55925,6 +56279,9 @@
   "checks": [
    "Estimated dimensions: only the length comes from the supplier's option; width and height estimated from the photos (about 0.45 and 0.5 of the length)."
   ],
+  "cost": {
+   "modal_usd": 0.0
+  },
   "created": "2026-12-22",
   "history": [],
   "kg": 0.044,
@@ -55959,6 +56316,9 @@
   "checks": [
    "Estimated dimensions: only the length comes from the supplier's option; width and height estimated from the photos (about 0.45 and 0.5 of the length)."
   ],
+  "cost": {
+   "modal_usd": 0.0
+  },
   "created": "2026-12-22",
   "history": [],
   "kg": 0.044,
@@ -55993,6 +56353,9 @@
   "checks": [
    "Estimated dimensions: only the length comes from the supplier's option; width and height estimated from the photos (about 0.45 and 0.5 of the length)."
   ],
+  "cost": {
+   "modal_usd": 0.0
+  },
   "created": "2026-12-22",
   "history": [],
   "kg": 0.044,
@@ -56027,6 +56390,9 @@
   "checks": [
    "Estimated dimensions: only the length comes from the supplier's option; width and height estimated from the photos (about 0.45 and 0.5 of the length)."
   ],
+  "cost": {
+   "modal_usd": 0.0
+  },
   "created": "2026-12-22",
   "history": [],
   "kg": 0.044,
@@ -56061,6 +56427,9 @@
   "checks": [
    "Estimated dimensions: only the length comes from the supplier's option; width and height estimated from the photos (about 0.45 and 0.5 of the length)."
   ],
+  "cost": {
+   "modal_usd": 0.0
+  },
   "created": "2026-12-22",
   "history": [],
   "kg": 0.048,
@@ -56095,6 +56464,9 @@
   "checks": [
    "Estimated dimensions: only the length comes from the supplier's option; width and height estimated from the photos (about 0.45 and 0.5 of the length)."
   ],
+  "cost": {
+   "modal_usd": 0.0
+  },
   "created": "2026-12-22",
   "history": [],
   "kg": 0.048,
@@ -56129,6 +56501,9 @@
   "checks": [
    "Estimated dimensions: only the length comes from the supplier's option; width and height estimated from the photos (about 0.45 and 0.5 of the length)."
   ],
+  "cost": {
+   "modal_usd": 0.0
+  },
   "created": "2026-12-22",
   "history": [],
   "kg": 0.048,
@@ -56163,6 +56538,9 @@
   "checks": [
    "Estimated dimensions: only the length comes from the supplier's option; width and height estimated from the photos (about 0.45 and 0.5 of the length)."
   ],
+  "cost": {
+   "modal_usd": 0.0
+  },
   "created": "2026-12-22",
   "history": [],
   "kg": 0.048,
@@ -56197,6 +56575,9 @@
   "checks": [
    "Estimated dimensions: only the length comes from the supplier's option; width and height estimated from the photos (about 0.45 and 0.5 of the length)."
   ],
+  "cost": {
+   "modal_usd": 0.0
+  },
   "created": "2026-12-22",
   "history": [],
   "kg": 0.048,
@@ -56231,6 +56612,9 @@
   "checks": [
    "Estimated dimensions: only the length comes from the supplier's option; width and height estimated from the photos (about 0.45 and 0.5 of the length)."
   ],
+  "cost": {
+   "modal_usd": 0.0
+  },
   "created": "2026-12-22",
   "history": [],
   "kg": 0.057,
@@ -56265,6 +56649,9 @@
   "checks": [
    "Estimated dimensions: only the length comes from the supplier's option; width and height estimated from the photos (about 0.45 and 0.5 of the length)."
   ],
+  "cost": {
+   "modal_usd": 0.0
+  },
   "created": "2026-12-22",
   "history": [],
   "kg": 0.057,
@@ -56299,6 +56686,9 @@
   "checks": [
    "Estimated dimensions: only the length comes from the supplier's option; width and height estimated from the photos (about 0.45 and 0.5 of the length)."
   ],
+  "cost": {
+   "modal_usd": 0.0
+  },
   "created": "2026-12-22",
   "history": [],
   "kg": 0.057,
@@ -56333,6 +56723,9 @@
   "checks": [
    "Estimated dimensions: only the length comes from the supplier's option; width and height estimated from the photos (about 0.45 and 0.5 of the length)."
   ],
+  "cost": {
+   "modal_usd": 0.0
+  },
   "created": "2026-12-22",
   "history": [],
   "kg": 0.057,
@@ -56367,6 +56760,9 @@
   "checks": [
    "Estimated dimensions: only the length comes from the supplier's option; width and height estimated from the photos (about 0.45 and 0.5 of the length)."
   ],
+  "cost": {
+   "modal_usd": 0.0
+  },
   "created": "2026-12-22",
   "history": [],
   "kg": 0.057,
@@ -56401,6 +56797,9 @@
   "checks": [
    "Estimated dimensions: only the length comes from the supplier's option; width and height estimated from the photos (about 0.45 and 0.5 of the length)."
   ],
+  "cost": {
+   "modal_usd": 0.0
+  },
   "created": "2026-12-22",
   "history": [],
   "kg": 0.036,
@@ -56435,6 +56834,9 @@
   "checks": [
    "Estimated dimensions: only the length comes from the supplier's option; width and height estimated from the photos (about 0.45 and 0.5 of the length)."
   ],
+  "cost": {
+   "modal_usd": 0.0
+  },
   "created": "2026-12-22",
   "history": [],
   "kg": 0.036,
@@ -56469,6 +56871,9 @@
   "checks": [
    "Estimated dimensions: only the length comes from the supplier's option; width and height estimated from the photos (about 0.45 and 0.5 of the length)."
   ],
+  "cost": {
+   "modal_usd": 0.0
+  },
   "created": "2026-12-22",
   "history": [],
   "kg": 0.036,
@@ -56503,6 +56908,9 @@
   "checks": [
    "Estimated dimensions: only the length comes from the supplier's option; width and height estimated from the photos (about 0.45 and 0.5 of the length)."
   ],
+  "cost": {
+   "modal_usd": 0.0
+  },
   "created": "2026-12-22",
   "history": [],
   "kg": 0.036,
@@ -56537,6 +56945,9 @@
   "checks": [
    "Estimated dimensions: only the length comes from the supplier's option; width and height estimated from the photos (about 0.45 and 0.5 of the length)."
   ],
+  "cost": {
+   "modal_usd": 0.0
+  },
   "created": "2026-12-22",
   "history": [],
   "kg": 0.036,
@@ -56571,6 +56982,9 @@
   "checks": [
    "Estimated dimensions: only the length comes from the supplier's option; width and height estimated from the photos (about 0.45 and 0.5 of the length)."
   ],
+  "cost": {
+   "modal_usd": 0.0
+  },
   "created": "2026-12-22",
   "history": [],
   "kg": 0.048,
@@ -56605,6 +57019,9 @@
   "checks": [
    "Estimated dimensions: only the length comes from the supplier's option; width and height estimated from the photos (about 0.45 and 0.5 of the length)."
   ],
+  "cost": {
+   "modal_usd": 0.0
+  },
   "created": "2026-12-22",
   "history": [],
   "kg": 0.048,
@@ -56639,6 +57056,9 @@
   "checks": [
    "Estimated dimensions: only the length comes from the supplier's option; width and height estimated from the photos (about 0.45 and 0.5 of the length)."
   ],
+  "cost": {
+   "modal_usd": 0.0
+  },
   "created": "2026-12-22",
   "history": [],
   "kg": 0.048,
@@ -56673,6 +57093,9 @@
   "checks": [
    "Estimated dimensions: only the length comes from the supplier's option; width and height estimated from the photos (about 0.45 and 0.5 of the length)."
   ],
+  "cost": {
+   "modal_usd": 0.0
+  },
   "created": "2026-12-22",
   "history": [],
   "kg": 0.048,
@@ -56707,6 +57130,9 @@
   "checks": [
    "Estimated dimensions: only the length comes from the supplier's option; width and height estimated from the photos (about 0.45 and 0.5 of the length)."
   ],
+  "cost": {
+   "modal_usd": 0.0
+  },
   "created": "2026-12-22",
   "history": [],
   "kg": 0.048,
@@ -56741,6 +57167,9 @@
   "checks": [
    "Estimated dimensions: only the length comes from the supplier's option; width and height estimated from the photos (about 0.45 and 0.5 of the length)."
   ],
+  "cost": {
+   "modal_usd": 0.0
+  },
   "created": "2026-12-22",
   "history": [],
   "kg": 0.048,
@@ -56775,6 +57204,9 @@
   "checks": [
    "Estimated dimensions: only the length comes from the supplier's option; width and height estimated from the photos (about 0.45 and 0.5 of the length)."
   ],
+  "cost": {
+   "modal_usd": 0.0
+  },
   "created": "2026-12-22",
   "history": [],
   "kg": 0.048,
@@ -56809,6 +57241,9 @@
   "checks": [
    "Estimated dimensions: only the length comes from the supplier's option; width and height estimated from the photos (about 0.45 and 0.5 of the length)."
   ],
+  "cost": {
+   "modal_usd": 0.0
+  },
   "created": "2026-12-22",
   "history": [],
   "kg": 0.048,
@@ -56843,6 +57278,9 @@
   "checks": [
    "Estimated dimensions: only the length comes from the supplier's option; width and height estimated from the photos (about 0.45 and 0.5 of the length)."
   ],
+  "cost": {
+   "modal_usd": 0.0
+  },
   "created": "2026-12-22",
   "history": [],
   "kg": 0.029,
@@ -56877,6 +57315,9 @@
   "checks": [
    "Estimated dimensions: only the length comes from the supplier's option; width and height estimated from the photos (about 0.45 and 0.5 of the length)."
   ],
+  "cost": {
+   "modal_usd": 0.0
+  },
   "created": "2026-12-22",
   "history": [],
   "kg": 0.029,
@@ -56911,6 +57352,9 @@
   "checks": [
    "Estimated dimensions: only the length comes from the supplier's option; width and height estimated from the photos (about 0.45 and 0.5 of the length)."
   ],
+  "cost": {
+   "modal_usd": 0.0
+  },
   "created": "2026-12-22",
   "history": [],
   "kg": 0.029,
@@ -56945,6 +57389,9 @@
   "checks": [
    "Estimated dimensions: only the length comes from the supplier's option; width and height estimated from the photos (about 0.45 and 0.5 of the length)."
   ],
+  "cost": {
+   "modal_usd": 0.0
+  },
   "created": "2026-12-22",
   "history": [],
   "kg": 0.029,
@@ -56979,6 +57426,9 @@
   "checks": [
    "Estimated dimensions: only the length comes from the supplier's option; width and height estimated from the photos (about 0.45 and 0.5 of the length)."
   ],
+  "cost": {
+   "modal_usd": 0.0
+  },
   "created": "2026-12-22",
   "history": [],
   "kg": 0.029,
@@ -57013,6 +57463,9 @@
   "checks": [
    "Estimated dimensions: only the length comes from the supplier's option; width and height estimated from the photos (about 0.45 and 0.5 of the length)."
   ],
+  "cost": {
+   "modal_usd": 0.0
+  },
   "created": "2026-12-22",
   "history": [],
   "kg": 0.029,
@@ -57047,6 +57500,9 @@
   "checks": [
    "Estimated dimensions: only the length comes from the supplier's option; width and height estimated from the photos (about 0.45 and 0.5 of the length)."
   ],
+  "cost": {
+   "modal_usd": 0.0
+  },
   "created": "2026-12-22",
   "history": [],
   "kg": 0.05,
@@ -57081,6 +57537,9 @@
   "checks": [
    "Estimated dimensions: only the length comes from the supplier's option; width and height estimated from the photos (about 0.45 and 0.5 of the length)."
   ],
+  "cost": {
+   "modal_usd": 0.0
+  },
   "created": "2026-12-22",
   "history": [],
   "kg": 0.016,
@@ -57115,6 +57574,9 @@
   "checks": [
    "Estimated dimensions: only the length comes from the supplier's option; width and height estimated from the photos (about 0.45 and 0.5 of the length)."
   ],
+  "cost": {
+   "modal_usd": 0.0
+  },
   "created": "2026-12-22",
   "history": [],
   "kg": 0.016,
@@ -57149,6 +57611,9 @@
   "checks": [
    "Estimated dimensions: only the length comes from the supplier's option; width and height estimated from the photos (about 0.45 and 0.5 of the length)."
   ],
+  "cost": {
+   "modal_usd": 0.0
+  },
   "created": "2026-12-22",
   "history": [],
   "kg": 0.016,
@@ -57183,6 +57648,9 @@
   "checks": [
    "Estimated dimensions: only the length comes from the supplier's option; width and height estimated from the photos (about 0.45 and 0.5 of the length)."
   ],
+  "cost": {
+   "modal_usd": 0.0
+  },
   "created": "2026-12-22",
   "history": [],
   "kg": 0.016,
@@ -57217,6 +57685,9 @@
   "checks": [
    "Estimated dimensions: only the length comes from the supplier's option; width and height estimated from the photos (about 0.45 and 0.5 of the length)."
   ],
+  "cost": {
+   "modal_usd": 0.0
+  },
   "created": "2026-12-22",
   "history": [],
   "kg": 0.016,
@@ -57248,6 +57719,12 @@
   "brand": "BlueSailor",
   "cancels": 0,
   "category": "Sports, Fitness & Outdoors",
+  "cost": {
+   "claude_tokens": 819480,
+   "claude_usd": 0.2864,
+   "fields": {},
+   "modal_usd": 0.0
+  },
   "created": "2026-12-22",
   "history": [],
   "kg": 0.03,
@@ -57279,6 +57756,9 @@
   "brand": "BlueSailor",
   "cancels": 0,
   "category": "Sports, Fitness & Outdoors",
+  "cost": {
+   "modal_usd": 0.0
+  },
   "created": "2026-12-22",
   "history": [],
   "kg": 0.03,
@@ -57310,6 +57790,9 @@
   "brand": "BlueSailor",
   "cancels": 0,
   "category": "Sports, Fitness & Outdoors",
+  "cost": {
+   "modal_usd": 0.0
+  },
   "created": "2026-12-22",
   "history": [],
   "kg": 0.03,
@@ -57341,6 +57824,9 @@
   "brand": "BlueSailor",
   "cancels": 0,
   "category": "Sports, Fitness & Outdoors",
+  "cost": {
+   "modal_usd": 0.0
+  },
   "created": "2026-12-22",
   "history": [],
   "kg": 0.03,
@@ -57372,6 +57858,9 @@
   "brand": "BlueSailor",
   "cancels": 0,
   "category": "Sports, Fitness & Outdoors",
+  "cost": {
+   "modal_usd": 0.0
+  },
   "created": "2026-12-22",
   "history": [],
   "kg": 0.03,
@@ -57403,6 +57892,9 @@
   "brand": "BlueSailor",
   "cancels": 0,
   "category": "Sports, Fitness & Outdoors",
+  "cost": {
+   "modal_usd": 0.0
+  },
   "created": "2026-12-22",
   "history": [],
   "kg": 0.03,
@@ -57434,6 +57926,9 @@
   "brand": "BlueSailor",
   "cancels": 0,
   "category": "Sports, Fitness & Outdoors",
+  "cost": {
+   "modal_usd": 0.0
+  },
   "created": "2026-12-22",
   "history": [],
   "kg": 0.03,
@@ -57465,6 +57960,9 @@
   "brand": "BlueSailor",
   "cancels": 0,
   "category": "Sports, Fitness & Outdoors",
+  "cost": {
+   "modal_usd": 0.0
+  },
   "created": "2026-12-22",
   "history": [],
   "kg": 0.13,
@@ -57496,6 +57994,9 @@
   "brand": "BlueSailor",
   "cancels": 0,
   "category": "Sports, Fitness & Outdoors",
+  "cost": {
+   "modal_usd": 0.0
+  },
   "created": "2026-12-22",
   "history": [],
   "kg": 0.13,
@@ -57530,6 +58031,12 @@
   "checks": [
    "Price doubt: ASP Rs 1,174-1,747 against a Keepa median of Rs 549 for suitcase covers. Estimated dimensions: only the suitcase size in inches comes from the supplier; cover dimensions estimated per size."
   ],
+  "cost": {
+   "claude_tokens": 797563,
+   "claude_usd": 0.3161,
+   "fields": {},
+   "modal_usd": 0.0
+  },
   "created": "2026-12-22",
   "history": [],
   "kg": 0.145,
@@ -57564,6 +58071,12 @@
   "checks": [
    "Price doubt: ASP Rs 1,174-1,747 against a Keepa median of Rs 549 for suitcase covers. Estimated dimensions: only the suitcase size in inches comes from the supplier; cover dimensions estimated per size."
   ],
+  "cost": {
+   "claude_tokens": 797563,
+   "claude_usd": 0.3161,
+   "fields": {},
+   "modal_usd": 0.0
+  },
   "created": "2026-12-22",
   "history": [],
   "kg": 0.115,
@@ -57598,6 +58111,9 @@
   "checks": [
    "Price doubt: ASP Rs 1,174-1,747 against a Keepa median of Rs 549 for suitcase covers. Estimated dimensions: only the suitcase size in inches comes from the supplier; cover dimensions estimated per size."
   ],
+  "cost": {
+   "modal_usd": 0.0
+  },
   "created": "2026-12-22",
   "history": [],
   "kg": 0.195,
@@ -57632,6 +58148,9 @@
   "checks": [
    "Price doubt: ASP Rs 1,174-1,747 against a Keepa median of Rs 549 for suitcase covers. Estimated dimensions: only the suitcase size in inches comes from the supplier; cover dimensions estimated per size."
   ],
+  "cost": {
+   "modal_usd": 0.0
+  },
   "created": "2026-12-22",
   "history": [],
   "kg": 0.145,
@@ -57666,6 +58185,9 @@
   "checks": [
    "Price doubt: ASP Rs 1,174-1,747 against a Keepa median of Rs 549 for suitcase covers. Estimated dimensions: only the suitcase size in inches comes from the supplier; cover dimensions estimated per size."
   ],
+  "cost": {
+   "modal_usd": 0.0
+  },
   "created": "2026-12-22",
   "history": [],
   "kg": 0.195,
@@ -57700,6 +58222,9 @@
   "checks": [
    "Price doubt: ASP Rs 1,174-1,747 against a Keepa median of Rs 549 for suitcase covers. Estimated dimensions: only the suitcase size in inches comes from the supplier; cover dimensions estimated per size."
   ],
+  "cost": {
+   "modal_usd": 0.0
+  },
   "created": "2026-12-22",
   "history": [],
   "kg": 0.195,
@@ -57734,6 +58259,9 @@
   "checks": [
    "Price doubt: ASP Rs 1,174-1,747 against a Keepa median of Rs 549 for suitcase covers. Estimated dimensions: only the suitcase size in inches comes from the supplier; cover dimensions estimated per size."
   ],
+  "cost": {
+   "modal_usd": 0.0
+  },
   "created": "2026-12-22",
   "history": [],
   "kg": 0.195,
@@ -57768,6 +58296,9 @@
   "checks": [
    "Price doubt: ASP Rs 1,174-1,747 against a Keepa median of Rs 549 for suitcase covers. Estimated dimensions: only the suitcase size in inches comes from the supplier; cover dimensions estimated per size."
   ],
+  "cost": {
+   "modal_usd": 0.0
+  },
   "created": "2026-12-22",
   "history": [],
   "kg": 0.195,
@@ -57802,6 +58333,9 @@
   "checks": [
    "Price doubt: ASP Rs 1,174-1,747 against a Keepa median of Rs 549 for suitcase covers. Estimated dimensions: only the suitcase size in inches comes from the supplier; cover dimensions estimated per size."
   ],
+  "cost": {
+   "modal_usd": 0.0
+  },
   "created": "2026-12-22",
   "history": [],
   "kg": 0.195,
@@ -57836,6 +58370,9 @@
   "checks": [
    "Price doubt: ASP Rs 1,174-1,747 against a Keepa median of Rs 549 for suitcase covers. Estimated dimensions: only the suitcase size in inches comes from the supplier; cover dimensions estimated per size."
   ],
+  "cost": {
+   "modal_usd": 0.0
+  },
   "created": "2026-12-22",
   "history": [],
   "kg": 0.195,
@@ -57870,6 +58407,9 @@
   "checks": [
    "Price doubt: ASP Rs 1,174-1,747 against a Keepa median of Rs 549 for suitcase covers. Estimated dimensions: only the suitcase size in inches comes from the supplier; cover dimensions estimated per size."
   ],
+  "cost": {
+   "modal_usd": 0.0
+  },
   "created": "2026-12-22",
   "history": [],
   "kg": 0.195,
@@ -57904,6 +58444,9 @@
   "checks": [
    "Price doubt: ASP Rs 1,174-1,747 against a Keepa median of Rs 549 for suitcase covers. Estimated dimensions: only the suitcase size in inches comes from the supplier; cover dimensions estimated per size."
   ],
+  "cost": {
+   "modal_usd": 0.0
+  },
   "created": "2026-12-22",
   "history": [],
   "kg": 0.195,
@@ -57938,6 +58481,9 @@
   "checks": [
    "Price doubt: ASP Rs 1,174-1,747 against a Keepa median of Rs 549 for suitcase covers. Estimated dimensions: only the suitcase size in inches comes from the supplier; cover dimensions estimated per size."
   ],
+  "cost": {
+   "modal_usd": 0.0
+  },
   "created": "2026-12-22",
   "history": [],
   "kg": 0.225,
@@ -57972,6 +58518,9 @@
   "checks": [
    "Price doubt: ASP Rs 1,174-1,747 against a Keepa median of Rs 549 for suitcase covers. Estimated dimensions: only the suitcase size in inches comes from the supplier; cover dimensions estimated per size."
   ],
+  "cost": {
+   "modal_usd": 0.0
+  },
   "created": "2026-12-22",
   "history": [],
   "kg": 0.225,
@@ -58006,6 +58555,9 @@
   "checks": [
    "Price doubt: ASP Rs 1,174-1,747 against a Keepa median of Rs 549 for suitcase covers. Estimated dimensions: only the suitcase size in inches comes from the supplier; cover dimensions estimated per size."
   ],
+  "cost": {
+   "modal_usd": 0.0
+  },
   "created": "2026-12-22",
   "history": [],
   "kg": 0.225,
@@ -58040,6 +58592,9 @@
   "checks": [
    "Price doubt: ASP Rs 1,174-1,747 against a Keepa median of Rs 549 for suitcase covers. Estimated dimensions: only the suitcase size in inches comes from the supplier; cover dimensions estimated per size."
   ],
+  "cost": {
+   "modal_usd": 0.0
+  },
   "created": "2026-12-22",
   "history": [],
   "kg": 0.225,
@@ -58074,6 +58629,9 @@
   "checks": [
    "Price doubt: ASP Rs 1,174-1,747 against a Keepa median of Rs 549 for suitcase covers. Estimated dimensions: only the suitcase size in inches comes from the supplier; cover dimensions estimated per size."
   ],
+  "cost": {
+   "modal_usd": 0.0
+  },
   "created": "2026-12-22",
   "history": [],
   "kg": 0.225,
@@ -58108,6 +58666,9 @@
   "checks": [
    "Price doubt: ASP Rs 1,174-1,747 against a Keepa median of Rs 549 for suitcase covers. Estimated dimensions: only the suitcase size in inches comes from the supplier; cover dimensions estimated per size."
   ],
+  "cost": {
+   "modal_usd": 0.0
+  },
   "created": "2026-12-22",
   "history": [],
   "kg": 0.225,
@@ -58142,6 +58703,9 @@
   "checks": [
    "Price doubt: ASP Rs 1,174-1,747 against a Keepa median of Rs 549 for suitcase covers. Estimated dimensions: only the suitcase size in inches comes from the supplier; cover dimensions estimated per size."
   ],
+  "cost": {
+   "modal_usd": 0.0
+  },
   "created": "2026-12-22",
   "history": [],
   "kg": 0.225,
@@ -58176,6 +58740,9 @@
   "checks": [
    "Price doubt: ASP Rs 1,174-1,747 against a Keepa median of Rs 549 for suitcase covers. Estimated dimensions: only the suitcase size in inches comes from the supplier; cover dimensions estimated per size."
   ],
+  "cost": {
+   "modal_usd": 0.0
+  },
   "created": "2026-12-22",
   "history": [],
   "kg": 0.225,
@@ -58210,6 +58777,9 @@
   "checks": [
    "Price doubt: ASP Rs 1,174-1,747 against a Keepa median of Rs 549 for suitcase covers. Estimated dimensions: only the suitcase size in inches comes from the supplier; cover dimensions estimated per size."
   ],
+  "cost": {
+   "modal_usd": 0.0
+  },
   "created": "2026-12-22",
   "history": [],
   "kg": 0.225,
@@ -58244,6 +58814,9 @@
   "checks": [
    "Price doubt: ASP Rs 1,174-1,747 against a Keepa median of Rs 549 for suitcase covers. Estimated dimensions: only the suitcase size in inches comes from the supplier; cover dimensions estimated per size."
   ],
+  "cost": {
+   "modal_usd": 0.0
+  },
   "created": "2026-12-22",
   "history": [],
   "kg": 0.115,
@@ -58278,6 +58851,9 @@
   "checks": [
    "Price doubt: ASP Rs 1,174-1,747 against a Keepa median of Rs 549 for suitcase covers. Estimated dimensions: only the suitcase size in inches comes from the supplier; cover dimensions estimated per size."
   ],
+  "cost": {
+   "modal_usd": 0.0
+  },
   "created": "2026-12-22",
   "history": [],
   "kg": 0.145,
@@ -58312,6 +58888,9 @@
   "checks": [
    "Price doubt: ASP Rs 1,174-1,747 against a Keepa median of Rs 549 for suitcase covers. Estimated dimensions: only the suitcase size in inches comes from the supplier; cover dimensions estimated per size."
   ],
+  "cost": {
+   "modal_usd": 0.0
+  },
   "created": "2026-12-22",
   "history": [],
   "kg": 0.195,
@@ -58346,6 +58925,9 @@
   "checks": [
    "Price doubt: ASP Rs 1,174-1,747 against a Keepa median of Rs 549 for suitcase covers. Estimated dimensions: only the suitcase size in inches comes from the supplier; cover dimensions estimated per size."
   ],
+  "cost": {
+   "modal_usd": 0.0
+  },
   "created": "2026-12-22",
   "history": [],
   "kg": 0.195,
@@ -58380,6 +58962,9 @@
   "checks": [
    "Price doubt: ASP Rs 1,174-1,747 against a Keepa median of Rs 549 for suitcase covers. Estimated dimensions: only the suitcase size in inches comes from the supplier; cover dimensions estimated per size."
   ],
+  "cost": {
+   "modal_usd": 0.0
+  },
   "created": "2026-12-22",
   "history": [],
   "kg": 0.225,
@@ -58414,6 +58999,9 @@
   "checks": [
    "Price doubt: ASP Rs 1,174-1,747 against a Keepa median of Rs 549 for suitcase covers. Estimated dimensions: only the suitcase size in inches comes from the supplier; cover dimensions estimated per size."
   ],
+  "cost": {
+   "modal_usd": 0.0
+  },
   "created": "2026-12-22",
   "history": [],
   "kg": 0.225,
@@ -58448,6 +59036,9 @@
   "checks": [
    "Price doubt: ASP Rs 1,174-1,747 against a Keepa median of Rs 549 for suitcase covers. Estimated dimensions: only the suitcase size in inches comes from the supplier; cover dimensions estimated per size."
   ],
+  "cost": {
+   "modal_usd": 0.0
+  },
   "created": "2026-12-22",
   "history": [],
   "kg": 0.115,
@@ -58482,6 +59073,9 @@
   "checks": [
    "Price doubt: ASP Rs 1,174-1,747 against a Keepa median of Rs 549 for suitcase covers. Estimated dimensions: only the suitcase size in inches comes from the supplier; cover dimensions estimated per size."
   ],
+  "cost": {
+   "modal_usd": 0.0
+  },
   "created": "2026-12-22",
   "history": [],
   "kg": 0.115,
@@ -58516,6 +59110,9 @@
   "checks": [
    "Price doubt: ASP Rs 1,174-1,747 against a Keepa median of Rs 549 for suitcase covers. Estimated dimensions: only the suitcase size in inches comes from the supplier; cover dimensions estimated per size."
   ],
+  "cost": {
+   "modal_usd": 0.0
+  },
   "created": "2026-12-22",
   "history": [],
   "kg": 0.145,
@@ -58550,6 +59147,9 @@
   "checks": [
    "Price doubt: ASP Rs 1,174-1,747 against a Keepa median of Rs 549 for suitcase covers. Estimated dimensions: only the suitcase size in inches comes from the supplier; cover dimensions estimated per size."
   ],
+  "cost": {
+   "modal_usd": 0.0
+  },
   "created": "2026-12-22",
   "history": [],
   "kg": 0.145,
@@ -58584,6 +59184,9 @@
   "checks": [
    "Price doubt: ASP Rs 1,174-1,747 against a Keepa median of Rs 549 for suitcase covers. Estimated dimensions: only the suitcase size in inches comes from the supplier; cover dimensions estimated per size."
   ],
+  "cost": {
+   "modal_usd": 0.0
+  },
   "created": "2026-12-22",
   "history": [],
   "kg": 0.225,
@@ -58618,6 +59221,9 @@
   "checks": [
    "Price doubt: ASP Rs 1,174-1,747 against a Keepa median of Rs 549 for suitcase covers. Estimated dimensions: only the suitcase size in inches comes from the supplier; cover dimensions estimated per size."
   ],
+  "cost": {
+   "modal_usd": 0.0
+  },
   "created": "2026-12-22",
   "history": [],
   "kg": 0.195,
@@ -58652,6 +59258,9 @@
   "checks": [
    "Price doubt: ASP Rs 1,174-1,747 against a Keepa median of Rs 549 for suitcase covers. Estimated dimensions: only the suitcase size in inches comes from the supplier; cover dimensions estimated per size."
   ],
+  "cost": {
+   "modal_usd": 0.0
+  },
   "created": "2026-12-22",
   "history": [],
   "kg": 0.115,
@@ -58686,6 +59295,9 @@
   "checks": [
    "Price doubt: ASP Rs 1,174-1,747 against a Keepa median of Rs 549 for suitcase covers. Estimated dimensions: only the suitcase size in inches comes from the supplier; cover dimensions estimated per size."
   ],
+  "cost": {
+   "modal_usd": 0.0
+  },
   "created": "2026-12-22",
   "history": [],
   "kg": 0.145,
@@ -58720,6 +59332,12 @@
   "checks": [
    "Price doubt: ASP Rs 2,115-2,978 against a Keepa median of Rs 369 for anti-slip bath mats; 46 x 79 cm is Rs 2,978, close to the Rs 3,000 cap."
   ],
+  "cost": {
+   "claude_tokens": 685341,
+   "claude_usd": 0.2556,
+   "fields": {},
+   "modal_usd": 0.0
+  },
   "created": "2026-12-22",
   "history": [],
   "kg": 0.768,
@@ -58754,6 +59372,12 @@
   "checks": [
    "Price doubt: ASP Rs 2,115-2,978 against a Keepa median of Rs 369 for anti-slip bath mats; 46 x 79 cm is Rs 2,978, close to the Rs 3,000 cap."
   ],
+  "cost": {
+   "claude_tokens": 685341,
+   "claude_usd": 0.2556,
+   "fields": {},
+   "modal_usd": 0.0
+  },
   "created": "2026-12-22",
   "history": [],
   "kg": 0.689,
@@ -58788,6 +59412,12 @@
   "checks": [
    "Price doubt: ASP Rs 2,115-2,978 against a Keepa median of Rs 369 for anti-slip bath mats; 46 x 79 cm is Rs 2,978, close to the Rs 3,000 cap."
   ],
+  "cost": {
+   "claude_tokens": 685341,
+   "claude_usd": 0.2556,
+   "fields": {},
+   "modal_usd": 0.0
+  },
   "created": "2026-12-22",
   "history": [],
   "kg": 0.532,
@@ -58819,6 +59449,12 @@
   "brand": "BLUETAILS",
   "cancels": 0,
   "category": "Pet Supplies",
+  "cost": {
+   "claude_tokens": 780584,
+   "claude_usd": 0.283,
+   "fields": {},
+   "modal_usd": 0.0
+  },
   "created": "2026-12-22",
   "history": [],
   "kg": 0.146,
@@ -58850,6 +59486,12 @@
   "brand": "BLUETAILS",
   "cancels": 0,
   "category": "Pet Supplies",
+  "cost": {
+   "claude_tokens": 780584,
+   "claude_usd": 0.283,
+   "fields": {},
+   "modal_usd": 0.0
+  },
   "created": "2026-12-22",
   "history": [],
   "kg": 0.146,
@@ -58881,6 +59523,12 @@
   "brand": "BLUETAILS",
   "cancels": 0,
   "category": "Pet Supplies",
+  "cost": {
+   "claude_tokens": 1214104,
+   "claude_usd": 0.4222,
+   "fields": {},
+   "modal_usd": 0.0
+  },
   "created": "2026-12-22",
   "history": [],
   "kg": 0.146,
