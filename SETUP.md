@@ -32,10 +32,10 @@ email, chat or git. It is git-ignored. It holds:
 ## 4. Sign in to AWS and Modal
 - **AWS:** `aws login` (or `aws configure`) as the same IAM user, region `ap-south-1`. `aws s3 ls s3://<S3_BUCKET>`
   should list the bucket.
-- **Modal:** the code uses the profile `flex4bois`. Run `uv run modal token new --profile flex4bois` and sign in to
-  that workspace. Check with `uv run modal app list`: `harness-ocr`, `harness-translate` and `harness-upscale` should be
-  deployed. They already run in Modal's cloud, so there's nothing to deploy unless you change `modal_apps/`
-  (then `uv run modal deploy modal_apps/<file>.py`).
+- **Modal:** sign in to any Modal account with `uv run modal token new` (or pick one with `uv run modal profile
+  activate <name>`). The harness uses whichever account is active. If that account doesn't have `harness-ocr`,
+  `harness-translate` and `harness-upscale` yet, the first photo batch deploys them by itself (a few minutes once).
+  The $30 spend check in `run_options` reads that account's bill.
 
 ## 5. Open it in Claude Code
 ```sh

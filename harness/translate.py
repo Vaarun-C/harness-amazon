@@ -1,13 +1,11 @@
-import os
 from pathlib import Path
 
 LOCAL_MODEL = Path("data/models/quickmt-zh-en")
 
 
 def remote(texts):
-    os.environ.setdefault("MODAL_PROFILE", "flex4bois")
-    import modal
-    t = modal.Cls.from_name("harness-translate", "Translator")()
+    from harness import remote
+    t = remote.cls("harness-translate", "Translator")()
     return [x for part in t.translate.map([texts[i:i + 200] for i in range(0, len(texts), 200)]) for x in part]
 
 
