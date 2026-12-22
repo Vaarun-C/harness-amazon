@@ -56,3 +56,6 @@ description table) and knitted Christmas sweaters 1010000021306 (bets 310-323, 7
 dropped (white collar blends into the background). Frog hoodie family made (COLOR/SIZE, all accepted).
 Auto-dropped: 7 variants with brand on the photos.
 Code learned: description_photos tool (size tables live in the description images).
+Also from batch 3: padded harness coat 1010000567611 (4 colours x S/M/L/XL, Rs 2,488-2,864, about 7x market:
+flagged), each colour with its own white photo and on-dog photo from the description. Dropped: red lucky-dog
+sweatshirt (one photo of its print). Knitted sweater families made (No. 6 and No. 10, COLOR).

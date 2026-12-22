@@ -110,6 +110,13 @@
     "orders": 0,
     "state": "waiting",
     "visits": 1
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 1
    }
   ],
   "kg": 0.15,
@@ -182,6 +189,13 @@
    {
     "cancels": 0,
     "date": "2026-12-21",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
     "orders": 0,
     "state": "waiting",
     "visits": 0
@@ -400,6 +414,13 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
    }
   ],
   "kg": 0.15,
@@ -545,6 +566,13 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
    }
   ],
   "kg": 0.15,
@@ -617,6 +645,13 @@
    {
     "cancels": 0,
     "date": "2026-12-21",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
     "orders": 0,
     "state": "waiting",
     "visits": 0
@@ -836,6 +871,13 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
    }
   ],
   "kg": 0.15,
@@ -982,6 +1024,13 @@
     "orders": 0,
     "state": "waiting",
     "visits": 1
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 1
    }
   ],
   "kg": 0.15,
@@ -1055,6 +1104,13 @@
    {
     "cancels": 0,
     "date": "2026-12-21",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
     "orders": 0,
     "state": "waiting",
     "visits": 0
@@ -1274,6 +1330,13 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
    }
   ],
   "kg": 0.15,
@@ -1347,6 +1410,13 @@
    {
     "cancels": 0,
     "date": "2026-12-21",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
     "orders": 0,
     "state": "waiting",
     "visits": 0
@@ -1566,6 +1636,13 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
    }
   ],
   "kg": 0.15,
@@ -1639,6 +1716,13 @@
    {
     "cancels": 0,
     "date": "2026-12-21",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
     "orders": 0,
     "state": "waiting",
     "visits": 0
@@ -1858,6 +1942,13 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
    }
   ],
   "kg": 0.15,
@@ -1931,6 +2022,13 @@
    {
     "cancels": 0,
     "date": "2026-12-21",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
     "orders": 0,
     "state": "waiting",
     "visits": 0
@@ -2150,6 +2248,13 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
    }
   ],
   "kg": 0.15,
@@ -2223,6 +2328,13 @@
    {
     "cancels": 0,
     "date": "2026-12-21",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
     "orders": 0,
     "state": "waiting",
     "visits": 0
@@ -2442,6 +2554,13 @@
     "orders": 0,
     "state": "waiting",
     "visits": 1
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 1
    }
   ],
   "kg": 0.12,
@@ -2508,6 +2627,13 @@
    {
     "cancels": 0,
     "date": "2026-12-21",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
     "orders": 0,
     "state": "waiting",
     "visits": 0
@@ -2720,6 +2846,13 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
    }
   ],
   "kg": 0.292,
@@ -2765,6 +2898,13 @@
   },
   "created": "2026-12-21",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -2901,6 +3041,13 @@
    {
     "cancels": 0,
     "date": "2026-12-21",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
     "orders": 0,
     "state": "waiting",
     "visits": 0
@@ -3118,6 +3265,13 @@
     "orders": 0,
     "state": "waiting",
     "visits": 1
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 1
    }
   ],
   "kg": 0.6,
@@ -3185,6 +3339,13 @@
    {
     "cancels": 0,
     "date": "2026-12-21",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
     "orders": 0,
     "state": "waiting",
     "visits": 0
@@ -3394,6 +3555,13 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
    }
   ],
   "kg": 0.05,
@@ -3456,6 +3624,13 @@
    {
     "cancels": 0,
     "date": "2026-12-21",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
     "orders": 0,
     "state": "waiting",
     "visits": 0
@@ -3668,6 +3843,13 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
    }
   ],
   "kg": 0.1,
@@ -3731,6 +3913,13 @@
    {
     "cancels": 0,
     "date": "2026-12-21",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
     "orders": 0,
     "state": "waiting",
     "visits": 0
@@ -3939,6 +4128,13 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
    }
   ],
   "kg": 0.02,
@@ -4001,6 +4197,13 @@
    {
     "cancels": 0,
     "date": "2026-12-21",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
     "orders": 0,
     "state": "waiting",
     "visits": 0
@@ -4209,6 +4412,13 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
    }
   ],
   "kg": 0.02,
@@ -4271,6 +4481,13 @@
    {
     "cancels": 0,
     "date": "2026-12-21",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
     "orders": 0,
     "state": "waiting",
     "visits": 0
@@ -4479,6 +4696,13 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
    }
   ],
   "kg": 0.02,
@@ -4544,6 +4768,13 @@
    {
     "cancels": 0,
     "date": "2026-12-21",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
     "orders": 0,
     "state": "waiting",
     "visits": 0
@@ -4756,6 +4987,13 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
    }
   ],
   "kg": 0.12,
@@ -4892,6 +5130,13 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
    }
   ],
   "kg": 0.05,
@@ -4955,6 +5200,13 @@
    {
     "cancels": 0,
     "date": "2026-12-21",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
     "orders": 0,
     "state": "waiting",
     "visits": 0
@@ -5166,6 +5418,13 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
    }
   ],
   "kg": 0.05,
@@ -5231,6 +5490,13 @@
    {
     "cancels": 0,
     "date": "2026-12-21",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
     "orders": 0,
     "state": "waiting",
     "visits": 0
@@ -5442,6 +5708,13 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
    }
   ],
   "kg": 0.05,
@@ -5507,6 +5780,13 @@
    {
     "cancels": 0,
     "date": "2026-12-21",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
     "orders": 0,
     "state": "waiting",
     "visits": 0
@@ -5718,6 +5998,13 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
    }
   ],
   "kg": 0.05,
@@ -5783,6 +6070,13 @@
    {
     "cancels": 0,
     "date": "2026-12-21",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
     "orders": 0,
     "state": "waiting",
     "visits": 0
@@ -5994,6 +6288,13 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
    }
   ],
   "kg": 0.05,
@@ -6059,6 +6360,13 @@
    {
     "cancels": 0,
     "date": "2026-12-21",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
     "orders": 0,
     "state": "waiting",
     "visits": 0
@@ -6269,6 +6577,13 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
    }
   ],
   "kg": 0.019,
@@ -6333,6 +6648,13 @@
    {
     "cancels": 0,
     "date": "2026-12-21",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
     "orders": 0,
     "state": "waiting",
     "visits": 0
@@ -6543,6 +6865,13 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
    }
   ],
   "kg": 0.021,
@@ -6607,6 +6936,13 @@
    {
     "cancels": 0,
     "date": "2026-12-21",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
     "orders": 0,
     "state": "waiting",
     "visits": 0
@@ -6814,6 +7150,13 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
    }
   ],
   "kg": 0.03,
@@ -6873,6 +7216,13 @@
    {
     "cancels": 0,
     "date": "2026-12-21",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
     "orders": 0,
     "state": "waiting",
     "visits": 0
@@ -7081,6 +7431,13 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
    }
   ],
   "kg": 0.03,
@@ -7143,6 +7500,13 @@
    {
     "cancels": 0,
     "date": "2026-12-21",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
     "orders": 0,
     "state": "waiting",
     "visits": 0
@@ -7353,6 +7717,13 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
    }
   ],
   "kg": 0.021,
@@ -7417,6 +7788,13 @@
    {
     "cancels": 0,
     "date": "2026-12-21",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
     "orders": 0,
     "state": "waiting",
     "visits": 0
@@ -7624,6 +8002,13 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
    }
   ],
   "kg": 0.03,
@@ -7686,6 +8071,13 @@
    {
     "cancels": 0,
     "date": "2026-12-21",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
     "orders": 0,
     "state": "waiting",
     "visits": 0
@@ -7896,6 +8288,13 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
    }
   ],
   "kg": 0.021,
@@ -7957,6 +8356,13 @@
    {
     "cancels": 0,
     "date": "2026-12-21",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
     "orders": 0,
     "state": "waiting",
     "visits": 0
@@ -8092,6 +8498,13 @@
    {
     "cancels": 0,
     "date": "2026-12-21",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
     "orders": 0,
     "state": "waiting",
     "visits": 0
@@ -8302,6 +8715,13 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
    }
   ],
   "kg": 0.023,
@@ -8363,6 +8783,13 @@
    {
     "cancels": 0,
     "date": "2026-12-21",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
     "orders": 0,
     "state": "waiting",
     "visits": 0
@@ -8499,6 +8926,13 @@
    {
     "cancels": 0,
     "date": "2026-12-21",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
     "orders": 0,
     "state": "waiting",
     "visits": 0
@@ -8903,6 +9337,13 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
    }
   ],
   "kg": 0.02,
@@ -9036,6 +9477,13 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
    }
   ],
   "kg": 0.016,
@@ -9096,6 +9544,13 @@
    {
     "cancels": 0,
     "date": "2026-12-21",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
     "orders": 0,
     "state": "waiting",
     "visits": 0
@@ -9307,6 +9762,13 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
    }
   ],
   "kg": 0.885,
@@ -9445,6 +9907,13 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
    }
   ],
   "kg": 0.13,
@@ -9504,6 +9973,13 @@
    {
     "cancels": 0,
     "date": "2026-12-21",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
     "orders": 0,
     "state": "waiting",
     "visits": 0
@@ -9712,6 +10188,13 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
    }
   ],
   "kg": 0.206,
@@ -9768,6 +10251,13 @@
    {
     "cancels": 0,
     "date": "2026-12-21",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
     "orders": 0,
     "state": "waiting",
     "visits": 0
@@ -9970,6 +10460,13 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
    }
   ],
   "kg": 0.589,
@@ -10099,6 +10596,13 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
    }
   ],
   "kg": 0.527,
@@ -10155,6 +10659,13 @@
    {
     "cancels": 0,
     "date": "2026-12-21",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
     "orders": 0,
     "state": "waiting",
     "visits": 0
@@ -10363,6 +10874,13 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
    }
   ],
   "kg": 0.512,
@@ -10428,6 +10946,13 @@
    {
     "cancels": 0,
     "date": "2026-12-21",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
     "orders": 0,
     "state": "waiting",
     "visits": 0
@@ -10640,6 +11165,13 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
    }
   ],
   "kg": 0.045,
@@ -10779,6 +11311,13 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
    }
   ],
   "kg": 0.045,
@@ -10842,6 +11381,13 @@
    {
     "cancels": 0,
     "date": "2026-12-21",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
     "orders": 0,
     "state": "waiting",
     "visits": 0
@@ -11057,6 +11603,13 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
    }
   ],
   "kg": 0.05,
@@ -11113,6 +11666,13 @@
    {
     "cancels": 0,
     "date": "2026-12-21",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
     "orders": 0,
     "state": "waiting",
     "visits": 0
@@ -11314,6 +11874,13 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
    }
   ],
   "kg": 0.05,
@@ -11369,6 +11936,13 @@
    {
     "cancels": 0,
     "date": "2026-12-21",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
     "orders": 0,
     "state": "waiting",
     "visits": 0
@@ -11570,6 +12144,13 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
    }
   ],
   "kg": 0.05,
@@ -11625,6 +12206,13 @@
    {
     "cancels": 0,
     "date": "2026-12-21",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
     "orders": 0,
     "state": "waiting",
     "visits": 0
@@ -11826,6 +12414,13 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
    }
   ],
   "kg": 0.05,
@@ -11881,6 +12476,13 @@
    {
     "cancels": 0,
     "date": "2026-12-21",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
     "orders": 0,
     "state": "waiting",
     "visits": 0
@@ -12072,6 +12674,13 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
    }
   ],
   "kg": 0.101,
@@ -12119,6 +12728,13 @@
   },
   "created": "2026-12-21",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -12304,6 +12920,13 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
    }
   ],
   "kg": 0.101,
@@ -12351,6 +12974,13 @@
   },
   "created": "2026-12-21",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -12536,6 +13166,13 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
    }
   ],
   "kg": 0.13,
@@ -12583,6 +13220,13 @@
   },
   "created": "2026-12-21",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -12768,6 +13412,13 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
    }
   ],
   "kg": 0.158,
@@ -12815,6 +13466,13 @@
   },
   "created": "2026-12-21",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -13000,6 +13658,13 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
    }
   ],
   "kg": 0.038,
@@ -13047,6 +13712,13 @@
   },
   "created": "2026-12-21",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -13232,6 +13904,13 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
    }
   ],
   "kg": 0.043,
@@ -13279,6 +13958,13 @@
   },
   "created": "2026-12-21",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -13464,6 +14150,13 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
    }
   ],
   "kg": 0.03,
@@ -13580,6 +14273,13 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
    }
   ],
   "kg": 0.1,
@@ -13625,6 +14325,13 @@
   },
   "created": "2026-12-21",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -13811,6 +14518,13 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
    }
   ],
   "kg": 0.02,
@@ -13859,6 +14573,13 @@
   },
   "created": "2026-12-21",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -14045,6 +14766,13 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
    }
   ],
   "kg": 0.05,
@@ -14091,6 +14819,13 @@
   },
   "created": "2026-12-21",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -14278,6 +15013,13 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
    }
   ],
   "kg": 0.05,
@@ -14327,6 +15069,13 @@
   },
   "created": "2026-12-21",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -14514,6 +15263,13 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
    }
   ],
   "kg": 0.05,
@@ -14563,6 +15319,13 @@
   },
   "created": "2026-12-21",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -14750,6 +15513,13 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
    }
   ],
   "kg": 0.05,
@@ -14799,6 +15569,13 @@
   },
   "created": "2026-12-21",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -14986,6 +15763,13 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
    }
   ],
   "kg": 0.05,
@@ -15035,6 +15819,13 @@
   },
   "created": "2026-12-21",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -15222,6 +16013,13 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
    }
   ],
   "kg": 0.05,
@@ -15271,6 +16069,13 @@
   },
   "created": "2026-12-21",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -15460,6 +16265,13 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
    }
   ],
   "kg": 0.1,
@@ -15494,6 +16306,13 @@
   },
   "created": "2026-12-21",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -15609,6 +16428,13 @@
   },
   "created": "2026-12-21",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -15855,6 +16681,13 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
    }
   ],
   "kg": 0.049,
@@ -15903,6 +16736,13 @@
   },
   "created": "2026-12-21",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -16090,6 +16930,13 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
    }
   ],
   "kg": 0.049,
@@ -16135,6 +16982,13 @@
   },
   "created": "2026-12-21",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -16423,6 +17277,13 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
    }
   ],
   "kg": 0.088,
@@ -16470,6 +17331,13 @@
   },
   "created": "2026-12-22",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -16656,6 +17524,13 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
    }
   ],
   "kg": 0.472,
@@ -16705,6 +17580,13 @@
   },
   "created": "2026-12-22",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -16894,6 +17776,13 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
    }
   ],
   "kg": 0.042,
@@ -16943,6 +17832,13 @@
   },
   "created": "2026-12-22",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -17130,6 +18026,13 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
    }
   ],
   "kg": 0.042,
@@ -17179,6 +18082,13 @@
   },
   "created": "2026-12-22",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -17363,6 +18273,13 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
    }
   ],
   "kg": 0.288,
@@ -17477,6 +18394,13 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
    }
   ],
   "kg": 0.592,
@@ -17522,6 +18446,13 @@
   },
   "created": "2026-12-22",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -17709,6 +18640,13 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
    }
   ],
   "kg": 0.35,
@@ -17758,6 +18696,13 @@
   },
   "created": "2026-12-22",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -17946,6 +18891,13 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
    }
   ],
   "kg": 0.26,
@@ -17995,6 +18947,13 @@
   },
   "created": "2026-12-22",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -18116,6 +19075,13 @@
   },
   "created": "2026-12-22",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -18307,6 +19273,13 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
    }
   ],
   "kg": 0.014,
@@ -18359,6 +19332,13 @@
   },
   "created": "2026-12-22",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -18549,6 +19529,13 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
    }
   ],
   "kg": 0.042,
@@ -18599,6 +19586,13 @@
   },
   "created": "2026-12-22",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -18788,6 +19782,13 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
    }
   ],
   "kg": 0.6,
@@ -18839,6 +19840,13 @@
   },
   "created": "2026-12-22",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -19020,6 +20028,13 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
    }
   ],
   "kg": 0.018,
@@ -19070,6 +20085,13 @@
   },
   "created": "2026-12-22",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -19242,6 +20264,13 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
    }
   ],
   "kg": 0.051,
@@ -19289,6 +20318,13 @@
   },
   "created": "2026-12-22",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -19467,6 +20503,13 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
    }
   ],
   "kg": 0.749,
@@ -19518,6 +20561,13 @@
   },
   "created": "2026-12-22",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -19692,6 +20742,13 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
    }
   ],
   "kg": 0.33,
@@ -19742,6 +20799,13 @@
   },
   "created": "2026-12-22",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -19916,6 +20980,13 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
    }
   ],
   "kg": 0.246,
@@ -19965,6 +21036,13 @@
   },
   "created": "2026-12-22",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -20138,6 +21216,13 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
    }
   ],
   "kg": 0.21,
@@ -20184,6 +21269,13 @@
   },
   "created": "2026-12-22",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -20358,6 +21450,13 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
    }
   ],
   "kg": 0.278,
@@ -20470,6 +21569,13 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
    }
   ],
   "kg": 0.044,
@@ -20518,6 +21624,13 @@
   },
   "created": "2026-12-22",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -20691,6 +21804,13 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
    }
   ],
   "kg": 0.044,
@@ -20739,6 +21859,13 @@
   },
   "created": "2026-12-22",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -20911,6 +22038,13 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
    }
   ],
   "kg": 0.029,
@@ -20959,6 +22093,13 @@
   },
   "created": "2026-12-22",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -21132,6 +22273,13 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
    }
   ],
   "kg": 0.029,
@@ -21181,6 +22329,13 @@
   },
   "created": "2026-12-22",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -21559,6 +22714,13 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
    }
   ],
   "kg": 0.06,
@@ -21610,6 +22772,13 @@
   },
   "created": "2026-12-22",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -21785,6 +22954,13 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
    }
   ],
   "kg": 0.06,
@@ -21836,6 +23012,13 @@
   },
   "created": "2026-12-22",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -22011,6 +23194,13 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
    }
   ],
   "kg": 0.085,
@@ -22062,6 +23252,13 @@
   },
   "created": "2026-12-22",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -22237,6 +23434,13 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
    }
   ],
   "kg": 0.06,
@@ -22285,6 +23489,13 @@
   },
   "created": "2026-12-22",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -22500,6 +23711,13 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
    }
   ],
   "kg": 0.5,
@@ -22552,6 +23770,13 @@
   },
   "created": "2026-12-22",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -22730,6 +23955,13 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
    }
   ],
   "kg": 0.2,
@@ -22784,6 +24016,13 @@
   },
   "created": "2026-12-22",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -22962,6 +24201,13 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
    }
   ],
   "kg": 0.2,
@@ -23016,6 +24262,13 @@
   },
   "created": "2026-12-22",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -23193,6 +24446,13 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
    }
   ],
   "kg": 0.05,
@@ -23235,6 +24495,13 @@
   ],
   "created": "2026-12-22",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -23401,6 +24668,13 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
    }
   ],
   "kg": 0.05,
@@ -23443,6 +24717,13 @@
   ],
   "created": "2026-12-22",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -23609,6 +24890,13 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
    }
   ],
   "kg": 0.05,
@@ -23651,6 +24939,13 @@
   ],
   "created": "2026-12-22",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -23817,6 +25112,13 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
    }
   ],
   "kg": 0.05,
@@ -23859,6 +25161,13 @@
   ],
   "created": "2026-12-22",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -24025,6 +25334,13 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
    }
   ],
   "kg": 0.05,
@@ -24067,6 +25383,13 @@
   ],
   "created": "2026-12-22",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -24233,6 +25556,13 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
    }
   ],
   "kg": 0.05,
@@ -24275,6 +25605,13 @@
   ],
   "created": "2026-12-22",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -24440,6 +25777,13 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
    }
   ],
   "kg": 0.346,
@@ -24491,6 +25835,13 @@
   },
   "created": "2026-12-22",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -24651,6 +26002,13 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
    }
   ],
   "kg": 0.03,
@@ -24699,6 +26057,13 @@
   },
   "created": "2026-12-22",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -24860,6 +26225,13 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
    }
   ],
   "kg": 0.078,
@@ -24910,6 +26282,13 @@
   },
   "created": "2026-12-22",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -25071,6 +26450,13 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
    }
   ],
   "kg": 0.06,
@@ -25121,6 +26507,13 @@
   },
   "created": "2026-12-22",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -25279,6 +26672,13 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
    }
   ],
   "kg": 0.058,
@@ -25327,6 +26727,13 @@
   },
   "created": "2026-12-22",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -25485,6 +26892,13 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
    }
   ],
   "kg": 0.01,
@@ -25532,6 +26946,13 @@
   },
   "created": "2026-12-22",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -25635,6 +27056,13 @@
   },
   "created": "2026-12-22",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -25794,6 +27222,13 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
    }
   ],
   "kg": 0.145,
@@ -25841,6 +27276,13 @@
   },
   "created": "2026-12-22",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -25999,6 +27441,13 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
    }
   ],
   "kg": 0.027,
@@ -26049,6 +27498,13 @@
   },
   "created": "2026-12-22",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -26210,6 +27666,13 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
    }
   ],
   "kg": 0.115,
@@ -26258,6 +27721,13 @@
   },
   "created": "2026-12-22",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -26419,6 +27889,13 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
    }
   ],
   "kg": 0.05,
@@ -26470,6 +27947,13 @@
   },
   "created": "2026-12-22",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -26631,6 +28115,13 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
    }
   ],
   "kg": 0.05,
@@ -26682,6 +28173,13 @@
   },
   "created": "2026-12-22",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -26843,6 +28341,13 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
    }
   ],
   "kg": 0.05,
@@ -26949,6 +28454,13 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
    }
   ],
   "kg": 0.05,
@@ -27000,6 +28512,13 @@
   },
   "created": "2026-12-22",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -27164,6 +28683,13 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
    }
   ],
   "kg": 0.056,
@@ -27218,6 +28744,13 @@
   },
   "created": "2026-12-22",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -27382,6 +28915,13 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
    }
   ],
   "kg": 0.056,
@@ -27435,6 +28975,13 @@
   },
   "created": "2026-12-22",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -27594,6 +29141,13 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
    }
   ],
   "kg": 0.1,
@@ -27642,6 +29196,13 @@
   },
   "created": "2026-12-22",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -27802,6 +29363,13 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
    }
   ],
   "kg": 0.05,
@@ -27905,6 +29473,13 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
    }
   ],
   "kg": 0.05,
@@ -27951,6 +29526,13 @@
   },
   "created": "2026-12-22",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -28109,6 +29691,13 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
    }
   ],
   "kg": 0.085,
@@ -28157,6 +29746,13 @@
   },
   "created": "2026-12-22",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -28317,6 +29913,13 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
    }
   ],
   "kg": 0.085,
@@ -28422,6 +30025,13 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
    }
   ],
   "kg": 0.085,
@@ -28471,6 +30081,13 @@
   },
   "created": "2026-12-22",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -28634,6 +30251,13 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
    }
   ],
   "kg": 0.3,
@@ -28685,6 +30309,13 @@
   },
   "created": "2026-12-22",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -28846,6 +30477,13 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
    }
   ],
   "kg": 0.064,
@@ -28895,6 +30533,13 @@
   },
   "created": "2026-12-22",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -29054,6 +30699,13 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
    }
   ],
   "kg": 0.064,
@@ -29103,6 +30755,13 @@
   },
   "created": "2026-12-22",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -29262,6 +30921,13 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
    }
   ],
   "kg": 0.227,
@@ -29309,6 +30975,13 @@
   },
   "created": "2026-12-22",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -29468,6 +31141,13 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
    }
   ],
   "kg": 0.05,
@@ -29517,6 +31197,13 @@
   },
   "created": "2026-12-22",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -29677,6 +31364,13 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
    }
   ],
   "kg": 0.11,
@@ -29727,6 +31421,13 @@
   },
   "created": "2026-12-22",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -29887,6 +31588,13 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
    }
   ],
   "kg": 0.09,
@@ -29937,6 +31645,13 @@
   },
   "created": "2026-12-22",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -30097,6 +31812,13 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
    }
   ],
   "kg": 0.146,
@@ -30147,6 +31869,13 @@
   },
   "created": "2026-12-22",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -30307,6 +32036,13 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
    }
   ],
   "kg": 0.146,
@@ -30357,6 +32093,13 @@
   },
   "created": "2026-12-22",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -30516,6 +32259,13 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
    }
   ],
   "kg": 0.05,
@@ -30563,6 +32313,13 @@
   },
   "created": "2026-12-22",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -30721,6 +32478,13 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
    }
   ],
   "kg": 0.05,
@@ -30823,6 +32587,13 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
    }
   ],
   "kg": 0.05,
@@ -30870,6 +32641,13 @@
   },
   "created": "2026-12-22",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -31030,6 +32808,13 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
    }
   ],
   "kg": 0.025,
@@ -31075,6 +32860,13 @@
   ],
   "created": "2026-12-22",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -31236,6 +33028,13 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
    }
   ],
   "kg": 0.025,
@@ -31287,6 +33086,13 @@
   },
   "created": "2026-12-22",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -31447,6 +33253,13 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
    }
   ],
   "kg": 0.05,
@@ -31495,6 +33308,13 @@
   },
   "created": "2026-12-22",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -31656,6 +33476,13 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
    }
   ],
   "kg": 0.05,
@@ -31707,6 +33534,13 @@
   },
   "created": "2026-12-22",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -31869,6 +33703,13 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
    }
   ],
   "kg": 0.05,
@@ -31920,6 +33761,13 @@
   },
   "created": "2026-12-22",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -32081,6 +33929,13 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
    }
   ],
   "kg": 0.05,
@@ -32132,6 +33987,13 @@
   },
   "created": "2026-12-22",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -32271,6 +34133,13 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
    }
   ],
   "kg": 0.009,
@@ -32325,6 +34194,13 @@
   },
   "created": "2026-12-22",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -32431,6 +34307,13 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
    }
   ],
   "kg": 0.02,
@@ -32483,6 +34366,13 @@
   },
   "created": "2026-12-22",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -32571,6 +34461,13 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
    }
   ],
   "kg": 0.16,
@@ -32614,6 +34511,13 @@
   ],
   "created": "2026-12-22",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -32697,6 +34601,13 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
    }
   ],
   "kg": 0.16,
@@ -32740,6 +34651,13 @@
   ],
   "created": "2026-12-22",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -32823,6 +34741,13 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
    }
   ],
   "kg": 0.16,
@@ -32865,7 +34790,15 @@
    "Weight: Nayaglobal says 50 g with a box of 0.304 kg by volume; estimated 80 g for this size. Priced on 0.304 kg (Rs 1360); on 80 g it would be Rs 769. Lower it?"
   ],
   "created": "2026-12-22",
-  "history": [],
+  "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   }
+  ],
   "kg": 0.304,
   "kind": "new",
   "last_errors": [],
@@ -32873,6 +34806,9 @@
   "live_on": "2026-12-22",
   "n": 293,
   "notes": "Demand: bet. Keepa \"dog hoodie\" 20 sellers, 2,100/month, best rank 14, median Rs 384; \"dog coat\" 3,500/month, median Rs 331. Focus kind (pet winter clothing): dog sweater 29,746 searches in Nov, cat winter clothes 113 orders at Rs 420, 31% within 2 days. Our ASP is about 3x what shoppers paid: listed on Varun's call (22 Dec, option 1), flagged.",
+  "order_dates": [],
+  "order_day": {},
+  "order_status": {},
   "orders": 0,
   "parent_from": "101000002147000003",
   "parent_sku": "1010000021470-P1360",
@@ -32886,7 +34822,7 @@
   "product_id": "1010000021470",
   "product_type": "PET_APPAREL",
   "sku": "101000002147000001",
-  "state": "live",
+  "state": "waiting",
   "title": "Pet clothes cartoon frog shaper hooded sweater dog cat autumn and winter warm factory wholesale",
   "variant_id": "101000002147000001",
   "visits": 0,
@@ -32903,7 +34839,15 @@
    "Weight: Nayaglobal says 50 g with a box of 0.304 kg by volume; estimated 100 g for this size. Priced on 0.304 kg (Rs 1360); on 100 g it would be Rs 822. Lower it?"
   ],
   "created": "2026-12-22",
-  "history": [],
+  "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   }
+  ],
   "kg": 0.304,
   "kind": "new",
   "last_errors": [],
@@ -32911,6 +34855,9 @@
   "live_on": "2026-12-22",
   "n": 294,
   "notes": "Demand: bet. Keepa \"dog hoodie\" 20 sellers, 2,100/month, best rank 14, median Rs 384; \"dog coat\" 3,500/month, median Rs 331. Focus kind (pet winter clothing): dog sweater 29,746 searches in Nov, cat winter clothes 113 orders at Rs 420, 31% within 2 days. Our ASP is about 3x what shoppers paid: listed on Varun's call (22 Dec, option 1), flagged.",
+  "order_dates": [],
+  "order_day": {},
+  "order_status": {},
   "orders": 0,
   "parent_from": "101000002147000003",
   "parent_sku": "1010000021470-P1360",
@@ -32924,7 +34871,7 @@
   "product_id": "1010000021470",
   "product_type": "PET_APPAREL",
   "sku": "101000002147000002",
-  "state": "live",
+  "state": "waiting",
   "title": "Pet clothes cartoon frog shaper hooded sweater dog cat autumn and winter warm factory wholesale",
   "variant_id": "101000002147000002",
   "visits": 0,
@@ -32941,7 +34888,15 @@
    "Weight: Nayaglobal says 50 g with a box of 0.304 kg by volume; estimated 120 g for this size. Priced on 0.304 kg (Rs 1360); on 120 g it would be Rs 874. Lower it?"
   ],
   "created": "2026-12-22",
-  "history": [],
+  "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   }
+  ],
   "kg": 0.304,
   "kind": "new",
   "last_errors": [],
@@ -32949,6 +34904,9 @@
   "live_on": "2026-12-22",
   "n": 295,
   "notes": "Demand: bet. Keepa \"dog hoodie\" 20 sellers, 2,100/month, best rank 14, median Rs 384; \"dog coat\" 3,500/month, median Rs 331. Focus kind (pet winter clothing): dog sweater 29,746 searches in Nov, cat winter clothes 113 orders at Rs 420, 31% within 2 days. Our ASP is about 3x what shoppers paid: listed on Varun's call (22 Dec, option 1), flagged.",
+  "order_dates": [],
+  "order_day": {},
+  "order_status": {},
   "orders": 0,
   "parent_from": "101000002147000003",
   "parent_sku": "1010000021470-P1360",
@@ -32962,7 +34920,7 @@
   "product_id": "1010000021470",
   "product_type": "PET_APPAREL",
   "sku": "101000002147000003",
-  "state": "live",
+  "state": "waiting",
   "title": "Pet clothes cartoon frog shaper hooded sweater dog cat autumn and winter warm factory wholesale",
   "variant_id": "101000002147000003",
   "visits": 0,
@@ -32979,7 +34937,15 @@
    "Weight: Nayaglobal says 50 g with a box of 0.304 kg by volume; estimated 140 g for this size. Priced on 0.304 kg (Rs 1360); on 140 g it would be Rs 927. Lower it?"
   ],
   "created": "2026-12-22",
-  "history": [],
+  "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   }
+  ],
   "kg": 0.304,
   "kind": "new",
   "last_errors": [],
@@ -32987,6 +34953,9 @@
   "live_on": "2026-12-22",
   "n": 296,
   "notes": "Demand: bet. Keepa \"dog hoodie\" 20 sellers, 2,100/month, best rank 14, median Rs 384; \"dog coat\" 3,500/month, median Rs 331. Focus kind (pet winter clothing): dog sweater 29,746 searches in Nov, cat winter clothes 113 orders at Rs 420, 31% within 2 days. Our ASP is about 3x what shoppers paid: listed on Varun's call (22 Dec, option 1), flagged.",
+  "order_dates": [],
+  "order_day": {},
+  "order_status": {},
   "orders": 0,
   "parent_from": "101000002147000003",
   "parent_sku": "1010000021470-P1360",
@@ -33000,7 +34969,7 @@
   "product_id": "1010000021470",
   "product_type": "PET_APPAREL",
   "sku": "101000002147000004",
-  "state": "live",
+  "state": "waiting",
   "title": "Pet clothes cartoon frog shaper hooded sweater dog cat autumn and winter warm factory wholesale",
   "variant_id": "101000002147000004",
   "visits": 0,
@@ -33017,7 +34986,15 @@
    "Weight: Nayaglobal says 50 g with a box of 0.304 kg by volume; estimated 170 g for this size. Priced on 0.304 kg (Rs 1360); on 170 g it would be Rs 1006. Lower it?"
   ],
   "created": "2026-12-22",
-  "history": [],
+  "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   }
+  ],
   "kg": 0.304,
   "kind": "new",
   "last_errors": [],
@@ -33025,6 +35002,9 @@
   "live_on": "2026-12-22",
   "n": 297,
   "notes": "Demand: bet. Keepa \"dog hoodie\" 20 sellers, 2,100/month, best rank 14, median Rs 384; \"dog coat\" 3,500/month, median Rs 331. Focus kind (pet winter clothing): dog sweater 29,746 searches in Nov, cat winter clothes 113 orders at Rs 420, 31% within 2 days. Our ASP is about 3x what shoppers paid: listed on Varun's call (22 Dec, option 1), flagged.",
+  "order_dates": [],
+  "order_day": {},
+  "order_status": {},
   "orders": 0,
   "parent_from": "101000002147000003",
   "parent_sku": "1010000021470-P1360",
@@ -33038,7 +35018,7 @@
   "product_id": "1010000021470",
   "product_type": "PET_APPAREL",
   "sku": "101000002147000005",
-  "state": "live",
+  "state": "waiting",
   "title": "Pet clothes cartoon frog shaper hooded sweater dog cat autumn and winter warm factory wholesale",
   "variant_id": "101000002147000005",
   "visits": 0,
@@ -33055,7 +35035,15 @@
    "Weight: Nayaglobal says 50 g with a box of 0.304 kg by volume; estimated 200 g for this size. Priced on 0.304 kg (Rs 1360); on 200 g it would be Rs 1086. Lower it?"
   ],
   "created": "2026-12-22",
-  "history": [],
+  "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   }
+  ],
   "kg": 0.304,
   "kind": "new",
   "last_errors": [],
@@ -33063,6 +35051,9 @@
   "live_on": "2026-12-22",
   "n": 298,
   "notes": "Demand: bet. Keepa \"dog hoodie\" 20 sellers, 2,100/month, best rank 14, median Rs 384; \"dog coat\" 3,500/month, median Rs 331. Focus kind (pet winter clothing): dog sweater 29,746 searches in Nov, cat winter clothes 113 orders at Rs 420, 31% within 2 days. Our ASP is about 3x what shoppers paid: listed on Varun's call (22 Dec, option 1), flagged.",
+  "order_dates": [],
+  "order_day": {},
+  "order_status": {},
   "orders": 0,
   "parent_from": "101000002147000003",
   "parent_sku": "1010000021470-P1360",
@@ -33076,7 +35067,7 @@
   "product_id": "1010000021470",
   "product_type": "PET_APPAREL",
   "sku": "101000002147000006",
-  "state": "live",
+  "state": "waiting",
   "title": "Pet clothes cartoon frog shaper hooded sweater dog cat autumn and winter warm factory wholesale",
   "variant_id": "101000002147000006",
   "visits": 0,
@@ -33093,7 +35084,15 @@
    "Weight: Nayaglobal says 50 g with a box of 0.304 kg by volume; estimated 100 g for this size. Priced on 0.304 kg (Rs 1360); on 100 g it would be Rs 822. Lower it?"
   ],
   "created": "2026-12-22",
-  "history": [],
+  "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   }
+  ],
   "kg": 0.304,
   "kind": "new",
   "last_errors": [],
@@ -33101,6 +35100,9 @@
   "live_on": "2026-12-22",
   "n": 299,
   "notes": "Demand: bet. Keepa \"dog hoodie\" 20 sellers, 2,100/month, best rank 14, median Rs 384; \"dog coat\" 3,500/month, median Rs 331. Focus kind (pet winter clothing): dog sweater 29,746 searches in Nov, cat winter clothes 113 orders at Rs 420, 31% within 2 days. Our ASP is about 3x what shoppers paid: listed on Varun's call (22 Dec, option 1), flagged.",
+  "order_dates": [],
+  "order_day": {},
+  "order_status": {},
   "orders": 0,
   "parent_from": "101000002147000003",
   "parent_sku": "1010000021470-P1360",
@@ -33114,7 +35116,7 @@
   "product_id": "1010000021470",
   "product_type": "PET_APPAREL",
   "sku": "101000002147000020",
-  "state": "live",
+  "state": "waiting",
   "title": "Pet clothes cartoon frog shaper hooded sweater dog cat autumn and winter warm factory wholesale",
   "variant_id": "101000002147000020",
   "visits": 0,
@@ -33131,7 +35133,15 @@
    "Weight: Nayaglobal says 50 g with a box of 0.304 kg by volume; estimated 120 g for this size. Priced on 0.304 kg (Rs 1360); on 120 g it would be Rs 874. Lower it?"
   ],
   "created": "2026-12-22",
-  "history": [],
+  "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   }
+  ],
   "kg": 0.304,
   "kind": "new",
   "last_errors": [],
@@ -33139,6 +35149,9 @@
   "live_on": "2026-12-22",
   "n": 300,
   "notes": "Demand: bet. Keepa \"dog hoodie\" 20 sellers, 2,100/month, best rank 14, median Rs 384; \"dog coat\" 3,500/month, median Rs 331. Focus kind (pet winter clothing): dog sweater 29,746 searches in Nov, cat winter clothes 113 orders at Rs 420, 31% within 2 days. Our ASP is about 3x what shoppers paid: listed on Varun's call (22 Dec, option 1), flagged.",
+  "order_dates": [],
+  "order_day": {},
+  "order_status": {},
   "orders": 0,
   "parent_from": "101000002147000003",
   "parent_sku": "1010000021470-P1360",
@@ -33152,7 +35165,7 @@
   "product_id": "1010000021470",
   "product_type": "PET_APPAREL",
   "sku": "101000002147000021",
-  "state": "live",
+  "state": "waiting",
   "title": "Pet clothes cartoon frog shaper hooded sweater dog cat autumn and winter warm factory wholesale",
   "variant_id": "101000002147000021",
   "visits": 0,
@@ -33169,7 +35182,15 @@
    "Weight: Nayaglobal says 50 g with a box of 0.304 kg by volume; estimated 140 g for this size. Priced on 0.304 kg (Rs 1360); on 140 g it would be Rs 927. Lower it?"
   ],
   "created": "2026-12-22",
-  "history": [],
+  "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   }
+  ],
   "kg": 0.304,
   "kind": "new",
   "last_errors": [],
@@ -33177,6 +35198,9 @@
   "live_on": "2026-12-22",
   "n": 301,
   "notes": "Demand: bet. Keepa \"dog hoodie\" 20 sellers, 2,100/month, best rank 14, median Rs 384; \"dog coat\" 3,500/month, median Rs 331. Focus kind (pet winter clothing): dog sweater 29,746 searches in Nov, cat winter clothes 113 orders at Rs 420, 31% within 2 days. Our ASP is about 3x what shoppers paid: listed on Varun's call (22 Dec, option 1), flagged.",
+  "order_dates": [],
+  "order_day": {},
+  "order_status": {},
   "orders": 0,
   "parent_from": "101000002147000003",
   "parent_sku": "1010000021470-P1360",
@@ -33190,7 +35214,7 @@
   "product_id": "1010000021470",
   "product_type": "PET_APPAREL",
   "sku": "101000002147000022",
-  "state": "live",
+  "state": "waiting",
   "title": "Pet clothes cartoon frog shaper hooded sweater dog cat autumn and winter warm factory wholesale",
   "variant_id": "101000002147000022",
   "visits": 0,
@@ -33207,7 +35231,15 @@
    "Weight: Nayaglobal says 50 g with a box of 0.304 kg by volume; estimated 170 g for this size. Priced on 0.304 kg (Rs 1360); on 170 g it would be Rs 1006. Lower it?"
   ],
   "created": "2026-12-22",
-  "history": [],
+  "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   }
+  ],
   "kg": 0.304,
   "kind": "new",
   "last_errors": [],
@@ -33215,6 +35247,9 @@
   "live_on": "2026-12-22",
   "n": 302,
   "notes": "Demand: bet. Keepa \"dog hoodie\" 20 sellers, 2,100/month, best rank 14, median Rs 384; \"dog coat\" 3,500/month, median Rs 331. Focus kind (pet winter clothing): dog sweater 29,746 searches in Nov, cat winter clothes 113 orders at Rs 420, 31% within 2 days. Our ASP is about 3x what shoppers paid: listed on Varun's call (22 Dec, option 1), flagged.",
+  "order_dates": [],
+  "order_day": {},
+  "order_status": {},
   "orders": 0,
   "parent_from": "101000002147000003",
   "parent_sku": "1010000021470-P1360",
@@ -33228,7 +35263,7 @@
   "product_id": "1010000021470",
   "product_type": "PET_APPAREL",
   "sku": "101000002147000023",
-  "state": "live",
+  "state": "waiting",
   "title": "Pet clothes cartoon frog shaper hooded sweater dog cat autumn and winter warm factory wholesale",
   "variant_id": "101000002147000023",
   "visits": 0,
@@ -33245,7 +35280,15 @@
    "Weight: Nayaglobal says 50 g with a box of 0.304 kg by volume; estimated 200 g for this size. Priced on 0.304 kg (Rs 1360); on 200 g it would be Rs 1086. Lower it?"
   ],
   "created": "2026-12-22",
-  "history": [],
+  "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   }
+  ],
   "kg": 0.304,
   "kind": "new",
   "last_errors": [],
@@ -33253,6 +35296,9 @@
   "live_on": "2026-12-22",
   "n": 303,
   "notes": "Demand: bet. Keepa \"dog hoodie\" 20 sellers, 2,100/month, best rank 14, median Rs 384; \"dog coat\" 3,500/month, median Rs 331. Focus kind (pet winter clothing): dog sweater 29,746 searches in Nov, cat winter clothes 113 orders at Rs 420, 31% within 2 days. Our ASP is about 3x what shoppers paid: listed on Varun's call (22 Dec, option 1), flagged.",
+  "order_dates": [],
+  "order_day": {},
+  "order_status": {},
   "orders": 0,
   "parent_from": "101000002147000003",
   "parent_sku": "1010000021470-P1360",
@@ -33266,7 +35312,7 @@
   "product_id": "1010000021470",
   "product_type": "PET_APPAREL",
   "sku": "101000002147000024",
-  "state": "live",
+  "state": "waiting",
   "title": "Pet clothes cartoon frog shaper hooded sweater dog cat autumn and winter warm factory wholesale",
   "variant_id": "101000002147000024",
   "visits": 0,
@@ -33283,7 +35329,15 @@
    "priced on 0.034 kg (estimated weight); Nayaglobal said 0.033 kg"
   ],
   "created": "2026-12-22",
-  "history": [],
+  "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   }
+  ],
   "kg": 0.034,
   "kind": "new",
   "last_errors": [],
@@ -33291,6 +35345,9 @@
   "live_on": "2026-12-22",
   "n": 304,
   "notes": "Demand: bet. Keepa \"dog sweatshirt\" 1,000/month, median Rs 398; \"cat sweater\" 4,000/month, median Rs 299, 25% of orders within 2 days (search reports); \"pet cotton coat\" 4,350/month. Focus kind: pet winter clothing. Our ASP Rs 728 is the lowest of the pet clothes so far, about 2x what shoppers pay.",
+  "order_dates": [],
+  "order_day": {},
+  "order_status": {},
   "orders": 0,
   "photo_notes": "Sherpa fleece pullover: all photos show the sold design. Main padded from the supplier's white photo; two real in-use photos; features cropped from the supplier's close-up; size chart from the supplier's table (chest, neck, back length).",
   "photos": [
@@ -33303,7 +35360,7 @@
   "product_id": "1010000021307",
   "product_type": "PET_APPAREL",
   "sku": "101000002130700001",
-  "state": "live",
+  "state": "waiting",
   "supplier_asp": 726,
   "supplier_kg": 0.033,
   "title": "Dog Clothes Autumn and Winter Ins Style Cat Clothes Cute Stripesd Plush Sweatshirt Cross-Border Supply Pet Clothes",
@@ -33321,7 +35378,15 @@
    "Price doubt: ASP Rs 728 against Rs 299-398 shoppers pay for pet sweaters (dearer check)"
   ],
   "created": "2026-12-22",
-  "history": [],
+  "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   }
+  ],
   "kg": 0.045,
   "kind": "new",
   "last_errors": [],
@@ -33329,6 +35394,9 @@
   "live_on": "2026-12-22",
   "n": 305,
   "notes": "Demand: bet. Keepa \"dog sweatshirt\" 1,000/month, median Rs 398; \"cat sweater\" 4,000/month, median Rs 299, 25% of orders within 2 days (search reports); \"pet cotton coat\" 4,350/month. Focus kind: pet winter clothing. Our ASP Rs 728 is the lowest of the pet clothes so far, about 2x what shoppers pay.",
+  "order_dates": [],
+  "order_day": {},
+  "order_status": {},
   "orders": 0,
   "photo_notes": "Sherpa fleece pullover: all photos show the sold design. Main padded from the supplier's white photo; two real in-use photos; features cropped from the supplier's close-up; size chart from the supplier's table (chest, neck, back length).",
   "photos": [
@@ -33341,7 +35409,7 @@
   "product_id": "1010000021307",
   "product_type": "PET_APPAREL",
   "sku": "101000002130700002",
-  "state": "live",
+  "state": "waiting",
   "title": "Dog Clothes Autumn and Winter Ins Style Cat Clothes Cute Stripesd Plush Sweatshirt Cross-Border Supply Pet Clothes",
   "variant_id": "101000002130700002",
   "visits": 0,
@@ -33358,7 +35426,15 @@
    "priced on 0.059 kg (estimated weight); Nayaglobal said 0.057 kg"
   ],
   "created": "2026-12-22",
-  "history": [],
+  "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   }
+  ],
   "kg": 0.059,
   "kind": "new",
   "last_errors": [],
@@ -33366,6 +35442,9 @@
   "live_on": "2026-12-22",
   "n": 306,
   "notes": "Demand: bet. Keepa \"dog sweatshirt\" 1,000/month, median Rs 398; \"cat sweater\" 4,000/month, median Rs 299, 25% of orders within 2 days (search reports); \"pet cotton coat\" 4,350/month. Focus kind: pet winter clothing. Our ASP Rs 728 is the lowest of the pet clothes so far, about 2x what shoppers pay.",
+  "order_dates": [],
+  "order_day": {},
+  "order_status": {},
   "orders": 0,
   "photo_notes": "Sherpa fleece pullover: all photos show the sold design. Main padded from the supplier's white photo; two real in-use photos; features cropped from the supplier's close-up; size chart from the supplier's table (chest, neck, back length).",
   "photos": [
@@ -33378,7 +35457,7 @@
   "product_id": "1010000021307",
   "product_type": "PET_APPAREL",
   "sku": "101000002130700003",
-  "state": "live",
+  "state": "waiting",
   "supplier_asp": 888,
   "supplier_kg": 0.057,
   "title": "Dog Clothes Autumn and Winter Ins Style Cat Clothes Cute Stripesd Plush Sweatshirt Cross-Border Supply Pet Clothes",
@@ -33396,7 +35475,15 @@
    "Price doubt: ASP Rs 728 against Rs 299-398 shoppers pay for pet sweaters (dearer check)"
   ],
   "created": "2026-12-22",
-  "history": [],
+  "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   }
+  ],
   "kg": 0.069,
   "kind": "new",
   "last_errors": [],
@@ -33404,6 +35491,9 @@
   "live_on": "2026-12-22",
   "n": 307,
   "notes": "Demand: bet. Keepa \"dog sweatshirt\" 1,000/month, median Rs 398; \"cat sweater\" 4,000/month, median Rs 299, 25% of orders within 2 days (search reports); \"pet cotton coat\" 4,350/month. Focus kind: pet winter clothing. Our ASP Rs 728 is the lowest of the pet clothes so far, about 2x what shoppers pay.",
+  "order_dates": [],
+  "order_day": {},
+  "order_status": {},
   "orders": 0,
   "photo_notes": "Sherpa fleece pullover: all photos show the sold design. Main padded from the supplier's white photo; two real in-use photos; features cropped from the supplier's close-up; size chart from the supplier's table (chest, neck, back length).",
   "photos": [
@@ -33416,7 +35506,7 @@
   "product_id": "1010000021307",
   "product_type": "PET_APPAREL",
   "sku": "101000002130700004",
-  "state": "live",
+  "state": "waiting",
   "title": "Dog Clothes Autumn and Winter Ins Style Cat Clothes Cute Stripesd Plush Sweatshirt Cross-Border Supply Pet Clothes",
   "variant_id": "101000002130700004",
   "visits": 0,
@@ -33433,7 +35523,15 @@
    "priced on 0.09 kg (estimated weight); Nayaglobal said 0.089 kg"
   ],
   "created": "2026-12-22",
-  "history": [],
+  "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   }
+  ],
   "kg": 0.09,
   "kind": "new",
   "last_errors": [],
@@ -33441,6 +35539,9 @@
   "live_on": "2026-12-22",
   "n": 308,
   "notes": "Demand: bet. Keepa \"dog sweatshirt\" 1,000/month, median Rs 398; \"cat sweater\" 4,000/month, median Rs 299, 25% of orders within 2 days (search reports); \"pet cotton coat\" 4,350/month. Focus kind: pet winter clothing. Our ASP Rs 728 is the lowest of the pet clothes so far, about 2x what shoppers pay.",
+  "order_dates": [],
+  "order_day": {},
+  "order_status": {},
   "orders": 0,
   "photo_notes": "Sherpa fleece pullover: all photos show the sold design. Main padded from the supplier's white photo; two real in-use photos; features cropped from the supplier's close-up; size chart from the supplier's table (chest, neck, back length).",
   "photos": [
@@ -33453,7 +35554,7 @@
   "product_id": "1010000021307",
   "product_type": "PET_APPAREL",
   "sku": "101000002130700005",
-  "state": "live",
+  "state": "waiting",
   "supplier_asp": 1155,
   "supplier_kg": 0.089,
   "title": "Dog Clothes Autumn and Winter Ins Style Cat Clothes Cute Stripesd Plush Sweatshirt Cross-Border Supply Pet Clothes",
@@ -33471,7 +35572,15 @@
    "Price doubt: ASP Rs 728 against Rs 299-398 shoppers pay for pet sweaters (dearer check)"
   ],
   "created": "2026-12-22",
-  "history": [],
+  "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   }
+  ],
   "kg": 0.102,
   "kind": "new",
   "last_errors": [],
@@ -33479,6 +35588,9 @@
   "live_on": "2026-12-22",
   "n": 309,
   "notes": "Demand: bet. Keepa \"dog sweatshirt\" 1,000/month, median Rs 398; \"cat sweater\" 4,000/month, median Rs 299, 25% of orders within 2 days (search reports); \"pet cotton coat\" 4,350/month. Focus kind: pet winter clothing. Our ASP Rs 728 is the lowest of the pet clothes so far, about 2x what shoppers pay.",
+  "order_dates": [],
+  "order_day": {},
+  "order_status": {},
   "orders": 0,
   "photo_notes": "Sherpa fleece pullover: all photos show the sold design. Main padded from the supplier's white photo; two real in-use photos; features cropped from the supplier's close-up; size chart from the supplier's table (chest, neck, back length).",
   "photos": [
@@ -33491,13 +35603,14 @@
   "product_id": "1010000021307",
   "product_type": "PET_APPAREL",
   "sku": "101000002130700006",
-  "state": "live",
+  "state": "waiting",
   "title": "Dog Clothes Autumn and Winter Ins Style Cat Clothes Cute Stripesd Plush Sweatshirt Cross-Border Supply Pet Clothes",
   "variant_id": "101000002130700006",
   "visits": 0,
   "weight_kg": 0.102
  },
  {
+  "asin": "B0HX9YJFM5",
   "asp": 1809,
   "brand": "BLUETAILS",
   "cancels": 0,
@@ -33507,7 +35620,15 @@
    "Weight: Nayaglobal says 0.5 kg, the supplier's size table says 40 g (+ bag). Priced on 0.5 kg (Rs 1809); on 60 g it would be Rs 685. Lower it?"
   ],
   "created": "2026-12-22",
-  "history": [],
+  "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   }
+  ],
   "kg": 0.5,
   "kind": "new",
   "last_errors": [],
@@ -33515,7 +35636,12 @@
   "live_on": "2026-12-22",
   "n": 310,
   "notes": "Demand: bet. Keepa \"cat sweater\" 4,000/month, median Rs 299; \"dog sweatshirt\" 1,000/month, Rs 398 (search reports: 25% of cat sweater orders within 2 days). Focus kind: pet winter clothing; Christmas designs suit December.",
+  "order_dates": [],
+  "order_day": {},
+  "order_status": {},
   "orders": 0,
+  "parent_from": "101000002130600066",
+  "parent_sku": "1010000021306-P1809",
   "photo_notes": "Knitted sweater, Burgundy Reindeer design. Main: cut out from the supplier's hand-held photo, cropped just under the hand (straight collar top). In use: supplier's photo on a toy dog (left view) and the hand-held photo. Size chart from the supplier's table (尺码表). Pink strawberry design dropped: no clean main.",
   "photos": [
    "/Users/varun/base/harness-amazon/work/1010000021306/main_66.jpg",
@@ -33526,13 +35652,14 @@
   "product_id": "1010000021306",
   "product_type": "PET_APPAREL",
   "sku": "101000002130600066",
-  "state": "live",
+  "state": "waiting",
   "title": "New pet sweater factory direct supply autumn and winter cat dog clothes than bear Corgi wool sweater cross-border",
   "variant_id": "101000002130600066",
   "visits": 0,
   "weight_kg": 0.5
  },
  {
+  "asin": "B0HX9TGLJ1",
   "asp": 1866,
   "brand": "BLUETAILS",
   "cancels": 0,
@@ -33542,7 +35669,15 @@
    "Weight: Nayaglobal says 0.5 kg, the supplier's size table says 64 g (+ bag). Priced on 0.5 kg (Rs 1866); on 85 g it would be Rs 771. Lower it?"
   ],
   "created": "2026-12-22",
-  "history": [],
+  "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   }
+  ],
   "kg": 0.5,
   "kind": "new",
   "last_errors": [],
@@ -33550,7 +35685,12 @@
   "live_on": "2026-12-22",
   "n": 311,
   "notes": "Demand: bet. Keepa \"cat sweater\" 4,000/month, median Rs 299; \"dog sweatshirt\" 1,000/month, Rs 398 (search reports: 25% of cat sweater orders within 2 days). Focus kind: pet winter clothing; Christmas designs suit December.",
+  "order_dates": [],
+  "order_day": {},
+  "order_status": {},
   "orders": 0,
+  "parent_from": "101000002130600058",
+  "parent_sku": "1010000021306-P1866",
   "photo_notes": "Knitted sweater, Burgundy Reindeer design. Main: cut out from the supplier's hand-held photo, cropped just under the hand (straight collar top). In use: supplier's photo on a toy dog (left view) and the hand-held photo. Size chart from the supplier's table (尺码表). Pink strawberry design dropped: no clean main.",
   "photos": [
    "/Users/varun/base/harness-amazon/work/1010000021306/main_66.jpg",
@@ -33561,13 +35701,14 @@
   "product_id": "1010000021306",
   "product_type": "PET_APPAREL",
   "sku": "101000002130600058",
-  "state": "live",
+  "state": "waiting",
   "title": "New pet sweater factory direct supply autumn and winter cat dog clothes than bear Corgi wool sweater cross-border",
   "variant_id": "101000002130600058",
   "visits": 0,
   "weight_kg": 0.5
  },
  {
+  "asin": "B0HXB6WFYY",
   "asp": 1809,
   "brand": "BLUETAILS",
   "cancels": 0,
@@ -33577,7 +35718,15 @@
    "Weight: Nayaglobal says 0.5 kg, the supplier's size table says 40 g (+ bag). Priced on 0.5 kg (Rs 1809); on 60 g it would be Rs 685. Lower it?"
   ],
   "created": "2026-12-22",
-  "history": [],
+  "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   }
+  ],
   "kg": 0.5,
   "kind": "new",
   "last_errors": [],
@@ -33585,7 +35734,12 @@
   "live_on": "2026-12-22",
   "n": 312,
   "notes": "Demand: bet. Keepa \"cat sweater\" 4,000/month, median Rs 299; \"dog sweatshirt\" 1,000/month, Rs 398 (search reports: 25% of cat sweater orders within 2 days). Focus kind: pet winter clothing; Christmas designs suit December.",
+  "order_dates": [],
+  "order_day": {},
+  "order_status": {},
   "orders": 0,
+  "parent_from": "101000002130600066",
+  "parent_sku": "1010000021306-P1809",
   "photo_notes": "Knitted sweater, Red Strawberry design. Main: cut out from the supplier's hand-held photo, cropped just under the hand (straight collar top). In use: supplier's photo on a toy dog (left view) and the hand-held photo. Size chart from the supplier's table (尺码表). Pink strawberry design dropped: no clean main.",
   "photos": [
    "/Users/varun/base/harness-amazon/work/1010000021306/main_67.jpg",
@@ -33596,13 +35750,14 @@
   "product_id": "1010000021306",
   "product_type": "PET_APPAREL",
   "sku": "101000002130600067",
-  "state": "live",
+  "state": "waiting",
   "title": "New pet sweater factory direct supply autumn and winter cat dog clothes than bear Corgi wool sweater cross-border",
   "variant_id": "101000002130600067",
   "visits": 0,
   "weight_kg": 0.5
  },
  {
+  "asin": "B0HXB1FL4G",
   "asp": 1866,
   "brand": "BLUETAILS",
   "cancels": 0,
@@ -33612,7 +35767,15 @@
    "Weight: Nayaglobal says 0.5 kg, the supplier's size table says 64 g (+ bag). Priced on 0.5 kg (Rs 1866); on 85 g it would be Rs 771. Lower it?"
   ],
   "created": "2026-12-22",
-  "history": [],
+  "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   }
+  ],
   "kg": 0.5,
   "kind": "new",
   "last_errors": [],
@@ -33620,7 +35783,12 @@
   "live_on": "2026-12-22",
   "n": 313,
   "notes": "Demand: bet. Keepa \"cat sweater\" 4,000/month, median Rs 299; \"dog sweatshirt\" 1,000/month, Rs 398 (search reports: 25% of cat sweater orders within 2 days). Focus kind: pet winter clothing; Christmas designs suit December.",
+  "order_dates": [],
+  "order_day": {},
+  "order_status": {},
   "orders": 0,
+  "parent_from": "101000002130600058",
+  "parent_sku": "1010000021306-P1866",
   "photo_notes": "Knitted sweater, Red Strawberry design. Main: cut out from the supplier's hand-held photo, cropped just under the hand (straight collar top). In use: supplier's photo on a toy dog (left view) and the hand-held photo. Size chart from the supplier's table (尺码表). Pink strawberry design dropped: no clean main.",
   "photos": [
    "/Users/varun/base/harness-amazon/work/1010000021306/main_67.jpg",
@@ -33631,13 +35799,14 @@
   "product_id": "1010000021306",
   "product_type": "PET_APPAREL",
   "sku": "101000002130600059",
-  "state": "live",
+  "state": "waiting",
   "title": "New pet sweater factory direct supply autumn and winter cat dog clothes than bear Corgi wool sweater cross-border",
   "variant_id": "101000002130600059",
   "visits": 0,
   "weight_kg": 0.5
  },
  {
+  "asin": "B0HXB42NWW",
   "asp": 1809,
   "brand": "BLUETAILS",
   "cancels": 0,
@@ -33647,7 +35816,15 @@
    "Weight: Nayaglobal says 0.5 kg, the supplier's size table says 40 g (+ bag). Priced on 0.5 kg (Rs 1809); on 60 g it would be Rs 685. Lower it?"
   ],
   "created": "2026-12-22",
-  "history": [],
+  "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   }
+  ],
   "kg": 0.5,
   "kind": "new",
   "last_errors": [],
@@ -33655,7 +35832,12 @@
   "live_on": "2026-12-22",
   "n": 314,
   "notes": "Demand: bet. Keepa \"cat sweater\" 4,000/month, median Rs 299; \"dog sweatshirt\" 1,000/month, Rs 398 (search reports: 25% of cat sweater orders within 2 days). Focus kind: pet winter clothing; Christmas designs suit December.",
+  "order_dates": [],
+  "order_day": {},
+  "order_status": {},
   "orders": 0,
+  "parent_from": "101000002130600066",
+  "parent_sku": "1010000021306-P1809",
   "photo_notes": "Knitted sweater, Green Daisy design. Main: cut out from the supplier's hand-held photo, cropped just under the hand (straight collar top). In use: supplier's photo on a toy dog (left view) and the hand-held photo. Size chart from the supplier's table (尺码表). Pink strawberry design dropped: no clean main.",
   "photos": [
    "/Users/varun/base/harness-amazon/work/1010000021306/main_68.jpg",
@@ -33666,13 +35848,14 @@
   "product_id": "1010000021306",
   "product_type": "PET_APPAREL",
   "sku": "101000002130600068",
-  "state": "live",
+  "state": "waiting",
   "title": "New pet sweater factory direct supply autumn and winter cat dog clothes than bear Corgi wool sweater cross-border",
   "variant_id": "101000002130600068",
   "visits": 0,
   "weight_kg": 0.5
  },
  {
+  "asin": "B0HX9ZF3P3",
   "asp": 1866,
   "brand": "BLUETAILS",
   "cancels": 0,
@@ -33682,7 +35865,15 @@
    "Weight: Nayaglobal says 0.5 kg, the supplier's size table says 64 g (+ bag). Priced on 0.5 kg (Rs 1866); on 85 g it would be Rs 771. Lower it?"
   ],
   "created": "2026-12-22",
-  "history": [],
+  "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   }
+  ],
   "kg": 0.5,
   "kind": "new",
   "last_errors": [],
@@ -33690,7 +35881,12 @@
   "live_on": "2026-12-22",
   "n": 315,
   "notes": "Demand: bet. Keepa \"cat sweater\" 4,000/month, median Rs 299; \"dog sweatshirt\" 1,000/month, Rs 398 (search reports: 25% of cat sweater orders within 2 days). Focus kind: pet winter clothing; Christmas designs suit December.",
+  "order_dates": [],
+  "order_day": {},
+  "order_status": {},
   "orders": 0,
+  "parent_from": "101000002130600058",
+  "parent_sku": "1010000021306-P1866",
   "photo_notes": "Knitted sweater, Green Daisy design. Main: cut out from the supplier's hand-held photo, cropped just under the hand (straight collar top). In use: supplier's photo on a toy dog (left view) and the hand-held photo. Size chart from the supplier's table (尺码表). Pink strawberry design dropped: no clean main.",
   "photos": [
    "/Users/varun/base/harness-amazon/work/1010000021306/main_68.jpg",
@@ -33701,13 +35897,14 @@
   "product_id": "1010000021306",
   "product_type": "PET_APPAREL",
   "sku": "101000002130600060",
-  "state": "live",
+  "state": "waiting",
   "title": "New pet sweater factory direct supply autumn and winter cat dog clothes than bear Corgi wool sweater cross-border",
   "variant_id": "101000002130600060",
   "visits": 0,
   "weight_kg": 0.5
  },
  {
+  "asin": "B0HXB9P2YZ",
   "asp": 1809,
   "brand": "BLUETAILS",
   "cancels": 0,
@@ -33717,7 +35914,15 @@
    "Weight: Nayaglobal says 0.5 kg, the supplier's size table says 40 g (+ bag). Priced on 0.5 kg (Rs 1809); on 60 g it would be Rs 685. Lower it?"
   ],
   "created": "2026-12-22",
-  "history": [],
+  "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   }
+  ],
   "kg": 0.5,
   "kind": "new",
   "last_errors": [],
@@ -33725,7 +35930,12 @@
   "live_on": "2026-12-22",
   "n": 316,
   "notes": "Demand: bet. Keepa \"cat sweater\" 4,000/month, median Rs 299; \"dog sweatshirt\" 1,000/month, Rs 398 (search reports: 25% of cat sweater orders within 2 days). Focus kind: pet winter clothing; Christmas designs suit December.",
+  "order_dates": [],
+  "order_day": {},
+  "order_status": {},
   "orders": 0,
+  "parent_from": "101000002130600066",
+  "parent_sku": "1010000021306-P1809",
   "photo_notes": "Knitted sweater, Maple Leaf design. Main: cut out from the supplier's hand-held photo, cropped just under the hand (straight collar top). In use: supplier's photo on a toy dog (left view) and the hand-held photo. Size chart from the supplier's table (尺码表). Pink strawberry design dropped: no clean main.",
   "photos": [
    "/Users/varun/base/harness-amazon/work/1010000021306/main_69.jpg",
@@ -33736,13 +35946,14 @@
   "product_id": "1010000021306",
   "product_type": "PET_APPAREL",
   "sku": "101000002130600069",
-  "state": "live",
+  "state": "waiting",
   "title": "New pet sweater factory direct supply autumn and winter cat dog clothes than bear Corgi wool sweater cross-border",
   "variant_id": "101000002130600069",
   "visits": 0,
   "weight_kg": 0.5
  },
  {
+  "asin": "B0HXB6JH3Z",
   "asp": 1866,
   "brand": "BLUETAILS",
   "cancels": 0,
@@ -33752,7 +35963,15 @@
    "Weight: Nayaglobal says 0.5 kg, the supplier's size table says 64 g (+ bag). Priced on 0.5 kg (Rs 1866); on 85 g it would be Rs 771. Lower it?"
   ],
   "created": "2026-12-22",
-  "history": [],
+  "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   }
+  ],
   "kg": 0.5,
   "kind": "new",
   "last_errors": [],
@@ -33760,7 +35979,12 @@
   "live_on": "2026-12-22",
   "n": 317,
   "notes": "Demand: bet. Keepa \"cat sweater\" 4,000/month, median Rs 299; \"dog sweatshirt\" 1,000/month, Rs 398 (search reports: 25% of cat sweater orders within 2 days). Focus kind: pet winter clothing; Christmas designs suit December.",
+  "order_dates": [],
+  "order_day": {},
+  "order_status": {},
   "orders": 0,
+  "parent_from": "101000002130600058",
+  "parent_sku": "1010000021306-P1866",
   "photo_notes": "Knitted sweater, Maple Leaf design. Main: cut out from the supplier's hand-held photo, cropped just under the hand (straight collar top). In use: supplier's photo on a toy dog (left view) and the hand-held photo. Size chart from the supplier's table (尺码表). Pink strawberry design dropped: no clean main.",
   "photos": [
    "/Users/varun/base/harness-amazon/work/1010000021306/main_69.jpg",
@@ -33771,13 +35995,14 @@
   "product_id": "1010000021306",
   "product_type": "PET_APPAREL",
   "sku": "101000002130600061",
-  "state": "live",
+  "state": "waiting",
   "title": "New pet sweater factory direct supply autumn and winter cat dog clothes than bear Corgi wool sweater cross-border",
   "variant_id": "101000002130600061",
   "visits": 0,
   "weight_kg": 0.5
  },
  {
+  "asin": "B0HX9Y4XQP",
   "asp": 1809,
   "brand": "BLUETAILS",
   "cancels": 0,
@@ -33787,7 +36012,15 @@
    "Weight: Nayaglobal says 0.5 kg, the supplier's size table says 40 g (+ bag). Priced on 0.5 kg (Rs 1809); on 60 g it would be Rs 685. Lower it?"
   ],
   "created": "2026-12-22",
-  "history": [],
+  "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   }
+  ],
   "kg": 0.5,
   "kind": "new",
   "last_errors": [],
@@ -33795,7 +36028,12 @@
   "live_on": "2026-12-22",
   "n": 318,
   "notes": "Demand: bet. Keepa \"cat sweater\" 4,000/month, median Rs 299; \"dog sweatshirt\" 1,000/month, Rs 398 (search reports: 25% of cat sweater orders within 2 days). Focus kind: pet winter clothing; Christmas designs suit December.",
+  "order_dates": [],
+  "order_day": {},
+  "order_status": {},
   "orders": 0,
+  "parent_from": "101000002130600066",
+  "parent_sku": "1010000021306-P1809",
   "photo_notes": "Knitted sweater, Navy Reindeer design. Main: cut out from the supplier's hand-held photo, cropped just under the hand (straight collar top). In use: supplier's photo on a toy dog (left view) and the hand-held photo. Size chart from the supplier's table (尺码表). Pink strawberry design dropped: no clean main.",
   "photos": [
    "/Users/varun/base/harness-amazon/work/1010000021306/main_70.jpg",
@@ -33806,13 +36044,14 @@
   "product_id": "1010000021306",
   "product_type": "PET_APPAREL",
   "sku": "101000002130600070",
-  "state": "live",
+  "state": "waiting",
   "title": "New pet sweater factory direct supply autumn and winter cat dog clothes than bear Corgi wool sweater cross-border",
   "variant_id": "101000002130600070",
   "visits": 0,
   "weight_kg": 0.5
  },
  {
+  "asin": "B0HX9ZV38L",
   "asp": 1866,
   "brand": "BLUETAILS",
   "cancels": 0,
@@ -33822,7 +36061,15 @@
    "Weight: Nayaglobal says 0.5 kg, the supplier's size table says 64 g (+ bag). Priced on 0.5 kg (Rs 1866); on 85 g it would be Rs 771. Lower it?"
   ],
   "created": "2026-12-22",
-  "history": [],
+  "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   }
+  ],
   "kg": 0.5,
   "kind": "new",
   "last_errors": [],
@@ -33830,7 +36077,12 @@
   "live_on": "2026-12-22",
   "n": 319,
   "notes": "Demand: bet. Keepa \"cat sweater\" 4,000/month, median Rs 299; \"dog sweatshirt\" 1,000/month, Rs 398 (search reports: 25% of cat sweater orders within 2 days). Focus kind: pet winter clothing; Christmas designs suit December.",
+  "order_dates": [],
+  "order_day": {},
+  "order_status": {},
   "orders": 0,
+  "parent_from": "101000002130600058",
+  "parent_sku": "1010000021306-P1866",
   "photo_notes": "Knitted sweater, Navy Reindeer design. Main: cut out from the supplier's hand-held photo, cropped just under the hand (straight collar top). In use: supplier's photo on a toy dog (left view) and the hand-held photo. Size chart from the supplier's table (尺码表). Pink strawberry design dropped: no clean main.",
   "photos": [
    "/Users/varun/base/harness-amazon/work/1010000021306/main_70.jpg",
@@ -33841,13 +36093,14 @@
   "product_id": "1010000021306",
   "product_type": "PET_APPAREL",
   "sku": "101000002130600062",
-  "state": "live",
+  "state": "waiting",
   "title": "New pet sweater factory direct supply autumn and winter cat dog clothes than bear Corgi wool sweater cross-border",
   "variant_id": "101000002130600062",
   "visits": 0,
   "weight_kg": 0.5
  },
  {
+  "asin": "B0HX9Z4J22",
   "asp": 1809,
   "brand": "BLUETAILS",
   "cancels": 0,
@@ -33857,7 +36110,15 @@
    "Weight: Nayaglobal says 0.5 kg, the supplier's size table says 40 g (+ bag). Priced on 0.5 kg (Rs 1809); on 60 g it would be Rs 685. Lower it?"
   ],
   "created": "2026-12-22",
-  "history": [],
+  "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   }
+  ],
   "kg": 0.5,
   "kind": "new",
   "last_errors": [],
@@ -33865,7 +36126,12 @@
   "live_on": "2026-12-22",
   "n": 320,
   "notes": "Demand: bet. Keepa \"cat sweater\" 4,000/month, median Rs 299; \"dog sweatshirt\" 1,000/month, Rs 398 (search reports: 25% of cat sweater orders within 2 days). Focus kind: pet winter clothing; Christmas designs suit December.",
+  "order_dates": [],
+  "order_day": {},
+  "order_status": {},
   "orders": 0,
+  "parent_from": "101000002130600066",
+  "parent_sku": "1010000021306-P1809",
   "photo_notes": "Knitted sweater, Grey Bunny design. Main: cut out from the supplier's hand-held photo, cropped just under the hand (straight collar top). In use: supplier's photo on a toy dog (left view) and the hand-held photo. Size chart from the supplier's table (尺码表). Pink strawberry design dropped: no clean main.",
   "photos": [
    "/Users/varun/base/harness-amazon/work/1010000021306/main_71.jpg",
@@ -33876,13 +36142,14 @@
   "product_id": "1010000021306",
   "product_type": "PET_APPAREL",
   "sku": "101000002130600071",
-  "state": "live",
+  "state": "waiting",
   "title": "New pet sweater factory direct supply autumn and winter cat dog clothes than bear Corgi wool sweater cross-border",
   "variant_id": "101000002130600071",
   "visits": 0,
   "weight_kg": 0.5
  },
  {
+  "asin": "B0HXB5XFTB",
   "asp": 1866,
   "brand": "BLUETAILS",
   "cancels": 0,
@@ -33892,7 +36159,15 @@
    "Weight: Nayaglobal says 0.5 kg, the supplier's size table says 64 g (+ bag). Priced on 0.5 kg (Rs 1866); on 85 g it would be Rs 771. Lower it?"
   ],
   "created": "2026-12-22",
-  "history": [],
+  "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   }
+  ],
   "kg": 0.5,
   "kind": "new",
   "last_errors": [],
@@ -33900,7 +36175,12 @@
   "live_on": "2026-12-22",
   "n": 321,
   "notes": "Demand: bet. Keepa \"cat sweater\" 4,000/month, median Rs 299; \"dog sweatshirt\" 1,000/month, Rs 398 (search reports: 25% of cat sweater orders within 2 days). Focus kind: pet winter clothing; Christmas designs suit December.",
+  "order_dates": [],
+  "order_day": {},
+  "order_status": {},
   "orders": 0,
+  "parent_from": "101000002130600058",
+  "parent_sku": "1010000021306-P1866",
   "photo_notes": "Knitted sweater, Grey Bunny design. Main: cut out from the supplier's hand-held photo, cropped just under the hand (straight collar top). In use: supplier's photo on a toy dog (left view) and the hand-held photo. Size chart from the supplier's table (尺码表). Pink strawberry design dropped: no clean main.",
   "photos": [
    "/Users/varun/base/harness-amazon/work/1010000021306/main_71.jpg",
@@ -33911,13 +36191,14 @@
   "product_id": "1010000021306",
   "product_type": "PET_APPAREL",
   "sku": "101000002130600063",
-  "state": "live",
+  "state": "waiting",
   "title": "New pet sweater factory direct supply autumn and winter cat dog clothes than bear Corgi wool sweater cross-border",
   "variant_id": "101000002130600063",
   "visits": 0,
   "weight_kg": 0.5
  },
  {
+  "asin": "B0HXB1FDMB",
   "asp": 1809,
   "brand": "BLUETAILS",
   "cancels": 0,
@@ -33927,7 +36208,15 @@
    "Weight: Nayaglobal says 0.5 kg, the supplier's size table says 40 g (+ bag). Priced on 0.5 kg (Rs 1809); on 60 g it would be Rs 685. Lower it?"
   ],
   "created": "2026-12-22",
-  "history": [],
+  "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   }
+  ],
   "kg": 0.5,
   "kind": "new",
   "last_errors": [],
@@ -33935,7 +36224,12 @@
   "live_on": "2026-12-22",
   "n": 322,
   "notes": "Demand: bet. Keepa \"cat sweater\" 4,000/month, median Rs 299; \"dog sweatshirt\" 1,000/month, Rs 398 (search reports: 25% of cat sweater orders within 2 days). Focus kind: pet winter clothing; Christmas designs suit December.",
+  "order_dates": [],
+  "order_day": {},
+  "order_status": {},
   "orders": 0,
+  "parent_from": "101000002130600066",
+  "parent_sku": "1010000021306-P1809",
   "photo_notes": "Knitted sweater, Grey Reindeer design. Main: cut out from the supplier's hand-held photo, cropped just under the hand (straight collar top). In use: supplier's photo on a toy dog (left view) and the hand-held photo. Size chart from the supplier's table (尺码表). Pink strawberry design dropped: no clean main.",
   "photos": [
    "/Users/varun/base/harness-amazon/work/1010000021306/main_72.jpg",
@@ -33946,13 +36240,14 @@
   "product_id": "1010000021306",
   "product_type": "PET_APPAREL",
   "sku": "101000002130600072",
-  "state": "live",
+  "state": "waiting",
   "title": "New pet sweater factory direct supply autumn and winter cat dog clothes than bear Corgi wool sweater cross-border",
   "variant_id": "101000002130600072",
   "visits": 0,
   "weight_kg": 0.5
  },
  {
+  "asin": "B0HX9TH72Y",
   "asp": 1866,
   "brand": "BLUETAILS",
   "cancels": 0,
@@ -33962,7 +36257,15 @@
    "Weight: Nayaglobal says 0.5 kg, the supplier's size table says 64 g (+ bag). Priced on 0.5 kg (Rs 1866); on 85 g it would be Rs 771. Lower it?"
   ],
   "created": "2026-12-22",
-  "history": [],
+  "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   }
+  ],
   "kg": 0.5,
   "kind": "new",
   "last_errors": [],
@@ -33970,7 +36273,12 @@
   "live_on": "2026-12-22",
   "n": 323,
   "notes": "Demand: bet. Keepa \"cat sweater\" 4,000/month, median Rs 299; \"dog sweatshirt\" 1,000/month, Rs 398 (search reports: 25% of cat sweater orders within 2 days). Focus kind: pet winter clothing; Christmas designs suit December.",
+  "order_dates": [],
+  "order_day": {},
+  "order_status": {},
   "orders": 0,
+  "parent_from": "101000002130600058",
+  "parent_sku": "1010000021306-P1866",
   "photo_notes": "Knitted sweater, Grey Reindeer design. Main: cut out from the supplier's hand-held photo, cropped just under the hand (straight collar top). In use: supplier's photo on a toy dog (left view) and the hand-held photo. Size chart from the supplier's table (尺码表). Pink strawberry design dropped: no clean main.",
   "photos": [
    "/Users/varun/base/harness-amazon/work/1010000021306/main_72.jpg",
@@ -33981,10 +36289,554 @@
   "product_id": "1010000021306",
   "product_type": "PET_APPAREL",
   "sku": "101000002130600064",
-  "state": "live",
+  "state": "waiting",
   "title": "New pet sweater factory direct supply autumn and winter cat dog clothes than bear Corgi wool sweater cross-border",
   "variant_id": "101000002130600064",
   "visits": 0,
   "weight_kg": 0.5
+ },
+ {
+  "asp": 2647,
+  "brand": "BLUETAILS",
+  "cancels": 0,
+  "category": "Pet Supplies",
+  "checks": [
+   "Price doubt: ASP Rs 2,488-2,864 is about 7x the Rs 330-380 shoppers pay for dog coats (dearer check); the supplier's cost is high, weights are real (163-232 g from its table)"
+  ],
+  "created": "2026-12-22",
+  "history": [],
+  "kg": 0.184,
+  "kind": "new",
+  "last_errors": [],
+  "listed_title": "BLUETAILS Padded Dog Winter Coat with Built-in Harness | Green Water-Resistant Jacket with Reflective Trim and D-Ring | Size M, Chest 44-48 cm | For Medium Dogs",
+  "live_on": "2026-12-22",
+  "n": 324,
+  "notes": "Demand: bet. Keepa \"pet cotton coat\" 4,350/month, median Rs 379; \"dog coat\" 3,500/month, median Rs 331; \"dog winter jacket\" in focus (pet winter clothing). Padded coat with a built-in harness and reflective trim suits medium dogs; listed on Varun's call to list pet clothes above market price (22 Dec, option 1).",
+  "orders": 0,
+  "photo_notes": "Padded harness coat, Green. Main padded from the supplier's white photo of this colour; in use: supplier's photo of this colour on a Shiba Inu; group photo shows the 4 colours sold (navy in front, labelled); size chart from the supplier's table (产品尺寸). Duplicate S variant 101000056761100037 skipped.",
+  "photos": [
+   "/Users/varun/base/harness-amazon/work/1010000567611/main_09.jpg",
+   "/Users/varun/base/harness-amazon/work/101000056761100009/inuse1.jpg",
+   "/Users/varun/base/harness-amazon/work/101000056761100009/inuse2.jpg",
+   "/Users/varun/base/harness-amazon/work/101000056761100009/size_chart.jpg"
+  ],
+  "product_id": "1010000567611",
+  "product_type": "PET_APPAREL",
+  "sku": "101000056761100009",
+  "state": "live",
+  "title": "Medium and Large Dog Winter Warm Cotton Coat Night Reflective Strap Traction Coat fleece-lined Waterproof Jacket",
+  "variant_id": "101000056761100009",
+  "visits": 0,
+  "weight_kg": 0.184
+ },
+ {
+  "asp": 2647,
+  "brand": "BLUETAILS",
+  "cancels": 0,
+  "category": "Pet Supplies",
+  "checks": [
+   "Price doubt: ASP Rs 2,488-2,864 is about 7x the Rs 330-380 shoppers pay for dog coats (dearer check); the supplier's cost is high, weights are real (163-232 g from its table)"
+  ],
+  "created": "2026-12-22",
+  "history": [],
+  "kg": 0.184,
+  "kind": "new",
+  "last_errors": [],
+  "listed_title": "BLUETAILS Padded Dog Winter Coat with Built-in Harness | Navy Blue Water-Resistant Jacket with Reflective Trim and D-Ring | Size M, Chest 44-48 cm | For Medium Dogs",
+  "live_on": "2026-12-22",
+  "n": 325,
+  "notes": "Demand: bet. Keepa \"pet cotton coat\" 4,350/month, median Rs 379; \"dog coat\" 3,500/month, median Rs 331; \"dog winter jacket\" in focus (pet winter clothing). Padded coat with a built-in harness and reflective trim suits medium dogs; listed on Varun's call to list pet clothes above market price (22 Dec, option 1).",
+  "orders": 0,
+  "photo_notes": "Padded harness coat, Navy Blue. Main padded from the supplier's white photo of this colour; in use: supplier's photo of this colour on a Shiba Inu; group photo shows the 4 colours sold (navy in front, labelled); size chart from the supplier's table (产品尺寸). Duplicate S variant 101000056761100037 skipped.",
+  "photos": [
+   "/Users/varun/base/harness-amazon/work/1010000567611/main_10.jpg",
+   "/Users/varun/base/harness-amazon/work/101000056761100010/inuse1.jpg",
+   "/Users/varun/base/harness-amazon/work/101000056761100010/inuse2.jpg",
+   "/Users/varun/base/harness-amazon/work/101000056761100010/size_chart.jpg"
+  ],
+  "product_id": "1010000567611",
+  "product_type": "PET_APPAREL",
+  "sku": "101000056761100010",
+  "state": "live",
+  "title": "Medium and Large Dog Winter Warm Cotton Coat Night Reflective Strap Traction Coat fleece-lined Waterproof Jacket",
+  "variant_id": "101000056761100010",
+  "visits": 0,
+  "weight_kg": 0.184
+ },
+ {
+  "asp": 2647,
+  "brand": "BLUETAILS",
+  "cancels": 0,
+  "category": "Pet Supplies",
+  "checks": [
+   "Price doubt: ASP Rs 2,488-2,864 is about 7x the Rs 330-380 shoppers pay for dog coats (dearer check); the supplier's cost is high, weights are real (163-232 g from its table)"
+  ],
+  "created": "2026-12-22",
+  "history": [],
+  "kg": 0.184,
+  "kind": "new",
+  "last_errors": [],
+  "listed_title": "BLUETAILS Padded Dog Winter Coat with Built-in Harness | Caramel Water-Resistant Jacket with Reflective Trim and D-Ring | Size M, Chest 44-48 cm | For Medium Dogs",
+  "live_on": "2026-12-22",
+  "n": 326,
+  "notes": "Demand: bet. Keepa \"pet cotton coat\" 4,350/month, median Rs 379; \"dog coat\" 3,500/month, median Rs 331; \"dog winter jacket\" in focus (pet winter clothing). Padded coat with a built-in harness and reflective trim suits medium dogs; listed on Varun's call to list pet clothes above market price (22 Dec, option 1).",
+  "orders": 0,
+  "photo_notes": "Padded harness coat, Caramel. Main padded from the supplier's white photo of this colour; in use: supplier's photo of this colour on a Shiba Inu; group photo shows the 4 colours sold (navy in front, labelled); size chart from the supplier's table (产品尺寸). Duplicate S variant 101000056761100037 skipped.",
+  "photos": [
+   "/Users/varun/base/harness-amazon/work/1010000567611/main_11.jpg",
+   "/Users/varun/base/harness-amazon/work/101000056761100011/inuse1.jpg",
+   "/Users/varun/base/harness-amazon/work/101000056761100011/inuse2.jpg",
+   "/Users/varun/base/harness-amazon/work/101000056761100011/size_chart.jpg"
+  ],
+  "product_id": "1010000567611",
+  "product_type": "PET_APPAREL",
+  "sku": "101000056761100011",
+  "state": "live",
+  "title": "Medium and Large Dog Winter Warm Cotton Coat Night Reflective Strap Traction Coat fleece-lined Waterproof Jacket",
+  "variant_id": "101000056761100011",
+  "visits": 0,
+  "weight_kg": 0.184
+ },
+ {
+  "asp": 2647,
+  "brand": "BLUETAILS",
+  "cancels": 0,
+  "category": "Pet Supplies",
+  "checks": [
+   "Price doubt: ASP Rs 2,488-2,864 is about 7x the Rs 330-380 shoppers pay for dog coats (dearer check); the supplier's cost is high, weights are real (163-232 g from its table)"
+  ],
+  "created": "2026-12-22",
+  "history": [],
+  "kg": 0.184,
+  "kind": "new",
+  "last_errors": [],
+  "listed_title": "BLUETAILS Padded Dog Winter Coat with Built-in Harness | Lake Blue Water-Resistant Jacket with Reflective Trim and D-Ring | Size M, Chest 44-48 cm | For Medium Dogs",
+  "live_on": "2026-12-22",
+  "n": 327,
+  "notes": "Demand: bet. Keepa \"pet cotton coat\" 4,350/month, median Rs 379; \"dog coat\" 3,500/month, median Rs 331; \"dog winter jacket\" in focus (pet winter clothing). Padded coat with a built-in harness and reflective trim suits medium dogs; listed on Varun's call to list pet clothes above market price (22 Dec, option 1).",
+  "orders": 0,
+  "photo_notes": "Padded harness coat, Lake Blue. Main padded from the supplier's white photo of this colour; in use: supplier's photo of this colour on a Shiba Inu; group photo shows the 4 colours sold (navy in front, labelled); size chart from the supplier's table (产品尺寸). Duplicate S variant 101000056761100037 skipped.",
+  "photos": [
+   "/Users/varun/base/harness-amazon/work/1010000567611/main_12.jpg",
+   "/Users/varun/base/harness-amazon/work/101000056761100012/inuse1.jpg",
+   "/Users/varun/base/harness-amazon/work/101000056761100012/inuse2.jpg",
+   "/Users/varun/base/harness-amazon/work/101000056761100012/size_chart.jpg"
+  ],
+  "product_id": "1010000567611",
+  "product_type": "PET_APPAREL",
+  "sku": "101000056761100012",
+  "state": "live",
+  "title": "Medium and Large Dog Winter Warm Cotton Coat Night Reflective Strap Traction Coat fleece-lined Waterproof Jacket",
+  "variant_id": "101000056761100012",
+  "visits": 0,
+  "weight_kg": 0.184
+ },
+ {
+  "asp": 2500,
+  "brand": "BLUETAILS",
+  "cancels": 0,
+  "category": "Pet Supplies",
+  "checks": [
+   "Price doubt: ASP Rs 2,488-2,864 is about 7x the Rs 330-380 shoppers pay for dog coats (dearer check); the supplier's cost is high, weights are real (163-232 g from its table)"
+  ],
+  "created": "2026-12-22",
+  "history": [],
+  "kg": 0.163,
+  "kind": "new",
+  "last_errors": [],
+  "listed_title": "BLUETAILS Padded Dog Winter Coat with Built-in Harness | Green Water-Resistant Jacket with Reflective Trim and D-Ring | Size S, Chest 40-44 cm | For Medium Dogs",
+  "live_on": "2026-12-22",
+  "n": 328,
+  "notes": "Demand: bet. Keepa \"pet cotton coat\" 4,350/month, median Rs 379; \"dog coat\" 3,500/month, median Rs 331; \"dog winter jacket\" in focus (pet winter clothing). Padded coat with a built-in harness and reflective trim suits medium dogs; listed on Varun's call to list pet clothes above market price (22 Dec, option 1).",
+  "orders": 0,
+  "photo_notes": "Padded harness coat, Green. Main padded from the supplier's white photo of this colour; in use: supplier's photo of this colour on a Shiba Inu; group photo shows the 4 colours sold (navy in front, labelled); size chart from the supplier's table (产品尺寸). Duplicate S variant 101000056761100037 skipped.",
+  "photos": [
+   "/Users/varun/base/harness-amazon/work/1010000567611/main_09.jpg",
+   "/Users/varun/base/harness-amazon/work/101000056761100009/inuse1.jpg",
+   "/Users/varun/base/harness-amazon/work/101000056761100009/inuse2.jpg",
+   "/Users/varun/base/harness-amazon/work/101000056761100009/size_chart.jpg"
+  ],
+  "product_id": "1010000567611",
+  "product_type": "PET_APPAREL",
+  "sku": "101000056761100013",
+  "state": "live",
+  "title": "Medium and Large Dog Winter Warm Cotton Coat Night Reflective Strap Traction Coat fleece-lined Waterproof Jacket",
+  "variant_id": "101000056761100013",
+  "visits": 0,
+  "weight_kg": 0.163
+ },
+ {
+  "asp": 2500,
+  "brand": "BLUETAILS",
+  "cancels": 0,
+  "category": "Pet Supplies",
+  "checks": [
+   "Price doubt: ASP Rs 2,488-2,864 is about 7x the Rs 330-380 shoppers pay for dog coats (dearer check); the supplier's cost is high, weights are real (163-232 g from its table)"
+  ],
+  "created": "2026-12-22",
+  "history": [],
+  "kg": 0.163,
+  "kind": "new",
+  "last_errors": [],
+  "listed_title": "BLUETAILS Padded Dog Winter Coat with Built-in Harness | Navy Blue Water-Resistant Jacket with Reflective Trim and D-Ring | Size S, Chest 40-44 cm | For Medium Dogs",
+  "live_on": "2026-12-22",
+  "n": 329,
+  "notes": "Demand: bet. Keepa \"pet cotton coat\" 4,350/month, median Rs 379; \"dog coat\" 3,500/month, median Rs 331; \"dog winter jacket\" in focus (pet winter clothing). Padded coat with a built-in harness and reflective trim suits medium dogs; listed on Varun's call to list pet clothes above market price (22 Dec, option 1).",
+  "orders": 0,
+  "photo_notes": "Padded harness coat, Navy Blue. Main padded from the supplier's white photo of this colour; in use: supplier's photo of this colour on a Shiba Inu; group photo shows the 4 colours sold (navy in front, labelled); size chart from the supplier's table (产品尺寸). Duplicate S variant 101000056761100037 skipped.",
+  "photos": [
+   "/Users/varun/base/harness-amazon/work/1010000567611/main_10.jpg",
+   "/Users/varun/base/harness-amazon/work/101000056761100010/inuse1.jpg",
+   "/Users/varun/base/harness-amazon/work/101000056761100010/inuse2.jpg",
+   "/Users/varun/base/harness-amazon/work/101000056761100010/size_chart.jpg"
+  ],
+  "product_id": "1010000567611",
+  "product_type": "PET_APPAREL",
+  "sku": "101000056761100014",
+  "state": "live",
+  "title": "Medium and Large Dog Winter Warm Cotton Coat Night Reflective Strap Traction Coat fleece-lined Waterproof Jacket",
+  "variant_id": "101000056761100014",
+  "visits": 0,
+  "weight_kg": 0.163
+ },
+ {
+  "asp": 2500,
+  "brand": "BLUETAILS",
+  "cancels": 0,
+  "category": "Pet Supplies",
+  "checks": [
+   "Price doubt: ASP Rs 2,488-2,864 is about 7x the Rs 330-380 shoppers pay for dog coats (dearer check); the supplier's cost is high, weights are real (163-232 g from its table)"
+  ],
+  "created": "2026-12-22",
+  "history": [],
+  "kg": 0.163,
+  "kind": "new",
+  "last_errors": [],
+  "listed_title": "BLUETAILS Padded Dog Winter Coat with Built-in Harness | Caramel Water-Resistant Jacket with Reflective Trim and D-Ring | Size S, Chest 40-44 cm | For Medium Dogs",
+  "live_on": "2026-12-22",
+  "n": 330,
+  "notes": "Demand: bet. Keepa \"pet cotton coat\" 4,350/month, median Rs 379; \"dog coat\" 3,500/month, median Rs 331; \"dog winter jacket\" in focus (pet winter clothing). Padded coat with a built-in harness and reflective trim suits medium dogs; listed on Varun's call to list pet clothes above market price (22 Dec, option 1).",
+  "orders": 0,
+  "photo_notes": "Padded harness coat, Caramel. Main padded from the supplier's white photo of this colour; in use: supplier's photo of this colour on a Shiba Inu; group photo shows the 4 colours sold (navy in front, labelled); size chart from the supplier's table (产品尺寸). Duplicate S variant 101000056761100037 skipped.",
+  "photos": [
+   "/Users/varun/base/harness-amazon/work/1010000567611/main_11.jpg",
+   "/Users/varun/base/harness-amazon/work/101000056761100011/inuse1.jpg",
+   "/Users/varun/base/harness-amazon/work/101000056761100011/inuse2.jpg",
+   "/Users/varun/base/harness-amazon/work/101000056761100011/size_chart.jpg"
+  ],
+  "product_id": "1010000567611",
+  "product_type": "PET_APPAREL",
+  "sku": "101000056761100015",
+  "state": "live",
+  "title": "Medium and Large Dog Winter Warm Cotton Coat Night Reflective Strap Traction Coat fleece-lined Waterproof Jacket",
+  "variant_id": "101000056761100015",
+  "visits": 0,
+  "weight_kg": 0.163
+ },
+ {
+  "asp": 2500,
+  "brand": "BLUETAILS",
+  "cancels": 0,
+  "category": "Pet Supplies",
+  "checks": [
+   "Price doubt: ASP Rs 2,488-2,864 is about 7x the Rs 330-380 shoppers pay for dog coats (dearer check); the supplier's cost is high, weights are real (163-232 g from its table)"
+  ],
+  "created": "2026-12-22",
+  "history": [],
+  "kg": 0.163,
+  "kind": "new",
+  "last_errors": [],
+  "listed_title": "BLUETAILS Padded Dog Winter Coat with Built-in Harness | Lake Blue Water-Resistant Jacket with Reflective Trim and D-Ring | Size S, Chest 40-44 cm | For Medium Dogs",
+  "live_on": "2026-12-22",
+  "n": 331,
+  "notes": "Demand: bet. Keepa \"pet cotton coat\" 4,350/month, median Rs 379; \"dog coat\" 3,500/month, median Rs 331; \"dog winter jacket\" in focus (pet winter clothing). Padded coat with a built-in harness and reflective trim suits medium dogs; listed on Varun's call to list pet clothes above market price (22 Dec, option 1).",
+  "orders": 0,
+  "photo_notes": "Padded harness coat, Lake Blue. Main padded from the supplier's white photo of this colour; in use: supplier's photo of this colour on a Shiba Inu; group photo shows the 4 colours sold (navy in front, labelled); size chart from the supplier's table (产品尺寸). Duplicate S variant 101000056761100037 skipped.",
+  "photos": [
+   "/Users/varun/base/harness-amazon/work/1010000567611/main_12.jpg",
+   "/Users/varun/base/harness-amazon/work/101000056761100012/inuse1.jpg",
+   "/Users/varun/base/harness-amazon/work/101000056761100012/inuse2.jpg",
+   "/Users/varun/base/harness-amazon/work/101000056761100012/size_chart.jpg"
+  ],
+  "product_id": "1010000567611",
+  "product_type": "PET_APPAREL",
+  "sku": "101000056761100016",
+  "state": "live",
+  "title": "Medium and Large Dog Winter Warm Cotton Coat Night Reflective Strap Traction Coat fleece-lined Waterproof Jacket",
+  "variant_id": "101000056761100016",
+  "visits": 0,
+  "weight_kg": 0.163
+ },
+ {
+  "asp": 2865,
+  "brand": "BLUETAILS",
+  "cancels": 0,
+  "category": "Pet Supplies",
+  "checks": [
+   "Price doubt: ASP Rs 2,488-2,864 is about 7x the Rs 330-380 shoppers pay for dog coats (dearer check); the supplier's cost is high, weights are real (163-232 g from its table)"
+  ],
+  "created": "2026-12-22",
+  "history": [],
+  "kg": 0.232,
+  "kind": "new",
+  "last_errors": [],
+  "listed_title": "BLUETAILS Padded Dog Winter Coat with Built-in Harness | Green Water-Resistant Jacket with Reflective Trim and D-Ring | Size XL, Chest 53-58 cm | For Medium Dogs",
+  "live_on": "2026-12-22",
+  "n": 332,
+  "notes": "Demand: bet. Keepa \"pet cotton coat\" 4,350/month, median Rs 379; \"dog coat\" 3,500/month, median Rs 331; \"dog winter jacket\" in focus (pet winter clothing). Padded coat with a built-in harness and reflective trim suits medium dogs; listed on Varun's call to list pet clothes above market price (22 Dec, option 1).",
+  "orders": 0,
+  "photo_notes": "Padded harness coat, Green. Main padded from the supplier's white photo of this colour; in use: supplier's photo of this colour on a Shiba Inu; group photo shows the 4 colours sold (navy in front, labelled); size chart from the supplier's table (产品尺寸). Duplicate S variant 101000056761100037 skipped.",
+  "photos": [
+   "/Users/varun/base/harness-amazon/work/1010000567611/main_09.jpg",
+   "/Users/varun/base/harness-amazon/work/101000056761100009/inuse1.jpg",
+   "/Users/varun/base/harness-amazon/work/101000056761100009/inuse2.jpg",
+   "/Users/varun/base/harness-amazon/work/101000056761100009/size_chart.jpg"
+  ],
+  "product_id": "1010000567611",
+  "product_type": "PET_APPAREL",
+  "sku": "101000056761100017",
+  "state": "live",
+  "title": "Medium and Large Dog Winter Warm Cotton Coat Night Reflective Strap Traction Coat fleece-lined Waterproof Jacket",
+  "variant_id": "101000056761100017",
+  "visits": 0,
+  "weight_kg": 0.232
+ },
+ {
+  "asp": 2865,
+  "brand": "BLUETAILS",
+  "cancels": 0,
+  "category": "Pet Supplies",
+  "checks": [
+   "Price doubt: ASP Rs 2,488-2,864 is about 7x the Rs 330-380 shoppers pay for dog coats (dearer check); the supplier's cost is high, weights are real (163-232 g from its table)"
+  ],
+  "created": "2026-12-22",
+  "history": [],
+  "kg": 0.232,
+  "kind": "new",
+  "last_errors": [],
+  "listed_title": "BLUETAILS Padded Dog Winter Coat with Built-in Harness | Navy Blue Water-Resistant Jacket with Reflective Trim and D-Ring | Size XL, Chest 53-58 cm | For Medium Dogs",
+  "live_on": "2026-12-22",
+  "n": 333,
+  "notes": "Demand: bet. Keepa \"pet cotton coat\" 4,350/month, median Rs 379; \"dog coat\" 3,500/month, median Rs 331; \"dog winter jacket\" in focus (pet winter clothing). Padded coat with a built-in harness and reflective trim suits medium dogs; listed on Varun's call to list pet clothes above market price (22 Dec, option 1).",
+  "orders": 0,
+  "photo_notes": "Padded harness coat, Navy Blue. Main padded from the supplier's white photo of this colour; in use: supplier's photo of this colour on a Shiba Inu; group photo shows the 4 colours sold (navy in front, labelled); size chart from the supplier's table (产品尺寸). Duplicate S variant 101000056761100037 skipped.",
+  "photos": [
+   "/Users/varun/base/harness-amazon/work/1010000567611/main_10.jpg",
+   "/Users/varun/base/harness-amazon/work/101000056761100010/inuse1.jpg",
+   "/Users/varun/base/harness-amazon/work/101000056761100010/inuse2.jpg",
+   "/Users/varun/base/harness-amazon/work/101000056761100010/size_chart.jpg"
+  ],
+  "product_id": "1010000567611",
+  "product_type": "PET_APPAREL",
+  "sku": "101000056761100018",
+  "state": "live",
+  "title": "Medium and Large Dog Winter Warm Cotton Coat Night Reflective Strap Traction Coat fleece-lined Waterproof Jacket",
+  "variant_id": "101000056761100018",
+  "visits": 0,
+  "weight_kg": 0.232
+ },
+ {
+  "asp": 2865,
+  "brand": "BLUETAILS",
+  "cancels": 0,
+  "category": "Pet Supplies",
+  "checks": [
+   "Price doubt: ASP Rs 2,488-2,864 is about 7x the Rs 330-380 shoppers pay for dog coats (dearer check); the supplier's cost is high, weights are real (163-232 g from its table)"
+  ],
+  "created": "2026-12-22",
+  "history": [],
+  "kg": 0.232,
+  "kind": "new",
+  "last_errors": [],
+  "listed_title": "BLUETAILS Padded Dog Winter Coat with Built-in Harness | Caramel Water-Resistant Jacket with Reflective Trim and D-Ring | Size XL, Chest 53-58 cm | For Medium Dogs",
+  "live_on": "2026-12-22",
+  "n": 334,
+  "notes": "Demand: bet. Keepa \"pet cotton coat\" 4,350/month, median Rs 379; \"dog coat\" 3,500/month, median Rs 331; \"dog winter jacket\" in focus (pet winter clothing). Padded coat with a built-in harness and reflective trim suits medium dogs; listed on Varun's call to list pet clothes above market price (22 Dec, option 1).",
+  "orders": 0,
+  "photo_notes": "Padded harness coat, Caramel. Main padded from the supplier's white photo of this colour; in use: supplier's photo of this colour on a Shiba Inu; group photo shows the 4 colours sold (navy in front, labelled); size chart from the supplier's table (产品尺寸). Duplicate S variant 101000056761100037 skipped.",
+  "photos": [
+   "/Users/varun/base/harness-amazon/work/1010000567611/main_11.jpg",
+   "/Users/varun/base/harness-amazon/work/101000056761100011/inuse1.jpg",
+   "/Users/varun/base/harness-amazon/work/101000056761100011/inuse2.jpg",
+   "/Users/varun/base/harness-amazon/work/101000056761100011/size_chart.jpg"
+  ],
+  "product_id": "1010000567611",
+  "product_type": "PET_APPAREL",
+  "sku": "101000056761100019",
+  "state": "live",
+  "title": "Medium and Large Dog Winter Warm Cotton Coat Night Reflective Strap Traction Coat fleece-lined Waterproof Jacket",
+  "variant_id": "101000056761100019",
+  "visits": 0,
+  "weight_kg": 0.232
+ },
+ {
+  "asp": 2865,
+  "brand": "BLUETAILS",
+  "cancels": 0,
+  "category": "Pet Supplies",
+  "checks": [
+   "Price doubt: ASP Rs 2,488-2,864 is about 7x the Rs 330-380 shoppers pay for dog coats (dearer check); the supplier's cost is high, weights are real (163-232 g from its table)"
+  ],
+  "created": "2026-12-22",
+  "history": [],
+  "kg": 0.232,
+  "kind": "new",
+  "last_errors": [],
+  "listed_title": "BLUETAILS Padded Dog Winter Coat with Built-in Harness | Lake Blue Water-Resistant Jacket with Reflective Trim and D-Ring | Size XL, Chest 53-58 cm | For Medium Dogs",
+  "live_on": "2026-12-22",
+  "n": 335,
+  "notes": "Demand: bet. Keepa \"pet cotton coat\" 4,350/month, median Rs 379; \"dog coat\" 3,500/month, median Rs 331; \"dog winter jacket\" in focus (pet winter clothing). Padded coat with a built-in harness and reflective trim suits medium dogs; listed on Varun's call to list pet clothes above market price (22 Dec, option 1).",
+  "orders": 0,
+  "photo_notes": "Padded harness coat, Lake Blue. Main padded from the supplier's white photo of this colour; in use: supplier's photo of this colour on a Shiba Inu; group photo shows the 4 colours sold (navy in front, labelled); size chart from the supplier's table (产品尺寸). Duplicate S variant 101000056761100037 skipped.",
+  "photos": [
+   "/Users/varun/base/harness-amazon/work/1010000567611/main_12.jpg",
+   "/Users/varun/base/harness-amazon/work/101000056761100012/inuse1.jpg",
+   "/Users/varun/base/harness-amazon/work/101000056761100012/inuse2.jpg",
+   "/Users/varun/base/harness-amazon/work/101000056761100012/size_chart.jpg"
+  ],
+  "product_id": "1010000567611",
+  "product_type": "PET_APPAREL",
+  "sku": "101000056761100020",
+  "state": "live",
+  "title": "Medium and Large Dog Winter Warm Cotton Coat Night Reflective Strap Traction Coat fleece-lined Waterproof Jacket",
+  "variant_id": "101000056761100020",
+  "visits": 0,
+  "weight_kg": 0.232
+ },
+ {
+  "asp": 2687,
+  "brand": "BLUETAILS",
+  "cancels": 0,
+  "category": "Pet Supplies",
+  "checks": [
+   "Price doubt: ASP Rs 2,488-2,864 is about 7x the Rs 330-380 shoppers pay for dog coats (dearer check); the supplier's cost is high, weights are real (163-232 g from its table)"
+  ],
+  "created": "2026-12-22",
+  "history": [],
+  "kg": 0.199,
+  "kind": "new",
+  "last_errors": [],
+  "listed_title": "BLUETAILS Padded Dog Winter Coat with Built-in Harness | Green Water-Resistant Jacket with Reflective Trim and D-Ring | Size L, Chest 46-50 cm | For Medium Dogs",
+  "live_on": "2026-12-22",
+  "n": 336,
+  "notes": "Demand: bet. Keepa \"pet cotton coat\" 4,350/month, median Rs 379; \"dog coat\" 3,500/month, median Rs 331; \"dog winter jacket\" in focus (pet winter clothing). Padded coat with a built-in harness and reflective trim suits medium dogs; listed on Varun's call to list pet clothes above market price (22 Dec, option 1).",
+  "orders": 0,
+  "photo_notes": "Padded harness coat, Green. Main padded from the supplier's white photo of this colour; in use: supplier's photo of this colour on a Shiba Inu; group photo shows the 4 colours sold (navy in front, labelled); size chart from the supplier's table (产品尺寸). Duplicate S variant 101000056761100037 skipped.",
+  "photos": [
+   "/Users/varun/base/harness-amazon/work/1010000567611/main_09.jpg",
+   "/Users/varun/base/harness-amazon/work/101000056761100009/inuse1.jpg",
+   "/Users/varun/base/harness-amazon/work/101000056761100009/inuse2.jpg",
+   "/Users/varun/base/harness-amazon/work/101000056761100009/size_chart.jpg"
+  ],
+  "product_id": "1010000567611",
+  "product_type": "PET_APPAREL",
+  "sku": "101000056761100029",
+  "state": "live",
+  "title": "Medium and Large Dog Winter Warm Cotton Coat Night Reflective Strap Traction Coat fleece-lined Waterproof Jacket",
+  "variant_id": "101000056761100029",
+  "visits": 0,
+  "weight_kg": 0.199
+ },
+ {
+  "asp": 2687,
+  "brand": "BLUETAILS",
+  "cancels": 0,
+  "category": "Pet Supplies",
+  "checks": [
+   "Price doubt: ASP Rs 2,488-2,864 is about 7x the Rs 330-380 shoppers pay for dog coats (dearer check); the supplier's cost is high, weights are real (163-232 g from its table)"
+  ],
+  "created": "2026-12-22",
+  "history": [],
+  "kg": 0.199,
+  "kind": "new",
+  "last_errors": [],
+  "listed_title": "BLUETAILS Padded Dog Winter Coat with Built-in Harness | Navy Blue Water-Resistant Jacket with Reflective Trim and D-Ring | Size L, Chest 46-50 cm | For Medium Dogs",
+  "live_on": "2026-12-22",
+  "n": 337,
+  "notes": "Demand: bet. Keepa \"pet cotton coat\" 4,350/month, median Rs 379; \"dog coat\" 3,500/month, median Rs 331; \"dog winter jacket\" in focus (pet winter clothing). Padded coat with a built-in harness and reflective trim suits medium dogs; listed on Varun's call to list pet clothes above market price (22 Dec, option 1).",
+  "orders": 0,
+  "photo_notes": "Padded harness coat, Navy Blue. Main padded from the supplier's white photo of this colour; in use: supplier's photo of this colour on a Shiba Inu; group photo shows the 4 colours sold (navy in front, labelled); size chart from the supplier's table (产品尺寸). Duplicate S variant 101000056761100037 skipped.",
+  "photos": [
+   "/Users/varun/base/harness-amazon/work/1010000567611/main_10.jpg",
+   "/Users/varun/base/harness-amazon/work/101000056761100010/inuse1.jpg",
+   "/Users/varun/base/harness-amazon/work/101000056761100010/inuse2.jpg",
+   "/Users/varun/base/harness-amazon/work/101000056761100010/size_chart.jpg"
+  ],
+  "product_id": "1010000567611",
+  "product_type": "PET_APPAREL",
+  "sku": "101000056761100030",
+  "state": "live",
+  "title": "Medium and Large Dog Winter Warm Cotton Coat Night Reflective Strap Traction Coat fleece-lined Waterproof Jacket",
+  "variant_id": "101000056761100030",
+  "visits": 0,
+  "weight_kg": 0.199
+ },
+ {
+  "asp": 2687,
+  "brand": "BLUETAILS",
+  "cancels": 0,
+  "category": "Pet Supplies",
+  "checks": [
+   "Price doubt: ASP Rs 2,488-2,864 is about 7x the Rs 330-380 shoppers pay for dog coats (dearer check); the supplier's cost is high, weights are real (163-232 g from its table)"
+  ],
+  "created": "2026-12-22",
+  "history": [],
+  "kg": 0.199,
+  "kind": "new",
+  "last_errors": [],
+  "listed_title": "BLUETAILS Padded Dog Winter Coat with Built-in Harness | Caramel Water-Resistant Jacket with Reflective Trim and D-Ring | Size L, Chest 46-50 cm | For Medium Dogs",
+  "live_on": "2026-12-22",
+  "n": 338,
+  "notes": "Demand: bet. Keepa \"pet cotton coat\" 4,350/month, median Rs 379; \"dog coat\" 3,500/month, median Rs 331; \"dog winter jacket\" in focus (pet winter clothing). Padded coat with a built-in harness and reflective trim suits medium dogs; listed on Varun's call to list pet clothes above market price (22 Dec, option 1).",
+  "orders": 0,
+  "photo_notes": "Padded harness coat, Caramel. Main padded from the supplier's white photo of this colour; in use: supplier's photo of this colour on a Shiba Inu; group photo shows the 4 colours sold (navy in front, labelled); size chart from the supplier's table (产品尺寸). Duplicate S variant 101000056761100037 skipped.",
+  "photos": [
+   "/Users/varun/base/harness-amazon/work/1010000567611/main_11.jpg",
+   "/Users/varun/base/harness-amazon/work/101000056761100011/inuse1.jpg",
+   "/Users/varun/base/harness-amazon/work/101000056761100011/inuse2.jpg",
+   "/Users/varun/base/harness-amazon/work/101000056761100011/size_chart.jpg"
+  ],
+  "product_id": "1010000567611",
+  "product_type": "PET_APPAREL",
+  "sku": "101000056761100031",
+  "state": "live",
+  "title": "Medium and Large Dog Winter Warm Cotton Coat Night Reflective Strap Traction Coat fleece-lined Waterproof Jacket",
+  "variant_id": "101000056761100031",
+  "visits": 0,
+  "weight_kg": 0.199
+ },
+ {
+  "asp": 2687,
+  "brand": "BLUETAILS",
+  "cancels": 0,
+  "category": "Pet Supplies",
+  "checks": [
+   "Price doubt: ASP Rs 2,488-2,864 is about 7x the Rs 330-380 shoppers pay for dog coats (dearer check); the supplier's cost is high, weights are real (163-232 g from its table)"
+  ],
+  "created": "2026-12-22",
+  "history": [],
+  "kg": 0.199,
+  "kind": "new",
+  "last_errors": [],
+  "listed_title": "BLUETAILS Padded Dog Winter Coat with Built-in Harness | Lake Blue Water-Resistant Jacket with Reflective Trim and D-Ring | Size L, Chest 46-50 cm | For Medium Dogs",
+  "live_on": "2026-12-22",
+  "n": 339,
+  "notes": "Demand: bet. Keepa \"pet cotton coat\" 4,350/month, median Rs 379; \"dog coat\" 3,500/month, median Rs 331; \"dog winter jacket\" in focus (pet winter clothing). Padded coat with a built-in harness and reflective trim suits medium dogs; listed on Varun's call to list pet clothes above market price (22 Dec, option 1).",
+  "orders": 0,
+  "photo_notes": "Padded harness coat, Lake Blue. Main padded from the supplier's white photo of this colour; in use: supplier's photo of this colour on a Shiba Inu; group photo shows the 4 colours sold (navy in front, labelled); size chart from the supplier's table (产品尺寸). Duplicate S variant 101000056761100037 skipped.",
+  "photos": [
+   "/Users/varun/base/harness-amazon/work/1010000567611/main_12.jpg",
+   "/Users/varun/base/harness-amazon/work/101000056761100012/inuse1.jpg",
+   "/Users/varun/base/harness-amazon/work/101000056761100012/inuse2.jpg",
+   "/Users/varun/base/harness-amazon/work/101000056761100012/size_chart.jpg"
+  ],
+  "product_id": "1010000567611",
+  "product_type": "PET_APPAREL",
+  "sku": "101000056761100032",
+  "state": "live",
+  "title": "Medium and Large Dog Winter Warm Cotton Coat Night Reflective Strap Traction Coat fleece-lined Waterproof Jacket",
+  "variant_id": "101000056761100032",
+  "visits": 0,
+  "weight_kg": 0.199
  }
 ]
