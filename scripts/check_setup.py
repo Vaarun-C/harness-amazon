@@ -40,6 +40,7 @@ checks = {
 for name, check in checks.items():
     try:
         result = check()
-        print(f"{'OK  ' if not result or name.startswith('Modal spend') else 'FAIL'} {name}{': ' + str(result) if result else ''}")
+        label = "OK  " if not result or name.startswith("Modal spend") else "NOTE" if name == "Modal apps" else "FAIL"
+        print(f"{label} {name}{': ' + str(result) if result else ''}")
     except Exception as e:
         print(f"FAIL {name}: {type(e).__name__}")

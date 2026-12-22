@@ -72,8 +72,8 @@ cd ~/base/harness-amazon && claude
 uv run pytest -q                                   # all tests pass, no network needed
 uv run python scripts/check_setup.py               # read-only: keys, Nayaglobal, Keepa, Amazon, S3, Modal
 ```
-`check_setup.py` changes nothing and prints no key, only OK or FAIL per service. Every line should be OK. "Modal
-apps not deployed" is fine on a new Modal account: the first photo batch deploys them. A FAIL on a key means it's
+`check_setup.py` changes nothing and prints no key, only OK or FAIL per service. Every line should be OK. A NOTE
+that Modal apps aren't deployed is fine on a new Modal account: the first photo batch deploys them. A FAIL on a key means it's
 missing or wrong in `.env`: the person fixes it (step 3), then run the check again.
 
 ## What you don't need to copy
