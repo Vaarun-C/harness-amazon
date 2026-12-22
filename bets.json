@@ -13765,7 +13765,8 @@
   "cancels": 0,
   "category": null,
   "checks": [
-   "Estimated dimensions: 30 x 25 cm for the inflated pillow is my estimate (no dimensions on photos or description). Price doubt: ASP Rs 651 vs Rs 299 median. Only one real photo of this colour (black has two)."
+   "Estimated dimensions: 30 x 25 cm for the inflated pillow is my estimate (no dimensions on photos or description). Price doubt: ASP Rs 651 vs Rs 299 median. Only one real photo of this colour (black has two).",
+   "Near-duplicate kind: we already list another light grey press-to-inflate neck pillow (different supplier product 1010000301809)."
   ],
   "created": "2026-12-22",
   "history": [],
@@ -13799,7 +13800,8 @@
   "cancels": 0,
   "category": null,
   "checks": [
-   "Estimated dimensions: 30 x 25 cm for the inflated pillow is my estimate (no dimensions on photos or description). Price doubt: ASP Rs 651 vs Rs 299 median. Only one real photo of this colour (black has two)."
+   "Estimated dimensions: 30 x 25 cm for the inflated pillow is my estimate (no dimensions on photos or description). Price doubt: ASP Rs 651 vs Rs 299 median. Only one real photo of this colour (black has two).",
+   "Near-duplicate kind: we already list another light grey press-to-inflate neck pillow (different supplier product 1010000301809)."
   ],
   "created": "2026-12-22",
   "history": [],
@@ -13829,15 +13831,20 @@
  },
  {
   "asp": 651,
+  "brand": "BlueSailor",
   "cancels": 0,
   "category": null,
   "checks": [
-   "Estimated dimensions: 30 x 25 cm for the inflated pillow is my estimate (no dimensions on photos or description). Price doubt: ASP Rs 651 vs Rs 299 median. Only one real photo of this colour (black has two)."
+   "Estimated dimensions: 30 x 25 cm for the inflated pillow is my estimate (no dimensions on photos or description). Price doubt: ASP Rs 651 vs Rs 299 median. Only one real photo of this colour (black has two).",
+   "Near-duplicate kind: we already list another light grey press-to-inflate neck pillow (different supplier product 1010000301809)."
   ],
   "created": "2026-12-22",
   "history": [],
   "kg": 0.09,
   "kind": "new",
+  "last_errors": [],
+  "listed_title": "BlueSailor Inflatable Neck Pillow | Black Press-to-Inflate U-Shaped Travel Pillow | Flocked Surface with Snap Buttons | for Flight and Car",
+  "live_on": "2026-12-22",
   "n": 262,
   "notes": "Demand (Keepa, neck pillow, 22 Dec 2026): 20 sellers, 19,500 units/month, best rank 4, median price Rs 299; our ASP Rs 651 is above theirs but the kind sells far above the 500/month bar.",
   "orders": 0,
@@ -13850,7 +13857,9 @@
    "/Users/varun/base/harness-amazon/work/101000030929400002/box.jpg"
   ],
   "product_id": "1010000309294",
-  "state": "queued",
+  "product_type": "BODY_POSITIONER",
+  "sku": "101000030929400002",
+  "state": "live",
   "title": "Inflatable Pillow, Travel Portable Neck Pillow, Press-Inflatable Neck Pillow, U-Shaped Pillow, Travel Neck Pillow, Nap Pillow, Airplane Pill",
   "variant_id": "101000030929400002",
   "visits": 0,
@@ -13957,5 +13966,84 @@
   "variant_id": "101000058936500010",
   "visits": 0,
   "weight_kg": 0.063
+ },
+ {
+  "asp": 498,
+  "cancels": 0,
+  "category": "Pet Supplies",
+  "checks": [
+   "Near-duplicate of the other brown rope hangers (80 cm). Weight 31 g is scaled from the 90 cm one (35 g); Nayaglobal says exactly 50 g. Brown reads tan in the photo; rope length is not on any photo."
+  ],
+  "created": "2026-12-22",
+  "history": [],
+  "kg": 0.05,
+  "kind": "new",
+  "n": 266,
+  "notes": "Keepa 'flower pot hanger' 22 Dec 2026: 20 sellers, 1,850 units/month, best rank 58, median Rs 399; ours Rs 498. Passes the relaxed bar.",
+  "orders": 0,
+  "photo_notes": "Same supplier photo set as the other brown rope hangers (main from the two-hanger white photo, in-use crop, two close-ups, box). Silver ring matches the photos.",
+  "photos": [
+   "/Users/varun/base/harness-amazon/work/101000014025900011/final/01.jpg",
+   "/Users/varun/base/harness-amazon/work/101000014025900011/final/02.jpg",
+   "/Users/varun/base/harness-amazon/work/101000014025900011/features.jpg",
+   "/Users/varun/base/harness-amazon/work/101000014025900011/box.jpg"
+  ],
+  "product_id": "1010000140259",
+  "state": "queued",
+  "title": "Gardening Greening Woven Hanger Flower Pot Net Bag Hemp Rope Hanging Basket Indoor and Outdoor Hook Decoration Cotton Rope Hanging Basket",
+  "variant_id": "101000014025900011",
+  "visits": 0,
+  "weight_kg": 0.05
+ },
+ {
+  "asp": 432,
+  "cancels": 0,
+  "category": "Storage Furniture",
+  "created": "2026-12-22",
+  "history": [],
+  "kg": 0.05,
+  "kind": "new",
+  "n": 267,
+  "notes": "",
+  "orders": 0,
+  "photo_notes": "Real photos of the black 10 cm flat S hook: main is the variant's own white-background photo with the size label painted out, size image drawn from it (length from the option, width estimated), group shots of the hook range. Photos with the diamond-end hooks left out.",
+  "photos": [
+   "/Users/varun/base/harness-amazon/work/101000046630400001/final/01.jpg",
+   "/Users/varun/base/harness-amazon/work/101000046630400001/size.jpg",
+   "/Users/varun/base/harness-amazon/work/1010000466304/clean/20dd8eaca612.jpg",
+   "/Users/varun/base/harness-amazon/work/1010000466304/clean/af583f16eabd.jpg"
+  ],
+  "product_id": "1010000466304",
+  "state": "queued",
+  "title": "Long S hook S-type metal hook paint S hook clothing store S hook flat hook clothes hanger hook",
+  "variant_id": "101000046630400001",
+  "visits": 0,
+  "weight_kg": 0.05
+ },
+ {
+  "asp": 442,
+  "cancels": 0,
+  "category": "Storage Furniture",
+  "created": "2026-12-22",
+  "history": [],
+  "kg": 0.05,
+  "kind": "new",
+  "n": 268,
+  "notes": "",
+  "orders": 0,
+  "photo_notes": "Real photos of the gold 10 cm flat S hook: main is the variant's own white-background photo with the size label painted out, size image drawn from it (length from the option, width estimated), group shots of the hook range. Photos with the diamond-end hooks left out.",
+  "photos": [
+   "/Users/varun/base/harness-amazon/work/101000046630400002/final/01.jpg",
+   "/Users/varun/base/harness-amazon/work/101000046630400002/size.jpg",
+   "/Users/varun/base/harness-amazon/work/1010000466304/clean/20dd8eaca612.jpg",
+   "/Users/varun/base/harness-amazon/work/1010000466304/clean/7ce7a90fb013.jpg",
+   "/Users/varun/base/harness-amazon/work/1010000466304/clean/af583f16eabd.jpg"
+  ],
+  "product_id": "1010000466304",
+  "state": "queued",
+  "title": "Long S hook S-type metal hook paint S hook clothing store S hook flat hook clothes hanger hook",
+  "variant_id": "101000046630400002",
+  "visits": 0,
+  "weight_kg": 0.05
  }
 ]
