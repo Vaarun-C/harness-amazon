@@ -136,7 +136,8 @@ def _photo_kg(v):
 
 
 def _drop_branded(variants):
-    branded = {v["id"] for v in variants if funnel.brand_on_photos(v["check_logo"], v["text"])}
+    # the supplier's brand, a shop watermark, or a protected brand ("drew", a Puma-like "Pomii") read off the photos
+    branded = {v["id"] for v in variants if funnel.brand_on_photos(v["check_logo"], v["text"]) or rulebook.text_reject(" ".join(v["text"])) == "brand"}
     bulky = {v["id"] for v in variants if _photo_kg(v) >= price.MAX_KG}
     return [v for v in variants if v["id"] not in branded | bulky], {"brand_on_photos": sorted(branded), "size_on_photos_over_2kg": sorted(bulky)}
 

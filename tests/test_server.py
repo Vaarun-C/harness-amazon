@@ -321,3 +321,8 @@ def test_photos_showing_brand_or_bulky_size_are_dropped():
     bulky = {"id": "c", "check_logo": "", "text": ["Size:61*40*9cm"]}
     kept, dropped = server._drop_branded([keep, branded, bulky])
     assert kept == [keep] and dropped == {"brand_on_photos": ["b"], "size_on_photos_over_2kg": ["c"]}
+
+
+def test_protected_brand_read_off_photos_drops_the_product():
+    kept, dropped = server._drop_branded([{"id": "a", "check_logo": "", "text": ["drew"]}, {"id": "b", "check_logo": "", "text": ["Soft fleece"]}])
+    assert [v["id"] for v in kept] == ["b"] and dropped["brand_on_photos"] == ["a"]
