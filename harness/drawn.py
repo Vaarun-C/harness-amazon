@@ -4,7 +4,7 @@ import math
 
 import cv2
 import numpy as np
-from PIL import Image, ImageDraw, ImageFont
+from PIL import Image, ImageDraw, ImageFont, ImageOps
 
 from . import images, recolour
 
@@ -112,4 +112,48 @@ def features_image(items, out):
         draw.text((tx, y), item["title"], fill=colour, font=_font(62))
         for n, line in enumerate(lines):
             draw.text((tx, y + 86 + 56 * n), line, fill=(90, 90, 90), font=_font(46))
+    return _save(canvas, out)
+
+
+def _shown_in(draw, colour, shown_in):
+    if shown_in:
+        draw.text((SIZE - 40, SIZE - 30), f"Shown in {shown_in}", fill=(120, 120, 120), font=_font(36), anchor="rd")
+
+
+def steps_image(steps, out, title="How it works", shown_in=None):
+    # R70 slot 2-3: numbered panels cut from real in-use photos, each with a short caption
+    colour = accent(steps[0]["photo"])
+    canvas = Image.new("RGB", (SIZE, SIZE), "white")
+    draw = ImageDraw.Draw(canvas)
+    draw.text((SIZE / 2, 100), title, fill=colour, font=_font(84), anchor="mm")
+    cols = 2 if len(steps) == 4 else len(steps)
+    rows = math.ceil(len(steps) / cols)
+    tw, th = (SIZE - 80) / cols, (SIZE - 200) / rows
+    for i, step in enumerate(steps):
+        left, top = 40 + (i % cols) * tw, 190 + (i // cols) * th
+        w, h = round(tw - 40), round(th - 190)
+        im = images._rgb(step["photo"])
+        if step.get("crop"):
+            im = im.crop(images._px(step["crop"], *im.size))
+        canvas.paste(ImageOps.fit(im, (w, h), Image.LANCZOS), (round(left + 20), round(top)))
+        cx, cy = left + 80, top + 60
+        draw.ellipse((cx - 46, cy - 46, cx + 46, cy + 46), fill=colour, outline="white", width=6)
+        draw.text((cx, cy), str(i + 1), fill="white", font=_font(60), anchor="mm")
+        for n, line in enumerate(wrap(draw, step["text"], _font(48), w)[:2]):
+            draw.text((left + tw / 2, top + h + 55 + 58 * n), line, fill=(60, 60, 60), font=_font(48), anchor="mm")
+    _shown_in(draw, colour, shown_in)
+    return _save(canvas, out)
+
+
+def inuse_image(photo, out, caption, crop=None, shown_in=None):
+    # R70 slot 2-3: a real lifestyle photo, full width, with a one-line caption under it
+    im = images._rgb(photo)
+    if crop:
+        im = im.crop(images._px(crop, *im.size))
+    canvas = Image.new("RGB", (SIZE, SIZE), "white")
+    draw = ImageDraw.Draw(canvas)
+    canvas.paste(ImageOps.fit(im, (SIZE, SIZE - 200), Image.LANCZOS), (0, 0))
+    for n, line in enumerate(wrap(draw, caption, _font(56), SIZE - 120)[:2]):
+        draw.text((SIZE / 2, SIZE - 150 + 62 * n), line, fill=(60, 60, 60), font=_font(56), anchor="mm")
+    _shown_in(draw, None, shown_in)
     return _save(canvas, out)

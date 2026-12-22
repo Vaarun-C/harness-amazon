@@ -43,6 +43,9 @@ orders, cancels and the notes saying why we bet. Don't guess numbers; they come 
      `check_main` must return []. Look at every built image yourself.
    - `recoloured` photos: compare each with the variant's own photo. The same part must carry the colour, with no
      trace of the old colour (shadows, edges); drop any that look off. Say "recoloured image" in the notes (R14/R16).
+   - In use (R70, R97): add the best 1-2 lifestyle photos with `inuse_photo` (caption what's happening) and one
+     how-it-works image with `steps_photo` (2-4 numbered steps cut from real in-use photos). They may show another
+     colour of the product: pass `shown_in`. Lifestyle photos beat drawn images; look at each one built.
    - No real or recoloured photo of the sold colour: drop the variant. (`ai_edit` recolouring is not implemented yet: no
      OpenRouter key. When it is, use it from the real photos, say which part carries the colour, then
      pad it and say "AI-edited image" in the notes. The spend cap stops it at $10.)
@@ -71,6 +74,10 @@ orders, cancels and the notes saying why we bet. Don't guess numbers; they come 
    for absurd weights). `list_bet` reprices with it, refuses anything at Rs 3,000 or more or 2 kg or more, and shows
    the override under "Prices Claude changed" on the tracker, where Varun can revert it.
 7. Repeat from 1 with new terms until at least 500 bets are live.
+
+## Adding images to live bets
+`add_photos(variant_id, photos, notes)` appends images (built with `inuse_photo` / `steps_photo`) to a listing that
+is already live, up to 9 in all.
 
 ## Enhance bets
 `enhance_candidates` lists listings with visits but no orders. Rebuild from the Nayaglobal photos when the product

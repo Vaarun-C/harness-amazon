@@ -101,3 +101,17 @@ def test_wrap_keeps_every_line_inside_the_width():
     lines = drawn.wrap(draw, "Holds the ground coffee and wipes clean easily after every single use", drawn._font(46), 500)
     assert len(lines) > 1 and all(draw.textlength(l, font=drawn._font(46)) <= 500 for l in lines)
     assert " ".join(lines) == "Holds the ground coffee and wipes clean easily after every single use"
+
+
+def test_steps_run_left_to_right_and_note_another_colour(tmp_path, monkeypatch):
+    _setup(monkeypatch)
+    steps = [{"photo": _photo(tmp_path, "a.jpg"), "text": "Scrub the pan"}, {"photo": _photo(tmp_path, "b.jpg", (30, 30, 200)), "text": "Rinse"}]
+    a = np.asarray(Image.open(drawn.steps_image(steps, tmp_path / "s.jpg", shown_in="pink"))).astype(int)
+    red, blue = np.where((a[..., 0] - a[..., 2]) > 100), np.where((a[..., 2] - a[..., 0]) > 100)
+    assert red[1].mean() < 800 < blue[1].mean()
+    assert a[1500:, 1100:].min() < 200  # the "Shown in pink" note
+
+
+def test_inuse_image_fills_the_width_above_its_caption(tmp_path, monkeypatch):
+    a = np.asarray(Image.open(drawn.inuse_image(_photo(tmp_path, "a.jpg", (30, 160, 30)), tmp_path / "u.jpg", "Hangs on the rail"))).astype(int)
+    assert a.shape[:2] == (1600, 1600) and a[700, :, 1].max() - a[700, :, 0].min() > 100 and a[1450:].min() < 150

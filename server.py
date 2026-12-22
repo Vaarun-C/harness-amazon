@@ -140,6 +140,44 @@ def features_photo(variant_id: str, items: list[dict]) -> str:
 
 
 @mcp.tool()
+def steps_photo(variant_id: str, steps: list[dict], title: str = "How it works", shown_in: str | None = None) -> str:
+    """Draw a how-it-works image: 2-4 numbered steps of {photo, crop (optional), text}, each cut from a real in-use photo
+    with a short caption saying what the shopper does. Only steps the photos or description show. shown_in: the colour
+    in the photos when it isn't this variant's (R97)."""
+    (images.WORK / variant_id).mkdir(parents=True, exist_ok=True)
+    return drawn.steps_image(steps, images.WORK / variant_id / "steps.jpg", title, shown_in)
+
+
+@mcp.tool()
+def inuse_photo(variant_id: str, photo: str, caption: str, crop: list[float] | None = None, shown_in: str | None = None) -> str:
+    """Frame a real lifestyle (in-use) photo at 1600 px with a short caption under it. shown_in: the colour in the photo
+    when it isn't this variant's (R97)."""
+    (images.WORK / variant_id).mkdir(parents=True, exist_ok=True)
+    n = len(list((images.WORK / variant_id).glob("inuse*.jpg"))) + 1
+    return drawn.inuse_image(photo, images.WORK / variant_id / f"inuse{n}.jpg", caption, crop, shown_in)
+
+
+@mcp.tool()
+def add_photos(variant_id: str, photos: list[str], notes: str) -> dict:
+    """Add images to a bet that is already live on Amazon, after its current ones (up to 9 in all)."""
+    bet = next((b for b in bets.load() if b["variant_id"] == variant_id), None)
+    if not bet or not bet.get("asin"):
+        return {"refused": "not live on Amazon"}
+    final = (bet["photos"] + [_keep(variant_id, len(bet["photos"]) + i, p) for i, p in enumerate(photos)])[:9]
+    urls = images.upload(final[1:])
+    ptype = bet.get("product_type") or amazon.listing(judge.sku(bet))["summaries"][0]["productType"]
+    patches = [{"op": "replace", "path": f"/attributes/other_product_image_locator_{i}",
+                "value": [{"media_location": u, "marketplace_id": amazon.IN}]} for i, u in enumerate(urls, 1)]
+    reply = amazon.patch_listing(judge.sku(bet), ptype, patches)
+    if amazon.errors(reply):
+        return {"refused": amazon.errors(reply)}
+    with bets.edit() as items:
+        bets.update(items, variant_id, photos=final, product_type=ptype,
+                    photo_notes=(bet.get("photo_notes") or "") + f" Added {len(final) - len(bet['photos'])} images: {notes}")
+    return {"images": len(final), "status": reply["status"]}
+
+
+@mcp.tool()
 def check_main(path: str) -> list[str]:
     """Automatic main-image check: empty list means it passes."""
     return images.qa_main(path)
