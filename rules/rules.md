@@ -93,6 +93,9 @@ R29 (supplier questions). Where Varun decided otherwise for this harness, his de
 - R97 In-use images (lifestyle and how-it-works, slots 2-3) may show another colour or variant of the same product,
   captioned "Shown in <colour>" (inuse_photo / steps_photo shown_in). Main, size, features and box show the variant's
   own colour. Every listing gets one how-it-works image. (Varun, 22 Dec 2026.)
+- R98 Group or lineup photos (several colours side by side) show only colours we sell in that listing's family
+  (its own colour for a single listing): crop the others out or drop the photo, or shoppers look for options that
+  aren't there. R97 in-use images with "Shown in <colour>" are the exception. (Varun, 22 Dec 2026.)
 - R14/R16 Recolour: say exactly which part carries the colour in the prompt and check the result against the
   real photos. Flag every AI-touched image in the bet's notes.
 - R9 Local tools first; paid AI only where they can't. (Varun, 21 Dec 2026: spend cap $10 total, in code.)

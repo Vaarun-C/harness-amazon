@@ -182,29 +182,62 @@ def make_family(variant_ids: list[str], parent_variant_id: str, parent_title: st
     children = {judge.sku(b): amazon.patch_listing(judge.sku(b), ptype, amazon.child_patches(parent_sku, theme)) for b in family}
     with bets.edit() as all_items:
         for v in variant_ids:
-            bets.update(all_items, v, parent_sku=parent_sku)
+            bets.update(all_items, v, parent_sku=parent_sku, parent_from=parent_variant_id)
     return {"parent_sku": parent_sku, "theme": theme,
             "children": {s: amazon.errors(r) or r["status"] for s, r in children.items()}}
+
+
+def _put_photos(bet, final, note):
+    # replace the listing's images with final (main first) and drop slots past it; a family's parent shows the
+    # images of the variant it was made from, so it follows that variant
+    live = amazon.listing(judge.sku(bet))
+    ptype = live["summaries"][0]["productType"]
+    slot = lambda i: "main_product_image_locator" if i == 0 else f"other_product_image_locator_{i}"
+    # images already on the listing keep their address: only new ones are uploaded (old local files may be gone)
+    on_amazon = {p: live["attributes"][slot(i)][0]["media_location"] for i, p in enumerate(bet.get("photos") or [])
+                 if slot(i) in live["attributes"]}
+    new = [p for p in final if p not in on_amazon]
+    uploaded = dict(zip(new, images.upload(new))) if new else {}
+    urls = [on_amazon.get(p) or uploaded[p] for p in final]
+    locator = lambda u: [{"media_location": u, "marketplace_id": amazon.IN}]
+    patches = [{"op": "replace", "path": "/attributes/main_product_image_locator", "value": locator(urls[0])}]
+    patches += [{"op": "replace", "path": f"/attributes/other_product_image_locator_{i}", "value": locator(u)} for i, u in enumerate(urls[1:], 1)]
+    patches += [{"op": "delete", "path": f"/attributes/{k}", "value": [{"marketplace_id": amazon.IN}]}
+                for k in live["attributes"] if k.startswith("other_product_image_locator_") and int(k.rsplit("_", 1)[1]) >= len(final)]
+    skus = [judge.sku(bet)] + ([bet["parent_sku"]] if bet.get("parent_from") == bet["variant_id"] else [])
+    replies = [amazon.patch_listing(s, ptype, patches) for s in skus]
+    errors = [e for r in replies for e in amazon.errors(r)]
+    if errors:
+        return {"refused": errors}
+    with bets.edit() as items:
+        bets.update(items, bet["variant_id"], photos=final, product_type=ptype,
+                    photo_notes=(bet.get("photo_notes") or "") + f" {note}")
+    return {"images": len(final), "updated": skus}
+
+
+def _live_bet(variant_id):
+    bet = next((b for b in bets.load() if b["variant_id"] == variant_id), None)
+    return bet if bet and bet.get("asin") else None
 
 
 @mcp.tool()
 def add_photos(variant_id: str, photos: list[str], notes: str) -> dict:
     """Add images to a bet that is already live on Amazon, after its current ones (up to 9 in all)."""
-    bet = next((b for b in bets.load() if b["variant_id"] == variant_id), None)
-    if not bet or not bet.get("asin"):
+    bet = _live_bet(variant_id)
+    if not bet:
         return {"refused": "not live on Amazon"}
     final = (bet["photos"] + [_keep(variant_id, len(bet["photos"]) + i, p) for i, p in enumerate(photos)])[:9]
-    urls = images.upload(final[1:])
-    ptype = bet.get("product_type") or amazon.listing(judge.sku(bet))["summaries"][0]["productType"]
-    patches = [{"op": "replace", "path": f"/attributes/other_product_image_locator_{i}",
-                "value": [{"media_location": u, "marketplace_id": amazon.IN}]} for i, u in enumerate(urls, 1)]
-    reply = amazon.patch_listing(judge.sku(bet), ptype, patches)
-    if amazon.errors(reply):
-        return {"refused": amazon.errors(reply)}
-    with bets.edit() as items:
-        bets.update(items, variant_id, photos=final, product_type=ptype,
-                    photo_notes=(bet.get("photo_notes") or "") + f" Added {len(final) - len(bet['photos'])} images: {notes}")
-    return {"images": len(final), "status": reply["status"]}
+    return _put_photos(bet, final, f"Added {len(final) - len(bet['photos'])} images: {notes}")
+
+
+@mcp.tool()
+def set_photos(variant_id: str, photos: list[str], notes: str) -> dict:
+    """Replace all images of a live bet (main first, up to 9): to crop or drop an image. Its family's parent follows
+    when the parent was made from this variant."""
+    bet = _live_bet(variant_id)
+    if not bet:
+        return {"refused": "not live on Amazon"}
+    return _put_photos(bet, [_keep(variant_id, i, p) for i, p in enumerate(photos[:9])], f"Images replaced: {notes}")
 
 
 @mcp.tool()

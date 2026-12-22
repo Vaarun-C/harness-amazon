@@ -81,7 +81,8 @@ orders, cancels and the notes saying why we bet. Don't guess numbers; they come 
 
 ## Adding images to live bets
 `add_photos(variant_id, photos, notes)` appends images (built with `inuse_photo` / `steps_photo`) to a listing that
-is already live, up to 9 in all.
+is already live, up to 9 in all. `set_photos(variant_id, photos, notes)` replaces them all (to crop or drop one, R98);
+the family's parent follows when it was made from that variant.
 
 ## Enhance bets
 `enhance_candidates` lists listings with visits but no orders. Rebuild from the Nayaglobal photos when the product

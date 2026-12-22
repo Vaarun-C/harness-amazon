@@ -9,7 +9,7 @@ from harness import amazon, bets, images, keepa, nayaglobal, price
 TOOLS = {"cheap_funnel", "check_bet", "candidates", "variant_photos", "photo_grid", "prep_photo", "check_main", "ai_edit",
          "save_photo_verdict", "demand", "save_demand", "rules", "product_type", "list_bet", "enhance_candidates",
          "enhance_bet", "bets_find", "bets_summary", "claude_usage", "next_batch", "size_photo", "box_photo", "features_photo",
-         "required_attributes", "search_check", "revert_price", "steps_photo", "inuse_photo", "add_photos", "make_family"}
+         "required_attributes", "search_check", "revert_price", "steps_photo", "inuse_photo", "add_photos", "make_family", "set_photos"}
 
 DRAFT = {"title": "BlueSailor Box", "bullets": ["a"] * 5, "description": "d" * 1000, "keywords": "k", "hsn": "1",
          "weight_g": 100, "product_type": "HOME"}
@@ -261,15 +261,20 @@ def test_add_photos_appends_to_a_live_listing(store, monkeypatch):
     path, sent = store
     patched = []
     monkeypatch.setattr(amazon, "patch_listing", lambda sku, pt, patches, preview=False: patched.append(patches) or {"status": "ACCEPTED", "issues": []})
+    monkeypatch.setattr(amazon, "listing", lambda sku: {"summaries": [{"productType": "HOME"}], "attributes": {"main_product_image_locator": [{"media_location": "https://x/main.jpg"}], "other_product_image_locator_1": [{"media_location": "u1"}], "other_product_image_locator_2": [{"media_location": "u2"}]}})
     server.save_photo_verdict("V1", ["main.jpg", "size.jpg"], "clean")
     server.save_demand(["V1"], "sells")
     assert server.add_photos("V1", ["steps.jpg"], "x")["refused"] == "not live on Amazon"
     server.list_bet("V1", DRAFT)
     with bets.edit() as items:
         bets.update(items, "V1", asin="B1")
-    assert server.add_photos("V1", ["steps.jpg"], "how it works") == {"images": 3, "status": "ACCEPTED"}
-    assert [p["path"] for p in patched[-1]] == ["/attributes/other_product_image_locator_1", "/attributes/other_product_image_locator_2"]
+    assert server.add_photos("V1", ["steps.jpg"], "how it works") == {"images": 3, "updated": ["V1"]}
+    assert [p["path"] for p in patched[-1]] == ["/attributes/main_product_image_locator", "/attributes/other_product_image_locator_1", "/attributes/other_product_image_locator_2"]
     assert saved(path)[0]["photos"][-1] == "steps.jpg" and "how it works" in saved(path)[0]["photo_notes"]
+    with bets.edit() as items:
+        bets.update(items, "V1", parent_sku="P1-P499", parent_from="V1")
+    assert server.set_photos("V1", ["main.jpg"], "group photo dropped") == {"images": 1, "updated": ["V1", "P1-P499"]}
+    assert [(p["op"], p["path"]) for p in patched[-1]][1:] == [("delete", "/attributes/other_product_image_locator_1"), ("delete", "/attributes/other_product_image_locator_2")]
 
 
 def test_make_family_puts_a_parent_and_links_the_children(store, monkeypatch):
@@ -290,5 +295,5 @@ def test_make_family_puts_a_parent_and_links_the_children(store, monkeypatch):
     assert not preview and req == "LISTING_PRODUCT_ONLY" and "purchasable_offer" not in a and "color" not in a
     assert a["item_name"][0]["value"] == "BlueSailor Box" and a["parentage_level"][0]["value"] == "parent"
     assert {s for s, _ in patched} == {"V1", "V2"} and patched[0][1][1]["value"][0]["parent_sku"] == "P1-P499"
-    assert {b["parent_sku"] for b in saved(path)} == {"P1-P499"}
+    assert {(b["parent_sku"], b["parent_from"]) for b in saved(path)} == {("P1-P499", "V1")}
     assert "refused" in server.make_family(["V1", "V2"], "V3", "x")
