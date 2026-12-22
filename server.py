@@ -226,7 +226,8 @@ def required_attributes(product_type: str) -> list[str]:
 
 @mcp.tool()
 def list_bet(variant_id: str, draft: dict) -> dict:
-    """Publish a queued bet. draft: title, bullets (5), description, keywords, hsn, product_type, optional weight_g and
+    """Publish a queued bet. draft: title, bullets (5), description, keywords, hsn, product_type, optional weight_g,
+    package_cm ([l, w, h] packed: prices on volumetric weight when Nayaglobal's weight is a placeholder) and
     extra (attribute name -> list of values, e.g. color, size, item_length_width_height), brand when the rule picks wrong. Runs Amazon's preview first."""
     items = bets.load()
     bet = next((b for b in items if b["variant_id"] == variant_id), None)
@@ -247,11 +248,13 @@ def list_bet(variant_id: str, draft: dict) -> dict:
             bets.update(items, variant_id, state="failed", reason="gone from Nayaglobal")
         return {"state": "failed", "reason": "gone from Nayaglobal"}
     draft.setdefault("weight_g", round((bet.get("weight_kg") or bet["kg"]) * 1000))
-    # the draft's weight is a checked figure: reprice with it, since Nayaglobal's is often a 50 g placeholder
-    kg = round(max(bet["kg"], draft["weight_g"] / 1000), 3)
+    # Nayaglobal's weight is often a placeholder (1 g, 50 g): reprice with the draft's packed size (volumetric) or weight
+    box = draft.get("package_cm")
+    kg = round(max(bet["kg"], price.chargeable_kg(0, dict(zip(("length", "width", "height"), box))) if box else draft["weight_g"] / 1000), 3)
     asp = price.asp(supplied["price"]["amount"], kg)
     # the tracker shows this override and lets Varun go back to Nayaglobal's figure (revert_price)
-    override = {"supplier_kg": bet["kg"], "supplier_asp": price.asp(supplied["price"]["amount"], bet["kg"])} if kg > bet["kg"] else {}
+    override = {"supplier_kg": bet["kg"], "supplier_asp": price.asp(supplied["price"]["amount"], bet["kg"]),
+                "checks": bet.get("checks", []) + [f"priced on {kg} kg ({'volumetric, packed ' + ' x '.join(map(str, box)) + ' cm' if box else 'estimated weight'}); Nayaglobal said {bet['kg']} kg"]} if kg > bet["kg"] else {}
     if asp >= price.MAX_ASP or kg >= price.MAX_KG:
         return {"refused": f"Rs {asp} at {kg} kg chargeable is over the Rs {price.MAX_ASP} / {price.MAX_KG} kg caps"}
     brand = draft.get("brand") or amazon.brand({"top": bet.get("category", "")}, bet["title"])

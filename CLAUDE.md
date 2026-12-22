@@ -66,8 +66,10 @@ orders, cancels and the notes saying why we bet. Don't guess numbers; they come 
    `list_bet(variant_id, draft)`: title (starts with the brand: BLUETAILS animal products, BLUEGEARS car and bike,
    BlueSailor everything else), 5 bullets, ~1,000-character description, search terms, HSN, `product_type`,
    and `extra` for colour, size, dimensions. Fix preview errors and call again.
-   When Nayaglobal's weight looks wrong (exactly 50 g is a placeholder), put your checked or estimated `weight_g`
-   in the draft: `list_bet` reprices with it and refuses anything at Rs 3,000 or more, or 2 kg or more.
+   When Nayaglobal's weight looks wrong (1 g, exactly 50 g: placeholders), put your checked or estimated `weight_g`
+   in the draft, or `package_cm` ([l, w, h] packed, from the photos) to price on volumetric weight (Varun's choice
+   for absurd weights). `list_bet` reprices with it, refuses anything at Rs 3,000 or more or 2 kg or more, and shows
+   the override under "Prices Claude changed" on the tracker, where Varun can revert it.
 7. Repeat from 1 with new terms until at least 500 bets are live.
 
 ## Enhance bets

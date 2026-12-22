@@ -246,3 +246,12 @@ def test_revert_price_goes_back_to_nayaglobals_weight(store, monkeypatch):
     assert patched[0][0] == "HOME" and patched[0][1][0]["value"][0]["our_price"][0]["schedule"][0]["value_with_tax"] == price.asp(1.0, 0.2)
     assert saved(path)[0]["kg"] == 0.2 and "Nayaglobal" in saved(path)[0]["checks"][-1]
     assert "no price override" in server.revert_price([n + 1])[0]["refused"]
+
+
+def test_list_bet_can_price_on_volumetric_weight(store):
+    path, sent = store
+    server.save_photo_verdict("V1", ["main.jpg"], "clean")
+    server.save_demand(["V1"], "sells")
+    assert server.list_bet("V1", DRAFT | {"package_cm": [20, 10, 10]})["state"] == "live"
+    bet = saved(path)[0]
+    assert bet["kg"] == 0.4 and bet["asp"] == price.asp(1.0, 0.4) and "volumetric, packed 20 x 10 x 10 cm" in bet["checks"][-1]
