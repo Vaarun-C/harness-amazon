@@ -27,3 +27,14 @@ Left: bee hoodie 1010000021575 (5 sizes, 5 good photos, Rs 1,021) and padded dog
 XS only, one real photo per colour, Rs 961).
 **Price**: every survivor is 2.3-3.4x what shoppers paid on its term (`dearer`): bee hoodie Rs 1,021 vs Rs 299-420
 paid; the gap filler was Rs 747 vs Rs 229. Paused for Varun's call before listing.
+
+## Varun's call: option 1 (list anyway, flag the price doubt)
+- Bee hoodie 1010000021575, bets 288-292 (XS-XL), Rs 1,017, BLUETAILS, PET_APPAREL, HSN 42010000. Images: padded
+  main, in-use, 2-step "how to put it on", size chart drawn from the supplier's table (chest, back length, pet weight;
+  jin converted to kg). Weights from the description (50-107 g). Family 1010000021575-P1017, theme SIZE, all accepted.
+  Flagged: price doubt; fabric (Polyester) is an estimate.
+- Padded dog vest 1010000567685 dropped: XS only and one real photo per colour; the rest are group shots of all colours.
+- PET_APPAREL took color, size, fabric_type, breed_recommendation, model_name, specific_uses_for_product, style and
+  item_dimensions ({length, width, height} in centimeters) without errors.
+- "pet sweater" did not match the focus terms (focus matches by substring of the term); add "sweater" to the focus if
+  wanted.
