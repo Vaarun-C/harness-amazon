@@ -14289,16 +14289,21 @@
   "weight_kg": 0.02
  },
  {
-  "asp": 351,
+  "asp": 364,
+  "brand": "BlueSailor",
   "cancels": 0,
   "category": "Packaging & Shipping Supplies",
   "checks": [
-   "unsure pack count: Nayaglobal price looks like one bag; each colour also comes in medium and large (32x44, 36x45 cm), not listed; thickness 0.5 cm estimated"
+   "unsure pack count: Nayaglobal price looks like one bag; each colour also comes in medium and large (32x44, 36x45 cm), not listed; thickness 0.5 cm estimated",
+   "priced on 0.025 kg (estimated weight); Nayaglobal said 0.02 kg"
   ],
   "created": "2026-12-22",
   "history": [],
-  "kg": 0.02,
+  "kg": 0.025,
   "kind": "new",
+  "last_errors": [],
+  "listed_title": "BlueSailor Non-Woven Shoe Storage Bag | Drawstring Dust Proof Shoe Bag with Clear Window | White | 27 x 36 cm",
+  "live_on": "2026-12-22",
   "n": 275,
   "notes": "Demand (Keepa, 22 Dec 2026): shoe dust bag 21,750 a month on Amazon.in, best rank 7, median Rs 247, 20 sellers. Our ASP about Rs 351 is above the median but close to it: a clear bet.",
   "orders": 0,
@@ -14310,7 +14315,11 @@
    "/Users/varun/base/harness-amazon/work/101000057591700022/features.jpg"
   ],
   "product_id": "1010000575917",
-  "state": "queued",
+  "product_type": "SHOE_BAG",
+  "sku": "101000057591700022",
+  "state": "live",
+  "supplier_asp": 351,
+  "supplier_kg": 0.02,
   "title": "In stock non-woven shoe bag storage bag shoe storage drawstring drawstring shoe storage bag dust bag zipper shoe bag",
   "variant_id": "101000057591700022",
   "visits": 0,
