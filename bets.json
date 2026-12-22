@@ -2979,8 +2979,8 @@
   "cancels": 0,
   "category": "Packaging & Shipping Supplies",
   "cost": {
-   "claude_tokens": 1955924,
-   "claude_usd": 0.3943,
+   "claude_tokens": 2686285,
+   "claude_usd": 0.616,
    "fields": {},
    "modal_usd": null
   },
@@ -24774,13 +24774,32 @@
   "weight_kg": 0.05
  },
  {
-  "asp": 329,
+  "asp": 336,
+  "brand": "BlueSailor",
   "cancels": 0,
   "category": "Shoes & Handbags",
+  "checks": [
+   "Item dimensions estimated from the photos (about 11 x 7.5 x 0.8 cm per pad); not in the supplier data."
+  ],
+  "cost": {
+   "claude_tokens": 4400525,
+   "claude_usd": 1.5693,
+   "fields": {
+    "attributes": 570,
+    "bullets": 869,
+    "description": 1395,
+    "keywords": 194,
+    "title": 164
+   },
+   "modal_usd": 0.0
+  },
   "created": "2026-12-22",
   "history": [],
   "kg": 0.009,
   "kind": "new",
+  "last_errors": [],
+  "listed_title": "BlueSailor Forefoot Pads for High Heels | Soft Foam Ball of Foot Cushion Inserts | Anti-Slip Heart Texture | Beige | 1 Pair",
+  "live_on": "2026-12-22",
   "n": 284,
   "notes": "Keepa \"forefoot pad\": 20 sellers, about 2,850 sold a month, best rank 2,876, median price Rs 283; our ASP Rs 329, close to the field. Ball-of-foot cushions for heels sell steadily; bet.",
   "orders": 0,
@@ -24794,7 +24813,9 @@
    "/Users/varun/base/harness-amazon/work/1010000124016/clean/c700039b50cf.jpg"
   ],
   "product_id": "1010000124016",
-  "state": "queued",
+  "product_type": "SHOE_INSERT",
+  "sku": "101000012401600002",
+  "state": "live",
   "title": "High-Heeled Shoes Forefoot Pads, Shoe Size Reducer, Anti-Slip Heel Support, Half-Size Insoles for Women, Ultra-Soft, Pain-Relief, Comfortabl",
   "variant_id": "101000012401600002",
   "visits": 0,
@@ -24802,15 +24823,31 @@
  },
  {
   "asp": 349,
+  "brand": "BlueSailor",
   "cancels": 0,
   "category": "Packaging & Shipping Supplies",
   "checks": [
    "Pack count unsure: Nayaglobal sells these by the piece, listed as 1 bag. Competitors often sell 5-10 packs at Rs 249, so one bag at Rs 345-361 may look dear."
   ],
+  "cost": {
+   "claude_tokens": 3526980,
+   "claude_usd": 1.2092,
+   "fields": {
+    "attributes": 192,
+    "bullets": 267,
+    "description": 405,
+    "keywords": 52,
+    "title": 62
+   },
+   "modal_usd": 0.0
+  },
   "created": "2026-12-22",
   "history": [],
   "kg": 0.02,
   "kind": "new",
+  "last_errors": [],
+  "listed_title": "BlueSailor Drawstring Shoe Bag | Non-Woven Shoe Storage Pouch with Clear Window | Light Grey Sneaker Print | 27 x 36 cm | for Travel and Wardrobe",
+  "live_on": "2026-12-22",
   "n": 285,
   "notes": "Keepa \"shoe storage bag\": 20 sellers, about 22,950 sold a month, best rank 7, median price Rs 249; our ASP Rs 345-361 for one bag. Huge demand for travel shoe bags; priced above the field (multi-packs are common), bet on the volume.",
   "orders": 0,
@@ -24822,7 +24859,9 @@
    "/Users/varun/base/harness-amazon/work/101000057591700026/size.jpg"
   ],
   "product_id": "1010000575917",
-  "state": "queued",
+  "product_type": "SHOE_BAG",
+  "sku": "101000057591700026",
+  "state": "live",
   "title": "In stock non-woven shoe bag storage bag shoe storage drawstring drawstring shoe storage bag dust bag zipper shoe bag",
   "variant_id": "101000057591700026",
   "visits": 0,
@@ -24830,15 +24869,31 @@
  },
  {
   "asp": 351,
+  "brand": "BlueSailor",
   "cancels": 0,
   "category": "Packaging & Shipping Supplies",
   "checks": [
    "Pack count unsure: Nayaglobal sells these by the piece, listed as 1 bag. Competitors often sell 5-10 packs at Rs 249, so one bag at Rs 345-361 may look dear."
   ],
+  "cost": {
+   "claude_tokens": 855438,
+   "claude_usd": 0.2846,
+   "fields": {
+    "attributes": 192,
+    "bullets": 269,
+    "description": 405,
+    "keywords": 52,
+    "title": 62
+   },
+   "modal_usd": 0.0
+  },
   "created": "2026-12-22",
   "history": [],
   "kg": 0.02,
   "kind": "new",
+  "last_errors": [],
+  "listed_title": "BlueSailor Drawstring Shoe Bag | Non-Woven Shoe Storage Pouch with Clear Window | Light Grey Sneaker Print | 32 x 44 cm | for Travel and Wardrobe",
+  "live_on": "2026-12-22",
   "n": 286,
   "notes": "Keepa \"shoe storage bag\": 20 sellers, about 22,950 sold a month, best rank 7, median price Rs 249; our ASP Rs 345-361 for one bag. Huge demand for travel shoe bags; priced above the field (multi-packs are common), bet on the volume.",
   "orders": 0,
@@ -24850,7 +24905,9 @@
    "/Users/varun/base/harness-amazon/work/101000057591700027/size.jpg"
   ],
   "product_id": "1010000575917",
-  "state": "queued",
+  "product_type": "SHOE_BAG",
+  "sku": "101000057591700027",
+  "state": "live",
   "title": "In stock non-woven shoe bag storage bag shoe storage drawstring drawstring shoe storage bag dust bag zipper shoe bag",
   "variant_id": "101000057591700027",
   "visits": 0,
@@ -24858,15 +24915,31 @@
  },
  {
   "asp": 361,
+  "brand": "BlueSailor",
   "cancels": 0,
   "category": "Packaging & Shipping Supplies",
   "checks": [
    "Pack count unsure: Nayaglobal sells these by the piece, listed as 1 bag. Competitors often sell 5-10 packs at Rs 249, so one bag at Rs 345-361 may look dear."
   ],
+  "cost": {
+   "claude_tokens": 855438,
+   "claude_usd": 0.2846,
+   "fields": {
+    "attributes": 192,
+    "bullets": 267,
+    "description": 404,
+    "keywords": 52,
+    "title": 62
+   },
+   "modal_usd": 0.0
+  },
   "created": "2026-12-22",
   "history": [],
   "kg": 0.02,
   "kind": "new",
+  "last_errors": [],
+  "listed_title": "BlueSailor Drawstring Shoe Bag | Non-Woven Shoe Storage Pouch with Clear Window | Light Grey Sneaker Print | 36 x 45 cm | for Travel and Wardrobe",
+  "live_on": "2026-12-22",
   "n": 287,
   "notes": "Keepa \"shoe storage bag\": 20 sellers, about 22,950 sold a month, best rank 7, median price Rs 249; our ASP Rs 345-361 for one bag. Huge demand for travel shoe bags; priced above the field (multi-packs are common), bet on the volume.",
   "orders": 0,
@@ -24878,7 +24951,9 @@
    "/Users/varun/base/harness-amazon/work/101000057591700028/size.jpg"
   ],
   "product_id": "1010000575917",
-  "state": "queued",
+  "product_type": "SHOE_BAG",
+  "sku": "101000057591700028",
+  "state": "live",
   "title": "In stock non-woven shoe bag storage bag shoe storage drawstring drawstring shoe storage bag dust bag zipper shoe bag",
   "variant_id": "101000057591700028",
   "visits": 0,
