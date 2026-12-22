@@ -8,6 +8,8 @@ from datetime import date, timedelta
 
 from mcp.server.mcpserver import MCPServer
 
+import httpx
+
 from harness import amazon, bets, chinese, drawn, funnel, images, judge, keepa, nayaglobal, photos, price, translate, usage, rules as rulebook
 from harness.config import ROOT
 
@@ -218,6 +220,25 @@ def _put_photos(bet, final, note):
 def _live_bet(variant_id):
     bet = next((b for b in bets.load() if b["variant_id"] == variant_id), None)
     return bet if bet and bet.get("asin") else None
+
+
+@mcp.tool()
+def family_photo(parent_sku: str) -> str:
+    """Draw one image of every option in a family: each child's main photo on white, labelled with its colour and
+    size. Use it in place of a supplier group photo showing colours we don't sell (R98)."""
+    children = sorted((b for b in bets.load() if b.get("parent_sku") == parent_sku), key=lambda b: b["n"])
+    mains, labels = [], []
+    for b in children:
+        a = amazon.listing(judge.sku(b))["attributes"]
+        main = images.WORK / b["variant_id"] / "main_live.jpg"  # the main on Amazon: old local files may be gone
+        if not main.exists():
+            main.parent.mkdir(parents=True, exist_ok=True)
+            main.write_bytes(httpx.get(a["main_product_image_locator"][0]["media_location"], timeout=60, follow_redirects=True).content)
+        mains.append(str(main))
+        labels.append(" ".join(v for v in ((a.get(k) or [{}])[0].get("value") for k in ("color", "size")) if v))
+    out = images.WORK / parent_sku / "family.jpg"
+    out.parent.mkdir(parents=True, exist_ok=True)
+    return drawn.family_image(mains, labels, out)
 
 
 @mcp.tool()

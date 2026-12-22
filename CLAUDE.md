@@ -76,7 +76,8 @@ orders, cancels and the notes saying why we bet. Don't guess numbers; they come 
 7. Variation families: after listing, variants of one product at the same price go under one Amazon parent:
    `make_family(variant_ids, parent_variant_id, parent_title)`. Pick the variant with the best photos as the
    parent; parent_title is its title without the colour or size. List them with one product type and a colour or
-   size that differs, or Amazon can't group them.
+   size that differs, or Amazon can't group them. A supplier group photo showing colours the family doesn't sell
+   is cropped to the sold ones, or replaced in every child by `family_photo(parent_sku)` (R98).
 8. Repeat from 1 with new terms until at least 500 bets are live.
 
 ## Adding images to live bets

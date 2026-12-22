@@ -95,7 +95,9 @@ R29 (supplier questions). Where Varun decided otherwise for this harness, his de
   own colour. Every listing gets one how-it-works image. (Varun, 22 Dec 2026.)
 - R98 Group or lineup photos (several colours side by side) show only colours we sell in that listing's family
   (its own colour for a single listing): crop the others out or drop the photo, or shoppers look for options that
-  aren't there. R97 in-use images with "Shown in <colour>" are the exception. (Varun, 22 Dec 2026.)
+  aren't there. When they can't be cut out cleanly, a family uses `family_photo` instead: every child's main on
+  white, labelled, added to all children. R97 in-use images with "Shown in <colour>" are the exception.
+  (Varun, 22 Dec 2026.)
 - R14/R16 Recolour: say exactly which part carries the colour in the prompt and check the result against the
   real photos. Flag every AI-touched image in the bet's notes.
 - R9 Local tools first; paid AI only where they can't. (Varun, 21 Dec 2026: spend cap $10 total, in code.)

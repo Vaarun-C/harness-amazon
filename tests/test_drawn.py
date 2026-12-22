@@ -115,3 +115,10 @@ def test_steps_run_left_to_right_and_note_another_colour(tmp_path, monkeypatch):
 def test_inuse_image_fills_the_width_above_its_caption(tmp_path, monkeypatch):
     a = np.asarray(Image.open(drawn.inuse_image(_photo(tmp_path, "a.jpg", (30, 160, 30)), tmp_path / "u.jpg", "Hangs on the rail"))).astype(int)
     assert a.shape[:2] == (1600, 1600) and a[700, :, 1].max() - a[700, :, 0].min() > 100 and a[1450:].min() < 150
+
+
+def test_family_image_shows_every_option(tmp_path):
+    mains = [_photo(tmp_path, "r.jpg"), _photo(tmp_path, "b.jpg", (30, 30, 200)), _photo(tmp_path, "g.jpg", (30, 160, 30))]
+    a = np.asarray(Image.open(drawn.family_image(mains, ["Red", "Blue", "Green"], tmp_path / "f.jpg"))).astype(int)
+    for colour in ((200, 30, 30), (30, 30, 200), (30, 160, 30)):
+        assert (np.abs(a - colour).sum(2) < 60).sum() > 1000

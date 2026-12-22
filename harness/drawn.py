@@ -157,3 +157,19 @@ def inuse_image(photo, out, caption, crop=None, shown_in=None):
         draw.text((SIZE / 2, SIZE - 150 + 62 * n), line, fill=(60, 60, 60), font=_font(56), anchor="mm")
     _shown_in(draw, None, shown_in)
     return _save(canvas, out)
+
+
+def family_image(mains, labels, out):
+    # every option of a family side by side, each child's own main photo with its colour or size under it (R98)
+    canvas = Image.new("RGB", (SIZE, SIZE), "white")
+    draw = ImageDraw.Draw(canvas)
+    cols = math.ceil(math.sqrt(len(mains)))
+    rows = math.ceil(len(mains) / cols)
+    tw, th = (SIZE - 80) / cols, (SIZE - 80) / rows
+    font = _font(max(32, min(56, round(th / 9))))
+    for i, (photo, label) in enumerate(zip(mains, labels)):
+        left, top = 40 + (i % cols) * tw, 40 + (i // cols) * th
+        im = _fit(images._trim_white(np.array(images._rgb(photo))), tw - 40, th - 110)
+        canvas.paste(im, (round(left + (tw - im.width) / 2), round(top + (th - 90 - im.height) / 2)))
+        draw.text((left + tw / 2, top + th - 50), label, fill=(60, 60, 60), font=font, anchor="mm")
+    return _save(canvas, out)
