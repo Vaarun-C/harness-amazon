@@ -188,6 +188,38 @@
     </div>
   </section>
 
+  <section class="bt-card" id="cost-per-listing" data-embeddable>
+    <h2 class="bt-h">Cost per listing</h2>
+    <p class="bt-label">Claude: each request's tokens go to the bets its tool calls name, and a session's other requests are shared evenly by the bets it named. Field columns are the output tokens of the request that wrote the listing, split by each field's share of the text (they include the thinking behind it); listings published before 22 Dec 2026 have none. Modal: each day's bill for the photo apps (OCR, translation, upscaling), split by the photos each bet sent that day. Updated when a working session ends.</p>
+    <div class="bt-tiles">
+      <div class="bt-card" id="tile-claude-per-listing">
+        <p class="bt-label">Claude per bet (USD)</p>
+        <p class="bt-big" data-draw="claudePer" data-source="cost_total" data-field="claude_per_bet" data-row="0">—</p>
+      </div>
+      <div class="bt-card" id="tile-modal-total">
+        <p class="bt-label">Modal to date (USD)</p>
+        <p class="bt-big" data-draw="modalTotal" data-source="cost_total" data-field="modal_usd" data-row="0">—</p>
+      </div>
+      <div class="bt-card" id="tile-modal-per-listing">
+        <p class="bt-label">Modal per bet (USD)</p>
+        <p class="bt-big" data-draw="modalPer" data-source="cost_total" data-field="modal_per_bet" data-row="0">—</p>
+      </div>
+    </div>
+    <div class="bt-scroll">
+      <table class="bt-table" data-source="bets" data-row-key="bet">
+        <thead><tr>
+          <th data-field="bet">Bet</th><th data-field="title">Product</th>
+          <th data-field="claude_tokens" class="bt-num">Claude tokens</th><th data-field="claude_usd" class="bt-num">Claude USD</th>
+          <th data-field="title_tokens" class="bt-num">Title</th><th data-field="bullets_tokens" class="bt-num">Bullets</th>
+          <th data-field="description_tokens" class="bt-num">Description</th><th data-field="keywords_tokens" class="bt-num">Keywords</th>
+          <th data-field="attributes_tokens" class="bt-num">Attributes</th><th data-field="modal_usd" class="bt-num">Modal USD</th>
+        </tr></thead>
+        <tbody data-draw="costRows"></tbody>
+      </table>
+    </div>
+    <p class="bt-empty" data-draw="costEmpty">—</p>
+  </section>
+
   <details>
     <summary class="bt-label">What the states mean</summary>
     <p class="bt-sub">Queued: passed photo and demand checks, not on Amazon yet. Live: just published. Waiting: live under 30 days with no order yet. Winning: at least one order that wasn't cancelled; the harness then bets on up to 3 similar products. Flagged: live 30 days or more with no order. Failed: Amazon refused the listing or the product left Nayaglobal. Visits are Amazon sessions over the last 30 days. Updated nightly from Amazon's Selling Partner API.</p>
@@ -215,7 +247,8 @@
   };
   dash.loader('bets', {
     description: 'Turns the Sheet\'s rows of cells into one row per bet, using the header row for names; number columns become numbers.',
-    fn: sheetRows(['bet', 'asp', 'days_live', 'visits', 'orders', 'cancels', 'kg', 'nayaglobal_kg', 'nayaglobal_asp']),
+    fn: sheetRows(['bet', 'asp', 'days_live', 'visits', 'orders', 'cancels', 'kg', 'nayaglobal_kg', 'nayaglobal_asp', 'claude_tokens', 'claude_usd',
+      'modal_usd', 'title_tokens', 'bullets_tokens', 'description_tokens', 'keywords_tokens', 'attributes_tokens']),
   });
   dash.loader('usage', {
     description: 'Turns the Sheet\'s usage tab into one row per day, using the header row for names; number columns become numbers.',
@@ -229,6 +262,18 @@
       const usd = d3.sum(usage, (d) => d.usd);
       const live = usage.length ? usage[usage.length - 1].live_bets : 0;
       return [{ usd: Math.round(usd * 100) / 100, per_live_bet: live ? Math.round(usd / live * 100) / 100 : null }];
+    },
+  });
+
+  dash.calc('cost_total', {
+    title: 'Claude and Modal cost per bet',
+    description: 'Claude USD averaged over bets with a Claude cost; Modal USD summed, and averaged over bets with a Modal cost.',
+    inputs: ['bets'],
+    fn: (bets) => {
+      const claude = bets.filter((b) => b.claude_usd != null), modal = bets.filter((b) => b.modal_usd);
+      const r = (v) => Math.round(v * 10000) / 10000;
+      return [{ claude_per_bet: claude.length ? r(d3.mean(claude, (b) => b.claude_usd)) : null,
+        modal_usd: r(d3.sum(modal, (b) => b.modal_usd)), modal_per_bet: modal.length ? r(d3.mean(modal, (b) => b.modal_usd)) : null }];
     },
   });
 
@@ -301,6 +346,32 @@
       BT.cell(tr, BT.num(u.cache_read_m), 'bt-num'); BT.cell(tr, BT.num(u.output_m), 'bt-num'); BT.cell(tr, u.top_tools || '', 'bt-notes');
       el.appendChild(tr);
     });
+  });
+  const cost = (field, fmt) => (el) => {
+    const c = dash.data('cost_total');
+    el.classList.toggle('dash-skeleton', c.status === 'loading');
+    const v = c.status === 'ok' && c.data && c.data[0] ? c.data[0][field] : null;
+    el.textContent = v == null ? '—' : fmt(v);
+  };
+  dash.draw('claudePer', cost('claude_per_bet', d3.format(',.2f')));
+  dash.draw('modalTotal', cost('modal_usd', d3.format(',.4~f')));
+  dash.draw('modalPer', cost('modal_per_bet', d3.format(',.4~f')));
+  const costed = () => BT.rows().filter((b) => b.claude_usd != null || b.modal_usd != null).sort((a, b) => (b.claude_usd || 0) - (a.claude_usd || 0));
+  dash.draw('costRows', (el) => {
+    el.replaceChildren();
+    costed().forEach((b) => {
+      const tr = document.createElement('tr'); tr.dataset.key = String(b.bet);
+      BT.cell(tr, '#' + b.bet); BT.titleCell(tr, b);
+      BT.cell(tr, BT.num(b.claude_tokens), 'bt-num'); BT.cell(tr, b.claude_usd == null ? '—' : d3.format(',.2f')(b.claude_usd), 'bt-num');
+      ['title_tokens', 'bullets_tokens', 'description_tokens', 'keywords_tokens', 'attributes_tokens'].forEach((k) => BT.cell(tr, BT.num(b[k]), 'bt-num'));
+      BT.cell(tr, b.modal_usd == null ? '—' : d3.format(',.4~f')(b.modal_usd), 'bt-num');
+      el.appendChild(tr);
+    });
+  });
+  dash.draw('costEmpty', (el) => {
+    const d = dash.data('bets');
+    el.className = d.status === 'error' ? 'bt-error' : 'bt-empty';
+    el.textContent = d.status === 'error' ? 'This table could not load the bets file.' : costed().length ? '' : d.status === 'ok' ? 'No costs recorded yet: they come in at the end of the next working session.' : '—';
   });
   dash.draw('goal', (el) => { el.textContent = d3.format(',')(BT.GOAL); });
 

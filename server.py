@@ -478,6 +478,21 @@ def bets_find(text: str) -> list[dict]:
 
 
 @mcp.tool()
+def listing_costs() -> dict:
+    """Saves on every bet its Claude tokens and USD (from the local Claude Code logs; for list_bet drafts, the output tokens
+    per field: title, bullets, description, keywords, attributes) and its Modal USD (each day's bill split by the photos
+    each variant sent). Call at the end of a working session, before nightly.py refreshes the tracker."""
+    claude, modal = usage.by_variant(), run.modal_by_variant()
+    with bets.edit() as items:
+        for b in items:
+            if b["variant_id"] in claude or b["variant_id"] in modal:
+                b["cost"] = claude.get(b["variant_id"], {}) | {"modal_usd": modal.get(b["variant_id"])}
+    costed = [b["cost"] for b in items if b.get("cost")]
+    return {"bets_costed": len(costed), "claude_usd": round(sum(c.get("claude_usd", 0) for c in costed), 2),
+            "modal_usd": round(sum(c["modal_usd"] or 0 for c in costed), 4)}
+
+
+@mcp.tool()
 def claude_usage() -> list[list]:
     """Claude tokens and USD per day from this folder's local Claude Code logs, as Sheet rows for the tracker's usage tab."""
     live = sum(b["state"] in judge.JUDGED for b in bets.load())

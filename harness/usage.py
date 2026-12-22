@@ -19,28 +19,75 @@ PRICES = {
 def _requests(folder):
     seen = {}
     for path in Path(folder).rglob("*.jsonl"):
+        session = path.relative_to(folder).parts[0].removesuffix(".jsonl")  # a subagent's log counts with its session
         for text in path.open():
             d = json.loads(text)
             msg = d.get("message") or {}
             if d.get("type") != "assistant" or not msg.get("usage"):
                 continue
-            r = seen.setdefault(d["requestId"], {"day": d["timestamp"][:10], "model": msg["model"], "tools": Counter()})
+            r = seen.setdefault(d.get("requestId") or msg.get("id"), {"day": d["timestamp"][:10], "model": msg["model"], "session": session,
+                                                 "tools": Counter(), "calls": [], "chars": 0})
             r["usage"] = msg["usage"]
-            r["tools"].update(c["name"] for c in msg.get("content", []) if c.get("type") == "tool_use")
+            for c in msg.get("content", []):
+                r["chars"] += len(json.dumps(c.get("input") or c.get("text") or c.get("thinking") or ""))
+                if c.get("type") == "tool_use":
+                    r["tools"][c["name"]] += 1
+                    r["calls"].append(c)
     return seen.values()
+
+
+def _cost(r, prices):
+    u, p = r["usage"], prices.get(r["model"], {})
+    cache = u.get("cache_creation") or {}
+    tokens = {"input": u.get("input_tokens", 0), "output": u.get("output_tokens", 0),
+              "cache_5m": cache.get("ephemeral_5m_input_tokens", 0), "cache_1h": cache.get("ephemeral_1h_input_tokens", 0),
+              "cache_read": u.get("cache_read_input_tokens", 0)}
+    return tokens, sum(n * p.get(k, 0) for k, n in tokens.items()) / 1e6
 
 
 def report(folder=LOGS, prices=PRICES):
     days = defaultdict(lambda: {"requests": 0, "tokens": Counter(), "usd": 0.0, "tools": Counter()})
     for r in _requests(folder):
-        u, p, day = r["usage"], prices.get(r["model"], {}), days[r["day"]]
-        cache = u.get("cache_creation") or {}
-        tokens = {"input": u.get("input_tokens", 0), "output": u.get("output_tokens", 0),
-                  "cache_5m": cache.get("ephemeral_5m_input_tokens", 0), "cache_1h": cache.get("ephemeral_1h_input_tokens", 0),
-                  "cache_read": u.get("cache_read_input_tokens", 0)}
+        tokens, usd = _cost(r, prices)
+        day = days[r["day"]]
         day["requests"] += 1
         day["tokens"].update(tokens)
-        day["usd"] += sum(n * p.get(k, 0) for k, n in tokens.items()) / 1e6
+        day["usd"] += usd
         day["tools"].update(r["tools"])
     return [{"day": d, **v, "tokens": dict(v["tokens"]), "tools": dict(v["tools"]), "usd": round(v["usd"], 2)}
             for d, v in sorted(days.items())]
+
+
+VARIANT = re.compile(r"\b\d{18}\b")
+FIELDS = ("title", "bullets", "description", "keywords")
+
+
+def by_variant(folder=LOGS, prices=PRICES):
+    # A request's cost goes to the variants its tool calls name; a session's other requests are shared evenly by the
+    # variants it named. Fields: the output tokens of each list_bet request, split by each field's share of its text.
+    out = defaultdict(lambda: {"tokens": 0, "usd": 0.0, "fields": Counter()})
+    pooled = defaultdict(lambda: [0, 0.0, set()])
+    for r in _requests(folder):
+        tokens, usd = _cost(r, prices)
+        total = sum(tokens.values())
+        ids = set(VARIANT.findall(json.dumps([c.get("input") for c in r["calls"]])))
+        pool = pooled[r["session"]]
+        pool[2] |= ids
+        if not ids:
+            pool[0] += total
+            pool[1] += usd
+        for v in ids:
+            out[v]["tokens"] += total / len(ids)
+            out[v]["usd"] += usd / len(ids)
+        for c in r["calls"]:
+            if c["name"].endswith("list_bet") and (draft := (c.get("input") or {}).get("draft")):
+                share = r["usage"].get("output_tokens", 0) / max(r["chars"], 1)
+                fields = out[c["input"]["variant_id"]]["fields"]
+                for k, v in draft.items():
+                    fields[k if k in FIELDS else "attributes"] += len(json.dumps(v)) * share
+    for tokens, usd, ids in pooled.values():
+        for v in ids:
+            out[v]["tokens"] += tokens / len(ids)
+            out[v]["usd"] += usd / len(ids)
+    return {v: {"claude_tokens": round(c["tokens"]), "claude_usd": round(c["usd"], 4),
+                "fields": {k: round(n) for k, n in c["fields"].items()}} for v, c in out.items()}

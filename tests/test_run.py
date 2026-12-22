@@ -1,3 +1,5 @@
+import json
+
 from harness import run
 
 
@@ -13,3 +15,13 @@ def test_tools_keep_to_the_runs_source_and_destination():
     assert "not eshwar_listings" in run.check(source="eshwar_listings")
     run.CURRENT.unlink()
     assert "no run started" in run.check(destination="amazon_in_eshwar")
+
+
+def test_modal_by_variant_splits_each_day_by_photos(tmp_path, monkeypatch):
+    run.log_modal_work({"A": 3, "B": 1, "C": 0})
+    day = json.loads((tmp_path / "modal_work.jsonl").read_text().splitlines()[0])["day"]
+    bill = [{"description": "harness-ocr", "interval_start": day + "T00:00:00", "cost": "0.30"},
+            {"description": "harness-upscale", "interval_start": day + "T00:00:00", "cost": "0.10"},
+            {"description": "other-app", "interval_start": day + "T00:00:00", "cost": "9"}]
+    monkeypatch.setattr(run.subprocess, "run", lambda *a, **k: type("R", (), {"stdout": json.dumps(bill)}))
+    assert run.modal_by_variant() == {"A": 0.3, "B": 0.1}

@@ -5,7 +5,7 @@ import cv2
 import numpy as np
 from PIL import Image, ImageDraw
 
-from . import chinese, drawn, images, recolour, remote, translate
+from . import chinese, drawn, images, recolour, remote, run, translate
 
 ON_PRODUCT = 0.3
 SIZE = 1600
@@ -97,6 +97,7 @@ def clean(paths, folder):
 def for_product(variants):
     paths = {v["id"]: images.fetch(v) for v in variants}
     done = clean([p for ps in paths.values() for p in ps], images.WORK / variants[0]["product_id"] / "clean")
+    run.log_modal_work({vid: len(ps) for vid, ps in paths.items()})
     images.prefetch_masks([ps[0] for ps in paths.values()] + [r["out"] for r in done.values() if r["out"]])
     colours = recolour.carriers({vid: ps[0] for vid, ps in paths.items()})
     out = {}

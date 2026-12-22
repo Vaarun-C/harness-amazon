@@ -1,20 +1,22 @@
 import json
 from datetime import date, timedelta
 
-from harness import amazon, bets, judge
+from harness import amazon, bets, judge, usage
 from harness.config import ROOT
 
 TRACKER = ROOT / "tracker"
 
 
 def row(bet, today):
-    live = bet.get("live_on")
+    live, cost = bet.get("live_on"), bet.get("cost") or {}
     return {"bet": bet["n"], "title": bet.get("listed_title") or bet.get("title", ""), "kind": bet["kind"],
             "category": bet.get("category", ""), "state": bet["state"], "asp": bet.get("asp"), "live_on": live,
             "days_live": (today - date.fromisoformat(live)).days if live else None, "visits": bet["visits"],
             "orders": bet["orders"], "cancels": bet["cancels"], "asin": bet.get("asin"), "notes": bet.get("notes", ""),
             "order_dates": bet.get("order_dates", []), "updated": today.isoformat(), "checks": "; ".join(bet.get("checks", [])),
-            "kg": bet.get("kg"), "nayaglobal_kg": bet.get("supplier_kg"), "nayaglobal_asp": bet.get("supplier_asp")}
+            "kg": bet.get("kg"), "nayaglobal_kg": bet.get("supplier_kg"), "nayaglobal_asp": bet.get("supplier_asp"),
+            "claude_tokens": cost.get("claude_tokens"), "claude_usd": cost.get("claude_usd"), "modal_usd": cost.get("modal_usd"),
+            **{f"{k}_tokens": (cost.get("fields") or {}).get(k) for k in (*usage.FIELDS, "attributes")}}
 
 
 def run(today=None):

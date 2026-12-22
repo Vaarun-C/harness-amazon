@@ -5,6 +5,12 @@
   "brand": "BlueSailor",
   "cancels": 0,
   "category": "Storage Furniture",
+  "cost": {
+   "claude_tokens": 4832361,
+   "claude_usd": 1.5728,
+   "fields": {},
+   "modal_usd": null
+  },
   "created": "2026-12-21",
   "history": [
    {
@@ -55,6 +61,20 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 1
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 1
    }
   ],
   "kg": 0.15,
@@ -86,7 +106,7 @@
   "state": "waiting",
   "title": "Silicone Gloves Washing Dish Gloves Kitchen Gloves Cleaning Gloves Silicone Gloves Brush Bowl Pet Bathing Dogs Gloves",
   "variant_id": "101000048427800003",
-  "visits": 0,
+  "visits": 1,
   "weight_kg": 0.15
  },
  {
@@ -95,6 +115,12 @@
   "brand": "BlueSailor",
   "cancels": 0,
   "category": "Storage Furniture",
+  "cost": {
+   "claude_tokens": 3220496,
+   "claude_usd": 1.1262,
+   "fields": {},
+   "modal_usd": null
+  },
   "created": "2026-12-21",
   "history": [
    {
@@ -121,6 +147,20 @@
    {
     "cancels": 0,
     "date": "2026-12-21",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
     "orders": 0,
     "state": "waiting",
     "visits": 0
@@ -185,6 +225,12 @@
   "brand": "BlueSailor",
   "cancels": 0,
   "category": "Storage Furniture",
+  "cost": {
+   "claude_tokens": 3220496,
+   "claude_usd": 1.1262,
+   "fields": {},
+   "modal_usd": null
+  },
   "created": "2026-12-21",
   "history": [
    {
@@ -211,6 +257,20 @@
    {
     "cancels": 0,
     "date": "2026-12-21",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
     "orders": 0,
     "state": "waiting",
     "visits": 0
@@ -275,6 +335,12 @@
   "brand": "BlueSailor",
   "cancels": 0,
   "category": "Storage Furniture",
+  "cost": {
+   "claude_tokens": 3220496,
+   "claude_usd": 1.1262,
+   "fields": {},
+   "modal_usd": null
+  },
   "created": "2026-12-21",
   "history": [
    {
@@ -301,6 +367,20 @@
    {
     "cancels": 0,
     "date": "2026-12-21",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
     "orders": 0,
     "state": "waiting",
     "visits": 0
@@ -365,6 +445,12 @@
   "brand": "BlueSailor",
   "cancels": 0,
   "category": "Storage Furniture",
+  "cost": {
+   "claude_tokens": 3690047,
+   "claude_usd": 1.3134,
+   "fields": {},
+   "modal_usd": null
+  },
   "created": "2026-12-21",
   "history": [
    {
@@ -391,6 +477,20 @@
    {
     "cancels": 0,
     "date": "2026-12-21",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
     "orders": 0,
     "state": "waiting",
     "visits": 0
@@ -456,6 +556,12 @@
   "brand": "BlueSailor",
   "cancels": 0,
   "category": "Storage Furniture",
+  "cost": {
+   "claude_tokens": 3233748,
+   "claude_usd": 1.1291,
+   "fields": {},
+   "modal_usd": null
+  },
   "created": "2026-12-21",
   "history": [
    {
@@ -482,6 +588,20 @@
    {
     "cancels": 0,
     "date": "2026-12-21",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
     "orders": 0,
     "state": "waiting",
     "visits": 0
@@ -547,6 +667,12 @@
   "brand": "BlueSailor",
   "cancels": 0,
   "category": "Storage Furniture",
+  "cost": {
+   "claude_tokens": 3233748,
+   "claude_usd": 1.1291,
+   "fields": {},
+   "modal_usd": null
+  },
   "created": "2026-12-21",
   "history": [
    {
@@ -597,6 +723,20 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 1
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 1
    }
   ],
   "kg": 0.15,
@@ -629,7 +769,7 @@
   "state": "waiting",
   "title": "Silicone Gloves Washing Dish Gloves Kitchen Gloves Cleaning Gloves Silicone Gloves Brush Bowl Pet Bathing Dogs Gloves",
   "variant_id": "101000048427800013",
-  "visits": 0,
+  "visits": 1,
   "weight_kg": 0.15
  },
  {
@@ -638,6 +778,12 @@
   "brand": "BlueSailor",
   "cancels": 0,
   "category": "Storage Furniture",
+  "cost": {
+   "claude_tokens": 3233748,
+   "claude_usd": 1.1291,
+   "fields": {},
+   "modal_usd": null
+  },
   "created": "2026-12-21",
   "history": [
    {
@@ -664,6 +810,20 @@
    {
     "cancels": 0,
     "date": "2026-12-21",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
     "orders": 0,
     "state": "waiting",
     "visits": 0
@@ -729,6 +889,12 @@
   "brand": "BlueSailor",
   "cancels": 0,
   "category": "Storage Furniture",
+  "cost": {
+   "claude_tokens": 3612946,
+   "claude_usd": 1.2209,
+   "fields": {},
+   "modal_usd": null
+  },
   "created": "2026-12-21",
   "history": [
    {
@@ -755,6 +921,20 @@
    {
     "cancels": 0,
     "date": "2026-12-21",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
     "orders": 0,
     "state": "waiting",
     "visits": 0
@@ -820,6 +1000,12 @@
   "brand": "BlueSailor",
   "cancels": 0,
   "category": "Storage Furniture",
+  "cost": {
+   "claude_tokens": 3220496,
+   "claude_usd": 1.1262,
+   "fields": {},
+   "modal_usd": null
+  },
   "created": "2026-12-21",
   "history": [
    {
@@ -846,6 +1032,20 @@
    {
     "cancels": 0,
     "date": "2026-12-21",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
     "orders": 0,
     "state": "waiting",
     "visits": 0
@@ -911,6 +1111,12 @@
   "brand": "BlueSailor",
   "cancels": 0,
   "category": "Storage Furniture",
+  "cost": {
+   "claude_tokens": 3220496,
+   "claude_usd": 1.1262,
+   "fields": {},
+   "modal_usd": null
+  },
   "created": "2026-12-21",
   "history": [
    {
@@ -937,6 +1143,20 @@
    {
     "cancels": 0,
     "date": "2026-12-21",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
     "orders": 0,
     "state": "waiting",
     "visits": 0
@@ -1002,6 +1222,12 @@
   "brand": "BlueSailor",
   "cancels": 0,
   "category": "Storage Furniture",
+  "cost": {
+   "claude_tokens": 3220496,
+   "claude_usd": 1.1262,
+   "fields": {},
+   "modal_usd": null
+  },
   "created": "2026-12-21",
   "history": [
    {
@@ -1028,6 +1254,20 @@
    {
     "cancels": 0,
     "date": "2026-12-21",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
     "orders": 0,
     "state": "waiting",
     "visits": 0
@@ -1093,6 +1333,12 @@
   "brand": "BlueSailor",
   "cancels": 0,
   "category": "Storage Furniture",
+  "cost": {
+   "claude_tokens": 3854525,
+   "claude_usd": 2.1924,
+   "fields": {},
+   "modal_usd": null
+  },
   "created": "2026-12-21",
   "history": [
    {
@@ -1119,6 +1365,20 @@
    {
     "cancels": 0,
     "date": "2026-12-21",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
     "orders": 0,
     "state": "waiting",
     "visits": 0
@@ -1184,6 +1444,12 @@
   "brand": "BlueSailor",
   "cancels": 0,
   "category": "Storage Furniture",
+  "cost": {
+   "claude_tokens": 3220496,
+   "claude_usd": 1.1262,
+   "fields": {},
+   "modal_usd": null
+  },
   "created": "2026-12-21",
   "history": [
    {
@@ -1210,6 +1476,20 @@
    {
     "cancels": 0,
     "date": "2026-12-21",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
     "orders": 0,
     "state": "waiting",
     "visits": 0
@@ -1275,6 +1555,12 @@
   "brand": "BlueSailor",
   "cancels": 0,
   "category": "Storage Furniture",
+  "cost": {
+   "claude_tokens": 3220496,
+   "claude_usd": 1.1262,
+   "fields": {},
+   "modal_usd": null
+  },
   "created": "2026-12-21",
   "history": [
    {
@@ -1301,6 +1587,20 @@
    {
     "cancels": 0,
     "date": "2026-12-21",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
     "orders": 0,
     "state": "waiting",
     "visits": 0
@@ -1366,6 +1666,12 @@
   "brand": "BlueSailor",
   "cancels": 0,
   "category": "Storage Furniture",
+  "cost": {
+   "claude_tokens": 3220496,
+   "claude_usd": 1.1262,
+   "fields": {},
+   "modal_usd": null
+  },
   "created": "2026-12-21",
   "history": [
    {
@@ -1392,6 +1698,20 @@
    {
     "cancels": 0,
     "date": "2026-12-21",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
     "orders": 0,
     "state": "waiting",
     "visits": 0
@@ -1457,6 +1777,12 @@
   "brand": "BLUEGEARS",
   "cancels": 0,
   "category": "Sports, Fitness & Outdoors",
+  "cost": {
+   "claude_tokens": 3538149,
+   "claude_usd": 1.2458,
+   "fields": {},
+   "modal_usd": null
+  },
   "created": "2026-12-21",
   "history": [
    {
@@ -1507,6 +1833,20 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 1
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 1
    }
   ],
   "kg": 0.12,
@@ -1532,7 +1872,7 @@
   "state": "waiting",
   "title": "Motorcycle and bicycle chain brush bicycle cleaning chain brush accessories car cleaning square hair",
   "variant_id": "101000058346100001",
-  "visits": 0,
+  "visits": 1,
   "weight_kg": 0.12
  },
  {
@@ -1541,6 +1881,12 @@
   "brand": "BLUEGEARS",
   "cancels": 0,
   "category": "Sports, Fitness & Outdoors",
+  "cost": {
+   "claude_tokens": 3652571,
+   "claude_usd": 1.2866,
+   "fields": {},
+   "modal_usd": null
+  },
   "created": "2026-12-21",
   "history": [
    {
@@ -1567,6 +1913,20 @@
    {
     "cancels": 0,
     "date": "2026-12-21",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
     "orders": 0,
     "state": "waiting",
     "visits": 0
@@ -1625,6 +1985,12 @@
   "brand": "BLUEGEARS",
   "cancels": 0,
   "category": "Sports, Fitness & Outdoors",
+  "cost": {
+   "claude_tokens": 3446025,
+   "claude_usd": 1.2227,
+   "fields": {},
+   "modal_usd": null
+  },
   "created": "2026-12-21",
   "history": [
    {
@@ -1651,6 +2017,20 @@
    {
     "cancels": 0,
     "date": "2026-12-21",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
     "orders": 0,
     "state": "waiting",
     "visits": 0
@@ -1712,8 +2092,28 @@
   "checks": [
    "Neck pillow listed with ESTIMATED inflated size 38 x 27 x 11 cm (item_length_width_height); Nayaglobal has no dimensions, only the folded pack size. Brand BlueSailor (travel pillow, not a car part). Please confirm or correct."
   ],
+  "cost": {
+   "claude_tokens": 5543743,
+   "claude_usd": 1.7494,
+   "fields": {},
+   "modal_usd": null
+  },
   "created": "2026-12-21",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -1769,6 +2169,12 @@
   "brand": "BlueSailor",
   "cancels": 0,
   "category": "Storage Furniture",
+  "cost": {
+   "claude_tokens": 4221507,
+   "claude_usd": 1.4301,
+   "fields": {},
+   "modal_usd": null
+  },
   "created": "2026-12-21",
   "history": [
    {
@@ -1795,6 +2201,20 @@
    {
     "cancels": 0,
     "date": "2026-12-21",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
     "orders": 0,
     "state": "waiting",
     "visits": 0
@@ -1858,6 +2278,12 @@
   "brand": "BlueSailor",
   "cancels": 0,
   "category": "Storage Furniture",
+  "cost": {
+   "claude_tokens": 3463901,
+   "claude_usd": 1.2284,
+   "fields": {},
+   "modal_usd": null
+  },
   "created": "2026-12-21",
   "history": [
    {
@@ -1908,6 +2334,20 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 1
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 1
    }
   ],
   "kg": 0.6,
@@ -1934,7 +2374,7 @@
   "state": "waiting",
   "title": "Retractable Shoe Rack Household Shoe Cabinet Layered Partition Shoe Holder Hanging Basket Storage Rack Space-saving Organize Shoe Bracket",
   "variant_id": "101000037140100001",
-  "visits": 0,
+  "visits": 1,
   "weight_kg": 0.6
  },
  {
@@ -1943,6 +2383,12 @@
   "brand": "BlueSailor",
   "cancels": 0,
   "category": "Storage Furniture",
+  "cost": {
+   "claude_tokens": 4833438,
+   "claude_usd": 1.5538,
+   "fields": {},
+   "modal_usd": null
+  },
   "created": "2026-12-21",
   "history": [
    {
@@ -1969,6 +2415,20 @@
    {
     "cancels": 0,
     "date": "2026-12-21",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
     "orders": 0,
     "state": "waiting",
     "visits": 0
@@ -2031,6 +2491,12 @@
   "checks": [
    "estimated dimensions: 24 x 16 x 1 cm from photos; weight doubt: API says 50 g"
   ],
+  "cost": {
+   "claude_tokens": 1400535,
+   "claude_usd": 0.2901,
+   "fields": {},
+   "modal_usd": null
+  },
   "created": "2026-12-21",
   "history": [
    {
@@ -2050,6 +2516,20 @@
    {
     "cancels": 0,
     "date": "2026-12-21",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
     "orders": 0,
     "state": "waiting",
     "visits": 0
@@ -2111,6 +2591,12 @@
   "checks": [
    "estimated dimensions: 26 x 16 x 2 cm from photos; weight doubt: API says 100 g for a pair"
   ],
+  "cost": {
+   "claude_tokens": 1382344,
+   "claude_usd": 0.2787,
+   "fields": {},
+   "modal_usd": null
+  },
   "created": "2026-12-21",
   "history": [
    {
@@ -2130,6 +2616,20 @@
    {
     "cancels": 0,
     "date": "2026-12-21",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
     "orders": 0,
     "state": "waiting",
     "visits": 0
@@ -2195,6 +2695,12 @@
   "checks": [
    "repriced Rs 1078 -> 1210 on the listed 0.1 kg (Varun agreed 22 Dec 2026); Nayaglobal said 0.05 kg"
   ],
+  "cost": {
+   "claude_tokens": 1412757,
+   "claude_usd": 0.3139,
+   "fields": {},
+   "modal_usd": null
+  },
   "created": "2026-12-21",
   "history": [
    {
@@ -2214,6 +2720,20 @@
    {
     "cancels": 0,
     "date": "2026-12-21",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
     "orders": 0,
     "state": "waiting",
     "visits": 0
@@ -2276,6 +2796,12 @@
   "brand": "BlueSailor",
   "cancels": 0,
   "category": "Packaging & Shipping Supplies",
+  "cost": {
+   "claude_tokens": 1955924,
+   "claude_usd": 0.3943,
+   "fields": {},
+   "modal_usd": null
+  },
   "created": "2026-12-21",
   "history": [
    {
@@ -2295,6 +2821,20 @@
    {
     "cancels": 0,
     "date": "2026-12-21",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
     "orders": 0,
     "state": "waiting",
     "visits": 0
@@ -2356,6 +2896,12 @@
   "brand": "BlueSailor",
   "cancels": 0,
   "category": "Packaging & Shipping Supplies",
+  "cost": {
+   "claude_tokens": 3307751,
+   "claude_usd": 0.9628,
+   "fields": {},
+   "modal_usd": null
+  },
   "created": "2026-12-21",
   "history": [
    {
@@ -2375,6 +2921,20 @@
    {
     "cancels": 0,
     "date": "2026-12-21",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
     "orders": 0,
     "state": "waiting",
     "visits": 0
@@ -2436,6 +2996,12 @@
   "brand": "BlueSailor",
   "cancels": 0,
   "category": "Packaging & Shipping Supplies",
+  "cost": {
+   "claude_tokens": 667717,
+   "claude_usd": 0.1602,
+   "fields": {},
+   "modal_usd": null
+  },
   "created": "2026-12-21",
   "history": [
    {
@@ -2455,6 +3021,20 @@
    {
     "cancels": 0,
     "date": "2026-12-21",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
     "orders": 0,
     "state": "waiting",
     "visits": 0
@@ -2516,6 +3096,12 @@
   "brand": "BlueSailor",
   "cancels": 0,
   "category": "Packaging & Shipping Supplies",
+  "cost": {
+   "claude_tokens": 758751,
+   "claude_usd": 0.1878,
+   "fields": {},
+   "modal_usd": null
+  },
   "created": "2026-12-21",
   "history": [
    {
@@ -2535,6 +3121,20 @@
    {
     "cancels": 0,
     "date": "2026-12-21",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
     "orders": 0,
     "state": "waiting",
     "visits": 0
@@ -2596,6 +3196,12 @@
   "brand": "BlueSailor",
   "cancels": 0,
   "category": "Packaging & Shipping Supplies",
+  "cost": {
+   "claude_tokens": 632441,
+   "claude_usd": 0.1505,
+   "fields": {},
+   "modal_usd": null
+  },
   "created": "2026-12-21",
   "history": [
    {
@@ -2615,6 +3221,20 @@
    {
     "cancels": 0,
     "date": "2026-12-21",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
     "orders": 0,
     "state": "waiting",
     "visits": 0
@@ -2676,6 +3296,12 @@
   "brand": "BlueSailor",
   "cancels": 0,
   "category": "Packaging & Shipping Supplies",
+  "cost": {
+   "claude_tokens": 667717,
+   "claude_usd": 0.1602,
+   "fields": {},
+   "modal_usd": null
+  },
   "created": "2026-12-21",
   "history": [
    {
@@ -2695,6 +3321,20 @@
    {
     "cancels": 0,
     "date": "2026-12-21",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
     "orders": 0,
     "state": "waiting",
     "visits": 0
@@ -2759,6 +3399,12 @@
   "checks": [
    "dimensions 23.6 x 21.1 x 5.7 cm are from the API and probably the package, not the trays"
   ],
+  "cost": {
+   "claude_tokens": 1307658,
+   "claude_usd": 0.3114,
+   "fields": {},
+   "modal_usd": null
+  },
   "created": "2026-12-21",
   "history": [
    {
@@ -2778,6 +3424,20 @@
    {
     "cancels": 0,
     "date": "2026-12-21",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
     "orders": 0,
     "state": "waiting",
     "visits": 0
@@ -2843,6 +3503,12 @@
   "checks": [
    "estimated dimensions: 6 x 4 x 0.5 cm; only the 35/60 mm lift heights are on the photos"
   ],
+  "cost": {
+   "claude_tokens": 1956998,
+   "claude_usd": 0.4388,
+   "fields": {},
+   "modal_usd": null
+  },
   "created": "2026-12-21",
   "history": [
    {
@@ -2862,6 +3528,20 @@
    {
     "cancels": 0,
     "date": "2026-12-21",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
     "orders": 0,
     "state": "waiting",
     "visits": 0
@@ -2924,6 +3604,12 @@
    "weight doubt: priced on the API's 50 g; a 1.5-2 m rope leash with foam handle is likely 150-250 g, so probably underpriced",
    "estimated dimensions: rope width 1 cm from photos (lengths from options)"
   ],
+  "cost": {
+   "claude_tokens": 1358805,
+   "claude_usd": 0.2773,
+   "fields": {},
+   "modal_usd": null
+  },
   "created": "2026-12-21",
   "history": [
    {
@@ -2943,6 +3629,20 @@
    {
     "cancels": 0,
     "date": "2026-12-21",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
     "orders": 0,
     "state": "waiting",
     "visits": 0
@@ -3005,6 +3705,12 @@
    "weight doubt: priced on the API's 50 g; a 1.5-2 m rope leash with foam handle is likely 150-250 g, so probably underpriced",
    "estimated dimensions: rope width 1 cm from photos (lengths from options)"
   ],
+  "cost": {
+   "claude_tokens": 657109,
+   "claude_usd": 0.1574,
+   "fields": {},
+   "modal_usd": null
+  },
   "created": "2026-12-21",
   "history": [
    {
@@ -3024,6 +3730,20 @@
    {
     "cancels": 0,
     "date": "2026-12-21",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
     "orders": 0,
     "state": "waiting",
     "visits": 0
@@ -3088,6 +3808,12 @@
    "weight doubt: priced on the API's 50 g; a 1.5-2 m rope leash with foam handle is likely 150-250 g, so probably underpriced",
    "estimated dimensions: rope width 1 cm from photos (lengths from options)"
   ],
+  "cost": {
+   "claude_tokens": 657109,
+   "claude_usd": 0.1574,
+   "fields": {},
+   "modal_usd": null
+  },
   "created": "2026-12-21",
   "history": [
    {
@@ -3107,6 +3833,20 @@
    {
     "cancels": 0,
     "date": "2026-12-21",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
     "orders": 0,
     "state": "waiting",
     "visits": 0
@@ -3171,6 +3911,12 @@
    "weight doubt: priced on the API's 50 g; a 1.5-2 m rope leash with foam handle is likely 150-250 g, so probably underpriced",
    "estimated dimensions: rope width 1 cm from photos (lengths from options)"
   ],
+  "cost": {
+   "claude_tokens": 952936,
+   "claude_usd": 0.2184,
+   "fields": {},
+   "modal_usd": null
+  },
   "created": "2026-12-21",
   "history": [
    {
@@ -3190,6 +3936,20 @@
    {
     "cancels": 0,
     "date": "2026-12-21",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
     "orders": 0,
     "state": "waiting",
     "visits": 0
@@ -3254,6 +4014,12 @@
    "weight doubt: priced on the API's 50 g; a 1.5-2 m rope leash with foam handle is likely 150-250 g, so probably underpriced",
    "estimated dimensions: rope width 1 cm from photos (lengths from options)"
   ],
+  "cost": {
+   "claude_tokens": 657109,
+   "claude_usd": 0.1574,
+   "fields": {},
+   "modal_usd": null
+  },
   "created": "2026-12-21",
   "history": [
    {
@@ -3273,6 +4039,20 @@
    {
     "cancels": 0,
     "date": "2026-12-21",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
     "orders": 0,
     "state": "waiting",
     "visits": 0
@@ -3337,6 +4117,12 @@
    "weight doubt: priced on the API's 50 g; a 1.5-2 m rope leash with foam handle is likely 150-250 g, so probably underpriced",
    "estimated dimensions: rope width 1 cm from photos (lengths from options)"
   ],
+  "cost": {
+   "claude_tokens": 657109,
+   "claude_usd": 0.1574,
+   "fields": {},
+   "modal_usd": null
+  },
   "created": "2026-12-21",
   "history": [
    {
@@ -3356,6 +4142,20 @@
    {
     "cancels": 0,
     "date": "2026-12-21",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
     "orders": 0,
     "state": "waiting",
     "visits": 0
@@ -3420,6 +4220,12 @@
    "weight doubt: priced on the API's 50 g; a 1.5-2 m rope leash with foam handle is likely 150-250 g, so probably underpriced",
    "estimated dimensions: rope width 1 cm from photos (lengths from options)"
   ],
+  "cost": {
+   "claude_tokens": 986537,
+   "claude_usd": 0.2301,
+   "fields": {},
+   "modal_usd": null
+  },
   "created": "2026-12-21",
   "history": [
    {
@@ -3439,6 +4245,20 @@
    {
     "cancels": 0,
     "date": "2026-12-21",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
     "orders": 0,
     "state": "waiting",
     "visits": 0
@@ -3503,6 +4323,12 @@
    "weight doubt: priced on the API's 50 g; a 1.5-2 m rope leash with foam handle is likely 150-250 g, so probably underpriced",
    "estimated dimensions: rope width 1 cm from photos (lengths from options)"
   ],
+  "cost": {
+   "claude_tokens": 657109,
+   "claude_usd": 0.1574,
+   "fields": {},
+   "modal_usd": null
+  },
   "created": "2026-12-21",
   "history": [
    {
@@ -3522,6 +4348,20 @@
    {
     "cancels": 0,
     "date": "2026-12-21",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
     "orders": 0,
     "state": "waiting",
     "visits": 0
@@ -3586,6 +4426,12 @@
    "weight doubt: priced on the API's 50 g; a 1.5-2 m rope leash with foam handle is likely 150-250 g, so probably underpriced",
    "estimated dimensions: rope width 1 cm from photos (lengths from options)"
   ],
+  "cost": {
+   "claude_tokens": 657109,
+   "claude_usd": 0.1574,
+   "fields": {},
+   "modal_usd": null
+  },
   "created": "2026-12-21",
   "history": [
    {
@@ -3605,6 +4451,20 @@
    {
     "cancels": 0,
     "date": "2026-12-21",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
     "orders": 0,
     "state": "waiting",
     "visits": 0
@@ -3669,6 +4529,12 @@
    "weight doubt: priced on the API's 50 g; a 1.5-2 m rope leash with foam handle is likely 150-250 g, so probably underpriced",
    "estimated dimensions: rope width 1 cm from photos (lengths from options)"
   ],
+  "cost": {
+   "claude_tokens": 657109,
+   "claude_usd": 0.1574,
+   "fields": {},
+   "modal_usd": null
+  },
   "created": "2026-12-21",
   "history": [
    {
@@ -3688,6 +4554,20 @@
    {
     "cancels": 0,
     "date": "2026-12-21",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
     "orders": 0,
     "state": "waiting",
     "visits": 0
@@ -3751,6 +4631,12 @@
   "checks": [
    "near-duplicates: 11 listings with the same 4 photos, differing only by length and thickness; Amazon may treat them as duplicate content"
   ],
+  "cost": {
+   "claude_tokens": 968347,
+   "claude_usd": 0.237,
+   "fields": {},
+   "modal_usd": null
+  },
   "created": "2026-12-21",
   "history": [
    {
@@ -3770,6 +4656,20 @@
    {
     "cancels": 0,
     "date": "2026-12-21",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
     "orders": 0,
     "state": "waiting",
     "visits": 0
@@ -3833,6 +4733,12 @@
   "checks": [
    "near-duplicates: 11 listings with the same 4 photos, differing only by length and thickness; Amazon may treat them as duplicate content"
   ],
+  "cost": {
+   "claude_tokens": 648824,
+   "claude_usd": 0.1575,
+   "fields": {},
+   "modal_usd": null
+  },
   "created": "2026-12-21",
   "history": [
    {
@@ -3852,6 +4758,20 @@
    {
     "cancels": 0,
     "date": "2026-12-21",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
     "orders": 0,
     "state": "waiting",
     "visits": 0
@@ -3915,6 +4835,12 @@
   "checks": [
    "near-duplicates: 11 listings with the same 4 photos, differing only by length and thickness; Amazon may treat them as duplicate content"
   ],
+  "cost": {
+   "claude_tokens": 648824,
+   "claude_usd": 0.1575,
+   "fields": {},
+   "modal_usd": null
+  },
   "created": "2026-12-21",
   "history": [
    {
@@ -3934,6 +4860,20 @@
    {
     "cancels": 0,
     "date": "2026-12-21",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
     "orders": 0,
     "state": "waiting",
     "visits": 0
@@ -3997,6 +4937,12 @@
   "checks": [
    "near-duplicates: 11 listings with the same 4 photos, differing only by length and thickness; Amazon may treat them as duplicate content"
   ],
+  "cost": {
+   "claude_tokens": 648824,
+   "claude_usd": 0.1575,
+   "fields": {},
+   "modal_usd": null
+  },
   "created": "2026-12-21",
   "history": [
    {
@@ -4016,6 +4962,20 @@
    {
     "cancels": 0,
     "date": "2026-12-21",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
     "orders": 0,
     "state": "waiting",
     "visits": 0
@@ -4076,6 +5036,12 @@
   "brand": "BlueSailor",
   "cancels": 0,
   "category": "Sports, Fitness & Outdoors",
+  "cost": {
+   "claude_tokens": 1057729,
+   "claude_usd": 0.2365,
+   "fields": {},
+   "modal_usd": null
+  },
   "created": "2026-12-21",
   "history": [
    {
@@ -4095,6 +5061,20 @@
    {
     "cancels": 0,
     "date": "2026-12-21",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
     "orders": 0,
     "state": "waiting",
     "visits": 0
@@ -4153,6 +5133,12 @@
   "brand": "BlueSailor",
   "cancels": 0,
   "category": "Sports, Fitness & Outdoors",
+  "cost": {
+   "claude_tokens": 623936,
+   "claude_usd": 0.1507,
+   "fields": {},
+   "modal_usd": null
+  },
   "created": "2026-12-21",
   "history": [
    {
@@ -4172,6 +5158,20 @@
    {
     "cancels": 0,
     "date": "2026-12-21",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
     "orders": 0,
     "state": "waiting",
     "visits": 0
@@ -4233,6 +5233,12 @@
   "brand": "BlueSailor",
   "cancels": 0,
   "category": "Sports, Fitness & Outdoors",
+  "cost": {
+   "claude_tokens": 667794,
+   "claude_usd": 0.1572,
+   "fields": {},
+   "modal_usd": null
+  },
   "created": "2026-12-21",
   "history": [
    {
@@ -4252,6 +5258,20 @@
    {
     "cancels": 0,
     "date": "2026-12-21",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
     "orders": 0,
     "state": "waiting",
     "visits": 0
@@ -4313,6 +5333,12 @@
   "checks": [
    "near-duplicates: 11 listings with the same 4 photos, differing only by length and thickness; Amazon may treat them as duplicate content"
   ],
+  "cost": {
+   "claude_tokens": 636349,
+   "claude_usd": 0.1547,
+   "fields": {},
+   "modal_usd": null
+  },
   "created": "2026-12-21",
   "history": [
    {
@@ -4332,6 +5358,20 @@
    {
     "cancels": 0,
     "date": "2026-12-21",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
     "orders": 0,
     "state": "waiting",
     "visits": 0
@@ -4395,6 +5435,12 @@
   "checks": [
    "near-duplicates: 11 listings with the same 4 photos, differing only by length and thickness; Amazon may treat them as duplicate content"
   ],
+  "cost": {
+   "claude_tokens": 636349,
+   "claude_usd": 0.1547,
+   "fields": {},
+   "modal_usd": null
+  },
   "created": "2026-12-21",
   "history": [
    {
@@ -4414,6 +5460,20 @@
    {
     "cancels": 0,
     "date": "2026-12-21",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
     "orders": 0,
     "state": "waiting",
     "visits": 0
@@ -4477,6 +5537,12 @@
   "checks": [
    "near-duplicates: 11 listings with the same 4 photos, differing only by length and thickness; Amazon may treat them as duplicate content"
   ],
+  "cost": {
+   "claude_tokens": 636349,
+   "claude_usd": 0.1547,
+   "fields": {},
+   "modal_usd": null
+  },
   "created": "2026-12-21",
   "history": [
    {
@@ -4496,6 +5562,20 @@
    {
     "cancels": 0,
     "date": "2026-12-21",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
     "orders": 0,
     "state": "waiting",
     "visits": 0
@@ -4556,6 +5636,12 @@
   "brand": "BlueSailor",
   "cancels": 0,
   "category": "Sports, Fitness & Outdoors",
+  "cost": {
+   "claude_tokens": 687392,
+   "claude_usd": 0.1603,
+   "fields": {},
+   "modal_usd": null
+  },
   "created": "2026-12-21",
   "history": [
    {
@@ -4575,6 +5661,20 @@
    {
     "cancels": 0,
     "date": "2026-12-21",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
     "orders": 0,
     "state": "waiting",
     "visits": 0
@@ -4636,6 +5736,12 @@
   "checks": [
    "near-duplicates: 11 listings with the same 4 photos, differing only by length and thickness; Amazon may treat them as duplicate content"
   ],
+  "cost": {
+   "claude_tokens": 636349,
+   "claude_usd": 0.1547,
+   "fields": {},
+   "modal_usd": null
+  },
   "created": "2026-12-21",
   "history": [
    {
@@ -4655,6 +5761,20 @@
    {
     "cancels": 0,
     "date": "2026-12-21",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
     "orders": 0,
     "state": "waiting",
     "visits": 0
@@ -4718,6 +5838,12 @@
   "checks": [
    "near-duplicates: 11 listings with the same 4 photos, differing only by length and thickness; Amazon may treat them as duplicate content"
   ],
+  "cost": {
+   "claude_tokens": 636349,
+   "claude_usd": 0.1547,
+   "fields": {},
+   "modal_usd": null
+  },
   "created": "2026-12-21",
   "history": [
    {
@@ -4737,6 +5863,20 @@
    {
     "cancels": 0,
     "date": "2026-12-21",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
     "orders": 0,
     "state": "waiting",
     "visits": 0
@@ -4797,6 +5937,12 @@
   "brand": "BlueSailor",
   "cancels": 0,
   "category": "Sports, Fitness & Outdoors",
+  "cost": {
+   "claude_tokens": 667794,
+   "claude_usd": 0.1572,
+   "fields": {},
+   "modal_usd": null
+  },
   "created": "2026-12-21",
   "history": [
    {
@@ -4816,6 +5962,20 @@
    {
     "cancels": 0,
     "date": "2026-12-21",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
     "orders": 0,
     "state": "waiting",
     "visits": 0
@@ -4877,6 +6037,12 @@
   "checks": [
    "near-duplicates: 11 listings with the same 4 photos, differing only by length and thickness; Amazon may treat them as duplicate content"
   ],
+  "cost": {
+   "claude_tokens": 636349,
+   "claude_usd": 0.1547,
+   "fields": {},
+   "modal_usd": null
+  },
   "created": "2026-12-21",
   "history": [
    {
@@ -4896,6 +6062,20 @@
    {
     "cancels": 0,
     "date": "2026-12-21",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
     "orders": 0,
     "state": "waiting",
     "visits": 0
@@ -4959,6 +6139,12 @@
   "checks": [
    "near-duplicates: 11 listings with the same 4 photos, differing only by length and thickness; Amazon may treat them as duplicate content"
   ],
+  "cost": {
+   "claude_tokens": 636349,
+   "claude_usd": 0.1547,
+   "fields": {},
+   "modal_usd": null
+  },
   "created": "2026-12-21",
   "history": [
    {
@@ -4978,6 +6164,20 @@
    {
     "cancels": 0,
     "date": "2026-12-21",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
     "orders": 0,
     "state": "waiting",
     "visits": 0
@@ -5038,6 +6238,12 @@
   "brand": "BlueSailor",
   "cancels": 0,
   "category": "Sports, Fitness & Outdoors",
+  "cost": {
+   "claude_tokens": 716319,
+   "claude_usd": 0.1756,
+   "fields": {},
+   "modal_usd": null
+  },
   "created": "2026-12-21",
   "history": [
    {
@@ -5057,6 +6263,20 @@
    {
     "cancels": 0,
     "date": "2026-12-21",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
     "orders": 0,
     "state": "waiting",
     "visits": 0
@@ -5119,6 +6339,12 @@
   "brand": "BlueSailor",
   "cancels": 0,
   "category": "Sports, Fitness & Outdoors",
+  "cost": {
+   "claude_tokens": 760177,
+   "claude_usd": 0.1821,
+   "fields": {},
+   "modal_usd": null
+  },
   "created": "2026-12-21",
   "history": [
    {
@@ -5138,6 +6364,20 @@
    {
     "cancels": 0,
     "date": "2026-12-21",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
     "orders": 0,
     "state": "waiting",
     "visits": 0
@@ -5195,6 +6435,12 @@
   "asp": 2092,
   "cancels": 0,
   "category": "Storage Furniture",
+  "cost": {
+   "claude_tokens": 1785983,
+   "claude_usd": 0.4432,
+   "fields": {},
+   "modal_usd": null
+  },
   "created": "2026-12-21",
   "history": [],
   "kg": 0.6,
@@ -5223,6 +6469,12 @@
   "asp": 2136,
   "cancels": 0,
   "category": "Storage Furniture",
+  "cost": {
+   "claude_tokens": 743093,
+   "claude_usd": 0.1725,
+   "fields": {},
+   "modal_usd": null
+  },
   "created": "2026-12-21",
   "history": [],
   "kg": 0.6,
@@ -5251,6 +6503,12 @@
   "asp": 2092,
   "cancels": 0,
   "category": "Storage Furniture",
+  "cost": {
+   "claude_tokens": 743093,
+   "claude_usd": 0.1725,
+   "fields": {},
+   "modal_usd": null
+  },
   "created": "2026-12-21",
   "history": [],
   "kg": 0.6,
@@ -5278,6 +6536,12 @@
   "asp": 2136,
   "cancels": 0,
   "category": "Storage Furniture",
+  "cost": {
+   "claude_tokens": 831460,
+   "claude_usd": 0.1847,
+   "fields": {},
+   "modal_usd": null
+  },
   "created": "2026-12-21",
   "history": [],
   "kg": 0.6,
@@ -5305,6 +6569,12 @@
   "asp": 2092,
   "cancels": 0,
   "category": "Storage Furniture",
+  "cost": {
+   "claude_tokens": 872326,
+   "claude_usd": 0.2004,
+   "fields": {},
+   "modal_usd": null
+  },
   "created": "2026-12-21",
   "history": [],
   "kg": 0.6,
@@ -5331,6 +6601,12 @@
   "asp": 2136,
   "cancels": 0,
   "category": "Storage Furniture",
+  "cost": {
+   "claude_tokens": 784389,
+   "claude_usd": 0.1804,
+   "fields": {},
+   "modal_usd": null
+  },
   "created": "2026-12-21",
   "history": [],
   "kg": 0.6,
@@ -5359,6 +6635,12 @@
   "brand": "BlueSailor",
   "cancels": 0,
   "category": "Food Service Equipment & Supplies",
+  "cost": {
+   "claude_tokens": 1403224,
+   "claude_usd": 0.2919,
+   "fields": {},
+   "modal_usd": null
+  },
   "created": "2026-12-21",
   "history": [
    {
@@ -5378,6 +6660,20 @@
    {
     "cancels": 0,
     "date": "2026-12-21",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
     "orders": 0,
     "state": "waiting",
     "visits": 0
@@ -5437,6 +6733,12 @@
   "brand": "BlueSailor",
   "cancels": 0,
   "category": "Food Service Equipment & Supplies",
+  "cost": {
+   "claude_tokens": 1182964,
+   "claude_usd": 0.2531,
+   "fields": {},
+   "modal_usd": null
+  },
   "created": "2026-12-21",
   "history": [
    {
@@ -5456,6 +6758,20 @@
    {
     "cancels": 0,
     "date": "2026-12-21",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
     "orders": 0,
     "state": "waiting",
     "visits": 0
@@ -5515,6 +6831,12 @@
   "brand": "BLUETAILS",
   "cancels": 0,
   "category": "Storage Furniture",
+  "cost": {
+   "claude_tokens": 1785628,
+   "claude_usd": 0.3901,
+   "fields": {},
+   "modal_usd": null
+  },
   "created": "2026-12-21",
   "history": [
    {
@@ -5534,6 +6856,20 @@
    {
     "cancels": 0,
     "date": "2026-12-21",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
     "orders": 0,
     "state": "waiting",
     "visits": 0
@@ -5598,6 +6934,12 @@
   "brand": "BLUETAILS",
   "cancels": 0,
   "category": "Storage Furniture",
+  "cost": {
+   "claude_tokens": 1148238,
+   "claude_usd": 0.2752,
+   "fields": {},
+   "modal_usd": null
+  },
   "created": "2026-12-21",
   "history": [
    {
@@ -5617,6 +6959,20 @@
    {
     "cancels": 0,
     "date": "2026-12-21",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
     "orders": 0,
     "state": "waiting",
     "visits": 0
@@ -5681,6 +7037,12 @@
   "brand": "BlueSailor",
   "cancels": 0,
   "category": "Sports, Fitness & Outdoors",
+  "cost": {
+   "claude_tokens": 1278769,
+   "claude_usd": 0.2811,
+   "fields": {},
+   "modal_usd": null
+  },
   "created": "2026-12-21",
   "history": [
    {
@@ -5700,6 +7062,20 @@
    {
     "cancels": 0,
     "date": "2026-12-21",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
     "orders": 0,
     "state": "waiting",
     "visits": 0
@@ -5758,6 +7134,12 @@
   "brand": "BlueSailor",
   "cancels": 0,
   "category": "Packaging & Shipping Supplies",
+  "cost": {
+   "claude_tokens": 925104,
+   "claude_usd": 0.2064,
+   "fields": {},
+   "modal_usd": null
+  },
   "created": "2026-12-21",
   "history": [
    {
@@ -5777,6 +7159,20 @@
    {
     "cancels": 0,
     "date": "2026-12-21",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
     "orders": 0,
     "state": "waiting",
     "visits": 0
@@ -5838,6 +7234,12 @@
   "brand": "BlueSailor",
   "cancels": 0,
   "category": "Packaging & Shipping Supplies",
+  "cost": {
+   "claude_tokens": 691522,
+   "claude_usd": 0.1651,
+   "fields": {},
+   "modal_usd": null
+  },
   "created": "2026-12-21",
   "history": [
    {
@@ -5857,6 +7259,20 @@
    {
     "cancels": 0,
     "date": "2026-12-21",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
     "orders": 0,
     "state": "waiting",
     "visits": 0
@@ -5961,6 +7377,20 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
    }
   ],
   "kg": 0.284,
@@ -6017,6 +7447,20 @@
    {
     "cancels": 0,
     "date": "2026-12-21",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
     "orders": 0,
     "state": "waiting",
     "visits": 0
@@ -6121,6 +7565,20 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
    }
   ],
   "kg": 0.527,
@@ -6201,6 +7659,20 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
    }
   ],
   "kg": 0.621,
@@ -6238,6 +7710,12 @@
   "brand": "BlueSailor",
   "cancels": 0,
   "category": "Packaging & Shipping Supplies",
+  "cost": {
+   "claude_tokens": 623936,
+   "claude_usd": 0.1507,
+   "fields": {},
+   "modal_usd": null
+  },
   "created": "2026-12-21",
   "history": [
    {
@@ -6257,6 +7735,20 @@
    {
     "cancels": 0,
     "date": "2026-12-21",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
     "orders": 0,
     "state": "waiting",
     "visits": 0
@@ -6321,6 +7813,12 @@
   "checks": [
    "pack count unsure: listed as 1 piece but the supplier photo shows 2 stems"
   ],
+  "cost": {
+   "claude_tokens": 998528,
+   "claude_usd": 0.2162,
+   "fields": {},
+   "modal_usd": null
+  },
   "created": "2026-12-21",
   "history": [
    {
@@ -6340,6 +7838,20 @@
    {
     "cancels": 0,
     "date": "2026-12-21",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
     "orders": 0,
     "state": "waiting",
     "visits": 0
@@ -6405,6 +7917,12 @@
   "checks": [
    "pack count unsure: listed as 1 piece but the supplier photo shows 2 stems"
   ],
+  "cost": {
+   "claude_tokens": 780602,
+   "claude_usd": 0.1834,
+   "fields": {},
+   "modal_usd": null
+  },
   "created": "2026-12-21",
   "history": [
    {
@@ -6424,6 +7942,20 @@
    {
     "cancels": 0,
     "date": "2026-12-21",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
     "orders": 0,
     "state": "waiting",
     "visits": 0
@@ -6489,6 +8021,12 @@
   "checks": [
    "pack count unsure: listed as 1 piece but the supplier photo shows 2 stems"
   ],
+  "cost": {
+   "claude_tokens": 780602,
+   "claude_usd": 0.1834,
+   "fields": {},
+   "modal_usd": null
+  },
   "created": "2026-12-21",
   "history": [
    {
@@ -6508,6 +8046,20 @@
    {
     "cancels": 0,
     "date": "2026-12-21",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
     "orders": 0,
     "state": "waiting",
     "visits": 0
@@ -6570,6 +8122,12 @@
   "brand": "BlueSailor",
   "cancels": 0,
   "category": "Packaging & Shipping Supplies",
+  "cost": {
+   "claude_tokens": 781760,
+   "claude_usd": 0.1792,
+   "fields": {},
+   "modal_usd": null
+  },
   "created": "2026-12-21",
   "history": [
    {
@@ -6589,6 +8147,20 @@
    {
     "cancels": 0,
     "date": "2026-12-21",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
     "orders": 0,
     "state": "waiting",
     "visits": 0
@@ -6657,6 +8229,12 @@
    "thickness 1.0 vs 1.5 mm comes from the options only; no photo shows it",
    "text says the pads suit frames of different sizes, which nothing backs up: edit the listing"
   ],
+  "cost": {
+   "claude_tokens": 3811256,
+   "claude_usd": 0.8774,
+   "fields": {},
+   "modal_usd": null
+  },
   "created": "2026-12-21",
   "history": [
    {
@@ -6676,6 +8254,20 @@
    {
     "cancels": 0,
     "date": "2026-12-21",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
     "orders": 0,
     "state": "waiting",
     "visits": 0
@@ -6745,11 +8337,31 @@
    "weight doubt: priced on the API's 50 g; a foam sheet is much lighter",
    "thickness 1.0 vs 1.5 mm comes from the options only; no photo shows it"
   ],
+  "cost": {
+   "claude_tokens": 884408,
+   "claude_usd": 0.2064,
+   "fields": {},
+   "modal_usd": null
+  },
   "created": "2026-12-21",
   "history": [
    {
     "cancels": 0,
     "date": "2026-12-21",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
     "orders": 0,
     "state": "waiting",
     "visits": 0
@@ -6818,11 +8430,31 @@
    "weight doubt: priced on the API's 50 g; a foam sheet is much lighter",
    "thickness 1.0 vs 1.5 mm comes from the options only; no photo shows it"
   ],
+  "cost": {
+   "claude_tokens": 1003276,
+   "claude_usd": 0.2268,
+   "fields": {},
+   "modal_usd": null
+  },
   "created": "2026-12-21",
   "history": [
    {
     "cancels": 0,
     "date": "2026-12-21",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
     "orders": 0,
     "state": "waiting",
     "visits": 0
@@ -6891,11 +8523,31 @@
    "weight doubt: priced on the API's 50 g; a foam sheet is much lighter",
    "thickness 1.0 vs 1.5 mm comes from the options only; no photo shows it"
   ],
+  "cost": {
+   "claude_tokens": 884408,
+   "claude_usd": 0.2064,
+   "fields": {},
+   "modal_usd": null
+  },
   "created": "2026-12-21",
   "history": [
    {
     "cancels": 0,
     "date": "2026-12-21",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
     "orders": 0,
     "state": "waiting",
     "visits": 0
@@ -6964,11 +8616,31 @@
    "weight doubt: priced on the API's 50 g; a foam sheet is much lighter",
    "thickness 1.0 vs 1.5 mm comes from the options only; no photo shows it"
   ],
+  "cost": {
+   "claude_tokens": 1036495,
+   "claude_usd": 0.2443,
+   "fields": {},
+   "modal_usd": null
+  },
   "created": "2026-12-21",
   "history": [
    {
     "cancels": 0,
     "date": "2026-12-21",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
     "orders": 0,
     "state": "waiting",
     "visits": 0
@@ -7037,11 +8709,31 @@
    "weight doubt: priced on the API's 50 g; a foam sheet is much lighter",
    "thickness 1.0 vs 1.5 mm comes from the options only; no photo shows it"
   ],
+  "cost": {
+   "claude_tokens": 884408,
+   "claude_usd": 0.2064,
+   "fields": {},
+   "modal_usd": null
+  },
   "created": "2026-12-21",
   "history": [
    {
     "cancels": 0,
     "date": "2026-12-21",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
     "orders": 0,
     "state": "waiting",
     "visits": 0
@@ -7110,11 +8802,31 @@
    "weight doubt: priced on the API's 50 g; a foam sheet is much lighter",
    "thickness 1.0 vs 1.5 mm comes from the options only; no photo shows it"
   ],
+  "cost": {
+   "claude_tokens": 1146379,
+   "claude_usd": 0.274,
+   "fields": {},
+   "modal_usd": null
+  },
   "created": "2026-12-21",
   "history": [
    {
     "cancels": 0,
     "date": "2026-12-21",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
     "orders": 0,
     "state": "waiting",
     "visits": 0
@@ -7183,11 +8895,31 @@
    "weight doubt: priced on the API's 50 g; a foam sheet is much lighter",
    "thickness 1.0 vs 1.5 mm comes from the options only; no photo shows it"
   ],
+  "cost": {
+   "claude_tokens": 914437,
+   "claude_usd": 0.2191,
+   "fields": {},
+   "modal_usd": null
+  },
   "created": "2026-12-21",
   "history": [
    {
     "cancels": 0,
     "date": "2026-12-21",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
     "orders": 0,
     "state": "waiting",
     "visits": 0
@@ -7253,8 +8985,28 @@
   "checks": [
    "near-duplicate listings: 13 valve vacuum bag sizes share the same photos; titles and size values differ. Height 1 cm (flat bag thickness) is estimated; weight is identical across 40x60, 50x70 and 60x80 (101 g) so weights are in doubt"
   ],
+  "cost": {
+   "claude_tokens": 3692271,
+   "claude_usd": 1.0664,
+   "fields": {},
+   "modal_usd": null
+  },
   "created": "2026-12-21",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -7314,8 +9066,28 @@
   "checks": [
    "near-duplicate listings: 13 valve vacuum bag sizes share the same photos; titles and size values differ. Height 1 cm (flat bag thickness) is estimated; weight is identical across 40x60, 50x70 and 60x80 (101 g) so weights are in doubt"
   ],
+  "cost": {
+   "claude_tokens": 619988,
+   "claude_usd": 0.1512,
+   "fields": {},
+   "modal_usd": null
+  },
   "created": "2026-12-21",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -7375,8 +9147,28 @@
   "checks": [
    "near-duplicate listings: 13 valve vacuum bag sizes share the same photos; titles and size values differ. Height 1 cm (flat bag thickness) is estimated; weight is identical across 40x60, 50x70 and 60x80 (101 g) so weights are in doubt"
   ],
+  "cost": {
+   "claude_tokens": 619988,
+   "claude_usd": 0.1512,
+   "fields": {},
+   "modal_usd": null
+  },
   "created": "2026-12-21",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -7436,8 +9228,28 @@
   "checks": [
    "near-duplicate listings: 13 valve vacuum bag sizes share the same photos; titles and size values differ. Height 1 cm (flat bag thickness) is estimated; weight is identical across 40x60, 50x70 and 60x80 (101 g) so weights are in doubt"
   ],
+  "cost": {
+   "claude_tokens": 619988,
+   "claude_usd": 0.1512,
+   "fields": {},
+   "modal_usd": null
+  },
   "created": "2026-12-21",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -7497,8 +9309,28 @@
   "checks": [
    "near-duplicate listings: 13 valve vacuum bag sizes share the same photos; titles and size values differ. Height 1 cm (flat bag thickness) is estimated; weight is identical across 40x60, 50x70 and 60x80 (101 g) so weights are in doubt"
   ],
+  "cost": {
+   "claude_tokens": 619988,
+   "claude_usd": 0.1512,
+   "fields": {},
+   "modal_usd": null
+  },
   "created": "2026-12-21",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -7558,8 +9390,28 @@
   "checks": [
    "near-duplicate listings: 13 valve vacuum bag sizes share the same photos; titles and size values differ. Height 1 cm (flat bag thickness) is estimated; weight is identical across 40x60, 50x70 and 60x80 (101 g) so weights are in doubt"
   ],
+  "cost": {
+   "claude_tokens": 619988,
+   "claude_usd": 0.1512,
+   "fields": {},
+   "modal_usd": null
+  },
   "created": "2026-12-21",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -7619,8 +9471,28 @@
   "checks": [
    "near-duplicate listings: 13 valve vacuum bag sizes share the same photos; titles and size values differ. Height 1 cm (flat bag thickness) is estimated; weight is identical across 40x60, 50x70 and 60x80 (101 g) so weights are in doubt"
   ],
+  "cost": {
+   "claude_tokens": 619988,
+   "claude_usd": 0.1512,
+   "fields": {},
+   "modal_usd": null
+  },
   "created": "2026-12-21",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -7680,8 +9552,28 @@
   "checks": [
    "near-duplicate listings: 13 valve vacuum bag sizes share the same photos; titles and size values differ. Height 1 cm (flat bag thickness) is estimated; weight is identical across 40x60, 50x70 and 60x80 (101 g) so weights are in doubt"
   ],
+  "cost": {
+   "claude_tokens": 771527,
+   "claude_usd": 0.1707,
+   "fields": {},
+   "modal_usd": null
+  },
   "created": "2026-12-21",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -7741,8 +9633,28 @@
   "checks": [
    "near-duplicate listings: 13 valve vacuum bag sizes share the same photos; titles and size values differ. Height 1 cm (flat bag thickness) is estimated; weight is identical across 40x60, 50x70 and 60x80 (101 g) so weights are in doubt"
   ],
+  "cost": {
+   "claude_tokens": 619988,
+   "claude_usd": 0.1512,
+   "fields": {},
+   "modal_usd": null
+  },
   "created": "2026-12-21",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -7802,8 +9714,28 @@
   "checks": [
    "near-duplicate listings: 13 valve vacuum bag sizes share the same photos; titles and size values differ. Height 1 cm (flat bag thickness) is estimated; weight is identical across 40x60, 50x70 and 60x80 (101 g) so weights are in doubt"
   ],
+  "cost": {
+   "claude_tokens": 619988,
+   "claude_usd": 0.1512,
+   "fields": {},
+   "modal_usd": null
+  },
   "created": "2026-12-21",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -7863,8 +9795,28 @@
   "checks": [
    "near-duplicate listings: 13 valve vacuum bag sizes share the same photos; titles and size values differ. Height 1 cm (flat bag thickness) is estimated; weight is identical across 40x60, 50x70 and 60x80 (101 g) so weights are in doubt"
   ],
+  "cost": {
+   "claude_tokens": 619988,
+   "claude_usd": 0.1512,
+   "fields": {},
+   "modal_usd": null
+  },
   "created": "2026-12-21",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -7924,8 +9876,28 @@
   "checks": [
    "near-duplicate listings: 13 valve vacuum bag sizes share the same photos; titles and size values differ. Height 1 cm (flat bag thickness) is estimated; weight is identical across 40x60, 50x70 and 60x80 (101 g) so weights are in doubt"
   ],
+  "cost": {
+   "claude_tokens": 619988,
+   "claude_usd": 0.1512,
+   "fields": {},
+   "modal_usd": null
+  },
   "created": "2026-12-21",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -7985,8 +9957,28 @@
   "checks": [
    "near-duplicate listings: 13 valve vacuum bag sizes share the same photos; titles and size values differ. Height 1 cm (flat bag thickness) is estimated; weight is identical across 40x60, 50x70 and 60x80 (101 g) so weights are in doubt"
   ],
+  "cost": {
+   "claude_tokens": 697359,
+   "claude_usd": 0.1634,
+   "fields": {},
+   "modal_usd": null
+  },
   "created": "2026-12-21",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -8046,8 +10038,28 @@
   "checks": [
    "estimated dimensions: 12 x 4 x 9 cm from photos; weight doubt: API 0.1 kg for a brass tap (likely ~250 g); price doubt: ASP Rs 1,531 vs Rs 225 median; variants 02-08 share these photos and differ only by price, not listed"
   ],
+  "cost": {
+   "claude_tokens": 2210605,
+   "claude_usd": 0.4266,
+   "fields": {},
+   "modal_usd": null
+  },
   "created": "2026-12-21",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -8105,8 +10117,28 @@
   "checks": [
    "estimated dimensions: roll 3.5 x 3.5 x 1.5 cm guessed from the photos (data gives only 15 mm x 5 m and 20 g); three near-identical foil colour variants (gold, silver, rose gold) listed as separate bets with different titles"
   ],
+  "cost": {
+   "claude_tokens": 1607200,
+   "claude_usd": 0.3267,
+   "fields": {},
+   "modal_usd": null
+  },
   "created": "2026-12-21",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -8167,8 +10199,28 @@
   "checks": [
    "estimated dimensions: roll 3.5 x 3.5 x 1.5 cm guessed from the photos (data gives only 15 mm x 5 m and 20 g); three near-identical foil colour variants (gold, silver, rose gold) listed as separate bets with different titles"
   ],
+  "cost": {
+   "claude_tokens": 1068827,
+   "claude_usd": 0.2353,
+   "fields": {},
+   "modal_usd": null
+  },
   "created": "2026-12-21",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -8229,8 +10281,28 @@
   "checks": [
    "estimated dimensions: roll 3.5 x 3.5 x 1.5 cm guessed from the photos (data gives only 15 mm x 5 m and 20 g); three near-identical foil colour variants (gold, silver, rose gold) listed as separate bets with different titles"
   ],
+  "cost": {
+   "claude_tokens": 934061,
+   "claude_usd": 0.2193,
+   "fields": {},
+   "modal_usd": null
+  },
   "created": "2026-12-21",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -8291,8 +10363,28 @@
   "checks": [
    "estimated height 4 cm (description gives only 115 x 15 mm: length and width). Also: the 1PC sibling (102000000271100001) was dropped because every photo shows 2 hooks; 2PCS photos used."
   ],
+  "cost": {
+   "claude_tokens": 3310893,
+   "claude_usd": 0.6416,
+   "fields": {},
+   "modal_usd": null
+  },
   "created": "2026-12-21",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -8351,8 +10443,28 @@
   "checks": [
    "weight doubt: priced at the API's 50 g, the supplier size image says 31 g (listed at 31 g). Near-duplicates: 10 colours of one dispenser, each its own listing with its own colour in the title; Amazon may refuse as duplicates (100730). Dimensions 9 x 4.5 cm come from the supplier size image, but the item_dimensions height 4.5 cm is estimated (cylinder, so depth = width)."
   ],
+  "cost": {
+   "claude_tokens": 1440383,
+   "claude_usd": 0.3256,
+   "fields": {},
+   "modal_usd": null
+  },
   "created": "2026-12-21",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -8414,8 +10526,28 @@
   "checks": [
    "weight doubt: priced at the API's 50 g, the supplier size image says 31 g (listed at 31 g). Near-duplicates: 10 colours of one dispenser, each its own listing with its own colour in the title; Amazon may refuse as duplicates (100730). Dimensions 9 x 4.5 cm come from the supplier size image, but the item_dimensions height 4.5 cm is estimated (cylinder, so depth = width)."
   ],
+  "cost": {
+   "claude_tokens": 647715,
+   "claude_usd": 0.155,
+   "fields": {},
+   "modal_usd": null
+  },
   "created": "2026-12-21",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -8477,8 +10609,28 @@
   "checks": [
    "weight doubt: priced at the API's 50 g, the supplier size image says 31 g (listed at 31 g). Near-duplicates: 10 colours of one dispenser, each its own listing with its own colour in the title; Amazon may refuse as duplicates (100730). Dimensions 9 x 4.5 cm come from the supplier size image, but the item_dimensions height 4.5 cm is estimated (cylinder, so depth = width)."
   ],
+  "cost": {
+   "claude_tokens": 647715,
+   "claude_usd": 0.155,
+   "fields": {},
+   "modal_usd": null
+  },
   "created": "2026-12-21",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -8540,8 +10692,28 @@
   "checks": [
    "weight doubt: priced at the API's 50 g, the supplier size image says 31 g (listed at 31 g). Near-duplicates: 10 colours of one dispenser, each its own listing with its own colour in the title; Amazon may refuse as duplicates (100730). Dimensions 9 x 4.5 cm come from the supplier size image, but the item_dimensions height 4.5 cm is estimated (cylinder, so depth = width)."
   ],
+  "cost": {
+   "claude_tokens": 1622776,
+   "claude_usd": 0.3437,
+   "fields": {},
+   "modal_usd": null
+  },
   "created": "2026-12-21",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -8603,8 +10775,28 @@
   "checks": [
    "weight doubt: priced at the API's 50 g, the supplier size image says 31 g (listed at 31 g). Near-duplicates: 10 colours of one dispenser, each its own listing with its own colour in the title; Amazon may refuse as duplicates (100730). Dimensions 9 x 4.5 cm come from the supplier size image, but the item_dimensions height 4.5 cm is estimated (cylinder, so depth = width)."
   ],
+  "cost": {
+   "claude_tokens": 697952,
+   "claude_usd": 0.1698,
+   "fields": {},
+   "modal_usd": null
+  },
   "created": "2026-12-21",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -8666,8 +10858,28 @@
   "checks": [
    "weight doubt: priced at the API's 50 g, the supplier size image says 31 g (listed at 31 g). Near-duplicates: 10 colours of one dispenser, each its own listing with its own colour in the title; Amazon may refuse as duplicates (100730). Dimensions 9 x 4.5 cm come from the supplier size image, but the item_dimensions height 4.5 cm is estimated (cylinder, so depth = width)."
   ],
+  "cost": {
+   "claude_tokens": 647715,
+   "claude_usd": 0.155,
+   "fields": {},
+   "modal_usd": null
+  },
   "created": "2026-12-21",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -8729,8 +10941,28 @@
   "checks": [
    "weight doubt: priced at the API's 50 g, the supplier size image says 31 g (listed at 31 g). Near-duplicates: 10 colours of one dispenser, each its own listing with its own colour in the title; Amazon may refuse as duplicates (100730). Dimensions 9 x 4.5 cm come from the supplier size image, but the item_dimensions height 4.5 cm is estimated (cylinder, so depth = width)."
   ],
+  "cost": {
+   "claude_tokens": 647715,
+   "claude_usd": 0.155,
+   "fields": {},
+   "modal_usd": null
+  },
   "created": "2026-12-21",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -8792,8 +11024,28 @@
   "checks": [
    "weight doubt: priced at the API's 50 g, the supplier size image says 31 g (listed at 31 g). Near-duplicates: 10 colours of one dispenser, each its own listing with its own colour in the title; Amazon may refuse as duplicates (100730). Dimensions 9 x 4.5 cm come from the supplier size image, but the item_dimensions height 4.5 cm is estimated (cylinder, so depth = width)."
   ],
+  "cost": {
+   "claude_tokens": 647715,
+   "claude_usd": 0.155,
+   "fields": {},
+   "modal_usd": null
+  },
   "created": "2026-12-21",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -8855,8 +11107,28 @@
   "checks": [
    "weight doubt: priced at the API's 50 g, the supplier size image says 31 g (listed at 31 g). Near-duplicates: 10 colours of one dispenser, each its own listing with its own colour in the title; Amazon may refuse as duplicates (100730). Dimensions 9 x 4.5 cm come from the supplier size image, but the item_dimensions height 4.5 cm is estimated (cylinder, so depth = width)."
   ],
+  "cost": {
+   "claude_tokens": 647715,
+   "claude_usd": 0.155,
+   "fields": {},
+   "modal_usd": null
+  },
   "created": "2026-12-21",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -8918,8 +11190,28 @@
   "checks": [
    "weight doubt: priced at the API's 50 g, the supplier size image says 31 g (listed at 31 g). Near-duplicates: 10 colours of one dispenser, each its own listing with its own colour in the title; Amazon may refuse as duplicates (100730). Dimensions 9 x 4.5 cm come from the supplier size image, but the item_dimensions height 4.5 cm is estimated (cylinder, so depth = width)."
   ],
+  "cost": {
+   "claude_tokens": 820090,
+   "claude_usd": 0.1971,
+   "fields": {},
+   "modal_usd": null
+  },
   "created": "2026-12-21",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -8981,8 +11273,28 @@
   "checks": [
    "estimated dimensions: 55 x 40 x 20 cm from photos (Nayaglobal gives no size; 9 variants of this product differ only by weight 221-460 g and price). Listed the smallest, 221 g, ASP Rs 1,040"
   ],
+  "cost": {
+   "claude_tokens": 1777797,
+   "claude_usd": 0.3886,
+   "fields": {},
+   "modal_usd": null
+  },
   "created": "2026-12-21",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -9046,8 +11358,28 @@
    "weight doubt: the API says 0.1 kg for four 84 cm metal trellises",
    "near-duplicate: product 1010000009640 is the same trellis (not listed)"
   ],
+  "cost": {
+   "claude_tokens": 2472138,
+   "claude_usd": 0.4911,
+   "fields": {},
+   "modal_usd": null
+  },
   "created": "2026-12-21",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -9094,8 +11426,28 @@
   "brand": "BlueSailor",
   "cancels": 0,
   "category": "Storage Furniture",
+  "cost": {
+   "claude_tokens": 1788255,
+   "claude_usd": 0.3649,
+   "fields": {},
+   "modal_usd": null
+  },
   "created": "2026-12-21",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -9154,8 +11506,28 @@
    "estimated dimensions: 22 x 13 cm wrist strengthener from the photos (data has none); estimated weight 300 g (single) / 700 g (set) because the API weight is a 0.001 kg placeholder: the ASP (Rs 1,010 / 1,913) was priced on that weight, so it may be low; ASP is also far above competitors (median Rs 179)",
    "repriced Rs 1010 -> 1990 on the listed 0.3 kg (Varun agreed 22 Dec 2026); Nayaglobal said 0.001 kg"
   ],
+  "cost": {
+   "claude_tokens": 2069211,
+   "claude_usd": 0.4469,
+   "fields": {},
+   "modal_usd": null
+  },
   "created": "2026-12-21",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -9217,6 +11589,12 @@
   "checks": [
    "estimated dimensions: 22 x 13 cm wrist strengthener from the photos (data has none); estimated weight 300 g (single) / 700 g (set) because the API weight is a 0.001 kg placeholder: the ASP (Rs 1,010 / 1,913) was priced on that weight, so it may be low; ASP is also far above competitors (median Rs 179)"
   ],
+  "cost": {
+   "claude_tokens": 1357447,
+   "claude_usd": 0.2802,
+   "fields": {},
+   "modal_usd": null
+  },
   "created": "2026-12-21",
   "history": [
    {
@@ -9270,8 +11648,28 @@
   "checks": [
    "pack count unsure: listed as 1 wristband (API weight 18-49 g); item height set to 8 cm because the spec only says 8*8 cm; ASP Rs 567-611 vs competitors median Rs 149; near-identical colour variants (title and colour differ)"
   ],
+  "cost": {
+   "claude_tokens": 1901512,
+   "claude_usd": 0.4222,
+   "fields": {},
+   "modal_usd": null
+  },
   "created": "2026-12-21",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -9332,8 +11730,28 @@
   "checks": [
    "pack count unsure: listed as 1 wristband (API weight 18-49 g); item height set to 8 cm because the spec only says 8*8 cm; ASP Rs 567-611 vs competitors median Rs 149; near-identical colour variants (title and colour differ)"
   ],
+  "cost": {
+   "claude_tokens": 1259753,
+   "claude_usd": 0.2731,
+   "fields": {},
+   "modal_usd": null
+  },
   "created": "2026-12-21",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -9395,8 +11813,28 @@
    "pack count unsure: listed as 1 wristband (API weight 18-49 g); item height set to 8 cm because the spec only says 8*8 cm; ASP Rs 567-611 vs competitors median Rs 149; near-identical colour variants (title and colour differ)",
    "estimated dimensions: grey variant has no size spec; 8 x 8 cm assumed from the other colours of the same product and drawn on the size image"
   ],
+  "cost": {
+   "claude_tokens": 1139928,
+   "claude_usd": 0.2642,
+   "fields": {},
+   "modal_usd": null
+  },
   "created": "2026-12-21",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -9454,8 +11892,28 @@
   "checks": [
    "unsure pack count: supplier lists '4 m 12 pieces' and '4 m 15 pieces' but this variant has no options; 12 flags / 35 g assumed from the description and photos. Our ASP Rs 493 vs competitors median Rs 187"
   ],
+  "cost": {
+   "claude_tokens": 1558513,
+   "claude_usd": 0.329,
+   "fields": {},
+   "modal_usd": null
+  },
   "created": "2026-12-21",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -9511,6 +11969,12 @@
   "checks": [
    "price doubt: ASP Rs 720-1,622 vs competitor median Rs 197 for sketchbooks; four sizes (16K, A4, A5, A6) share one main photo and differ only in size/title (near-duplicate risk); dimensions are the API's (may be package); main photo has a faint inpaint smudge at the bottom right corner; paper weight 160 GSM / 30 sheets from the supplier's spec"
   ],
+  "cost": {
+   "claude_tokens": 927365,
+   "claude_usd": 0.2199,
+   "fields": {},
+   "modal_usd": null
+  },
   "created": "2026-12-21",
   "history": [],
   "kg": 0.31,
@@ -9540,6 +12004,12 @@
   "checks": [
    "price doubt: ASP Rs 720-1,622 vs competitor median Rs 197 for sketchbooks; four sizes (16K, A4, A5, A6) share one main photo and differ only in size/title (near-duplicate risk); dimensions are the API's (may be package); main photo has a faint inpaint smudge at the bottom right corner; paper weight 160 GSM / 30 sheets from the supplier's spec"
   ],
+  "cost": {
+   "claude_tokens": 1206082,
+   "claude_usd": 0.2595,
+   "fields": {},
+   "modal_usd": null
+  },
   "created": "2026-12-21",
   "history": [],
   "kg": 0.385,
@@ -9569,6 +12039,12 @@
   "checks": [
    "price doubt: ASP Rs 720-1,622 vs competitor median Rs 197 for sketchbooks; four sizes (16K, A4, A5, A6) share one main photo and differ only in size/title (near-duplicate risk); dimensions are the API's (may be package); main photo has a faint inpaint smudge at the bottom right corner; paper weight 160 GSM / 30 sheets from the supplier's spec"
   ],
+  "cost": {
+   "claude_tokens": 886366,
+   "claude_usd": 0.2091,
+   "fields": {},
+   "modal_usd": null
+  },
   "created": "2026-12-21",
   "history": [],
   "kg": 0.21,
@@ -9600,8 +12076,28 @@
   "checks": [
    "price doubt: ASP Rs 720-1,622 vs competitor median Rs 197 for sketchbooks; four sizes (16K, A4, A5, A6) share one main photo and differ only in size/title (near-duplicate risk); dimensions are the API's (may be package); main photo has a faint inpaint smudge at the bottom right corner; paper weight 160 GSM / 30 sheets from the supplier's spec"
   ],
+  "cost": {
+   "claude_tokens": 860576,
+   "claude_usd": 0.2004,
+   "fields": {},
+   "modal_usd": null
+  },
   "created": "2026-12-21",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -9661,8 +12157,28 @@
   "checks": [
    "estimated capacity 1 litre (from 15.5 x 7 x 13.5 cm outer size; supplier gives none). Dimensions themselves are from the supplier photo and description."
   ],
+  "cost": {
+   "claude_tokens": 4289607,
+   "claude_usd": 0.8574,
+   "fields": {},
+   "modal_usd": null
+  },
   "created": "2026-12-22",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -9723,8 +12239,28 @@
   "checks": [
    "near-duplicate of 101000056509100002 (same product and photos; PP vs ABS material only). Estimated capacity 1 litre; dimensions from supplier photo and description."
   ],
+  "cost": {
+   "claude_tokens": 1806695,
+   "claude_usd": 0.4178,
+   "fields": {},
+   "modal_usd": null
+  },
   "created": "2026-12-22",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -9786,8 +12322,28 @@
    "Weight in doubt (API 50 g exactly, no figure on the photos): garlic press estimated 120 g; silicone mat 30 x 25 cm estimated 260 g (a photo gives 490 g for a bigger 43 x 32.5 cm mat). Mat size comes from the option name only; the photo's mat looks about 4:3.",
    "repriced Rs 828 -> 1013 on the listed 0.12 kg (Varun agreed 22 Dec 2026); Nayaglobal said 0.05 kg"
   ],
+  "cost": {
+   "claude_tokens": 1265932,
+   "claude_usd": 0.2756,
+   "fields": {},
+   "modal_usd": null
+  },
   "created": "2026-12-22",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -9851,8 +12407,28 @@
   "checks": [
    "Main is a cutout of the supplier photo with the dimension lines removed; colour names (gray blue / khaki / light green) taken from supplier options and the photo. Material (plastic) read from photos, not stated. Creamy-white variant 101000046550000004 not listed: cutout lost the pale left edge."
   ],
+  "cost": {
+   "claude_tokens": 1650349,
+   "claude_usd": 0.358,
+   "fields": {},
+   "modal_usd": null
+  },
   "created": "2026-12-22",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -9914,8 +12490,28 @@
   "checks": [
    "Main is a cutout of the supplier photo with the dimension lines removed; colour names (gray blue / khaki / light green) taken from supplier options and the photo. Material (plastic) read from photos, not stated. Creamy-white variant 101000046550000004 not listed: cutout lost the pale left edge."
   ],
+  "cost": {
+   "claude_tokens": 1407052,
+   "claude_usd": 0.2821,
+   "fields": {},
+   "modal_usd": null
+  },
   "created": "2026-12-22",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -9977,8 +12573,28 @@
   "checks": [
    "Main is a cutout of the supplier photo with the dimension lines removed; colour names (gray blue / khaki / light green) taken from supplier options and the photo. Material (plastic) read from photos, not stated. Creamy-white variant 101000046550000004 not listed: cutout lost the pale left edge."
   ],
+  "cost": {
+   "claude_tokens": 999463,
+   "claude_usd": 0.2235,
+   "fields": {},
+   "modal_usd": null
+  },
   "created": "2026-12-22",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -10040,8 +12656,28 @@
   "checks": [
    "Brush length and width not given anywhere: listed as about 20 x 4 cm, estimated from the photos."
   ],
+  "cost": {
+   "claude_tokens": 1665710,
+   "claude_usd": 0.3613,
+   "fields": {},
+   "modal_usd": null
+  },
   "created": "2026-12-22",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -10100,8 +12736,28 @@
   "checks": [
    "ASP Rs 1,097 about 4x median. Adhesive patch count unknown (photo shows one patch with two hooks), titled as one patch. Variant 101000013623000003 is the same black holder with no option text, left unlisted (near-duplicate)."
   ],
+  "cost": {
+   "claude_tokens": 1213831,
+   "claude_usd": 0.2855,
+   "fields": {},
+   "modal_usd": null
+  },
   "created": "2026-12-22",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -10159,8 +12815,28 @@
   "checks": [
    "ASP Rs 2,453 is about 6.6x the median (Rs 369). Size 72 x 36 cm from the supplier option text; weight 592 g from the API. Only the green variant listed: other 5 colours have no white-background photo of their colour."
   ],
+  "cost": {
+   "claude_tokens": 1250689,
+   "claude_usd": 0.2552,
+   "fields": {},
+   "modal_usd": null
+  },
   "created": "2026-12-22",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -10218,8 +12894,28 @@
   "checks": [
    "Main photo shows one rod length for all three lengths (30-60, 50-100, 65-130 cm); width 5 cm and height 8 cm of the mounts are estimated from photos. Near-duplicates of each other (length only)."
   ],
+  "cost": {
+   "claude_tokens": 869832,
+   "claude_usd": 0.198,
+   "fields": {},
+   "modal_usd": null
+  },
   "created": "2026-12-22",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -10281,8 +12977,28 @@
   "checks": [
    "Main photo shows one rod length for all three lengths (30-60, 50-100, 65-130 cm); width 5 cm and height 8 cm of the mounts are estimated from photos. Near-duplicates of each other (length only)."
   ],
+  "cost": {
+   "claude_tokens": 1007584,
+   "claude_usd": 0.2163,
+   "fields": {},
+   "modal_usd": null
+  },
   "created": "2026-12-22",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -10344,8 +13060,28 @@
   "checks": [
    "Main photo shows one rod length for all three lengths (30-60, 50-100, 65-130 cm); width 5 cm and height 8 cm of the mounts are estimated from photos. Near-duplicates of each other (length only)."
   ],
+  "cost": {
+   "claude_tokens": 797366,
+   "claude_usd": 0.1878,
+   "fields": {},
+   "modal_usd": null
+  },
   "created": "2026-12-22",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -10408,8 +13144,28 @@
    "Weight in doubt (API 50 g exactly, no figure on the photos): garlic press estimated 120 g; silicone mat 30 x 25 cm estimated 260 g (a photo gives 490 g for a bigger 43 x 32.5 cm mat). Mat size comes from the option name only; the photo's mat looks about 4:3.",
    "repriced Rs 725 -> 1280 on the listed 0.26 kg (Varun agreed 22 Dec 2026); Nayaglobal said 0.05 kg"
   ],
+  "cost": {
+   "claude_tokens": 1367820,
+   "claude_usd": 0.2852,
+   "fields": {},
+   "modal_usd": null
+  },
   "created": "2026-12-22",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -10471,8 +13227,28 @@
   "checks": [
    "Near-duplicates: 4 colours of one foldable headband (pink, black, grey, khaki); titles and colours differ. Size: only 6 x 5 x 0.5 cm from the API (probably the folded stack); open-band size estimated by Claude, not stated anywhere. Weight 14 g from API."
   ],
+  "cost": {
+   "claude_tokens": 1423040,
+   "claude_usd": 0.3148,
+   "fields": {},
+   "modal_usd": null
+  },
   "created": "2026-12-22",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -10537,8 +13313,28 @@
   "checks": [
    "Near-duplicates: 4 colours of one foldable headband (pink, black, grey, khaki); titles and colours differ. Size: only 6 x 5 x 0.5 cm from the API (probably the folded stack); open-band size estimated by Claude, not stated anywhere. Weight 14 g from API."
   ],
+  "cost": {
+   "claude_tokens": 1384314,
+   "claude_usd": 0.3289,
+   "fields": {},
+   "modal_usd": null
+  },
   "created": "2026-12-22",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -10604,8 +13400,28 @@
    "Near-duplicates: 4 colours of one foldable headband (pink, black, grey, khaki); titles and colours differ. Size: only 6 x 5 x 0.5 cm from the API (probably the folded stack); open-band size estimated by Claude, not stated anywhere. Weight 14 g from API.",
    "Supplier colour 'grey' but the photo shows a beige-grey (taupe); listed as Taupe Grey. Check."
   ],
+  "cost": {
+   "claude_tokens": 836830,
+   "claude_usd": 0.2001,
+   "fields": {},
+   "modal_usd": null
+  },
   "created": "2026-12-22",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -10670,8 +13486,28 @@
    "Near-duplicates: 4 colours of one foldable headband (pink, black, grey, khaki); titles and colours differ. Size: only 6 x 5 x 0.5 cm from the API (probably the folded stack); open-band size estimated by Claude, not stated anywhere. Weight 14 g from API.",
    "Supplier colour 'khaki' but the photo shows caramel tan; listed as Khaki Brown. Check."
   ],
+  "cost": {
+   "claude_tokens": 1387816,
+   "claude_usd": 0.2777,
+   "fields": {},
+   "modal_usd": null
+  },
   "created": "2026-12-22",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -10736,8 +13572,28 @@
    "Two colours of the same claw clip (matte black, pale green); worn/spec photos show brown so not used. Size 9.5 x 5.5 x 4 cm from the API, but the supplier colour names say 9 cm. Pack count 1 assumed (single opp bag).",
    "Pale green main on white has only a faint edge (R42 outline not added). Supplier colour name 'frosted light green'."
   ],
+  "cost": {
+   "claude_tokens": 1259791,
+   "claude_usd": 0.3012,
+   "fields": {},
+   "modal_usd": null
+  },
   "created": "2026-12-22",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -10800,8 +13656,28 @@
   "checks": [
    "Two colours of the same claw clip (matte black, pale green); worn/spec photos show brown so not used. Size 9.5 x 5.5 x 4 cm from the API, but the supplier colour names say 9 cm. Pack count 1 assumed (single opp bag)."
   ],
+  "cost": {
+   "claude_tokens": 1212700,
+   "claude_usd": 0.2606,
+   "fields": {},
+   "modal_usd": null
+  },
   "created": "2026-12-22",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -10865,8 +13741,28 @@
    "Weight in doubt: API 50 g exactly and no figure on the photos; wire basket 34 x 25 x 11 cm estimated 600 g.",
    "repriced Rs 1159 -> 2611 on the listed 0.6 kg (Varun agreed 22 Dec 2026); Nayaglobal said 0.05 kg"
   ],
+  "cost": {
+   "claude_tokens": 1370338,
+   "claude_usd": 0.2975,
+   "fields": {},
+   "modal_usd": null
+  },
   "created": "2026-12-22",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -10930,8 +13826,28 @@
    "Dimensions and weight estimated from the use photos (about 40 x 40 cm mat, 400 g); API says 50 g and the photos show no size.",
    "repriced Rs 1002 -> 2032 on the listed 0.4 kg (Varun agreed 22 Dec 2026); Nayaglobal said 0.05 kg"
   ],
+  "cost": {
+   "claude_tokens": 1064573,
+   "claude_usd": 0.2414,
+   "fields": {},
+   "modal_usd": null
+  },
   "created": "2026-12-22",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -10994,8 +13910,28 @@
   "checks": [
    "Black crevice brush: two near-identical black variants (043234300002 and 043234300003) with the same photos, only 043234300002 listed. Dimensions 23 x 3 x 2 cm read off the supplier size photo."
   ],
+  "cost": {
+   "claude_tokens": 1652148,
+   "claude_usd": 0.3164,
+   "fields": {},
+   "modal_usd": null
+  },
   "created": "2026-12-22",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -11051,8 +13987,28 @@
   "checks": [
    "Dimensions estimated (about 14 x 2 x 1.5 cm) from the hand photos, not stated anywhere. Blue sibling dropped for photos."
   ],
+  "cost": {
+   "claude_tokens": 1820907,
+   "claude_usd": 0.3909,
+   "fields": {},
+   "modal_usd": null
+  },
   "created": "2026-12-22",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -11106,8 +14062,28 @@
   "checks": [
    "Unsure pack count: option says (single); main photo shows one glove, supplier white photos show a pair. Listed as 1 glove. Price Rs 437 vs Rs 130-250 field. Size not stated (about 20 x 14 cm estimated from photos)."
   ],
+  "cost": {
+   "claude_tokens": 2146196,
+   "claude_usd": 0.4376,
+   "fields": {},
+   "modal_usd": null
+  },
   "created": "2026-12-22",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -11160,8 +14136,28 @@
   "checks": [
    "Dimensions 23x11x12 cm come from the option text, not checked on a photo; ASP Rs 2,537 is about 2x the top competitor (Rs 1,299); weight 749 g from the API for a plastic box this size looks heavy."
   ],
+  "cost": {
+   "claude_tokens": 1028502,
+   "claude_usd": 0.2315,
+   "fields": {},
+   "modal_usd": null
+  },
   "created": "2026-12-22",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -11221,8 +14217,28 @@
    "Dimensions 23x11x12 cm come from the option text, not checked on a photo; ASP Rs 2,537 is about 2x the top competitor (Rs 1,299); weight 749 g from the API for a plastic box this size looks heavy.",
    "Black has only 2 real photos; group photo shows the white box on top."
   ],
+  "cost": {
+   "claude_tokens": 886137,
+   "claude_usd": 0.2112,
+   "fields": {},
+   "modal_usd": null
+  },
   "created": "2026-12-22",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -11279,8 +14295,28 @@
   "checks": [
    "Near-duplicates (3 sizes, one product); the main is the shared clean shot (4-divider box), the small variant is squatter than shown, its own size drawing is image 2; box dimensions are outer sizes from the drawings (small 17x10.5x5.5, medium 28.5x9x7, large 30.5x11.5x8 cm); ASP Rs 1,044-2,231 vs median Rs 449."
   ],
+  "cost": {
+   "claude_tokens": 2846530,
+   "claude_usd": 0.6484,
+   "fields": {},
+   "modal_usd": null
+  },
   "created": "2026-12-22",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -11336,8 +14372,28 @@
   "checks": [
    "Near-duplicates (3 sizes, one product); the main is the shared clean shot (4-divider box), the small variant is squatter than shown, its own size drawing is image 2; box dimensions are outer sizes from the drawings (small 17x10.5x5.5, medium 28.5x9x7, large 30.5x11.5x8 cm); ASP Rs 1,044-2,231 vs median Rs 449."
   ],
+  "cost": {
+   "claude_tokens": 743734,
+   "claude_usd": 0.1828,
+   "fields": {},
+   "modal_usd": null
+  },
   "created": "2026-12-22",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -11393,8 +14449,28 @@
   "checks": [
    "Near-duplicates (3 sizes, one product); the main is the shared clean shot (4-divider box), the small variant is squatter than shown, its own size drawing is image 2; box dimensions are outer sizes from the drawings (small 17x10.5x5.5, medium 28.5x9x7, large 30.5x11.5x8 cm); ASP Rs 1,044-2,231 vs median Rs 449."
   ],
+  "cost": {
+   "claude_tokens": 749130,
+   "claude_usd": 0.1886,
+   "fields": {},
+   "modal_usd": null
+  },
   "created": "2026-12-22",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -11450,8 +14526,28 @@
   "checks": [
    "Near-duplicates (colours and sizes of one sleeve); sizes from the supplier chart (internal dimensions 0.5-1 cm smaller); ASP Rs 1,344-1,572 vs median Rs 289."
   ],
+  "cost": {
+   "claude_tokens": 1373440,
+   "claude_usd": 0.3124,
+   "fields": {},
+   "modal_usd": null
+  },
   "created": "2026-12-22",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -11506,8 +14602,28 @@
   "checks": [
    "Near-duplicates (colours and sizes of one sleeve); sizes from the supplier chart (internal dimensions 0.5-1 cm smaller); ASP Rs 1,344-1,572 vs median Rs 289."
   ],
+  "cost": {
+   "claude_tokens": 1099793,
+   "claude_usd": 0.2553,
+   "fields": {},
+   "modal_usd": null
+  },
   "created": "2026-12-22",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -11562,8 +14678,28 @@
   "checks": [
    "Near-duplicates (colours and sizes of one sleeve); sizes from the supplier chart (internal dimensions 0.5-1 cm smaller); ASP Rs 1,344-1,572 vs median Rs 289."
   ],
+  "cost": {
+   "claude_tokens": 967359,
+   "claude_usd": 0.2219,
+   "fields": {},
+   "modal_usd": null
+  },
   "created": "2026-12-22",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -11615,8 +14751,28 @@
   "checks": [
    "Near-duplicates (colours and sizes of one sleeve); sizes from the supplier chart (internal dimensions 0.5-1 cm smaller); ASP Rs 1,344-1,572 vs median Rs 289."
   ],
+  "cost": {
+   "claude_tokens": 799767,
+   "claude_usd": 0.1887,
+   "fields": {},
+   "modal_usd": null
+  },
   "created": "2026-12-22",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -11672,8 +14828,28 @@
   "checks": [
    "Near-duplicates (colours and sizes of one sleeve); sizes from the supplier chart (internal dimensions 0.5-1 cm smaller); ASP Rs 1,344-1,572 vs median Rs 289."
   ],
+  "cost": {
+   "claude_tokens": 765238,
+   "claude_usd": 0.1816,
+   "fields": {},
+   "modal_usd": null
+  },
   "created": "2026-12-22",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -11729,8 +14905,28 @@
   "checks": [
    "Near-duplicates: 8 colours/shapes of one supplier clip (keel 11 cm x4, square 8.5 cm x4); titles and colours differ. Supplier lists material 'plush' (wrong for these hard matte clips); listed as matte plastic: check. Colour names come from the photos (supplier: off-white, beige, light/dark coffee). Group photo shows other designs too."
   ],
+  "cost": {
+   "claude_tokens": 857958,
+   "claude_usd": 0.1883,
+   "fields": {},
+   "modal_usd": null
+  },
   "created": "2026-12-22",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -11784,8 +14980,28 @@
   "checks": [
    "Near-duplicates: 8 colours/shapes of one supplier clip (keel 11 cm x4, square 8.5 cm x4); titles and colours differ. Supplier lists material 'plush' (wrong for these hard matte clips); listed as matte plastic: check. Colour names come from the photos (supplier: off-white, beige, light/dark coffee). Group photo shows other designs too."
   ],
+  "cost": {
+   "claude_tokens": 841200,
+   "claude_usd": 0.1847,
+   "fields": {},
+   "modal_usd": null
+  },
   "created": "2026-12-22",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -11840,8 +15056,28 @@
   "checks": [
    "Near-duplicates: 8 colours/shapes of one supplier clip (keel 11 cm x4, square 8.5 cm x4); titles and colours differ. Supplier lists material 'plush' (wrong for these hard matte clips); listed as matte plastic: check. Colour names come from the photos (supplier: off-white, beige, light/dark coffee). Group photo shows other designs too."
   ],
+  "cost": {
+   "claude_tokens": 790710,
+   "claude_usd": 0.1781,
+   "fields": {},
+   "modal_usd": null
+  },
   "created": "2026-12-22",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -11895,8 +15131,28 @@
   "checks": [
    "Near-duplicates: 8 colours/shapes of one supplier clip (keel 11 cm x4, square 8.5 cm x4); titles and colours differ. Supplier lists material 'plush' (wrong for these hard matte clips); listed as matte plastic: check. Colour names come from the photos (supplier: off-white, beige, light/dark coffee). Group photo shows other designs too."
   ],
+  "cost": {
+   "claude_tokens": 714971,
+   "claude_usd": 0.1671,
+   "fields": {},
+   "modal_usd": null
+  },
   "created": "2026-12-22",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -11950,8 +15206,28 @@
   "checks": [
    "Near-duplicates: 8 colours/shapes of one supplier clip (keel 11 cm x4, square 8.5 cm x4); titles and colours differ. Supplier lists material 'plush' (wrong for these hard matte clips); listed as matte plastic: check. Colour names come from the photos (supplier: off-white, beige, light/dark coffee). Group photo shows other designs too."
   ],
+  "cost": {
+   "claude_tokens": 1313778,
+   "claude_usd": 0.2903,
+   "fields": {},
+   "modal_usd": null
+  },
   "created": "2026-12-22",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -12005,8 +15281,28 @@
   "checks": [
    "Near-duplicates: 8 colours/shapes of one supplier clip (keel 11 cm x4, square 8.5 cm x4); titles and colours differ. Supplier lists material 'plush' (wrong for these hard matte clips); listed as matte plastic: check. Colour names come from the photos (supplier: off-white, beige, light/dark coffee). Group photo shows other designs too."
   ],
+  "cost": {
+   "claude_tokens": 790710,
+   "claude_usd": 0.1781,
+   "fields": {},
+   "modal_usd": null
+  },
   "created": "2026-12-22",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -12061,8 +15357,28 @@
    "Near-duplicates: 8 colours/shapes of one supplier clip (keel 11 cm x4, square 8.5 cm x4); titles and colours differ. Supplier lists material 'plush' (wrong for these hard matte clips); listed as matte plastic: check. Colour names come from the photos (supplier: off-white, beige, light/dark coffee). Group photo shows other designs too.",
    "Supplier names the 8.5 cm square clips beige/light coffee; photos show sand beige and olive-khaki brown; named after the photo."
   ],
+  "cost": {
+   "claude_tokens": 714971,
+   "claude_usd": 0.1671,
+   "fields": {},
+   "modal_usd": null
+  },
   "created": "2026-12-22",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -12117,8 +15433,28 @@
    "Near-duplicates: 8 colours/shapes of one supplier clip (keel 11 cm x4, square 8.5 cm x4); titles and colours differ. Supplier lists material 'plush' (wrong for these hard matte clips); listed as matte plastic: check. Colour names come from the photos (supplier: off-white, beige, light/dark coffee). Group photo shows other designs too.",
    "Supplier names the 8.5 cm square clips beige/light coffee; photos show sand beige and olive-khaki brown; named after the photo."
   ],
+  "cost": {
+   "claude_tokens": 714971,
+   "claude_usd": 0.1671,
+   "fields": {},
+   "modal_usd": null
+  },
   "created": "2026-12-22",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -12170,6 +15506,12 @@
   "checks": [
    "Pack count: price and API suggest 1 balloon per variant (0.02 kg), listed as 1; competitors sell packs of 10. Size 45 cm is the nominal 18 inch, the real heart width was not measured. Near-duplicate: 6 colour variants of one product."
   ],
+  "cost": {
+   "claude_tokens": 2646489,
+   "claude_usd": 0.4862,
+   "fields": {},
+   "modal_usd": null
+  },
   "created": "2026-12-22",
   "history": [],
   "kg": 0.02,
@@ -12212,6 +15554,12 @@
   "checks": [
    "Pack count: price and API suggest 1 balloon per variant (0.02 kg), listed as 1; competitors sell packs of 10. Size 45 cm is the nominal 18 inch, the real heart width was not measured. Near-duplicate: 6 colour variants of one product."
   ],
+  "cost": {
+   "claude_tokens": 781253,
+   "claude_usd": 0.1796,
+   "fields": {},
+   "modal_usd": null
+  },
   "created": "2026-12-22",
   "history": [],
   "kg": 0.02,
@@ -12268,6 +15616,12 @@
   "checks": [
    "Pack count: price and API suggest 1 balloon per variant (0.02 kg), listed as 1; competitors sell packs of 10. Size 45 cm is the nominal 18 inch, the real heart width was not measured. Near-duplicate: 6 colour variants of one product."
   ],
+  "cost": {
+   "claude_tokens": 725098,
+   "claude_usd": 0.1665,
+   "fields": {},
+   "modal_usd": null
+  },
   "created": "2026-12-22",
   "history": [],
   "kg": 0.02,
@@ -12324,6 +15678,12 @@
   "checks": [
    "Pack count: price and API suggest 1 balloon per variant (0.02 kg), listed as 1; competitors sell packs of 10. Size 45 cm is the nominal 18 inch, the real heart width was not measured. Near-duplicate: 6 colour variants of one product."
   ],
+  "cost": {
+   "claude_tokens": 648075,
+   "claude_usd": 0.1557,
+   "fields": {},
+   "modal_usd": null
+  },
   "created": "2026-12-22",
   "history": [],
   "kg": 0.02,
@@ -12354,8 +15714,28 @@
   "checks": [
    "Six size/thickness variants of one glove product share the same photos (near-duplicate listings, titles differ by size and thickness). Material in doubt: option names say PVC, the supplier title says rubber latex; listed as rubber. No glove measurements anywhere: sizes S/M/L only, length estimated at about 30 cm."
   ],
+  "cost": {
+   "claude_tokens": 1203665,
+   "claude_usd": 0.2674,
+   "fields": {},
+   "modal_usd": null
+  },
   "created": "2026-12-22",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -12412,8 +15792,28 @@
   "checks": [
    "Six size/thickness variants of one glove product share the same photos (near-duplicate listings, titles differ by size and thickness). Material in doubt: option names say PVC, the supplier title says rubber latex; listed as rubber. No glove measurements anywhere: sizes S/M/L only, length estimated at about 30 cm."
   ],
+  "cost": {
+   "claude_tokens": 707814,
+   "claude_usd": 0.1619,
+   "fields": {},
+   "modal_usd": null
+  },
   "created": "2026-12-22",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -12470,8 +15870,28 @@
   "checks": [
    "Six size/thickness variants of one glove product share the same photos (near-duplicate listings, titles differ by size and thickness). Material in doubt: option names say PVC, the supplier title says rubber latex; listed as rubber. No glove measurements anywhere: sizes S/M/L only, length estimated at about 30 cm."
   ],
+  "cost": {
+   "claude_tokens": 707814,
+   "claude_usd": 0.1619,
+   "fields": {},
+   "modal_usd": null
+  },
   "created": "2026-12-22",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -12528,8 +15948,28 @@
   "checks": [
    "Six size/thickness variants of one glove product share the same photos (near-duplicate listings, titles differ by size and thickness). Material in doubt: option names say PVC, the supplier title says rubber latex; listed as rubber. No glove measurements anywhere: sizes S/M/L only, length estimated at about 30 cm."
   ],
+  "cost": {
+   "claude_tokens": 707814,
+   "claude_usd": 0.1619,
+   "fields": {},
+   "modal_usd": null
+  },
   "created": "2026-12-22",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -12586,8 +16026,28 @@
   "checks": [
    "Six size/thickness variants of one glove product share the same photos (near-duplicate listings, titles differ by size and thickness). Material in doubt: option names say PVC, the supplier title says rubber latex; listed as rubber. No glove measurements anywhere: sizes S/M/L only, length estimated at about 30 cm."
   ],
+  "cost": {
+   "claude_tokens": 707814,
+   "claude_usd": 0.1619,
+   "fields": {},
+   "modal_usd": null
+  },
   "created": "2026-12-22",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -12644,8 +16104,28 @@
   "checks": [
    "Six size/thickness variants of one glove product share the same photos (near-duplicate listings, titles differ by size and thickness). Material in doubt: option names say PVC, the supplier title says rubber latex; listed as rubber. No glove measurements anywhere: sizes S/M/L only, length estimated at about 30 cm."
   ],
+  "cost": {
+   "claude_tokens": 707814,
+   "claude_usd": 0.1619,
+   "fields": {},
+   "modal_usd": null
+  },
   "created": "2026-12-22",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -12702,8 +16182,28 @@
   "checks": [
    "Supplier size chart is hand-measured and partly garbled: 10.5 cm outer diameter and 2 cm height read from it; the other shapes of this product (heart, star, bear, flower in several colours) share the same photos and were not listed because only red round and red star have a single-colour photo, and the star could not be cleaned from its neighbours."
   ],
+  "cost": {
+   "claude_tokens": 3869601,
+   "claude_usd": 0.7044,
+   "fields": {},
+   "modal_usd": null
+  },
   "created": "2026-12-22",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -12757,8 +16257,28 @@
   "checks": [
    "Dimensions estimated (about 19 x 4.5 x 3.5 cm) from the photos; none stated. Price Rs 466 vs Rs 68-329 field. Six pastel siblings (101000037094900002-07) not listed: one low-res photo each."
   ],
+  "cost": {
+   "claude_tokens": 2837912,
+   "claude_usd": 0.4805,
+   "fields": {},
+   "modal_usd": null
+  },
   "created": "2026-12-22",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -12812,6 +16332,12 @@
    "Near-duplicates: 7 variants of one product (colours, 2 roll lengths). Rolls 70 cm x 3 m and x 10 m sold as 1 roll each; pack count assumed 1.",
    "repriced to Rs 5436 with estimated 1.5 kg (Nayaglobal said 0.1 kg, far too low); over the Rs 3000 cap at the real weight: decide whether to keep it"
   ],
+  "cost": {
+   "claude_tokens": 1416028,
+   "claude_usd": 0.3644,
+   "fields": {},
+   "modal_usd": null
+  },
   "created": "2026-12-22",
   "history": [],
   "kg": 1.5,
@@ -12849,8 +16375,28 @@
    "Near-duplicates: 7 variants of one product (colours, 2 roll lengths). Rolls 70 cm x 3 m and x 10 m sold as 1 roll each; pack count assumed 1.",
    "repriced to Rs 1977 with estimated 0.5 kg (Nayaglobal said 0.05 kg, far too low)"
   ],
+  "cost": {
+   "claude_tokens": 1023971,
+   "claude_usd": 0.272,
+   "fields": {},
+   "modal_usd": null
+  },
   "created": "2026-12-22",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -12908,8 +16454,28 @@
    "Near-duplicates: 7 variants of one product (colours, 2 roll lengths). Rolls 70 cm x 3 m and x 10 m sold as 1 roll each; pack count assumed 1.",
    "repriced to Rs 921 with estimated 0.2 kg (Nayaglobal said 0.05 kg, far too low)"
   ],
+  "cost": {
+   "claude_tokens": 985454,
+   "claude_usd": 0.2401,
+   "fields": {},
+   "modal_usd": null
+  },
   "created": "2026-12-22",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -12969,8 +16535,28 @@
    "Near-duplicates: 7 variants of one product (colours, 2 roll lengths). Rolls 70 cm x 3 m and x 10 m sold as 1 roll each; pack count assumed 1.",
    "repriced to Rs 921 with estimated 0.2 kg (Nayaglobal said 0.05 kg, far too low)"
   ],
+  "cost": {
+   "claude_tokens": 1371077,
+   "claude_usd": 0.2638,
+   "fields": {},
+   "modal_usd": null
+  },
   "created": "2026-12-22",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -13030,8 +16616,28 @@
    "Near-duplicates: 7 variants of one product (colours, 2 roll lengths). Rolls 70 cm x 3 m and x 10 m sold as 1 roll each; pack count assumed 1.",
    "repriced to Rs 921 with estimated 0.2 kg (Nayaglobal said 0.05 kg, far too low)"
   ],
+  "cost": {
+   "claude_tokens": 718264,
+   "claude_usd": 0.1642,
+   "fields": {},
+   "modal_usd": null
+  },
   "created": "2026-12-22",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -13091,8 +16697,28 @@
    "Near-duplicates: 7 variants of one product (colours, 2 roll lengths). Rolls 70 cm x 3 m and x 10 m sold as 1 roll each; pack count assumed 1.",
    "repriced to Rs 921 with estimated 0.2 kg (Nayaglobal said 0.05 kg, far too low)"
   ],
+  "cost": {
+   "claude_tokens": 672201,
+   "claude_usd": 0.1575,
+   "fields": {},
+   "modal_usd": null
+  },
   "created": "2026-12-22",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -13152,8 +16778,28 @@
    "Near-duplicates: 7 variants of one product (colours, 2 roll lengths). Rolls 70 cm x 3 m and x 10 m sold as 1 roll each; pack count assumed 1.",
    "repriced to Rs 921 with estimated 0.2 kg (Nayaglobal said 0.05 kg, far too low)"
   ],
+  "cost": {
+   "claude_tokens": 1622282,
+   "claude_usd": 0.3001,
+   "fields": {},
+   "modal_usd": null
+  },
   "created": "2026-12-22",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -13212,8 +16858,28 @@
    "Pack count unsure: supplier price and 0.05 kg API weight suggest 1 piece, listed as 1 (competitors sell packs of 10-20 at Rs 99-265, so ASP 415-420 for one is high). Real weight is about 4-6 g each per the spec photo. Near-duplicates: 12 variants of one product differing in rod length (6-16 mm) and pad size (5.6 or 6.6 cm).",
    "Pad size (5.6 vs 6.6 cm) is matched to the option 'Acrylic 6*6' (variants 9-14) and '7*7' (16-21) from the supplier spec photo (5.6x5.6 cm / 6.6x6.6 cm); the pairing is my reading. Load rating is not stated anywhere, so no claim is made."
   ],
+  "cost": {
+   "claude_tokens": 1766998,
+   "claude_usd": 0.3892,
+   "fields": {},
+   "modal_usd": null
+  },
   "created": "2026-12-22",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -13282,6 +16948,20 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
    }
   ],
   "kg": 0.05,
@@ -13324,6 +17004,20 @@
   ],
   "created": "2026-12-22",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -13392,6 +17086,20 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
    }
   ],
   "kg": 0.05,
@@ -13434,6 +17142,20 @@
   ],
   "created": "2026-12-22",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -13502,6 +17224,20 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
    }
   ],
   "kg": 0.05,
@@ -13544,6 +17280,20 @@
   ],
   "created": "2026-12-22",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -13612,6 +17362,20 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
    }
   ],
   "kg": 0.05,
@@ -13654,6 +17418,20 @@
   ],
   "created": "2026-12-22",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -13722,6 +17500,20 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
    }
   ],
   "kg": 0.05,
@@ -13764,6 +17556,20 @@
   ],
   "created": "2026-12-22",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -13832,6 +17638,20 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
    }
   ],
   "kg": 0.05,
@@ -13872,8 +17692,28 @@
    "Weight estimated: Nayaglobal says 0.1 kg; a 23 cm x 2 cm hard PP plate with silicone parts likely weighs about 200 g (priced on that). Dimensions 23 cm diameter x 2 cm are read off a supplier photo.",
    "priced on 0.346 kg (volumetric, packed 24 x 24 x 3 cm); Nayaglobal said 0.1 kg"
   ],
+  "cost": {
+   "claude_tokens": 1443290,
+   "claude_usd": 0.336,
+   "fields": {},
+   "modal_usd": null
+  },
   "created": "2026-12-22",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -13923,8 +17763,28 @@
   "checks": [
    "Pack count: all six variants of this product share the same photos (3 balls shown); listed only the '3 large badminton balls' variant as 3 balls. Weight 60 g per Nayaglobal. Near-duplicate of the 3-ball variant 101000053253500001."
   ],
+  "cost": {
+   "claude_tokens": 1068744,
+   "claude_usd": 0.2541,
+   "fields": {},
+   "modal_usd": null
+  },
   "created": "2026-12-22",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -13973,8 +17833,28 @@
   "checks": [
    "Dimensions 6.5 x 2 x 5.5 cm and 2.7 g read off a supplier photo (size image arrow spans the whole mouse including the tail, so the body may be shorter); priced on 5 g. Five other colours of this mouse are not listed (no own-colour photos)."
   ],
+  "cost": {
+   "claude_tokens": 1421443,
+   "claude_usd": 0.33,
+   "fields": {},
+   "modal_usd": null
+  },
   "created": "2026-12-22",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -14021,8 +17901,28 @@
    "estimated dimensions: 35 x 33 x 0.8 cm from the photos (Nayaglobal gives none); weight 78 g from Nayaglobal",
    "near-duplicates: same hanger in green/blue (white and pink variants dropped: cutout of hook on rod failed); price Rs 690 for one hanger vs median Rs 300"
   ],
+  "cost": {
+   "claude_tokens": 1613060,
+   "claude_usd": 0.3444,
+   "fields": {},
+   "modal_usd": null
+  },
   "created": "2026-12-22",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -14072,8 +17972,28 @@
    "estimated dimensions: 35 x 33 x 0.8 cm from the photos (Nayaglobal gives none); weight 78 g from Nayaglobal",
    "near-duplicates: same hanger in green/blue (white and pink variants dropped: cutout of hook on rod failed); price Rs 690 for one hanger vs median Rs 300"
   ],
+  "cost": {
+   "claude_tokens": 1315651,
+   "claude_usd": 0.2697,
+   "fields": {},
+   "modal_usd": null
+  },
   "created": "2026-12-22",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -14122,8 +18042,28 @@
    "All five sizes share the same supplier photos (one bag shot); size image carries the size. Nayaglobal weight is the same 58 g for every size (doubt): priced on my estimates, 20-70 g by size.",
    "priced on 0.07 kg (estimated weight); Nayaglobal said 0.058 kg"
   ],
+  "cost": {
+   "claude_tokens": 2060398,
+   "claude_usd": 0.3939,
+   "fields": {},
+   "modal_usd": null
+  },
   "created": "2026-12-22",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -14173,8 +18113,28 @@
    "All five sizes share the same supplier photos (one bag shot); size image carries the size. Nayaglobal weight is the same 58 g for every size (doubt): priced on my estimates, 20-70 g by size.",
    "priced on 0.06 kg (estimated weight); Nayaglobal said 0.058 kg"
   ],
+  "cost": {
+   "claude_tokens": 725017,
+   "claude_usd": 0.1675,
+   "fields": {},
+   "modal_usd": null
+  },
   "created": "2026-12-22",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -14223,8 +18183,28 @@
   "checks": [
    "All five sizes share the same supplier photos (one bag shot); size image carries the size. Nayaglobal weight is the same 58 g for every size (doubt): priced on my estimates, 20-70 g by size."
   ],
+  "cost": {
+   "claude_tokens": 825537,
+   "claude_usd": 0.1796,
+   "fields": {},
+   "modal_usd": null
+  },
   "created": "2026-12-22",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -14271,8 +18251,28 @@
   "checks": [
    "All five sizes share the same supplier photos (one bag shot); size image carries the size. Nayaglobal weight is the same 58 g for every size (doubt): priced on my estimates, 20-70 g by size."
   ],
+  "cost": {
+   "claude_tokens": 775507,
+   "claude_usd": 0.1742,
+   "fields": {},
+   "modal_usd": null
+  },
   "created": "2026-12-22",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -14319,8 +18319,28 @@
   "checks": [
    "All five sizes share the same supplier photos (one bag shot); size image carries the size. Nayaglobal weight is the same 58 g for every size (doubt): priced on my estimates, 20-70 g by size."
   ],
+  "cost": {
+   "claude_tokens": 725017,
+   "claude_usd": 0.1675,
+   "fields": {},
+   "modal_usd": null
+  },
   "created": "2026-12-22",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -14367,8 +18387,28 @@
   "checks": [
    "Near-duplicate: three colours (orange, green, blue) of the same finger toothbrush listed as separate bets; size 5.2 x 2 cm is from the supplier's option text. Supplier banner photo (Yingte logo) not used."
   ],
+  "cost": {
+   "claude_tokens": 1101952,
+   "claude_usd": 0.261,
+   "fields": {},
+   "modal_usd": null
+  },
   "created": "2026-12-22",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -14414,8 +18454,28 @@
   "checks": [
    "Near-duplicate: three colours (orange, green, blue) of the same finger toothbrush listed as separate bets; size 5.2 x 2 cm is from the supplier's option text. Supplier banner photo (Yingte logo) not used."
   ],
+  "cost": {
+   "claude_tokens": 884400,
+   "claude_usd": 0.2061,
+   "fields": {},
+   "modal_usd": null
+  },
   "created": "2026-12-22",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -14462,8 +18522,28 @@
   "checks": [
    "Near-duplicate: three colours (orange, green, blue) of the same finger toothbrush listed as separate bets; size 5.2 x 2 cm is from the supplier's option text. Supplier banner photo (Yingte logo) not used."
   ],
+  "cost": {
+   "claude_tokens": 884400,
+   "claude_usd": 0.2061,
+   "fields": {},
+   "modal_usd": null
+  },
   "created": "2026-12-22",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -14511,8 +18591,28 @@
    "Price doubt: ASP Rs 1,402 vs Rs 549 median for suitcase covers on Amazon.in. Size M (22-24 inch) from the option; no dimensions on the photos.",
    "Packed dimensions in the listing (45x30x65 cm M, 36x25x55 cm S) are my estimates from the suitcase sizes; no dimensions on the photos."
   ],
+  "cost": {
+   "claude_tokens": 2069043,
+   "claude_usd": 0.3919,
+   "fields": {},
+   "modal_usd": null
+  },
   "created": "2026-12-22",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -14558,8 +18658,28 @@
   "checks": [
    "Price doubt: ASP Rs 864 against a median of Rs 299. Dimensions 32 x 12 x 12 cm read off the description's size diagram; Nayaglobal weight 0.2 kg, description says gross 0.12 kg."
   ],
+  "cost": {
+   "claude_tokens": 2820125,
+   "claude_usd": 0.5637,
+   "fields": {},
+   "modal_usd": null
+  },
   "created": "2026-12-22",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -14606,8 +18726,28 @@
   "checks": [
    "Estimated width 6.3 cm (from photo proportions; height 12.5 cm is on the photo). Price Rs 572 vs Rs 298 median. Near-duplicate of the other colour of the same feeder."
   ],
+  "cost": {
+   "claude_tokens": 1706675,
+   "claude_usd": 0.3464,
+   "fields": {},
+   "modal_usd": null
+  },
   "created": "2026-12-22",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -14656,8 +18796,28 @@
   "checks": [
    "Estimated width 6.3 cm (from photo proportions; height 12.5 cm is on the photo). Price Rs 572 vs Rs 298 median. Near-duplicate of the other colour of the same feeder."
   ],
+  "cost": {
+   "claude_tokens": 1190904,
+   "claude_usd": 0.256,
+   "fields": {},
+   "modal_usd": null
+  },
   "created": "2026-12-22",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -14707,8 +18867,28 @@
    "Price doubt: ASP Rs 1,220 vs Rs 549 median for suitcase covers. Same supplier photos as the M size (photo shows a 22-24 inch case).",
    "Packed dimensions in the listing (45x30x65 cm M, 36x25x55 cm S) are my estimates from the suitcase sizes; no dimensions on the photos."
   ],
+  "cost": {
+   "claude_tokens": 1755961,
+   "claude_usd": 0.3608,
+   "fields": {},
+   "modal_usd": null
+  },
   "created": "2026-12-22",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -14755,8 +18935,28 @@
    "Weight: API 0.04 kg, supplier spec 50 g, packed in a zipper bag; draft uses 50 g estimate. Size 100 x 30 cm from the supplier spec. Image 3 is a heavily enlarged fabric close-up. ASP Rs 438 against competitors at about Rs 299. Same product and photos as 6 other colour bets.",
    "priced on 0.05 kg (estimated weight); Nayaglobal said 0.04 kg"
   ],
+  "cost": {
+   "claude_tokens": 1447312,
+   "claude_usd": 0.35,
+   "fields": {},
+   "modal_usd": null
+  },
   "created": "2026-12-22",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -14806,8 +19006,28 @@
    "Weight: API 0.04 kg, supplier spec 50 g, packed in a zipper bag; draft uses 50 g estimate. Size 100 x 30 cm from the supplier spec. Image 3 is a heavily enlarged fabric close-up. ASP Rs 438 against competitors at about Rs 299. Same product and photos as 6 other colour bets.",
    "priced on 0.05 kg (estimated weight); Nayaglobal said 0.04 kg"
   ],
+  "cost": {
+   "claude_tokens": 641656,
+   "claude_usd": 0.1545,
+   "fields": {},
+   "modal_usd": null
+  },
   "created": "2026-12-22",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -14857,8 +19077,28 @@
    "Weight: API 0.04 kg, supplier spec 50 g, packed in a zipper bag; draft uses 50 g estimate. Size 100 x 30 cm from the supplier spec. Image 3 is a heavily enlarged fabric close-up. ASP Rs 438 against competitors at about Rs 299. Same product and photos as 6 other colour bets.",
    "priced on 0.05 kg (estimated weight); Nayaglobal said 0.04 kg"
   ],
+  "cost": {
+   "claude_tokens": 641656,
+   "claude_usd": 0.1545,
+   "fields": {},
+   "modal_usd": null
+  },
   "created": "2026-12-22",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -14908,8 +19148,28 @@
    "Weight: API 0.04 kg, supplier spec 50 g, packed in a zipper bag; draft uses 50 g estimate. Size 100 x 30 cm from the supplier spec. Image 3 is a heavily enlarged fabric close-up. ASP Rs 438 against competitors at about Rs 299. Same product and photos as 6 other colour bets.",
    "priced on 0.05 kg (estimated weight); Nayaglobal said 0.04 kg"
   ],
+  "cost": {
+   "claude_tokens": 641656,
+   "claude_usd": 0.1545,
+   "fields": {},
+   "modal_usd": null
+  },
   "created": "2026-12-22",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -14959,8 +19219,28 @@
    "Weight: API 0.04 kg, supplier spec 50 g, packed in a zipper bag; draft uses 50 g estimate. Size 100 x 30 cm from the supplier spec. Image 3 is a heavily enlarged fabric close-up. ASP Rs 438 against competitors at about Rs 299. Same product and photos as 6 other colour bets.",
    "priced on 0.05 kg (estimated weight); Nayaglobal said 0.04 kg"
   ],
+  "cost": {
+   "claude_tokens": 641656,
+   "claude_usd": 0.1545,
+   "fields": {},
+   "modal_usd": null
+  },
   "created": "2026-12-22",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -15010,8 +19290,28 @@
    "Weight: API 0.04 kg, supplier spec 50 g, packed in a zipper bag; draft uses 50 g estimate. Size 100 x 30 cm from the supplier spec. Image 3 is a heavily enlarged fabric close-up. ASP Rs 438 against competitors at about Rs 299. Same product and photos as 6 other colour bets.",
    "priced on 0.05 kg (estimated weight); Nayaglobal said 0.04 kg"
   ],
+  "cost": {
+   "claude_tokens": 641656,
+   "claude_usd": 0.1545,
+   "fields": {},
+   "modal_usd": null
+  },
   "created": "2026-12-22",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -15061,8 +19361,28 @@
    "Weight: API 0.04 kg, supplier spec 50 g, packed in a zipper bag; draft uses 50 g estimate. Size 100 x 30 cm from the supplier spec. Image 3 is a heavily enlarged fabric close-up. ASP Rs 438 against competitors at about Rs 299. Same product and photos as 6 other colour bets.",
    "priced on 0.05 kg (estimated weight); Nayaglobal said 0.04 kg"
   ],
+  "cost": {
+   "claude_tokens": 641656,
+   "claude_usd": 0.1545,
+   "fields": {},
+   "modal_usd": null
+  },
   "created": "2026-12-22",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -15112,8 +19432,28 @@
    "Size 21 x 9.5 cm is estimated from the photo (supplier gives none, free size); weight 56 g is the supplier figure. \"YOGA SPORTS\" is printed on the sole (generic words, but look). ASP Rs 539 against competitors at about Rs 325. Only one own-colour photo, other images drawn from it.",
    "priced on 0.056 kg (estimated weight); Nayaglobal said 0.055 kg"
   ],
+  "cost": {
+   "claude_tokens": 1650491,
+   "claude_usd": 0.328,
+   "fields": {},
+   "modal_usd": null
+  },
   "created": "2026-12-22",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -15166,8 +19506,28 @@
    "Size 21 x 9.5 cm is estimated from the photo (supplier gives none, free size); weight 56 g is the supplier figure. \"YOGA SPORTS\" is printed on the sole (generic words, but look). ASP Rs 539 against competitors at about Rs 325. Only one own-colour photo, other images drawn from it.",
    "priced on 0.056 kg (estimated weight); Nayaglobal said 0.055 kg"
   ],
+  "cost": {
+   "claude_tokens": 758911,
+   "claude_usd": 0.1872,
+   "fields": {},
+   "modal_usd": null
+  },
   "created": "2026-12-22",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -15220,8 +19580,28 @@
    "Size 21 x 9.5 cm is estimated from the photo (supplier gives none, free size); weight 56 g is the supplier figure. \"YOGA SPORTS\" is printed on the sole (generic words, but look). ASP Rs 539 against competitors at about Rs 325. Only one own-colour photo, other images drawn from it.",
    "priced on 0.056 kg (estimated weight); Nayaglobal said 0.055 kg"
   ],
+  "cost": {
+   "claude_tokens": 718368,
+   "claude_usd": 0.1739,
+   "fields": {},
+   "modal_usd": null
+  },
   "created": "2026-12-22",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -15274,8 +19654,28 @@
    "Size 21 x 9.5 cm is estimated from the photo (supplier gives none, free size); weight 56 g is the supplier figure. \"YOGA SPORTS\" is printed on the sole (generic words, but look). ASP Rs 539 against competitors at about Rs 325. Only one own-colour photo, other images drawn from it.",
    "priced on 0.056 kg (estimated weight); Nayaglobal said 0.055 kg"
   ],
+  "cost": {
+   "claude_tokens": 790144,
+   "claude_usd": 0.191,
+   "fields": {},
+   "modal_usd": null
+  },
   "created": "2026-12-22",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -15327,8 +19727,28 @@
   "checks": [
    "Colour doubt: variant is called White but the supplier's white-background photo carries a 'Gray' caption (removed); the plastic looks white to light grey. Price: ASP Rs 750 against a median of Rs 359."
   ],
+  "cost": {
+   "claude_tokens": 2524342,
+   "claude_usd": 0.4694,
+   "fields": {},
+   "modal_usd": null
+  },
   "created": "2026-12-22",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -15376,8 +19796,28 @@
   "checks": [
    "Dimensions estimated (about 9 x 10 x 5 cm; none on the photos). Weight 100 g from Nayaglobal. Price Rs 670 vs Rs 469 median."
   ],
+  "cost": {
+   "claude_tokens": 1185236,
+   "claude_usd": 0.2595,
+   "fields": {},
+   "modal_usd": null
+  },
   "created": "2026-12-22",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -15424,8 +19864,28 @@
   "checks": [
    "Price doubt: ASP Rs 1,594 against a median of Rs 378 (4x). Weight 0.3 kg is Nayaglobal's round figure, not checked. A bulky soft bag: shipping is priced on the weight we have. Supplier note says it extends from 25 cm to 50 cm high; only 54 x 42 x 25 cm is claimed."
   ],
+  "cost": {
+   "claude_tokens": 2272316,
+   "claude_usd": 0.4543,
+   "fields": {},
+   "modal_usd": null
+  },
   "created": "2026-12-22",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -15474,8 +19934,28 @@
   "checks": [
    "Near-duplicates: same photos, lengths 90 / 105 / 122 cm differ only in length. Brown rope looks tan-khaki in the photo and supplier says cotton rope (photo reads as jute). Weight from the description (35 / 39 / 43 g); Nayaglobal says exactly 50 g. Rope length is from the supplier option and not on any photo."
   ],
+  "cost": {
+   "claude_tokens": 1761006,
+   "claude_usd": 0.3554,
+   "fields": {},
+   "modal_usd": null
+  },
   "created": "2026-12-22",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -15522,8 +20002,28 @@
   "checks": [
    "Near-duplicates: same photos, lengths 90 / 105 / 122 cm differ only in length. Brown rope looks tan-khaki in the photo and supplier says cotton rope (photo reads as jute). Weight from the description (35 / 39 / 43 g); Nayaglobal says exactly 50 g. Rope length is from the supplier option and not on any photo."
   ],
+  "cost": {
+   "claude_tokens": 850052,
+   "claude_usd": 0.1825,
+   "fields": {},
+   "modal_usd": null
+  },
   "created": "2026-12-22",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -15568,8 +20068,28 @@
   "checks": [
    "Near-duplicates: same photos, lengths 90 / 105 / 122 cm differ only in length. Brown rope looks tan-khaki in the photo and supplier says cotton rope (photo reads as jute). Weight from the description (35 / 39 / 43 g); Nayaglobal says exactly 50 g. Rope length is from the supplier option and not on any photo."
   ],
+  "cost": {
+   "claude_tokens": 850052,
+   "claude_usd": 0.1825,
+   "fields": {},
+   "modal_usd": null
+  },
   "created": "2026-12-22",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -15616,8 +20136,28 @@
   "checks": [
    "Waist bag dimensions 20x10x2 cm are the API's (probably the pocket or the package): belt length and pocket size estimated from photos, listed as the pocket. The black colour (Rs 1,206 at 0.319 kg vs Rs 625 at 0.085 kg for the same belt) was left out: weight doubt."
   ],
+  "cost": {
+   "claude_tokens": 1373181,
+   "claude_usd": 0.2925,
+   "fields": {},
+   "modal_usd": null
+  },
   "created": "2026-12-22",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -15664,8 +20204,28 @@
   "checks": [
    "Waist bag dimensions 20x10x2 cm are the API's (probably the pocket or the package): belt length and pocket size estimated from photos, listed as the pocket. The black colour (Rs 1,206 at 0.319 kg vs Rs 625 at 0.085 kg for the same belt) was left out: weight doubt."
   ],
+  "cost": {
+   "claude_tokens": 1391507,
+   "claude_usd": 0.3061,
+   "fields": {},
+   "modal_usd": null
+  },
   "created": "2026-12-22",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -15714,8 +20274,28 @@
   "checks": [
    "Waist bag dimensions 20x10x2 cm are the API's (probably the pocket or the package): belt length and pocket size estimated from photos, listed as the pocket. The black colour (Rs 1,206 at 0.319 kg vs Rs 625 at 0.085 kg for the same belt) was left out: weight doubt."
   ],
+  "cost": {
+   "claude_tokens": 831686,
+   "claude_usd": 0.1853,
+   "fields": {},
+   "modal_usd": null
+  },
   "created": "2026-12-22",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -15764,8 +20344,28 @@
   "checks": [
    "Waist bag dimensions 20x10x2 cm are the API's (probably the pocket or the package): belt length and pocket size estimated from photos, listed as the pocket. The black colour (Rs 1,206 at 0.319 kg vs Rs 625 at 0.085 kg for the same belt) was left out: weight doubt."
   ],
+  "cost": {
+   "claude_tokens": 758059,
+   "claude_usd": 0.1751,
+   "fields": {},
+   "modal_usd": null
+  },
   "created": "2026-12-22",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -15813,8 +20413,28 @@
   "checks": [
    "Price doubt: Rs 1,513 against a Rs 288 median for insulated lunch bags. Dimensions 29*20*22 cm and 125 cm strap are the supplier's photo figures. Medium sizes and wine red left out (cut-out would clip the handle; wine red main has Chinese). Badge slogan on the front is a plain slogan, not a brand."
   ],
+  "cost": {
+   "claude_tokens": 1565918,
+   "claude_usd": 0.3349,
+   "fields": {},
+   "modal_usd": null
+  },
   "created": "2026-12-22",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -15866,8 +20486,28 @@
   "checks": [
    "Price doubt: Rs 1,513 against a Rs 288 median for insulated lunch bags. Dimensions 29*20*22 cm and 125 cm strap are the supplier's photo figures. Medium sizes and wine red left out (cut-out would clip the handle; wine red main has Chinese). Badge slogan on the front is a plain slogan, not a brand."
   ],
+  "cost": {
+   "claude_tokens": 1168180,
+   "claude_usd": 0.27,
+   "fields": {},
+   "modal_usd": null
+  },
   "created": "2026-12-22",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -15917,8 +20557,28 @@
   "checks": [
    "Price doubt: Rs 1,513 against a Rs 288 median for insulated lunch bags. Dimensions 29*20*22 cm and 125 cm strap are the supplier's photo figures. Medium sizes and wine red left out (cut-out would clip the handle; wine red main has Chinese). Badge slogan on the front is a plain slogan, not a brand."
   ],
+  "cost": {
+   "claude_tokens": 937880,
+   "claude_usd": 0.21,
+   "fields": {},
+   "modal_usd": null
+  },
   "created": "2026-12-22",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -15968,8 +20628,28 @@
   "checks": [
    "Material: Nayaglobal says 'leather', photos look like synthetic leather; text says 'leather-look'. Price Rs 707 vs Rs 289 median. Dimensions 15.3x7x3 cm from the API attributes. Colours are named by photo only (no option names): blue-grey, black, tan."
   ],
+  "cost": {
+   "claude_tokens": 932905,
+   "claude_usd": 0.2082,
+   "fields": {},
+   "modal_usd": null
+  },
   "created": "2026-12-22",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -16017,8 +20697,28 @@
   "checks": [
    "Material: Nayaglobal says 'leather', photos look like synthetic leather; text says 'leather-look'. Price Rs 707 vs Rs 289 median. Dimensions 15.3x7x3 cm from the API attributes. Colours are named by photo only (no option names): blue-grey, black, tan."
   ],
+  "cost": {
+   "claude_tokens": 783319,
+   "claude_usd": 0.1882,
+   "fields": {},
+   "modal_usd": null
+  },
   "created": "2026-12-22",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -16066,8 +20766,28 @@
   "checks": [
    "Material: Nayaglobal says 'leather', photos look like synthetic leather; text says 'leather-look'. Price Rs 707 vs Rs 289 median. Dimensions 15.3x7x3 cm from the API attributes. Colours are named by photo only (no option names): blue-grey, black, tan."
   ],
+  "cost": {
+   "claude_tokens": 856831,
+   "claude_usd": 0.1919,
+   "fields": {},
+   "modal_usd": null
+  },
   "created": "2026-12-22",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -16115,8 +20835,28 @@
   "checks": [
    "Near-duplicate: the same product has a smaller 18.5x7.5x5.2 cm variant and 180-per-box bulk variants, not listed. No colour/option name on this variant: listed as transparent 19x9x6 cm. Price Rs 812 vs Rs 299 median."
   ],
+  "cost": {
+   "claude_tokens": 1429979,
+   "claude_usd": 0.3085,
+   "fields": {},
+   "modal_usd": null
+  },
   "created": "2026-12-22",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -16164,8 +20904,28 @@
   "checks": [
    "estimated dimensions: length 16 cm from the option, width 4.5 cm estimated from the photo; price Rs 1,176 vs median Rs 179 for the kind (Nayaglobal weight 227 g looks like the packed weight)"
   ],
+  "cost": {
+   "claude_tokens": 2138005,
+   "claude_usd": 0.4255,
+   "fields": {},
+   "modal_usd": null
+  },
   "created": "2026-12-22",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -16211,8 +20971,28 @@
   "checks": [
    "Weight is the 50 g placeholder (a pen weighs about 12-15 g); priced as is. Price Rs 562 for one pen is about 3x the Rs 186 median: price doubt. Four near-identical colour variants of one marker."
   ],
+  "cost": {
+   "claude_tokens": 3016173,
+   "claude_usd": 0.5841,
+   "fields": {},
+   "modal_usd": null
+  },
   "created": "2026-12-22",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -16260,8 +21040,28 @@
   "checks": [
    "Weight is the 50 g placeholder (a pen weighs about 12-15 g); priced as is. Price Rs 562 for one pen is about 3x the Rs 186 median: price doubt. Four near-identical colour variants of one marker."
   ],
+  "cost": {
+   "claude_tokens": 895136,
+   "claude_usd": 0.2,
+   "fields": {},
+   "modal_usd": null
+  },
   "created": "2026-12-22",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -16309,8 +21109,28 @@
   "checks": [
    "Weight is the 50 g placeholder (a pen weighs about 12-15 g); priced as is. Price Rs 562 for one pen is about 3x the Rs 186 median: price doubt. Four near-identical colour variants of one marker."
   ],
+  "cost": {
+   "claude_tokens": 862744,
+   "claude_usd": 0.1937,
+   "fields": {},
+   "modal_usd": null
+  },
   "created": "2026-12-22",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -16359,8 +21179,28 @@
    "Pack count 8 pens (photo shows 8 colours; supplier says 8-colour bag). Weight 64 g from Nayaglobal, 8 pens likely ~100 g: priced with 110 g estimate. Price about 3x the Rs 186 median. Main and image 2 are near-identical views of the same set.",
    "priced on 0.11 kg (estimated weight); Nayaglobal said 0.064 kg"
   ],
+  "cost": {
+   "claude_tokens": 1090876,
+   "claude_usd": 0.2421,
+   "fields": {},
+   "modal_usd": null
+  },
   "created": "2026-12-22",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -16409,8 +21249,28 @@
    "Estimated dimensions: 30 x 25 cm for the inflated pillow is my estimate (no dimensions on photos or description). Price doubt: ASP Rs 651 vs Rs 299 median. Only one real photo of this colour (black has two).",
    "Near-duplicate kind: we already list another light grey press-to-inflate neck pillow (different supplier product 1010000301809)."
   ],
+  "cost": {
+   "claude_tokens": 1803207,
+   "claude_usd": 0.3564,
+   "fields": {},
+   "modal_usd": null
+  },
   "created": "2026-12-22",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -16459,8 +21319,28 @@
    "Estimated dimensions: 30 x 25 cm for the inflated pillow is my estimate (no dimensions on photos or description). Price doubt: ASP Rs 651 vs Rs 299 median. Only one real photo of this colour (black has two).",
    "Near-duplicate kind: we already list another light grey press-to-inflate neck pillow (different supplier product 1010000301809)."
   ],
+  "cost": {
+   "claude_tokens": 1162812,
+   "claude_usd": 0.2431,
+   "fields": {},
+   "modal_usd": null
+  },
   "created": "2026-12-22",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -16509,8 +21389,28 @@
    "Estimated dimensions: 30 x 25 cm for the inflated pillow is my estimate (no dimensions on photos or description). Price doubt: ASP Rs 651 vs Rs 299 median. Only one real photo of this colour (black has two).",
    "Near-duplicate kind: we already list another light grey press-to-inflate neck pillow (different supplier product 1010000301809)."
   ],
+  "cost": {
+   "claude_tokens": 1331513,
+   "claude_usd": 0.271,
+   "fields": {},
+   "modal_usd": null
+  },
   "created": "2026-12-22",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -16559,8 +21459,28 @@
   "checks": [
    "Design look-alike: geodesic hollow dog ball is a common shape (similar to JW Hol-ee Roller); no logo or name used. Near-duplicate: three colours listed. Weight 146 g per Nayaglobal; dimensions 9 cm from option text."
   ],
+  "cost": {
+   "claude_tokens": 2260929,
+   "claude_usd": 0.5363,
+   "fields": {},
+   "modal_usd": null
+  },
   "created": "2026-12-22",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -16609,8 +21529,28 @@
   "checks": [
    "Design look-alike: geodesic hollow dog ball is a common shape (similar to JW Hol-ee Roller); no logo or name used. Near-duplicate: three colours listed. Weight 146 g per Nayaglobal; dimensions 9 cm from option text."
   ],
+  "cost": {
+   "claude_tokens": 1314185,
+   "claude_usd": 0.3214,
+   "fields": {},
+   "modal_usd": null
+  },
   "created": "2026-12-22",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -16659,8 +21599,28 @@
   "checks": [
    "Design look-alike: geodesic hollow dog ball is a common shape (similar to JW Hol-ee Roller); no logo or name used. Near-duplicate: three colours listed. Weight 146 g per Nayaglobal; dimensions 9 cm from option text."
   ],
+  "cost": {
+   "claude_tokens": 1271238,
+   "claude_usd": 0.3012,
+   "fields": {},
+   "modal_usd": null
+  },
   "created": "2026-12-22",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -16709,8 +21669,28 @@
   "checks": [
    "Near-duplicate of the other brown rope hangers (80 cm). Weight 31 g is scaled from the 90 cm one (35 g); Nayaglobal says exactly 50 g. Brown reads tan in the photo; rope length is not on any photo."
   ],
+  "cost": {
+   "claude_tokens": 1242967,
+   "claude_usd": 0.2667,
+   "fields": {},
+   "modal_usd": null
+  },
   "created": "2026-12-22",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -16758,8 +21738,28 @@
    "estimated dimensions: length from the option, width 4 cm and 0.3 cm thickness estimated from the photo; weight 50 g is a Nayaglobal placeholder (real weight lower), priced on it",
    "near-duplicates: same flat S hook in black/gold and 10/20 cm; Rs 432-450 for one hook vs median Rs 209; 40 cm, 50 cm, 30 cm and matt variants not listed"
   ],
+  "cost": {
+   "claude_tokens": 1484582,
+   "claude_usd": 0.2923,
+   "fields": {},
+   "modal_usd": null
+  },
   "created": "2026-12-22",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -16805,8 +21805,28 @@
    "estimated dimensions: length from the option, width 4 cm and 0.3 cm thickness estimated from the photo; weight 50 g is a Nayaglobal placeholder (real weight lower), priced on it",
    "near-duplicates: same flat S hook in black/gold and 10/20 cm; Rs 432-450 for one hook vs median Rs 209; 40 cm, 50 cm, 30 cm and matt variants not listed"
   ],
+  "cost": {
+   "claude_tokens": 1117123,
+   "claude_usd": 0.2586,
+   "fields": {},
+   "modal_usd": null
+  },
   "created": "2026-12-22",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -16853,8 +21873,28 @@
    "estimated dimensions: length from the option, width 4 cm and 0.3 cm thickness estimated from the photo; weight 50 g is a Nayaglobal placeholder (real weight lower), priced on it",
    "near-duplicates: same flat S hook in black/gold and 10/20 cm; Rs 432-450 for one hook vs median Rs 209; 40 cm, 50 cm, 30 cm and matt variants not listed"
   ],
+  "cost": {
+   "claude_tokens": 708303,
+   "claude_usd": 0.1626,
+   "fields": {},
+   "modal_usd": null
+  },
   "created": "2026-12-22",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -16900,8 +21940,28 @@
    "estimated dimensions: length from the option, width 4 cm and 0.3 cm thickness estimated from the photo; weight 50 g is a Nayaglobal placeholder (real weight lower), priced on it",
    "near-duplicates: same flat S hook in black/gold and 10/20 cm; Rs 432-450 for one hook vs median Rs 209; 40 cm, 50 cm, 30 cm and matt variants not listed"
   ],
+  "cost": {
+   "claude_tokens": 708303,
+   "claude_usd": 0.1626,
+   "fields": {},
+   "modal_usd": null
+  },
   "created": "2026-12-22",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -16947,8 +22007,28 @@
   "checks": [
    "Weight is the 50 g placeholder (a pen weighs about 12-15 g). Price about 3x the Rs 186 median. Near-duplicate of the black no-magnet marker (same photos except main). Variant 101000056480600009 (8-colour, non-magnetic) not listed: identical photos to the 8-colour set already live."
   ],
+  "cost": {
+   "claude_tokens": 757293,
+   "claude_usd": 0.1744,
+   "fields": {},
+   "modal_usd": null
+  },
   "created": "2026-12-22",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -16997,8 +22077,28 @@
    "unsure pack count: Nayaglobal price looks like one bag; each colour also comes in medium and large (32x44, 36x45 cm), not listed; thickness 0.5 cm estimated",
    "priced on 0.025 kg (estimated weight); Nayaglobal said 0.02 kg"
   ],
+  "cost": {
+   "claude_tokens": 1956211,
+   "claude_usd": 0.4013,
+   "fields": {},
+   "modal_usd": null
+  },
   "created": "2026-12-22",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -17056,6 +22156,20 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
    }
   ],
   "kg": 0.025,
@@ -17099,8 +22213,28 @@
    "unsure pack count: Nayaglobal price looks like one bag; each colour also comes in medium and large (32x44, 36x45 cm), not listed; thickness 0.5 cm estimated",
    "priced on 0.025 kg (estimated weight); Nayaglobal said 0.02 kg"
   ],
+  "cost": {
+   "claude_tokens": 730241,
+   "claude_usd": 0.1665,
+   "fields": {},
+   "modal_usd": null
+  },
   "created": "2026-12-22",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -17150,8 +22284,28 @@
    "unsure pack count: Nayaglobal price looks like one bag; each colour also comes in medium and large (32x44, 36x45 cm), not listed; thickness 0.5 cm estimated",
    "priced on 0.025 kg (estimated weight); Nayaglobal said 0.02 kg"
   ],
+  "cost": {
+   "claude_tokens": 729123,
+   "claude_usd": 0.1673,
+   "fields": {},
+   "modal_usd": null
+  },
   "created": "2026-12-22",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -17200,8 +22354,28 @@
   "checks": [
    "Near-duplicate of the other brown rope hangers (100 cm). Weight 38 g is interpolated from 90 cm (35 g) and 105 cm (39 g); Nayaglobal says exactly 50 g. Brown reads tan in the photo; rope length is not on any photo."
   ],
+  "cost": {
+   "claude_tokens": 839717,
+   "claude_usd": 0.1875,
+   "fields": {},
+   "modal_usd": null
+  },
   "created": "2026-12-22",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -17248,8 +22422,28 @@
   "checks": [
    "Weight is the 50 g placeholder; only the heart's supplier photo shows a weight (35.7 g, 6.7 x 8.5 cm). Other shapes' sizes are estimated from the heart. Price about 3.5x the Rs 299 median. Seven shapes of one bookmark: near-duplicates, each its own listing with its own shape in the title. Gift box shown in photos, assumed included."
   ],
+  "cost": {
+   "claude_tokens": 1007300,
+   "claude_usd": 0.2101,
+   "fields": {},
+   "modal_usd": null
+  },
   "created": "2026-12-22",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -17299,8 +22493,28 @@
   "checks": [
    "Weight is the 50 g placeholder; only the heart's supplier photo shows a weight (35.7 g, 6.7 x 8.5 cm). Other shapes' sizes are estimated from the heart. Price about 3.5x the Rs 299 median. Seven shapes of one bookmark: near-duplicates, each its own listing with its own shape in the title. Gift box shown in photos, assumed included."
   ],
+  "cost": {
+   "claude_tokens": 840078,
+   "claude_usd": 0.1937,
+   "fields": {},
+   "modal_usd": null
+  },
   "created": "2026-12-22",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -17350,8 +22564,28 @@
   "checks": [
    "Weight is the 50 g placeholder; only the heart's supplier photo shows a weight (35.7 g, 6.7 x 8.5 cm). Other shapes' sizes are estimated from the heart. Price about 3.5x the Rs 299 median. Seven shapes of one bookmark: near-duplicates, each its own listing with its own shape in the title. Gift box shown in photos, assumed included."
   ],
+  "cost": {
+   "claude_tokens": 1350842,
+   "claude_usd": 0.2914,
+   "fields": {},
+   "modal_usd": null
+  },
   "created": "2026-12-22",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -17402,8 +22636,28 @@
   "checks": [
    "Weight is the 50 g placeholder; only the heart's supplier photo shows a weight (35.7 g, 6.7 x 8.5 cm). Other shapes' sizes are estimated from the heart. Price about 3.5x the Rs 299 median. Seven shapes of one bookmark: near-duplicates, each its own listing with its own shape in the title. Gift box shown in photos, assumed included."
   ],
+  "cost": {
+   "claude_tokens": 749432,
+   "claude_usd": 0.1715,
+   "fields": {},
+   "modal_usd": null
+  },
   "created": "2026-12-22",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -17453,8 +22707,28 @@
   "checks": [
    "Weight is the 50 g placeholder; only the heart's supplier photo shows a weight (35.7 g, 6.7 x 8.5 cm). Other shapes' sizes are estimated from the heart. Price about 3.5x the Rs 299 median. Seven shapes of one bookmark: near-duplicates, each its own listing with its own shape in the title. Gift box shown in photos, assumed included."
   ],
+  "cost": {
+   "claude_tokens": 749432,
+   "claude_usd": 0.1715,
+   "fields": {},
+   "modal_usd": null
+  },
   "created": "2026-12-22",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -17504,8 +22778,28 @@
   "checks": [
    "Weight is the 50 g placeholder; only the heart's supplier photo shows a weight (35.7 g, 6.7 x 8.5 cm). Other shapes' sizes are estimated from the heart. Price about 3.5x the Rs 299 median. Seven shapes of one bookmark: near-duplicates, each its own listing with its own shape in the title. Gift box shown in photos, assumed included."
   ],
+  "cost": {
+   "claude_tokens": 749432,
+   "claude_usd": 0.1715,
+   "fields": {},
+   "modal_usd": null
+  },
   "created": "2026-12-22",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -17555,8 +22849,28 @@
   "checks": [
    "Weight is the 50 g placeholder; only the heart's supplier photo shows a weight (35.7 g, 6.7 x 8.5 cm). Other shapes' sizes are estimated from the heart. Price about 3.5x the Rs 299 median. Seven shapes of one bookmark: near-duplicates, each its own listing with its own shape in the title. Gift box shown in photos, assumed included."
   ],
+  "cost": {
+   "claude_tokens": 749432,
+   "claude_usd": 0.1715,
+   "fields": {},
+   "modal_usd": null
+  },
   "created": "2026-12-22",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
