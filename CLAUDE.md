@@ -24,12 +24,14 @@ After each such push, refresh the tracker dashboard (see "The tracker" below) so
 orders, cancels and the notes saying why we bet. Don't guess numbers; they come from SP-API nightly.
 
 ## A selection run (always end with 500 or more viable bets, never fewer)
-1. Pick a category and its search terms; write why in `runs/<date>-plan.md`. One term per kind of product
+1. `selection_plan` first: take kinds from its `focus` (their terms and why) before anything else, never a kind on its
+   `avoid` list, and keep `later` for its dates. Pick a category and its search terms; write why in `runs/<date>-plan.md`. One term per kind of product
    ("car cleaning brush", not "car accessories"), kinds that sell big on Amazon.in.
    `search_check(terms)` first: drop a term whose titles are mostly other kinds of product (Nayaglobal's search is
    loose) or that finds only a handful; try a more specific wording instead.
-2. `next_batch(terms, 50)`: the script checks each term with Keepa first and skips terms selling under `min_monthly`
-   (1,000) a month (`terms` and `skipped` say why), shares the 50 across the rest, skips every variant in
+2. `next_batch(terms, 50)`: the script first skips terms on the avoid list or whose buyers mostly want delivery within
+   2 days (`sqp` in `terms`: Amazon's search figures, what shoppers paid and our own clicks and carts), then checks the
+   rest with Keepa and skips terms selling under `min_monthly` (1,000) a month (`terms` and `skipped` say why), shares the 50 across the rest, skips every variant in
    `runs/tried.json`, fetches the next ones, prices them (a size in the options like "55*15*28" counts for weight),
    drops price (ASP >= 3000), weight, banned kinds, protected brands, fewer than 3 photos and existing bets, records every variant it saw
    in `runs/tried.json`, and returns only the survivors. Their photos come back cleaned (OCR on Modal): Chinese off the
@@ -72,6 +74,7 @@ orders, cancels and the notes saying why we bet. Don't guess numbers; they come 
    `demand(term)`. Our formula prices us above competitors, so "cheaper" is never the reason. Bet when the kind sells
    about 500 a month or more on Amazon.in (e.g. 1,050/month at Rs 621 against Rs 149-579 is a bet), or fills a niche
    with little supply. Drop only what barely sells.
+   A variant's `dearer` says its ASP is well above what shoppers paid on its term: `check_bet` it as a price doubt.
    `save_demand(ids, notes)` with the reasons: sellers, monthly units, best rank, our ASP against theirs.
 6. `required_attributes(product_type)` lists what Amazon needs beyond what `list_bet` fills: put each in `extra`.
    `list_bet(variant_id, draft)`: title (starts with the brand: BLUETAILS animal products, BLUEGEARS car and bike,
@@ -87,6 +90,15 @@ orders, cancels and the notes saying why we bet. Don't guess numbers; they come 
    size or style (a design, e.g. bookmark shapes) that differs, or Amazon can't group them. A supplier group photo showing colours the family doesn't sell
    is cropped to the sold ones, or replaced in every child by `family_photo(parent_sku)` (R99).
 8. Repeat from 1 with new terms until at least 500 bets are live.
+
+## Changing course: `rules/selection.json`
+The volatile part of selection, meant to change often and without code: edit the file and the next call uses it (no
+restart). `focus` (kinds to source now, with terms, why, optional `from`/`until` dates), `avoid` (kinds to skip, with
+why and `lift_when`), `max_fast_share` (skip a term when more than this share of its orders came within 2 days, once it
+has `min_orders_for_fast_share` orders) and `price_vs_paid` (when `dearer` fires). It holds what the latest analysis
+found; change it when a new analysis, a season or Varun says so, and put the date in `updated`.
+The figures come from Amazon's Search Query Performance CSVs in `statistics/` (Brand Analytics, monthly, per brand):
+drop new months in and they are read at once.
 
 ## Adding images to live bets
 `add_photos(variant_id, photos, notes)` appends images (built with `inuse_photo` / `steps_photo`) to a listing that

@@ -9,7 +9,7 @@ from harness import amazon, bets, images, keepa, nayaglobal, price
 TOOLS = {"cheap_funnel", "listing_costs", "check_bet", "candidates", "variant_photos", "photo_grid", "prep_photo", "check_main", "ai_edit",
          "save_photo_verdict", "demand", "save_demand", "rules", "product_type", "list_bet", "enhance_candidates",
          "enhance_bet", "bets_find", "bets_summary", "claude_usage", "next_batch", "size_photo", "box_photo", "features_photo",
-         "required_attributes", "search_check", "revert_price", "steps_photo", "inuse_photo", "add_photos", "make_family", "set_photos", "family_photo", "run_options", "start_run"}
+         "required_attributes", "search_check", "revert_price", "steps_photo", "inuse_photo", "add_photos", "make_family", "set_photos", "family_photo", "run_options", "start_run", "selection_plan"}
 
 DRAFT = {"title": "BlueSailor Box", "bullets": ["a"] * 5, "description": "d" * 1000, "keywords": "k", "hsn": "1",
          "weight_g": 100, "product_type": "HOME"}
@@ -186,15 +186,16 @@ def test_list_bet_uses_draft_brand(store):
 
 
 def test_next_batch_skips_terms_that_sell_little(tmp_path, monkeypatch):
-    from harness import funnel
+    from harness import funnel, sqp
+    monkeypatch.setattr(sqp, "STATS", tmp_path)
     asked = []
     monkeypatch.setattr(server, "LATEST", tmp_path / "latest.json")
     monkeypatch.setattr(keepa, "demand", lambda term: {"sellers": 20, "monthly_sold": {"brush": 52000, "mat": 600}[term],
                                                       "best_rank": 9, "prices": [100, 200, 300]})
     monkeypatch.setattr(funnel, "next_batch", lambda q, size: asked.append(q) or [])
     r = server.next_batch(["brush", "mat"], 10)
-    assert asked == [["brush"]] and r["skipped"] == ["mat"]
-    assert r["terms"]["mat"] == {"sellers": 20, "monthly_sold": 600, "best_rank": 9, "median_price": 200}
+    assert asked == [["brush"]] and r["skipped"] == {"mat": "sells under 1000 a month"}
+    assert r["terms"]["mat"] == {"sqp": None, "focus": None, "skip": None, "sellers": 20, "monthly_sold": 600, "best_rank": 9, "median_price": 200}
     assert r["variants"] == []
 
 
@@ -299,3 +300,16 @@ def test_make_family_puts_a_parent_and_links_the_children(store, monkeypatch):
     assert {s for s, _ in patched} == {"V1", "V2"} and patched[0][1][1]["value"][0]["parent_sku"] == "P1-P499"
     assert {(b["parent_sku"], b["parent_from"]) for b in saved(path)} == {("P1-P499", "V1")}
     assert "refused" in server.make_family(["V1", "V2"], "V3", "x")
+
+
+def test_next_batch_skips_avoided_terms_without_asking_keepa(tmp_path, monkeypatch):
+    from harness import funnel, selection, sqp
+    monkeypatch.setattr(sqp, "STATS", tmp_path)
+    monkeypatch.setattr(selection, "FILE", tmp_path / "selection.json")
+    (tmp_path / "selection.json").write_text(json.dumps({"min_orders_for_fast_share": 30, "max_fast_share": 0.5, "price_vs_paid": 1.3,
+        "focus": [], "avoid": [{"kind": "Lights", "terms": ["fairy light"], "why": "fast delivery"}]}))
+    monkeypatch.setattr(server, "LATEST", tmp_path / "latest.json")
+    monkeypatch.setattr(keepa, "demand", lambda term: pytest.fail("Keepa asked about an avoided term"))
+    monkeypatch.setattr(funnel, "next_batch", lambda q, size: [])
+    r = server.next_batch(["warm fairy lights"], 10)
+    assert r["skipped"] == {"warm fairy lights": "avoid list: Lights (fast delivery)"}

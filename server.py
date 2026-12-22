@@ -10,7 +10,7 @@ from mcp.server.mcpserver import MCPServer
 
 import httpx
 
-from harness import amazon, bets, chinese, drawn, funnel, images, judge, keepa, nayaglobal, photos, price, translate, usage, run, rules as rulebook
+from harness import amazon, bets, chinese, selection, drawn, funnel, images, judge, keepa, nayaglobal, photos, price, translate, usage, run, rules as rulebook
 from harness.config import ROOT
 
 logging.getLogger("httpx").setLevel(logging.WARNING)  # request URLs carry the Keepa key
@@ -69,21 +69,32 @@ def start_run(source: str, destination: str) -> dict:
 
 
 @mcp.tool()
+def selection_plan() -> dict:
+    """What to source now, from rules/selection.json (edit that file to change course; no restart needed): kinds to
+    focus on with their search terms and why, kinds to avoid, and the limits next_batch applies to each term."""
+    return selection.plan()
+
+
+@mcp.tool()
 def next_batch(queries: list[str], size: int = 50, min_monthly: int = 1000) -> dict:
-    """Check each search term's Amazon.in demand with Keepa and skip terms selling under min_monthly a month; share
+    """Skip terms that rules/selection.json avoids or whose buyers mostly want delivery within 2 days (Amazon's search
+    reports in statistics/), then check each term's Amazon.in demand with Keepa and skip terms selling under min_monthly a month; share
     size across the rest; fetch the next untried Nayaglobal variants, price and filter them (fewer than 3 photos
     drops one), remember every one in runs/tried.json, clean their photos (Chinese off the product rewritten in English,
     Chinese on the product drops the photo, recolour photos of another colour, upscale) and return terms, skipped and
-    the surviving variants."""
+    the surviving variants (`dearer` notes an ASP well above what shoppers paid on its term)."""
     if why := run.check(source="nayaglobal"):
         return {"refused": why}
-    terms = {q: _demand_facts(keepa.demand(q)) for q in queries}
-    good = [q for q in queries if terms[q]["monthly_sold"] >= min_monthly]
+    checks = {q: selection.check(q) for q in queries}
+    terms = {q: checks[q] if checks[q]["skip"] else checks[q] | _demand_facts(keepa.demand(q)) for q in queries}
+    good = [q for q in queries if not checks[q]["skip"] and terms[q]["monthly_sold"] >= min_monthly]
     kept = funnel.next_batch(good, size) if good else []
     with bets.locked():
         known = {v["id"]: v for v in _kept()} | {v["id"]: v for v in kept}
         LATEST.write_text(json.dumps({"kept": list(known.values())}, ensure_ascii=False))
-    return {"terms": terms, "skipped": [q for q in queries if q not in good], "variants": _with_photos(kept)}
+    variants = [v | {"dearer": selection.dearer(v["asp"], checks.get(v["term"]))} for v in _with_photos(kept)]
+    return {"terms": terms, "skipped": {q: checks[q]["skip"] or f"sells under {min_monthly} a month" for q in queries if q not in good},
+            "variants": variants}
 
 
 def _demand_facts(r):
