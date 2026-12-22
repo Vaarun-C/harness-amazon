@@ -17,6 +17,7 @@ listing work. Code style: KISS, DRY, no docstrings, short comments only where no
 ## Keeping bets.json in step
 `git pull --rebase` before any work that changes bets, and commit and push `bets.json` after each batch of
 `list_bet`, `enhance_bet`, `save_*` or `next_batch` calls (with `runs/tried.json`). The nightly task commits it too.
+After each such push, refresh the tracker dashboard (see "The tracker" below) so it shows the batch.
 
 ## Answering "how's my bet doing?"
 `bets_find` (number, variant id, SKU, ASIN or title words) or `bets_summary`. Report state, days live, visits,
