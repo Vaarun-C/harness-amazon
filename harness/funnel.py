@@ -48,7 +48,10 @@ def brand_on_photos(brand, texts):
 def shared_photos(variants):
     """Ids of variants whose photos are all shared with a variant of another colour: they may not show this one."""
     key = lambda v: tuple(sorted(p.split("/")[-1] for p in v["photos"]))
-    colour = lambda v: v["options"].get("Color") if isinstance(v.get("options"), dict) else v.get("options")
+    sizes = {"xs", "s", "m", "l", "xl", "xxl", "xxxl", "2xl", "3xl", "4xl", "5xl"}
+    is_size = lambda k, x: "size" in k.lower() or any(c.isdigit() for c in str(x)) or str(x).strip().lower() in sizes
+    o = lambda v: v["options"] if isinstance(v.get("options"), dict) else {"Color": v.get("options")}
+    colour = lambda v: tuple(sorted(str(x) for k, x in o(v).items() if not is_size(k, x)))
     seen = {}
     for v in variants:
         seen.setdefault(key(v), set()).add(colour(v))

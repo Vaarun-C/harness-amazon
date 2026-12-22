@@ -39043,6 +39043,8 @@
   "order_day": {},
   "order_status": {},
   "orders": 0,
+  "parent_from": "101000056761100030",
+  "parent_sku": "1010000567611-P2687",
   "photo_notes": "Padded harness coat, Green. Main padded from the supplier's white photo of this colour; in use: supplier's photo of this colour on a Shiba Inu; group photo shows the 4 colours sold (navy in front, labelled); size chart from the supplier's table (产品尺寸). Duplicate S variant 101000056761100037 skipped.",
   "photos": [
    "/Users/varun/base/harness-amazon/work/1010000567611/main_09.jpg",
@@ -39089,6 +39091,8 @@
   "order_day": {},
   "order_status": {},
   "orders": 0,
+  "parent_from": "101000056761100030",
+  "parent_sku": "1010000567611-P2687",
   "photo_notes": "Padded harness coat, Navy Blue. Main padded from the supplier's white photo of this colour; in use: supplier's photo of this colour on a Shiba Inu; group photo shows the 4 colours sold (navy in front, labelled); size chart from the supplier's table (产品尺寸). Duplicate S variant 101000056761100037 skipped.",
   "photos": [
    "/Users/varun/base/harness-amazon/work/1010000567611/main_10.jpg",
@@ -39135,6 +39139,8 @@
   "order_day": {},
   "order_status": {},
   "orders": 0,
+  "parent_from": "101000056761100030",
+  "parent_sku": "1010000567611-P2687",
   "photo_notes": "Padded harness coat, Caramel. Main padded from the supplier's white photo of this colour; in use: supplier's photo of this colour on a Shiba Inu; group photo shows the 4 colours sold (navy in front, labelled); size chart from the supplier's table (产品尺寸). Duplicate S variant 101000056761100037 skipped.",
   "photos": [
    "/Users/varun/base/harness-amazon/work/1010000567611/main_11.jpg",
@@ -39181,6 +39187,8 @@
   "order_day": {},
   "order_status": {},
   "orders": 0,
+  "parent_from": "101000056761100030",
+  "parent_sku": "1010000567611-P2687",
   "photo_notes": "Padded harness coat, Lake Blue. Main padded from the supplier's white photo of this colour; in use: supplier's photo of this colour on a Shiba Inu; group photo shows the 4 colours sold (navy in front, labelled); size chart from the supplier's table (产品尺寸). Duplicate S variant 101000056761100037 skipped.",
   "photos": [
    "/Users/varun/base/harness-amazon/work/1010000567611/main_12.jpg",
@@ -39384,5 +39392,141 @@
   "variant_id": "101000084085300006",
   "visits": 0,
   "weight_kg": 0.4
+ },
+ {
+  "asp": 2914,
+  "brand": "BLUETAILS",
+  "cancels": 0,
+  "category": "Pet Supplies",
+  "checks": [
+   "Price doubt: ASP about Rs 2,914, about 7x the Rs 330-415 shoppers pay for dog coats (dearer check)"
+  ],
+  "created": "2026-12-22",
+  "history": [],
+  "kg": 0.254,
+  "kind": "new",
+  "last_errors": [],
+  "listed_title": "BLUETAILS Padded Dog Winter Coat with Built-in Harness | Green Water-Resistant Jacket with Reflective Trim and D-Ring | Size 2XL, Chest 54-60 cm | For Medium Dogs",
+  "live_on": "2026-12-22",
+  "n": 344,
+  "notes": "Demand: bet. Keepa \"dog jacket\" 3,150/month, median Rs 415; \"dog coat\" 3,500/month, median Rs 331. 2XL of the harness coat already listed in S-XL; listed on Varun's call to list pet clothes above market price (22 Dec, option 1).",
+  "orders": 0,
+  "photo_notes": "Padded harness coat, Green, 2XL: same photos as the S-XL listings, size chart with the 2XL row from the supplier's table.",
+  "photos": [
+   "/Users/varun/base/harness-amazon/work/1010000567611/main_09.jpg",
+   "/Users/varun/base/harness-amazon/work/101000056761100009/inuse1.jpg",
+   "/Users/varun/base/harness-amazon/work/101000056761100009/inuse2.jpg",
+   "/Users/varun/base/harness-amazon/work/101000056761100049/size_chart.jpg"
+  ],
+  "product_id": "1010000567611",
+  "product_type": "PET_APPAREL",
+  "sku": "101000056761100049",
+  "state": "live",
+  "title": "Medium and Large Dog Winter Warm Cotton Coat Night Reflective Strap Traction Coat fleece-lined Waterproof Jacket",
+  "variant_id": "101000056761100049",
+  "visits": 0,
+  "weight_kg": 0.254
+ },
+ {
+  "asp": 2914,
+  "brand": "BLUETAILS",
+  "cancels": 0,
+  "category": "Pet Supplies",
+  "checks": [
+   "Price doubt: ASP about Rs 2,914, about 7x the Rs 330-415 shoppers pay for dog coats (dearer check)"
+  ],
+  "created": "2026-12-22",
+  "history": [],
+  "kg": 0.254,
+  "kind": "new",
+  "last_errors": [],
+  "listed_title": "BLUETAILS Padded Dog Winter Coat with Built-in Harness | Navy Blue Water-Resistant Jacket with Reflective Trim and D-Ring | Size 2XL, Chest 54-60 cm | For Medium Dogs",
+  "live_on": "2026-12-22",
+  "n": 345,
+  "notes": "Demand: bet. Keepa \"dog jacket\" 3,150/month, median Rs 415; \"dog coat\" 3,500/month, median Rs 331. 2XL of the harness coat already listed in S-XL; listed on Varun's call to list pet clothes above market price (22 Dec, option 1).",
+  "orders": 0,
+  "photo_notes": "Padded harness coat, Navy Blue, 2XL: same photos as the S-XL listings, size chart with the 2XL row from the supplier's table.",
+  "photos": [
+   "/Users/varun/base/harness-amazon/work/1010000567611/main_10.jpg",
+   "/Users/varun/base/harness-amazon/work/101000056761100010/inuse1.jpg",
+   "/Users/varun/base/harness-amazon/work/101000056761100010/inuse2.jpg",
+   "/Users/varun/base/harness-amazon/work/101000056761100050/size_chart.jpg"
+  ],
+  "product_id": "1010000567611",
+  "product_type": "PET_APPAREL",
+  "sku": "101000056761100050",
+  "state": "live",
+  "title": "Medium and Large Dog Winter Warm Cotton Coat Night Reflective Strap Traction Coat fleece-lined Waterproof Jacket",
+  "variant_id": "101000056761100050",
+  "visits": 0,
+  "weight_kg": 0.254
+ },
+ {
+  "asp": 2914,
+  "brand": "BLUETAILS",
+  "cancels": 0,
+  "category": "Pet Supplies",
+  "checks": [
+   "Price doubt: ASP about Rs 2,914, about 7x the Rs 330-415 shoppers pay for dog coats (dearer check)"
+  ],
+  "created": "2026-12-22",
+  "history": [],
+  "kg": 0.254,
+  "kind": "new",
+  "last_errors": [],
+  "listed_title": "BLUETAILS Padded Dog Winter Coat with Built-in Harness | Caramel Water-Resistant Jacket with Reflective Trim and D-Ring | Size 2XL, Chest 54-60 cm | For Medium Dogs",
+  "live_on": "2026-12-22",
+  "n": 346,
+  "notes": "Demand: bet. Keepa \"dog jacket\" 3,150/month, median Rs 415; \"dog coat\" 3,500/month, median Rs 331. 2XL of the harness coat already listed in S-XL; listed on Varun's call to list pet clothes above market price (22 Dec, option 1).",
+  "orders": 0,
+  "photo_notes": "Padded harness coat, Caramel, 2XL: same photos as the S-XL listings, size chart with the 2XL row from the supplier's table.",
+  "photos": [
+   "/Users/varun/base/harness-amazon/work/1010000567611/main_11.jpg",
+   "/Users/varun/base/harness-amazon/work/101000056761100011/inuse1.jpg",
+   "/Users/varun/base/harness-amazon/work/101000056761100011/inuse2.jpg",
+   "/Users/varun/base/harness-amazon/work/101000056761100051/size_chart.jpg"
+  ],
+  "product_id": "1010000567611",
+  "product_type": "PET_APPAREL",
+  "sku": "101000056761100051",
+  "state": "live",
+  "title": "Medium and Large Dog Winter Warm Cotton Coat Night Reflective Strap Traction Coat fleece-lined Waterproof Jacket",
+  "variant_id": "101000056761100051",
+  "visits": 0,
+  "weight_kg": 0.254
+ },
+ {
+  "asp": 2914,
+  "brand": "BLUETAILS",
+  "cancels": 0,
+  "category": "Pet Supplies",
+  "checks": [
+   "Price doubt: ASP about Rs 2,914, about 7x the Rs 330-415 shoppers pay for dog coats (dearer check)"
+  ],
+  "created": "2026-12-22",
+  "history": [],
+  "kg": 0.254,
+  "kind": "new",
+  "last_errors": [],
+  "listed_title": "BLUETAILS Padded Dog Winter Coat with Built-in Harness | Lake Blue Water-Resistant Jacket with Reflective Trim and D-Ring | Size 2XL, Chest 54-60 cm | For Medium Dogs",
+  "live_on": "2026-12-22",
+  "n": 347,
+  "notes": "Demand: bet. Keepa \"dog jacket\" 3,150/month, median Rs 415; \"dog coat\" 3,500/month, median Rs 331. 2XL of the harness coat already listed in S-XL; listed on Varun's call to list pet clothes above market price (22 Dec, option 1).",
+  "orders": 0,
+  "photo_notes": "Padded harness coat, Lake Blue, 2XL: same photos as the S-XL listings, size chart with the 2XL row from the supplier's table.",
+  "photos": [
+   "/Users/varun/base/harness-amazon/work/1010000567611/main_12.jpg",
+   "/Users/varun/base/harness-amazon/work/101000056761100012/inuse1.jpg",
+   "/Users/varun/base/harness-amazon/work/101000056761100012/inuse2.jpg",
+   "/Users/varun/base/harness-amazon/work/101000056761100052/size_chart.jpg"
+  ],
+  "product_id": "1010000567611",
+  "product_type": "PET_APPAREL",
+  "sku": "101000056761100052",
+  "state": "live",
+  "title": "Medium and Large Dog Winter Warm Cotton Coat Night Reflective Strap Traction Coat fleece-lined Waterproof Jacket",
+  "variant_id": "101000056761100052",
+  "visits": 0,
+  "weight_kg": 0.254
  }
 ]

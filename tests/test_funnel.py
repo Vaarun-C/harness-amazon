@@ -143,3 +143,9 @@ def test_shared_photos_marks_colours_without_their_own():
           {"id": "b", "options": {"Color": "Bear"}, "photos": ["w/2.jpg", "w/1.jpg"]},
           {"id": "c", "options": {"Color": "Striped"}, "photos": ["w/9.jpg", "w/1.jpg"]}]
     assert funnel.shared_photos(vs) == {"a", "b"}
+
+
+def test_shared_photos_ignores_sizes_written_in_any_option():
+    vs = [{"id": "a", "options": {"Color": "S about 45 cm", "Specifications": "Husky"}, "photos": ["1.jpg"]},
+          {"id": "b", "options": {"Color": "M about 55 cm", "Specifications": "Husky"}, "photos": ["1.jpg"]}]
+    assert funnel.shared_photos(vs) == set()
