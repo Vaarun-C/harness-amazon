@@ -1,0 +1,29 @@
+# Selection batch, 22 Dec 2026 (evening): focus kinds from rules/selection.json
+
+Source Nayaglobal, destination amazon_in_eshwar. First batch steered by `selection_plan` (Search Query Performance
+analysis, Aug-Nov 2026).
+
+## Why these kinds
+- Pet winter clothing (BLUETAILS): dog sweater searches 6,805 (Oct) -> 29,746 (Nov); our cart rate 17% vs 13.7%;
+  buyers paid Rs 374-559; 25-42% of orders within 2 days, so our slow delivery is tolerated. Season runs to February.
+- Cat nests and houses (BLUETAILS): cat house 51,565 searches, 558 orders at Rs 725, 38% within 2 days.
+- Car seat gap fillers (BLUEGEARS): 11,040 searches, 329 orders, 3% purchase rate, 12% within 2 days; paid Rs 229.
+
+## Terms (search_check)
+- Kept: "pet sweater" (45, nearly all pet), "cat winter clothes" (50+, pet clothes), "dog winter jacket" (36),
+  "cat nest" (50+, nests, mats and scratch-board nests), "car seat gap filler" (13, all the right kind).
+- Dropped: "dog sweater" and "dog sweater small" (mostly doll clothes), "cat house" and "cat bed" (mixed household
+  items), "pet hoodie" (raincoats and adult hoodies), "cat scratch mat" (sofa covers and rugs).
+
+## Batch 1 result (50 variants)
+Keepa: pet sweater 2,650/month (median Rs 299), cat winter clothes 3,850 (Rs 399), dog winter jacket 2,400 (Rs 374),
+cat nest 3,300 (Rs 985), car seat gap filler 1,300 (Rs 245). No term skipped by selection.json.
+42 survivors, 7 products. Dropped:
+- DaDaGou pet clothes (1010000021609): brand on the photos.
+- "Cat nest" 1010000456650: a cardboard packing box.
+- Car seat gap filler 1010000000231: "Youlian Car Products" (supplier brand) on the photos.
+- Pet sweater 1010000021306: no colour options, variants indistinguishable.
+Left: bee hoodie 1010000021575 (5 sizes, 5 good photos, Rs 1,021) and padded dog vest 1010000567685 (10 colours,
+XS only, one real photo per colour, Rs 961).
+**Price**: every survivor is 2.3-3.4x what shoppers paid on its term (`dearer`): bee hoodie Rs 1,021 vs Rs 299-420
+paid; the gap filler was Rs 747 vs Rs 229. Paused for Varun's call before listing.
