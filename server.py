@@ -174,7 +174,7 @@ def make_family(variant_ids: list[str], parent_variant_id: str, parent_title: st
     ptypes = {r["summaries"][0]["productType"] for r in listings.values()}
     theme = amazon.variation_theme([r["attributes"] for r in listings.values()])
     if len(ptypes) > 1 or not theme:
-        return {"refused": f"children need one product type ({sorted(ptypes)}) and a colour or size that differs"}
+        return {"refused": f"children need one product type ({sorted(ptypes)}) and a colour, size or style that differs"}
     ptype, parent_sku = ptypes.pop(), f"{family[0]['product_id']}-P{family[0]['asp']}"
     attrs = amazon.parent_attributes(listings[parent_variant_id]["attributes"], parent_title, theme)
     for preview in (True, False):
@@ -235,7 +235,7 @@ def family_photo(parent_sku: str) -> str:
             main.parent.mkdir(parents=True, exist_ok=True)
             main.write_bytes(httpx.get(a["main_product_image_locator"][0]["media_location"], timeout=60, follow_redirects=True).content)
         mains.append(str(main))
-        labels.append(" ".join(v for v in ((a.get(k) or [{}])[0].get("value") for k in ("color", "size")) if v))
+        labels.append(" ".join(v for v in ((a.get(k) or [{}])[0].get("value") for k in ("color", "size", "style")) if v))
     out = images.WORK / parent_sku / "family.jpg"
     out.parent.mkdir(parents=True, exist_ok=True)
     return drawn.family_image(mains, labels, out)

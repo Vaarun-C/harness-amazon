@@ -104,3 +104,9 @@ def test_required_reads_the_product_type_schema(monkeypatch):
     assert "identifier" in amazon.required("PILLOW", {})
     assert "safety_sheet" in amazon.required("PILLOW", {"dg": [{"value": "ghs"}]})
     assert asked[0][0].endswith("/productTypes/PILLOW") and asked[0][1]["requirements"] == "LISTING"
+
+
+def test_variation_theme_uses_style_when_colour_is_shared():
+    kids = [{"color": [{"value": "Bronze"}], "style": [{"value": s}]} for s in ("Bee", "Dragon")]
+    assert amazon.variation_theme(kids) == "STYLE"
+    assert amazon.variation_theme([{"color": [{"value": c}]} for c in ("Red", "Blue")]) == "COLOR"

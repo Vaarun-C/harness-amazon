@@ -193,11 +193,12 @@ def skus_for(asins):
 # a parent carries the product's text and images but no offer; what makes one variant itself stays on the children
 CHILD_ONLY = {"purchasable_offer", "fulfillment_availability", "color", "size", "model_number", "part_number",
               "parentage_level", "child_parent_sku_relationship", "variation_theme", "merchant_suggested_asin",
-              "externally_assigned_product_identifier", "list_price", "item_weight"}
+              "externally_assigned_product_identifier", "list_price", "item_weight", "style"}
 
 
 def variation_theme(children):
-    differ = [k for k in ("color", "size") if len({json.dumps(c.get(k, [{}])[0].get("value")) for c in children}) > 1]
+    # style: a design (bookmark shapes) when colour and size are all the same
+    differ = [k for k in ("color", "size", "style") if len({json.dumps(c.get(k, [{}])[0].get("value")) for c in children}) > 1]
     return "/".join(k.upper() for k in differ) or None
 
 
