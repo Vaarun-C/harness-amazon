@@ -31,3 +31,16 @@ Kept: neck warmer, knitted beanie (17), balaclava (21), winter scarf, fleece hat
 Dropped: hot water bag (electric, rechargeable), ear muffs (headphone covers), touch screen gloves and knitted gloves
 (work gloves, door handle covers), waterproof dry bag (hotel laundry bags), woolen socks (sockets), thermal socks,
 boot shaper, ear warmer headband, swimming kickboard (few or wrong kind).
+
+## Result, batch 2 (7 terms, 50 variants; none skipped by Keepa)
+Keepa (monthly units / best rank / median price): neck warmer 42,500 / 11 / Rs 279; knitted beanie 15,350 / 18 / Rs 299;
+balaclava 28,500 / 3 / Rs 249; winter scarf 12,350 / 63 / Rs 360; fleece hat 4,450 / 8 / Rs 399; bucket hat 1,800 / 2,397 / Rs 299;
+shoe storage bag 22,950 / 7 / Rs 249.
+Queued (3): light grey sneaker-print shoe bag, small / medium / large (101000057591700026/27/28), flagged: pack count.
+Dropped, by reason:
+- Brand or label on the product: F&S leather patch (slouchy hats), engraved metal tag (knitted beanies), YUAN-GHUANG
+  (slouchy beanie, also Rs 2,167), CHANGANAI (self-heating patches, not neck warmers).
+- No colour in the options: balaclavas. Wrong kind: "bucket hat" was braided rope.
+- Photos don't show the variant: scarf variants are a neck gaiter and kids' snoods, shared photos are ruffle collars.
+- Shoe bag wine red and khaki: one own photo each.
+Lesson: winter wear sells hugely, but Nayaglobal hats carry supplier labels; plain bags and storage did better.

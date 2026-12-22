@@ -22937,5 +22937,89 @@
   "variant_id": "101000012401600002",
   "visits": 0,
   "weight_kg": 0.009
+ },
+ {
+  "asp": 349,
+  "cancels": 0,
+  "category": "Packaging & Shipping Supplies",
+  "checks": [
+   "Pack count unsure: Nayaglobal sells these by the piece, listed as 1 bag. Competitors often sell 5-10 packs at Rs 249, so one bag at Rs 345-361 may look dear."
+  ],
+  "created": "2026-12-22",
+  "history": [],
+  "kg": 0.02,
+  "kind": "new",
+  "n": 285,
+  "notes": "Keepa \"shoe storage bag\": 20 sellers, about 22,950 sold a month, best rank 7, median price Rs 249; our ASP Rs 345-361 for one bag. Huge demand for travel shoe bags; priced above the field (multi-packs are common), bet on the volume.",
+  "orders": 0,
+  "photo_notes": "Light grey non-woven drawstring shoe bag with white sneaker print, small 27 x 36 cm. Main cut out from the variant's own desk photo (shoes inside as in the photo). The white-background supplier photo shows a ballet-flat print, not this one: not used. Group photos (other colours, Chinese and wholesale promo text) not used. Size from the option text.",
+  "photos": [
+   "/Users/varun/base/harness-amazon/work/101000057591700026/main.jpg",
+   "/Users/varun/base/harness-amazon/work/101000057591700026/inuse1.jpg",
+   "/Users/varun/base/harness-amazon/work/101000057591700026/steps.jpg",
+   "/Users/varun/base/harness-amazon/work/101000057591700026/size.jpg"
+  ],
+  "product_id": "1010000575917",
+  "state": "queued",
+  "title": "In stock non-woven shoe bag storage bag shoe storage drawstring drawstring shoe storage bag dust bag zipper shoe bag",
+  "variant_id": "101000057591700026",
+  "visits": 0,
+  "weight_kg": 0.02
+ },
+ {
+  "asp": 351,
+  "cancels": 0,
+  "category": "Packaging & Shipping Supplies",
+  "checks": [
+   "Pack count unsure: Nayaglobal sells these by the piece, listed as 1 bag. Competitors often sell 5-10 packs at Rs 249, so one bag at Rs 345-361 may look dear."
+  ],
+  "created": "2026-12-22",
+  "history": [],
+  "kg": 0.02,
+  "kind": "new",
+  "n": 286,
+  "notes": "Keepa \"shoe storage bag\": 20 sellers, about 22,950 sold a month, best rank 7, median price Rs 249; our ASP Rs 345-361 for one bag. Huge demand for travel shoe bags; priced above the field (multi-packs are common), bet on the volume.",
+  "orders": 0,
+  "photo_notes": "Light grey non-woven drawstring shoe bag with white sneaker print, medium 32 x 44 cm. Same photos as the small size (101000057591700026); size from the option text.",
+  "photos": [
+   "/Users/varun/base/harness-amazon/work/101000057591700027/main.jpg",
+   "/Users/varun/base/harness-amazon/work/101000057591700027/inuse1.jpg",
+   "/Users/varun/base/harness-amazon/work/101000057591700027/steps.jpg",
+   "/Users/varun/base/harness-amazon/work/101000057591700027/size.jpg"
+  ],
+  "product_id": "1010000575917",
+  "state": "queued",
+  "title": "In stock non-woven shoe bag storage bag shoe storage drawstring drawstring shoe storage bag dust bag zipper shoe bag",
+  "variant_id": "101000057591700027",
+  "visits": 0,
+  "weight_kg": 0.02
+ },
+ {
+  "asp": 361,
+  "cancels": 0,
+  "category": "Packaging & Shipping Supplies",
+  "checks": [
+   "Pack count unsure: Nayaglobal sells these by the piece, listed as 1 bag. Competitors often sell 5-10 packs at Rs 249, so one bag at Rs 345-361 may look dear."
+  ],
+  "created": "2026-12-22",
+  "history": [],
+  "kg": 0.02,
+  "kind": "new",
+  "n": 287,
+  "notes": "Keepa \"shoe storage bag\": 20 sellers, about 22,950 sold a month, best rank 7, median price Rs 249; our ASP Rs 345-361 for one bag. Huge demand for travel shoe bags; priced above the field (multi-packs are common), bet on the volume.",
+  "orders": 0,
+  "photo_notes": "Light grey non-woven drawstring shoe bag with white sneaker print, large 36 x 45 cm. Same photos as the small size (101000057591700026); size from the option text.",
+  "photos": [
+   "/Users/varun/base/harness-amazon/work/101000057591700028/main.jpg",
+   "/Users/varun/base/harness-amazon/work/101000057591700028/inuse1.jpg",
+   "/Users/varun/base/harness-amazon/work/101000057591700028/steps.jpg",
+   "/Users/varun/base/harness-amazon/work/101000057591700028/size.jpg"
+  ],
+  "product_id": "1010000575917",
+  "state": "queued",
+  "title": "In stock non-woven shoe bag storage bag shoe storage drawstring drawstring shoe storage bag dust bag zipper shoe bag",
+  "variant_id": "101000057591700028",
+  "visits": 0,
+  "weight_kg": 0.02
  }
 ]
