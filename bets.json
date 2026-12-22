@@ -103,6 +103,13 @@
     "orders": 0,
     "state": "waiting",
     "visits": 1
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 1
    }
   ],
   "kg": 0.15,
@@ -175,6 +182,13 @@
    {
     "cancels": 0,
     "date": "2026-12-21",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
     "orders": 0,
     "state": "waiting",
     "visits": 0
@@ -379,6 +393,13 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
    }
   ],
   "kg": 0.15,
@@ -517,6 +538,13 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
    }
   ],
   "kg": 0.15,
@@ -589,6 +617,13 @@
    {
     "cancels": 0,
     "date": "2026-12-21",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
     "orders": 0,
     "state": "waiting",
     "visits": 0
@@ -794,6 +829,13 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
    }
   ],
   "kg": 0.15,
@@ -933,6 +975,13 @@
     "orders": 0,
     "state": "waiting",
     "visits": 1
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 1
    }
   ],
   "kg": 0.15,
@@ -1006,6 +1055,13 @@
    {
     "cancels": 0,
     "date": "2026-12-21",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
     "orders": 0,
     "state": "waiting",
     "visits": 0
@@ -1211,6 +1267,13 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
    }
   ],
   "kg": 0.15,
@@ -1284,6 +1347,13 @@
    {
     "cancels": 0,
     "date": "2026-12-21",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
     "orders": 0,
     "state": "waiting",
     "visits": 0
@@ -1489,6 +1559,13 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
    }
   ],
   "kg": 0.15,
@@ -1562,6 +1639,13 @@
    {
     "cancels": 0,
     "date": "2026-12-21",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
     "orders": 0,
     "state": "waiting",
     "visits": 0
@@ -1767,6 +1851,13 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
    }
   ],
   "kg": 0.15,
@@ -1840,6 +1931,13 @@
    {
     "cancels": 0,
     "date": "2026-12-21",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
     "orders": 0,
     "state": "waiting",
     "visits": 0
@@ -2045,6 +2143,13 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
    }
   ],
   "kg": 0.15,
@@ -2118,6 +2223,13 @@
    {
     "cancels": 0,
     "date": "2026-12-21",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
     "orders": 0,
     "state": "waiting",
     "visits": 0
@@ -2323,6 +2435,13 @@
     "orders": 0,
     "state": "waiting",
     "visits": 1
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 1
    }
   ],
   "kg": 0.12,
@@ -2389,6 +2508,13 @@
    {
     "cancels": 0,
     "date": "2026-12-21",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
     "orders": 0,
     "state": "waiting",
     "visits": 0
@@ -2587,6 +2713,13 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
    }
   ],
   "kg": 0.292,
@@ -2632,6 +2765,13 @@
   },
   "created": "2026-12-21",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -2761,6 +2901,13 @@
    {
     "cancels": 0,
     "date": "2026-12-21",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
     "orders": 0,
     "state": "waiting",
     "visits": 0
@@ -2964,6 +3111,13 @@
     "orders": 0,
     "state": "waiting",
     "visits": 1
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 1
    }
   ],
   "kg": 0.6,
@@ -3031,6 +3185,13 @@
    {
     "cancels": 0,
     "date": "2026-12-21",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
     "orders": 0,
     "state": "waiting",
     "visits": 0
@@ -3226,6 +3387,13 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
    }
   ],
   "kg": 0.05,
@@ -3288,6 +3456,13 @@
    {
     "cancels": 0,
     "date": "2026-12-21",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
     "orders": 0,
     "state": "waiting",
     "visits": 0
@@ -3486,6 +3661,13 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
    }
   ],
   "kg": 0.1,
@@ -3549,6 +3731,13 @@
    {
     "cancels": 0,
     "date": "2026-12-21",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
     "orders": 0,
     "state": "waiting",
     "visits": 0
@@ -3743,6 +3932,13 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
    }
   ],
   "kg": 0.02,
@@ -3805,6 +4001,13 @@
    {
     "cancels": 0,
     "date": "2026-12-21",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
     "orders": 0,
     "state": "waiting",
     "visits": 0
@@ -3999,6 +4202,13 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
    }
   ],
   "kg": 0.02,
@@ -4061,6 +4271,13 @@
    {
     "cancels": 0,
     "date": "2026-12-21",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
     "orders": 0,
     "state": "waiting",
     "visits": 0
@@ -4255,6 +4472,13 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
    }
   ],
   "kg": 0.02,
@@ -4320,6 +4544,13 @@
    {
     "cancels": 0,
     "date": "2026-12-21",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
     "orders": 0,
     "state": "waiting",
     "visits": 0
@@ -4518,6 +4749,13 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
    }
   ],
   "kg": 0.12,
@@ -4647,6 +4885,13 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
    }
   ],
   "kg": 0.05,
@@ -4710,6 +4955,13 @@
    {
     "cancels": 0,
     "date": "2026-12-21",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
     "orders": 0,
     "state": "waiting",
     "visits": 0
@@ -4907,6 +5159,13 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
    }
   ],
   "kg": 0.05,
@@ -4972,6 +5231,13 @@
    {
     "cancels": 0,
     "date": "2026-12-21",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
     "orders": 0,
     "state": "waiting",
     "visits": 0
@@ -5169,6 +5435,13 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
    }
   ],
   "kg": 0.05,
@@ -5234,6 +5507,13 @@
    {
     "cancels": 0,
     "date": "2026-12-21",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
     "orders": 0,
     "state": "waiting",
     "visits": 0
@@ -5431,6 +5711,13 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
    }
   ],
   "kg": 0.05,
@@ -5496,6 +5783,13 @@
    {
     "cancels": 0,
     "date": "2026-12-21",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
     "orders": 0,
     "state": "waiting",
     "visits": 0
@@ -5693,6 +5987,13 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
    }
   ],
   "kg": 0.05,
@@ -5758,6 +6059,13 @@
    {
     "cancels": 0,
     "date": "2026-12-21",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
     "orders": 0,
     "state": "waiting",
     "visits": 0
@@ -5954,6 +6262,13 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
    }
   ],
   "kg": 0.019,
@@ -6018,6 +6333,13 @@
    {
     "cancels": 0,
     "date": "2026-12-21",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
     "orders": 0,
     "state": "waiting",
     "visits": 0
@@ -6214,6 +6536,13 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
    }
   ],
   "kg": 0.021,
@@ -6278,6 +6607,13 @@
    {
     "cancels": 0,
     "date": "2026-12-21",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
     "orders": 0,
     "state": "waiting",
     "visits": 0
@@ -6471,6 +6807,13 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
    }
   ],
   "kg": 0.03,
@@ -6530,6 +6873,13 @@
    {
     "cancels": 0,
     "date": "2026-12-21",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
     "orders": 0,
     "state": "waiting",
     "visits": 0
@@ -6724,6 +7074,13 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
    }
   ],
   "kg": 0.03,
@@ -6786,6 +7143,13 @@
    {
     "cancels": 0,
     "date": "2026-12-21",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
     "orders": 0,
     "state": "waiting",
     "visits": 0
@@ -6982,6 +7346,13 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
    }
   ],
   "kg": 0.021,
@@ -7046,6 +7417,13 @@
    {
     "cancels": 0,
     "date": "2026-12-21",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
     "orders": 0,
     "state": "waiting",
     "visits": 0
@@ -7239,6 +7617,13 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
    }
   ],
   "kg": 0.03,
@@ -7301,6 +7686,13 @@
    {
     "cancels": 0,
     "date": "2026-12-21",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
     "orders": 0,
     "state": "waiting",
     "visits": 0
@@ -7497,6 +7889,13 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
    }
   ],
   "kg": 0.021,
@@ -7558,6 +7957,13 @@
    {
     "cancels": 0,
     "date": "2026-12-21",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
     "orders": 0,
     "state": "waiting",
     "visits": 0
@@ -7686,6 +8092,13 @@
    {
     "cancels": 0,
     "date": "2026-12-21",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
     "orders": 0,
     "state": "waiting",
     "visits": 0
@@ -7882,6 +8295,13 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
    }
   ],
   "kg": 0.023,
@@ -7943,6 +8363,13 @@
    {
     "cancels": 0,
     "date": "2026-12-21",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
     "orders": 0,
     "state": "waiting",
     "visits": 0
@@ -8072,6 +8499,13 @@
    {
     "cancels": 0,
     "date": "2026-12-21",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
     "orders": 0,
     "state": "waiting",
     "visits": 0
@@ -8462,6 +8896,13 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
    }
   ],
   "kg": 0.02,
@@ -8588,6 +9029,13 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
    }
   ],
   "kg": 0.016,
@@ -8648,6 +9096,13 @@
    {
     "cancels": 0,
     "date": "2026-12-21",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
     "orders": 0,
     "state": "waiting",
     "visits": 0
@@ -8845,6 +9300,13 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
    }
   ],
   "kg": 0.885,
@@ -8976,6 +9438,13 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
    }
   ],
   "kg": 0.13,
@@ -9035,6 +9504,13 @@
    {
     "cancels": 0,
     "date": "2026-12-21",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
     "orders": 0,
     "state": "waiting",
     "visits": 0
@@ -9229,6 +9705,13 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
    }
   ],
   "kg": 0.206,
@@ -9285,6 +9768,13 @@
    {
     "cancels": 0,
     "date": "2026-12-21",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
     "orders": 0,
     "state": "waiting",
     "visits": 0
@@ -9473,6 +9963,13 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
    }
   ],
   "kg": 0.589,
@@ -9595,6 +10092,13 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
    }
   ],
   "kg": 0.527,
@@ -9651,6 +10155,13 @@
    {
     "cancels": 0,
     "date": "2026-12-21",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
     "orders": 0,
     "state": "waiting",
     "visits": 0
@@ -9845,6 +10356,13 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
    }
   ],
   "kg": 0.512,
@@ -9910,6 +10428,13 @@
    {
     "cancels": 0,
     "date": "2026-12-21",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
     "orders": 0,
     "state": "waiting",
     "visits": 0
@@ -10108,6 +10633,13 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
    }
   ],
   "kg": 0.045,
@@ -10240,6 +10772,13 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
    }
   ],
   "kg": 0.045,
@@ -10303,6 +10842,13 @@
    {
     "cancels": 0,
     "date": "2026-12-21",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
     "orders": 0,
     "state": "waiting",
     "visits": 0
@@ -10504,6 +11050,13 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
    }
   ],
   "kg": 0.05,
@@ -10560,6 +11113,13 @@
    {
     "cancels": 0,
     "date": "2026-12-21",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
     "orders": 0,
     "state": "waiting",
     "visits": 0
@@ -10747,6 +11307,13 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
    }
   ],
   "kg": 0.05,
@@ -10802,6 +11369,13 @@
    {
     "cancels": 0,
     "date": "2026-12-21",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
     "orders": 0,
     "state": "waiting",
     "visits": 0
@@ -10989,6 +11563,13 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
    }
   ],
   "kg": 0.05,
@@ -11044,6 +11625,13 @@
    {
     "cancels": 0,
     "date": "2026-12-21",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
     "orders": 0,
     "state": "waiting",
     "visits": 0
@@ -11231,6 +11819,13 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
    }
   ],
   "kg": 0.05,
@@ -11286,6 +11881,13 @@
    {
     "cancels": 0,
     "date": "2026-12-21",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
     "orders": 0,
     "state": "waiting",
     "visits": 0
@@ -11463,6 +12065,13 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
    }
   ],
   "kg": 0.101,
@@ -11510,6 +12119,13 @@
   },
   "created": "2026-12-21",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -11681,6 +12297,13 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
    }
   ],
   "kg": 0.101,
@@ -11728,6 +12351,13 @@
   },
   "created": "2026-12-21",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -11899,6 +12529,13 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
    }
   ],
   "kg": 0.13,
@@ -11946,6 +12583,13 @@
   },
   "created": "2026-12-21",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -12117,6 +12761,13 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
    }
   ],
   "kg": 0.158,
@@ -12164,6 +12815,13 @@
   },
   "created": "2026-12-21",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -12335,6 +12993,13 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
    }
   ],
   "kg": 0.038,
@@ -12382,6 +13047,13 @@
   },
   "created": "2026-12-21",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -12553,6 +13225,13 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
    }
   ],
   "kg": 0.043,
@@ -12600,6 +13279,13 @@
   },
   "created": "2026-12-21",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -12771,6 +13457,13 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
    }
   ],
   "kg": 0.03,
@@ -12880,6 +13573,13 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
    }
   ],
   "kg": 0.1,
@@ -12925,6 +13625,13 @@
   },
   "created": "2026-12-21",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -13097,6 +13804,13 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
    }
   ],
   "kg": 0.02,
@@ -13145,6 +13859,13 @@
   },
   "created": "2026-12-21",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -13317,6 +14038,13 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
    }
   ],
   "kg": 0.05,
@@ -13363,6 +14091,13 @@
   },
   "created": "2026-12-21",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -13536,6 +14271,13 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
    }
   ],
   "kg": 0.05,
@@ -13585,6 +14327,13 @@
   },
   "created": "2026-12-21",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -13758,6 +14507,13 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
    }
   ],
   "kg": 0.05,
@@ -13807,6 +14563,13 @@
   },
   "created": "2026-12-21",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -13980,6 +14743,13 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
    }
   ],
   "kg": 0.05,
@@ -14029,6 +14799,13 @@
   },
   "created": "2026-12-21",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -14202,6 +14979,13 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
    }
   ],
   "kg": 0.05,
@@ -14251,6 +15035,13 @@
   },
   "created": "2026-12-21",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -14424,6 +15215,13 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
    }
   ],
   "kg": 0.05,
@@ -14473,6 +15271,13 @@
   },
   "created": "2026-12-21",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -14648,6 +15453,13 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
    }
   ],
   "kg": 0.1,
@@ -14682,6 +15494,13 @@
   },
   "created": "2026-12-21",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -14790,6 +15609,13 @@
   },
   "created": "2026-12-21",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -15022,6 +15848,13 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
    }
   ],
   "kg": 0.049,
@@ -15070,6 +15903,13 @@
   },
   "created": "2026-12-21",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -15243,6 +16083,13 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
    }
   ],
   "kg": 0.049,
@@ -15288,6 +16135,13 @@
   },
   "created": "2026-12-21",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -15562,6 +16416,13 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
    }
   ],
   "kg": 0.088,
@@ -15609,6 +16470,13 @@
   },
   "created": "2026-12-22",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -15781,6 +16649,13 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
    }
   ],
   "kg": 0.472,
@@ -15830,6 +16705,13 @@
   },
   "created": "2026-12-22",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -16005,6 +16887,13 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
    }
   ],
   "kg": 0.042,
@@ -16054,6 +16943,13 @@
   },
   "created": "2026-12-22",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -16227,6 +17123,13 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
    }
   ],
   "kg": 0.042,
@@ -16276,6 +17179,13 @@
   },
   "created": "2026-12-22",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -16446,6 +17356,13 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
    }
   ],
   "kg": 0.288,
@@ -16553,6 +17470,13 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
    }
   ],
   "kg": 0.592,
@@ -16598,6 +17522,13 @@
   },
   "created": "2026-12-22",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -16771,6 +17702,13 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
    }
   ],
   "kg": 0.35,
@@ -16820,6 +17758,13 @@
   },
   "created": "2026-12-22",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -16994,6 +17939,13 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
    }
   ],
   "kg": 0.26,
@@ -17043,6 +17995,13 @@
   },
   "created": "2026-12-22",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -17157,6 +18116,13 @@
   },
   "created": "2026-12-22",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -17334,6 +18300,13 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
    }
   ],
   "kg": 0.014,
@@ -17386,6 +18359,13 @@
   },
   "created": "2026-12-22",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -17562,6 +18542,13 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
    }
   ],
   "kg": 0.042,
@@ -17612,6 +18599,13 @@
   },
   "created": "2026-12-22",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -17787,6 +18781,13 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
    }
   ],
   "kg": 0.6,
@@ -17838,6 +18839,13 @@
   },
   "created": "2026-12-22",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -18005,6 +19013,13 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
    }
   ],
   "kg": 0.018,
@@ -18055,6 +19070,13 @@
   },
   "created": "2026-12-22",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -18213,6 +19235,13 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
    }
   ],
   "kg": 0.051,
@@ -18260,6 +19289,13 @@
   },
   "created": "2026-12-22",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -18424,6 +19460,13 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
    }
   ],
   "kg": 0.749,
@@ -18475,6 +19518,13 @@
   },
   "created": "2026-12-22",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -18635,6 +19685,13 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
    }
   ],
   "kg": 0.33,
@@ -18685,6 +19742,13 @@
   },
   "created": "2026-12-22",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -18845,6 +19909,13 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
    }
   ],
   "kg": 0.246,
@@ -18894,6 +19965,13 @@
   },
   "created": "2026-12-22",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -19053,6 +20131,13 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
    }
   ],
   "kg": 0.21,
@@ -19099,6 +20184,13 @@
   },
   "created": "2026-12-22",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -19259,6 +20351,13 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
    }
   ],
   "kg": 0.278,
@@ -19364,6 +20463,13 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
    }
   ],
   "kg": 0.044,
@@ -19412,6 +20518,13 @@
   },
   "created": "2026-12-22",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -19571,6 +20684,13 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
    }
   ],
   "kg": 0.044,
@@ -19619,6 +20739,13 @@
   },
   "created": "2026-12-22",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -19777,6 +20904,13 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
    }
   ],
   "kg": 0.029,
@@ -19825,6 +20959,13 @@
   },
   "created": "2026-12-22",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -19984,6 +21125,13 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
    }
   ],
   "kg": 0.029,
@@ -20033,6 +21181,13 @@
   },
   "created": "2026-12-22",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -20397,6 +21552,13 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
    }
   ],
   "kg": 0.06,
@@ -20448,6 +21610,13 @@
   },
   "created": "2026-12-22",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -20609,6 +21778,13 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
    }
   ],
   "kg": 0.06,
@@ -20660,6 +21836,13 @@
   },
   "created": "2026-12-22",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -20821,6 +22004,13 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
    }
   ],
   "kg": 0.085,
@@ -20872,6 +22062,13 @@
   },
   "created": "2026-12-22",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -21033,6 +22230,13 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
    }
   ],
   "kg": 0.06,
@@ -21081,6 +22285,13 @@
   },
   "created": "2026-12-22",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -21282,6 +22493,13 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
    }
   ],
   "kg": 0.5,
@@ -21334,6 +22552,13 @@
   },
   "created": "2026-12-22",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -21498,6 +22723,13 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
    }
   ],
   "kg": 0.2,
@@ -21552,6 +22784,13 @@
   },
   "created": "2026-12-22",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -21716,6 +22955,13 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
    }
   ],
   "kg": 0.2,
@@ -21770,6 +23016,13 @@
   },
   "created": "2026-12-22",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -21933,6 +23186,13 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
    }
   ],
   "kg": 0.05,
@@ -21975,6 +23235,13 @@
   ],
   "created": "2026-12-22",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -22127,6 +23394,13 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
    }
   ],
   "kg": 0.05,
@@ -22169,6 +23443,13 @@
   ],
   "created": "2026-12-22",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -22321,6 +23602,13 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
    }
   ],
   "kg": 0.05,
@@ -22363,6 +23651,13 @@
   ],
   "created": "2026-12-22",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -22515,6 +23810,13 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
    }
   ],
   "kg": 0.05,
@@ -22557,6 +23859,13 @@
   ],
   "created": "2026-12-22",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -22709,6 +24018,13 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
    }
   ],
   "kg": 0.05,
@@ -22751,6 +24067,13 @@
   ],
   "created": "2026-12-22",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -22903,6 +24226,13 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
    }
   ],
   "kg": 0.05,
@@ -22945,6 +24275,13 @@
   ],
   "created": "2026-12-22",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -23096,6 +24433,13 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
    }
   ],
   "kg": 0.346,
@@ -23147,6 +24491,13 @@
   },
   "created": "2026-12-22",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -23293,6 +24644,13 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
    }
   ],
   "kg": 0.03,
@@ -23341,6 +24699,13 @@
   },
   "created": "2026-12-22",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -23488,6 +24853,13 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
    }
   ],
   "kg": 0.078,
@@ -23538,6 +24910,13 @@
   },
   "created": "2026-12-22",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -23685,6 +25064,13 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
    }
   ],
   "kg": 0.06,
@@ -23735,6 +25121,13 @@
   },
   "created": "2026-12-22",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -23879,6 +25272,13 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
    }
   ],
   "kg": 0.058,
@@ -23927,6 +25327,13 @@
   },
   "created": "2026-12-22",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -24071,6 +25478,13 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
    }
   ],
   "kg": 0.01,
@@ -24118,6 +25532,13 @@
   },
   "created": "2026-12-22",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -24214,6 +25635,13 @@
   },
   "created": "2026-12-22",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -24359,6 +25787,13 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
    }
   ],
   "kg": 0.145,
@@ -24406,6 +25841,13 @@
   },
   "created": "2026-12-22",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -24550,6 +25992,13 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
    }
   ],
   "kg": 0.027,
@@ -24600,6 +26049,13 @@
   },
   "created": "2026-12-22",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -24747,6 +26203,13 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
    }
   ],
   "kg": 0.115,
@@ -24795,6 +26258,13 @@
   },
   "created": "2026-12-22",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -24942,6 +26412,13 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
    }
   ],
   "kg": 0.05,
@@ -24993,6 +26470,13 @@
   },
   "created": "2026-12-22",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -25140,6 +26624,13 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
    }
   ],
   "kg": 0.05,
@@ -25191,6 +26682,13 @@
   },
   "created": "2026-12-22",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -25338,6 +26836,13 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
    }
   ],
   "kg": 0.05,
@@ -25437,6 +26942,13 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
    }
   ],
   "kg": 0.05,
@@ -25488,6 +27000,13 @@
   },
   "created": "2026-12-22",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -25638,6 +27157,13 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
    }
   ],
   "kg": 0.056,
@@ -25692,6 +27218,13 @@
   },
   "created": "2026-12-22",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -25842,6 +27375,13 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
    }
   ],
   "kg": 0.056,
@@ -25895,6 +27435,13 @@
   },
   "created": "2026-12-22",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -26040,6 +27587,13 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
    }
   ],
   "kg": 0.1,
@@ -26088,6 +27642,13 @@
   },
   "created": "2026-12-22",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -26234,6 +27795,13 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
    }
   ],
   "kg": 0.05,
@@ -26330,6 +27898,13 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
    }
   ],
   "kg": 0.05,
@@ -26376,6 +27951,13 @@
   },
   "created": "2026-12-22",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -26520,6 +28102,13 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
    }
   ],
   "kg": 0.085,
@@ -26568,6 +28157,13 @@
   },
   "created": "2026-12-22",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -26714,6 +28310,13 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
    }
   ],
   "kg": 0.085,
@@ -26812,6 +28415,13 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
    }
   ],
   "kg": 0.085,
@@ -26861,6 +28471,13 @@
   },
   "created": "2026-12-22",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -27010,6 +28627,13 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
    }
   ],
   "kg": 0.3,
@@ -27061,6 +28685,13 @@
   },
   "created": "2026-12-22",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -27208,6 +28839,13 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
    }
   ],
   "kg": 0.064,
@@ -27257,6 +28895,13 @@
   },
   "created": "2026-12-22",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -27402,6 +29047,13 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
    }
   ],
   "kg": 0.064,
@@ -27451,6 +29103,13 @@
   },
   "created": "2026-12-22",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -27596,6 +29255,13 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
    }
   ],
   "kg": 0.227,
@@ -27643,6 +29309,13 @@
   },
   "created": "2026-12-22",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -27788,6 +29461,13 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
    }
   ],
   "kg": 0.05,
@@ -27837,6 +29517,13 @@
   },
   "created": "2026-12-22",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -27983,6 +29670,13 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
    }
   ],
   "kg": 0.11,
@@ -28033,6 +29727,13 @@
   },
   "created": "2026-12-22",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -28179,6 +29880,13 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
    }
   ],
   "kg": 0.09,
@@ -28229,6 +29937,13 @@
   },
   "created": "2026-12-22",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -28375,6 +30090,13 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
    }
   ],
   "kg": 0.146,
@@ -28425,6 +30147,13 @@
   },
   "created": "2026-12-22",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -28571,6 +30300,13 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
    }
   ],
   "kg": 0.146,
@@ -28621,6 +30357,13 @@
   },
   "created": "2026-12-22",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -28766,6 +30509,13 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
    }
   ],
   "kg": 0.05,
@@ -28813,6 +30563,13 @@
   },
   "created": "2026-12-22",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -28957,6 +30714,13 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
    }
   ],
   "kg": 0.05,
@@ -29052,6 +30816,13 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
    }
   ],
   "kg": 0.05,
@@ -29099,6 +30870,13 @@
   },
   "created": "2026-12-22",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -29245,6 +31023,13 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
    }
   ],
   "kg": 0.025,
@@ -29290,6 +31075,13 @@
   ],
   "created": "2026-12-22",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -29437,6 +31229,13 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
    }
   ],
   "kg": 0.025,
@@ -29488,6 +31287,13 @@
   },
   "created": "2026-12-22",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -29634,6 +31440,13 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
    }
   ],
   "kg": 0.05,
@@ -29682,6 +31495,13 @@
   },
   "created": "2026-12-22",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -29829,6 +31649,13 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
    }
   ],
   "kg": 0.05,
@@ -29880,6 +31707,13 @@
   },
   "created": "2026-12-22",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -30028,6 +31862,13 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
    }
   ],
   "kg": 0.05,
@@ -30079,6 +31920,13 @@
   },
   "created": "2026-12-22",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -30226,6 +32074,13 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
    }
   ],
   "kg": 0.05,
@@ -30277,6 +32132,13 @@
   },
   "created": "2026-12-22",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -30402,6 +32264,13 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
    }
   ],
   "kg": 0.009,
@@ -30456,6 +32325,13 @@
   },
   "created": "2026-12-22",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -30548,6 +32424,13 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
    }
   ],
   "kg": 0.02,
@@ -30600,6 +32483,13 @@
   },
   "created": "2026-12-22",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -30674,6 +32564,13 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
    }
   ],
   "kg": 0.16,
@@ -30717,6 +32614,13 @@
   ],
   "created": "2026-12-22",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -30786,6 +32690,13 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
    }
   ],
   "kg": 0.16,
@@ -30829,6 +32740,13 @@
   ],
   "created": "2026-12-22",
   "history": [
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
+   },
    {
     "cancels": 0,
     "date": "2026-12-22",
@@ -30898,6 +32816,13 @@
     "orders": 0,
     "state": "waiting",
     "visits": 0
+   },
+   {
+    "cancels": 0,
+    "date": "2026-12-22",
+    "orders": 0,
+    "state": "waiting",
+    "visits": 0
    }
   ],
   "kg": 0.16,
@@ -30928,5 +32853,390 @@
   "variant_id": "101000002157500005",
   "visits": 0,
   "weight_kg": 0.107
+ },
+ {
+  "asp": 1360,
+  "brand": "BLUETAILS",
+  "cancels": 0,
+  "category": "Pet Supplies",
+  "checks": [
+   "Price doubt: ASP well above the Rs 330-420 shoppers pay for dog hoodies and coats (dearer check)",
+   "Weights estimated by size (80-200 g): supplier weight is a 50 g placeholder"
+  ],
+  "created": "2026-12-22",
+  "history": [],
+  "kg": 0.304,
+  "kind": "new",
+  "last_errors": [],
+  "listed_title": "BLUETAILS Frog Hoodie for Dogs and Cats | Green Fleece Pet Sweatshirt with Embroidered Eyes Hood | Size XS, Chest 32 cm | Winter Clothes for Small and Medium Dogs",
+  "live_on": "2026-12-22",
+  "n": 293,
+  "notes": "Demand: bet. Keepa \"dog hoodie\" 20 sellers, 2,100/month, best rank 14, median Rs 384; \"dog coat\" 3,500/month, median Rs 331. Focus kind (pet winter clothing): dog sweater 29,746 searches in Nov, cat winter clothes 113 orders at Rs 420, 31% within 2 days. Our ASP is about 3x what shoppers paid: listed on Varun's call (22 Dec, option 1), flagged.",
+  "orders": 0,
+  "photo_notes": "Frog hoodie, green. Main: supplier white photo padded. In-use: real photo cropped to drop a caption and icon. Features: crops of a real photo (eyes, drawstring, fleece; fleece per supplier's 抓绒面料). Size chart from the supplier's table (斤 converted to kg). Yellow and pink photos not used.",
+  "photos": [
+   "/Users/varun/base/harness-amazon/work/1010000021470/main_green.jpg",
+   "/Users/varun/base/harness-amazon/work/101000002147000001/inuse1.jpg",
+   "/Users/varun/base/harness-amazon/work/101000002147000001/features.jpg",
+   "/Users/varun/base/harness-amazon/work/101000002147000001/size_chart.jpg"
+  ],
+  "product_id": "1010000021470",
+  "product_type": "PET_APPAREL",
+  "sku": "101000002147000001",
+  "state": "live",
+  "title": "Pet clothes cartoon frog shaper hooded sweater dog cat autumn and winter warm factory wholesale",
+  "variant_id": "101000002147000001",
+  "visits": 0,
+  "weight_kg": 0.05
+ },
+ {
+  "asp": 1360,
+  "brand": "BLUETAILS",
+  "cancels": 0,
+  "category": "Pet Supplies",
+  "checks": [
+   "Price doubt: ASP well above the Rs 330-420 shoppers pay for dog hoodies and coats (dearer check)",
+   "Weights estimated by size (80-200 g): supplier weight is a 50 g placeholder"
+  ],
+  "created": "2026-12-22",
+  "history": [],
+  "kg": 0.304,
+  "kind": "new",
+  "last_errors": [],
+  "listed_title": "BLUETAILS Frog Hoodie for Dogs and Cats | Green Fleece Pet Sweatshirt with Embroidered Eyes Hood | Size S, Chest 37 cm | Winter Clothes for Small and Medium Dogs",
+  "live_on": "2026-12-22",
+  "n": 294,
+  "notes": "Demand: bet. Keepa \"dog hoodie\" 20 sellers, 2,100/month, best rank 14, median Rs 384; \"dog coat\" 3,500/month, median Rs 331. Focus kind (pet winter clothing): dog sweater 29,746 searches in Nov, cat winter clothes 113 orders at Rs 420, 31% within 2 days. Our ASP is about 3x what shoppers paid: listed on Varun's call (22 Dec, option 1), flagged.",
+  "orders": 0,
+  "photo_notes": "Frog hoodie, green. Main: supplier white photo padded. In-use: real photo cropped to drop a caption and icon. Features: crops of a real photo (eyes, drawstring, fleece; fleece per supplier's 抓绒面料). Size chart from the supplier's table (斤 converted to kg). Yellow and pink photos not used.",
+  "photos": [
+   "/Users/varun/base/harness-amazon/work/1010000021470/main_green.jpg",
+   "/Users/varun/base/harness-amazon/work/101000002147000001/inuse1.jpg",
+   "/Users/varun/base/harness-amazon/work/101000002147000001/features.jpg",
+   "/Users/varun/base/harness-amazon/work/101000002147000001/size_chart.jpg"
+  ],
+  "product_id": "1010000021470",
+  "product_type": "PET_APPAREL",
+  "sku": "101000002147000002",
+  "state": "live",
+  "title": "Pet clothes cartoon frog shaper hooded sweater dog cat autumn and winter warm factory wholesale",
+  "variant_id": "101000002147000002",
+  "visits": 0,
+  "weight_kg": 0.06
+ },
+ {
+  "asp": 1360,
+  "brand": "BLUETAILS",
+  "cancels": 0,
+  "category": "Pet Supplies",
+  "checks": [
+   "Price doubt: ASP well above the Rs 330-420 shoppers pay for dog hoodies and coats (dearer check)",
+   "Weights estimated by size (80-200 g): supplier weight is a 50 g placeholder"
+  ],
+  "created": "2026-12-22",
+  "history": [],
+  "kg": 0.304,
+  "kind": "new",
+  "last_errors": [],
+  "listed_title": "BLUETAILS Frog Hoodie for Dogs and Cats | Green Fleece Pet Sweatshirt with Embroidered Eyes Hood | Size M, Chest 42 cm | Winter Clothes for Small and Medium Dogs",
+  "live_on": "2026-12-22",
+  "n": 295,
+  "notes": "Demand: bet. Keepa \"dog hoodie\" 20 sellers, 2,100/month, best rank 14, median Rs 384; \"dog coat\" 3,500/month, median Rs 331. Focus kind (pet winter clothing): dog sweater 29,746 searches in Nov, cat winter clothes 113 orders at Rs 420, 31% within 2 days. Our ASP is about 3x what shoppers paid: listed on Varun's call (22 Dec, option 1), flagged.",
+  "orders": 0,
+  "photo_notes": "Frog hoodie, green. Main: supplier white photo padded. In-use: real photo cropped to drop a caption and icon. Features: crops of a real photo (eyes, drawstring, fleece; fleece per supplier's 抓绒面料). Size chart from the supplier's table (斤 converted to kg). Yellow and pink photos not used.",
+  "photos": [
+   "/Users/varun/base/harness-amazon/work/1010000021470/main_green.jpg",
+   "/Users/varun/base/harness-amazon/work/101000002147000001/inuse1.jpg",
+   "/Users/varun/base/harness-amazon/work/101000002147000001/features.jpg",
+   "/Users/varun/base/harness-amazon/work/101000002147000001/size_chart.jpg"
+  ],
+  "product_id": "1010000021470",
+  "product_type": "PET_APPAREL",
+  "sku": "101000002147000003",
+  "state": "live",
+  "title": "Pet clothes cartoon frog shaper hooded sweater dog cat autumn and winter warm factory wholesale",
+  "variant_id": "101000002147000003",
+  "visits": 0,
+  "weight_kg": 0.07
+ },
+ {
+  "asp": 1360,
+  "brand": "BLUETAILS",
+  "cancels": 0,
+  "category": "Pet Supplies",
+  "checks": [
+   "Price doubt: ASP well above the Rs 330-420 shoppers pay for dog hoodies and coats (dearer check)",
+   "Weights estimated by size (80-200 g): supplier weight is a 50 g placeholder"
+  ],
+  "created": "2026-12-22",
+  "history": [],
+  "kg": 0.304,
+  "kind": "new",
+  "last_errors": [],
+  "listed_title": "BLUETAILS Frog Hoodie for Dogs and Cats | Green Fleece Pet Sweatshirt with Embroidered Eyes Hood | Size L, Chest 47 cm | Winter Clothes for Small and Medium Dogs",
+  "live_on": "2026-12-22",
+  "n": 296,
+  "notes": "Demand: bet. Keepa \"dog hoodie\" 20 sellers, 2,100/month, best rank 14, median Rs 384; \"dog coat\" 3,500/month, median Rs 331. Focus kind (pet winter clothing): dog sweater 29,746 searches in Nov, cat winter clothes 113 orders at Rs 420, 31% within 2 days. Our ASP is about 3x what shoppers paid: listed on Varun's call (22 Dec, option 1), flagged.",
+  "orders": 0,
+  "photo_notes": "Frog hoodie, green. Main: supplier white photo padded. In-use: real photo cropped to drop a caption and icon. Features: crops of a real photo (eyes, drawstring, fleece; fleece per supplier's 抓绒面料). Size chart from the supplier's table (斤 converted to kg). Yellow and pink photos not used.",
+  "photos": [
+   "/Users/varun/base/harness-amazon/work/1010000021470/main_green.jpg",
+   "/Users/varun/base/harness-amazon/work/101000002147000001/inuse1.jpg",
+   "/Users/varun/base/harness-amazon/work/101000002147000001/features.jpg",
+   "/Users/varun/base/harness-amazon/work/101000002147000001/size_chart.jpg"
+  ],
+  "product_id": "1010000021470",
+  "product_type": "PET_APPAREL",
+  "sku": "101000002147000004",
+  "state": "live",
+  "title": "Pet clothes cartoon frog shaper hooded sweater dog cat autumn and winter warm factory wholesale",
+  "variant_id": "101000002147000004",
+  "visits": 0,
+  "weight_kg": 0.085
+ },
+ {
+  "asp": 1360,
+  "brand": "BLUETAILS",
+  "cancels": 0,
+  "category": "Pet Supplies",
+  "checks": [
+   "Price doubt: ASP well above the Rs 330-420 shoppers pay for dog hoodies and coats (dearer check)",
+   "Weights estimated by size (80-200 g): supplier weight is a 50 g placeholder"
+  ],
+  "created": "2026-12-22",
+  "history": [],
+  "kg": 0.304,
+  "kind": "new",
+  "last_errors": [],
+  "listed_title": "BLUETAILS Frog Hoodie for Dogs and Cats | Green Fleece Pet Sweatshirt with Embroidered Eyes Hood | Size XL, Chest 52 cm | Winter Clothes for Small and Medium Dogs",
+  "live_on": "2026-12-22",
+  "n": 297,
+  "notes": "Demand: bet. Keepa \"dog hoodie\" 20 sellers, 2,100/month, best rank 14, median Rs 384; \"dog coat\" 3,500/month, median Rs 331. Focus kind (pet winter clothing): dog sweater 29,746 searches in Nov, cat winter clothes 113 orders at Rs 420, 31% within 2 days. Our ASP is about 3x what shoppers paid: listed on Varun's call (22 Dec, option 1), flagged.",
+  "orders": 0,
+  "photo_notes": "Frog hoodie, green. Main: supplier white photo padded. In-use: real photo cropped to drop a caption and icon. Features: crops of a real photo (eyes, drawstring, fleece; fleece per supplier's 抓绒面料). Size chart from the supplier's table (斤 converted to kg). Yellow and pink photos not used.",
+  "photos": [
+   "/Users/varun/base/harness-amazon/work/1010000021470/main_green.jpg",
+   "/Users/varun/base/harness-amazon/work/101000002147000001/inuse1.jpg",
+   "/Users/varun/base/harness-amazon/work/101000002147000001/features.jpg",
+   "/Users/varun/base/harness-amazon/work/101000002147000001/size_chart.jpg"
+  ],
+  "product_id": "1010000021470",
+  "product_type": "PET_APPAREL",
+  "sku": "101000002147000005",
+  "state": "live",
+  "title": "Pet clothes cartoon frog shaper hooded sweater dog cat autumn and winter warm factory wholesale",
+  "variant_id": "101000002147000005",
+  "visits": 0,
+  "weight_kg": 0.095
+ },
+ {
+  "asp": 1360,
+  "brand": "BLUETAILS",
+  "cancels": 0,
+  "category": "Pet Supplies",
+  "checks": [
+   "Price doubt: ASP well above the Rs 330-420 shoppers pay for dog hoodies and coats (dearer check)",
+   "Weights estimated by size (80-200 g): supplier weight is a 50 g placeholder"
+  ],
+  "created": "2026-12-22",
+  "history": [],
+  "kg": 0.304,
+  "kind": "new",
+  "last_errors": [],
+  "listed_title": "BLUETAILS Frog Hoodie for Dogs and Cats | Green Fleece Pet Sweatshirt with Embroidered Eyes Hood | Size XXL, Chest 58 cm | Winter Clothes for Small and Medium Dogs",
+  "live_on": "2026-12-22",
+  "n": 298,
+  "notes": "Demand: bet. Keepa \"dog hoodie\" 20 sellers, 2,100/month, best rank 14, median Rs 384; \"dog coat\" 3,500/month, median Rs 331. Focus kind (pet winter clothing): dog sweater 29,746 searches in Nov, cat winter clothes 113 orders at Rs 420, 31% within 2 days. Our ASP is about 3x what shoppers paid: listed on Varun's call (22 Dec, option 1), flagged.",
+  "orders": 0,
+  "photo_notes": "Frog hoodie, green. Main: supplier white photo padded. In-use: real photo cropped to drop a caption and icon. Features: crops of a real photo (eyes, drawstring, fleece; fleece per supplier's 抓绒面料). Size chart from the supplier's table (斤 converted to kg). Yellow and pink photos not used.",
+  "photos": [
+   "/Users/varun/base/harness-amazon/work/1010000021470/main_green.jpg",
+   "/Users/varun/base/harness-amazon/work/101000002147000001/inuse1.jpg",
+   "/Users/varun/base/harness-amazon/work/101000002147000001/features.jpg",
+   "/Users/varun/base/harness-amazon/work/101000002147000001/size_chart.jpg"
+  ],
+  "product_id": "1010000021470",
+  "product_type": "PET_APPAREL",
+  "sku": "101000002147000006",
+  "state": "live",
+  "title": "Pet clothes cartoon frog shaper hooded sweater dog cat autumn and winter warm factory wholesale",
+  "variant_id": "101000002147000006",
+  "visits": 0,
+  "weight_kg": 0.11
+ },
+ {
+  "asp": 1360,
+  "brand": "BLUETAILS",
+  "cancels": 0,
+  "category": "Pet Supplies",
+  "checks": [
+   "Price doubt: ASP well above the Rs 330-420 shoppers pay for dog hoodies and coats (dearer check)",
+   "Weights estimated by size (80-200 g): supplier weight is a 50 g placeholder"
+  ],
+  "created": "2026-12-22",
+  "history": [],
+  "kg": 0.304,
+  "kind": "new",
+  "last_errors": [],
+  "listed_title": "BLUETAILS Frog Hoodie for Dogs and Cats | Pink Fleece Pet Sweatshirt with Embroidered Eyes Hood | Size S, Chest 37 cm | Winter Clothes for Small and Medium Dogs",
+  "live_on": "2026-12-22",
+  "n": 299,
+  "notes": "Demand: bet. Keepa \"dog hoodie\" 20 sellers, 2,100/month, best rank 14, median Rs 384; \"dog coat\" 3,500/month, median Rs 331. Focus kind (pet winter clothing): dog sweater 29,746 searches in Nov, cat winter clothes 113 orders at Rs 420, 31% within 2 days. Our ASP is about 3x what shoppers paid: listed on Varun's call (22 Dec, option 1), flagged.",
+  "orders": 0,
+  "photo_notes": "Frog hoodie, pink. Main: the supplier's pink photo padded; features cropped from it. In-use photo shows the green one, labelled 'Shown in Green' (R97). Size chart from the supplier's table (S-XXL; 斤 converted to kg).",
+  "photos": [
+   "/Users/varun/base/harness-amazon/work/1010000021470/main_pink.jpg",
+   "/Users/varun/base/harness-amazon/work/101000002147000020/inuse1.jpg",
+   "/Users/varun/base/harness-amazon/work/101000002147000020/features.jpg",
+   "/Users/varun/base/harness-amazon/work/101000002147000020/size_chart.jpg"
+  ],
+  "product_id": "1010000021470",
+  "product_type": "PET_APPAREL",
+  "sku": "101000002147000020",
+  "state": "live",
+  "title": "Pet clothes cartoon frog shaper hooded sweater dog cat autumn and winter warm factory wholesale",
+  "variant_id": "101000002147000020",
+  "visits": 0,
+  "weight_kg": 0.06
+ },
+ {
+  "asp": 1360,
+  "brand": "BLUETAILS",
+  "cancels": 0,
+  "category": "Pet Supplies",
+  "checks": [
+   "Price doubt: ASP well above the Rs 330-420 shoppers pay for dog hoodies and coats (dearer check)",
+   "Weights estimated by size (80-200 g): supplier weight is a 50 g placeholder"
+  ],
+  "created": "2026-12-22",
+  "history": [],
+  "kg": 0.304,
+  "kind": "new",
+  "last_errors": [],
+  "listed_title": "BLUETAILS Frog Hoodie for Dogs and Cats | Pink Fleece Pet Sweatshirt with Embroidered Eyes Hood | Size M, Chest 42 cm | Winter Clothes for Small and Medium Dogs",
+  "live_on": "2026-12-22",
+  "n": 300,
+  "notes": "Demand: bet. Keepa \"dog hoodie\" 20 sellers, 2,100/month, best rank 14, median Rs 384; \"dog coat\" 3,500/month, median Rs 331. Focus kind (pet winter clothing): dog sweater 29,746 searches in Nov, cat winter clothes 113 orders at Rs 420, 31% within 2 days. Our ASP is about 3x what shoppers paid: listed on Varun's call (22 Dec, option 1), flagged.",
+  "orders": 0,
+  "photo_notes": "Frog hoodie, pink. Main: the supplier's pink photo padded; features cropped from it. In-use photo shows the green one, labelled 'Shown in Green' (R97). Size chart from the supplier's table (S-XXL; 斤 converted to kg).",
+  "photos": [
+   "/Users/varun/base/harness-amazon/work/1010000021470/main_pink.jpg",
+   "/Users/varun/base/harness-amazon/work/101000002147000020/inuse1.jpg",
+   "/Users/varun/base/harness-amazon/work/101000002147000020/features.jpg",
+   "/Users/varun/base/harness-amazon/work/101000002147000020/size_chart.jpg"
+  ],
+  "product_id": "1010000021470",
+  "product_type": "PET_APPAREL",
+  "sku": "101000002147000021",
+  "state": "live",
+  "title": "Pet clothes cartoon frog shaper hooded sweater dog cat autumn and winter warm factory wholesale",
+  "variant_id": "101000002147000021",
+  "visits": 0,
+  "weight_kg": 0.07
+ },
+ {
+  "asp": 1360,
+  "brand": "BLUETAILS",
+  "cancels": 0,
+  "category": "Pet Supplies",
+  "checks": [
+   "Price doubt: ASP well above the Rs 330-420 shoppers pay for dog hoodies and coats (dearer check)",
+   "Weights estimated by size (80-200 g): supplier weight is a 50 g placeholder"
+  ],
+  "created": "2026-12-22",
+  "history": [],
+  "kg": 0.304,
+  "kind": "new",
+  "last_errors": [],
+  "listed_title": "BLUETAILS Frog Hoodie for Dogs and Cats | Pink Fleece Pet Sweatshirt with Embroidered Eyes Hood | Size L, Chest 47 cm | Winter Clothes for Small and Medium Dogs",
+  "live_on": "2026-12-22",
+  "n": 301,
+  "notes": "Demand: bet. Keepa \"dog hoodie\" 20 sellers, 2,100/month, best rank 14, median Rs 384; \"dog coat\" 3,500/month, median Rs 331. Focus kind (pet winter clothing): dog sweater 29,746 searches in Nov, cat winter clothes 113 orders at Rs 420, 31% within 2 days. Our ASP is about 3x what shoppers paid: listed on Varun's call (22 Dec, option 1), flagged.",
+  "orders": 0,
+  "photo_notes": "Frog hoodie, pink. Main: the supplier's pink photo padded; features cropped from it. In-use photo shows the green one, labelled 'Shown in Green' (R97). Size chart from the supplier's table (S-XXL; 斤 converted to kg).",
+  "photos": [
+   "/Users/varun/base/harness-amazon/work/1010000021470/main_pink.jpg",
+   "/Users/varun/base/harness-amazon/work/101000002147000020/inuse1.jpg",
+   "/Users/varun/base/harness-amazon/work/101000002147000020/features.jpg",
+   "/Users/varun/base/harness-amazon/work/101000002147000020/size_chart.jpg"
+  ],
+  "product_id": "1010000021470",
+  "product_type": "PET_APPAREL",
+  "sku": "101000002147000022",
+  "state": "live",
+  "title": "Pet clothes cartoon frog shaper hooded sweater dog cat autumn and winter warm factory wholesale",
+  "variant_id": "101000002147000022",
+  "visits": 0,
+  "weight_kg": 0.085
+ },
+ {
+  "asp": 1360,
+  "brand": "BLUETAILS",
+  "cancels": 0,
+  "category": "Pet Supplies",
+  "checks": [
+   "Price doubt: ASP well above the Rs 330-420 shoppers pay for dog hoodies and coats (dearer check)",
+   "Weights estimated by size (80-200 g): supplier weight is a 50 g placeholder"
+  ],
+  "created": "2026-12-22",
+  "history": [],
+  "kg": 0.304,
+  "kind": "new",
+  "last_errors": [],
+  "listed_title": "BLUETAILS Frog Hoodie for Dogs and Cats | Pink Fleece Pet Sweatshirt with Embroidered Eyes Hood | Size XL, Chest 52 cm | Winter Clothes for Small and Medium Dogs",
+  "live_on": "2026-12-22",
+  "n": 302,
+  "notes": "Demand: bet. Keepa \"dog hoodie\" 20 sellers, 2,100/month, best rank 14, median Rs 384; \"dog coat\" 3,500/month, median Rs 331. Focus kind (pet winter clothing): dog sweater 29,746 searches in Nov, cat winter clothes 113 orders at Rs 420, 31% within 2 days. Our ASP is about 3x what shoppers paid: listed on Varun's call (22 Dec, option 1), flagged.",
+  "orders": 0,
+  "photo_notes": "Frog hoodie, pink. Main: the supplier's pink photo padded; features cropped from it. In-use photo shows the green one, labelled 'Shown in Green' (R97). Size chart from the supplier's table (S-XXL; 斤 converted to kg).",
+  "photos": [
+   "/Users/varun/base/harness-amazon/work/1010000021470/main_pink.jpg",
+   "/Users/varun/base/harness-amazon/work/101000002147000020/inuse1.jpg",
+   "/Users/varun/base/harness-amazon/work/101000002147000020/features.jpg",
+   "/Users/varun/base/harness-amazon/work/101000002147000020/size_chart.jpg"
+  ],
+  "product_id": "1010000021470",
+  "product_type": "PET_APPAREL",
+  "sku": "101000002147000023",
+  "state": "live",
+  "title": "Pet clothes cartoon frog shaper hooded sweater dog cat autumn and winter warm factory wholesale",
+  "variant_id": "101000002147000023",
+  "visits": 0,
+  "weight_kg": 0.095
+ },
+ {
+  "asp": 1360,
+  "brand": "BLUETAILS",
+  "cancels": 0,
+  "category": "Pet Supplies",
+  "checks": [
+   "Price doubt: ASP well above the Rs 330-420 shoppers pay for dog hoodies and coats (dearer check)",
+   "Weights estimated by size (80-200 g): supplier weight is a 50 g placeholder"
+  ],
+  "created": "2026-12-22",
+  "history": [],
+  "kg": 0.304,
+  "kind": "new",
+  "last_errors": [],
+  "listed_title": "BLUETAILS Frog Hoodie for Dogs and Cats | Pink Fleece Pet Sweatshirt with Embroidered Eyes Hood | Size XXL, Chest 58 cm | Winter Clothes for Small and Medium Dogs",
+  "live_on": "2026-12-22",
+  "n": 303,
+  "notes": "Demand: bet. Keepa \"dog hoodie\" 20 sellers, 2,100/month, best rank 14, median Rs 384; \"dog coat\" 3,500/month, median Rs 331. Focus kind (pet winter clothing): dog sweater 29,746 searches in Nov, cat winter clothes 113 orders at Rs 420, 31% within 2 days. Our ASP is about 3x what shoppers paid: listed on Varun's call (22 Dec, option 1), flagged.",
+  "orders": 0,
+  "photo_notes": "Frog hoodie, pink. Main: the supplier's pink photo padded; features cropped from it. In-use photo shows the green one, labelled 'Shown in Green' (R97). Size chart from the supplier's table (S-XXL; 斤 converted to kg).",
+  "photos": [
+   "/Users/varun/base/harness-amazon/work/1010000021470/main_pink.jpg",
+   "/Users/varun/base/harness-amazon/work/101000002147000020/inuse1.jpg",
+   "/Users/varun/base/harness-amazon/work/101000002147000020/features.jpg",
+   "/Users/varun/base/harness-amazon/work/101000002147000020/size_chart.jpg"
+  ],
+  "product_id": "1010000021470",
+  "product_type": "PET_APPAREL",
+  "sku": "101000002147000024",
+  "state": "live",
+  "title": "Pet clothes cartoon frog shaper hooded sweater dog cat autumn and winter warm factory wholesale",
+  "variant_id": "101000002147000024",
+  "visits": 0,
+  "weight_kg": 0.11
  }
 ]

@@ -94,6 +94,9 @@
     "2026-12-22 pet winter batch 1: 1 product of 7 survived. Pet clothes often carry the supplier's brand on photos (now dropped automatically) or have only group shots of all colours (one real photo per colour: drop).",
     "Products sold in sizes give one bet per size with the same photos: prefer them when the photos show the single design sold.",
     "Nayaglobal search: 'dog sweater' finds mostly doll clothes (use 'pet sweater'); 'cat house', 'cat bed', 'pet hoodie', 'cat scratch mat' find mixed household items.",
-    "Our formula prices pet clothes at Rs 900-1,050 against Rs 299-560 paid; listed anyway and flagged (Varun, 22 Dec)."
+    "Our formula prices pet clothes at Rs 900-1,050 against Rs 299-560 paid; listed anyway and flagged (Varun, 22 Dec).",
+    "2026-12-22 pet winter batch 2: frog hoodie listed in 11 sizes (green, pink). Dropped: MAIZAI vest (brand on photos), 'sunnyday come' quilted vest (text label printed on the product), SUNEAST cat brush (logo the OCR missed: always look), jute cat scratching boards (61x40x9 cm, 4.4 kg by volume: now dropped automatically), fleece coat (S and M only, no size table).",
+    "Pet clothes need a size chart image: size_chart_photo draws one from the supplier's table, usually one of the description images (尺码表; 1 jin = 0.5 kg).",
+    "List many sizes with one script calling server.list_bet from a template, not one tool call per size."
   ]
 }

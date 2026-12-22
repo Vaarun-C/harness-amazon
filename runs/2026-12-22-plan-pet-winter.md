@@ -38,3 +38,12 @@ paid; the gap filler was Rs 747 vs Rs 229. Paused for Varun's call before listin
   item_dimensions ({length, width, height} in centimeters) without errors.
 - "pet sweater" did not match the focus terms (focus matches by substring of the term); add "sweater" to the focus if
   wanted.
+
+## Batch 2: dog hoodie, dog coat, pet winter vest, cat scratching board (50 variants)
+Keepa: dog hoodie 2,100/month (Rs 384), dog coat 3,500 (Rs 331), pet winter vest 1,350 (Rs 319), cat scratching board
+3,950 (Rs 300). Listed: frog hoodie 1010000021470, bets 293-303 (green XS-XXL, pink S-XXL), Rs 1,360; size chart drawn
+from the supplier's table; weights estimated 80-200 g (supplier's 50 g placeholder). Dropped: MAIZAI vest (brand on
+photos), quilted vest ("sunnyday come" label on the product, shop watermark), Pipi dog coat (2XL only, Rs 2,922),
+optionless velvet vest, jute scratching boards (61x40x9 cm: 4.4 kg by volume), SUNEAST cat corner brush (logo),
+black fleece coat (S/M only, no size table).
+Code learned: brand on photos and sizes on photos over 2 kg by volume now drop automatically; size_chart_photo tool.

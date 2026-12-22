@@ -122,3 +122,15 @@ def test_family_image_shows_every_option(tmp_path):
     a = np.asarray(Image.open(drawn.family_image(mains, ["Red", "Blue", "Green"], tmp_path / "f.jpg"))).astype(int)
     for colour in ((200, 30, 30), (30, 30, 200), (30, 160, 30)):
         assert (np.abs(a - colour).sum(2) < 60).sum() > 1000
+
+
+def test_size_chart_draws_a_square(tmp_path):
+    from PIL import Image
+    from harness import drawn
+    src = tmp_path / "p.jpg"
+    Image.new("RGB", (400, 400), "white").save(src)
+    im = Image.new("RGB", (400, 400), "white")
+    im.paste((40, 160, 60), (100, 100, 300, 300))
+    im.save(src)
+    out = drawn.size_chart(str(src), tmp_path / "c.jpg", [["Size", "Chest"], ["S", "35 cm"], ["M", "40 cm"]], "Measure the chest")
+    assert Image.open(out).size == (1600, 1600)

@@ -83,7 +83,8 @@ def next_batch(queries: list[str], size: int = 50, min_monthly: int = 1000) -> d
     drops one), remember every one in runs/tried.json, clean their photos (Chinese off the product rewritten in English,
     Chinese on the product drops the photo, recolour photos of another colour, upscale) and return terms, skipped and
     the surviving variants (`dearer` notes an ASP well above what shoppers paid on its term). Variants without options
-    among siblings, and those whose photos show the supplier's brand (`brand_on_photos`), are dropped."""
+    among siblings are dropped, and `auto_dropped` lists those whose photos show the supplier's brand or a size that
+    makes the parcel 2 kg or more by volume."""
     if why := run.check(source="nayaglobal"):
         return {"refused": why}
     checks = {q: selection.check(q) for q in queries}
@@ -93,10 +94,10 @@ def next_batch(queries: list[str], size: int = 50, min_monthly: int = 1000) -> d
     with bets.locked():
         known = {v["id"]: v for v in _kept()} | {v["id"]: v for v in kept}
         LATEST.write_text(json.dumps({"kept": list(known.values())}, ensure_ascii=False))
-    variants, branded = _drop_branded(_with_photos(kept))
+    variants, auto_dropped = _drop_branded(_with_photos(kept))
     variants = [v | {"dearer": selection.dearer(v["asp"], checks.get(v["term"]))} for v in variants]
     return {"terms": terms, "skipped": {q: checks[q]["skip"] or f"sells under {min_monthly} a month" for q in queries if q not in good},
-            "brand_on_photos": branded, "variants": variants}
+            "auto_dropped": auto_dropped, "variants": variants}
 
 
 def _demand_facts(r):
@@ -127,9 +128,15 @@ def _with_photos(kept):
     return out
 
 
+def _photo_kg(v):
+    # a size printed on the photos ("61*40*9cm") that makes the parcel's volumetric weight too heavy
+    return max([price.chargeable_kg(0, price.option_dims({"t": t})) for t in v["text"]] or [0])
+
+
 def _drop_branded(variants):
     branded = {v["id"] for v in variants if funnel.brand_on_photos(v["check_logo"], v["text"])}
-    return [v for v in variants if v["id"] not in branded], sorted(branded)
+    bulky = {v["id"] for v in variants if _photo_kg(v) >= price.MAX_KG}
+    return [v for v in variants if v["id"] not in branded | bulky], {"brand_on_photos": sorted(branded), "size_on_photos_over_2kg": sorted(bulky)}
 
 
 @mcp.tool()
@@ -159,6 +166,13 @@ def size_photo(variant_id: str, photo: str, dims: list[float], width_cm: float, 
     beside it only when the photo is side-on. Use dimensions you checked (description, a photo's figures), not a guess."""
     (images.WORK / variant_id).mkdir(parents=True, exist_ok=True)
     return drawn.size_image(photo, images.WORK / variant_id / "size.jpg", dims, width_cm, height_cm, crop)
+
+
+@mcp.tool()
+def size_chart_photo(variant_id: str, photo: str, rows: list[list[str]], note: str = "", crop: list[float] | None = None) -> str:
+    """Draw a size chart for clothing sold in sizes: the product above a table (rows[0] the header, e.g. Size, Chest,
+    Back length, Pet weight), copied from the supplier's own size table, units converted (1 jin = 0.5 kg)."""
+    return drawn.size_chart(photo, images.WORK / variant_id / "size_chart.jpg", rows, note, crop)
 
 
 @mcp.tool()

@@ -69,6 +69,28 @@ def size_image(photo, out, dims, width_cm, height_cm=None, crop=None):
     return _save(canvas, out)
 
 
+def size_chart(photo, out, rows, note="", crop=None):
+    """A size table under the product: rows[0] is the header, e.g. ["Size", "Chest", "Back length", "Pet weight"]."""
+    colour = accent(photo)
+    product = _fit(_cut(photo, crop), SIZE * 0.5, SIZE * 0.34)
+    canvas = Image.new("RGB", (SIZE, SIZE), "white")
+    draw = ImageDraw.Draw(canvas)
+    canvas.paste(product, ((SIZE - product.width) // 2, 50 + (round(SIZE * 0.34) - product.height) // 2))
+    top, step = SIZE * 0.4 + 150, min(110, (SIZE * 0.6 - 250) / len(rows))
+    xs = [110 + (SIZE - 220) * (i + 0.5) / len(rows[0]) for i in range(len(rows[0]))]
+    draw.text((SIZE / 2, top - 85), "Size chart", fill=colour, font=_font(64), anchor="mm")
+    for r, row in enumerate(rows):
+        y = top + r * step
+        if r == 0:
+            draw.rectangle([110, y - step / 2 + 8, SIZE - 110, y + step / 2 - 8], fill=colour)
+        for x, cell in zip(xs, row):
+            draw.text((x, y), str(cell), fill="white" if r == 0 else (30, 30, 30), font=_font(48), anchor="mm")
+        draw.line([110, y + step / 2, SIZE - 110, y + step / 2], fill=(225, 225, 225), width=3)
+    if note:
+        draw.text((SIZE / 2, SIZE - 55), note, fill=(100, 100, 100), font=_font(38), anchor="mm")
+    return _save(canvas, out)
+
+
 def box_image(items, out):
     colour = accent(items[0]["photo"])
     canvas = Image.new("RGB", (SIZE, SIZE), "white")
