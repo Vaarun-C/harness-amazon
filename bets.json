@@ -6401,7 +6401,8 @@
    "/Users/varun/base/harness-amazon/work/101000057840000001/final/04.jpg"
   ],
   "product_id": "1010000578400",
-  "state": "queued",
+  "reason": "gone from Nayaglobal (Varun agreed to fail it, 22 Dec 2026)",
+  "state": "failed",
   "title": "A4 Coil Sketch Book Art Student Picture Book A5 Toddler Sketch Book Wholesale 8K Watercolor Painting Book Gouache Paper",
   "variant_id": "101000057840000001",
   "visits": 0,
@@ -6429,7 +6430,8 @@
    "/Users/varun/base/harness-amazon/work/101000057840000002/final/04.jpg"
   ],
   "product_id": "1010000578400",
-  "state": "queued",
+  "reason": "gone from Nayaglobal (Varun agreed to fail it, 22 Dec 2026)",
+  "state": "failed",
   "title": "A4 Coil Sketch Book Art Student Picture Book A5 Toddler Sketch Book Wholesale 8K Watercolor Painting Book Gouache Paper",
   "variant_id": "101000057840000002",
   "visits": 0,
@@ -6457,7 +6459,8 @@
    "/Users/varun/base/harness-amazon/work/101000057840000003/final/04.jpg"
   ],
   "product_id": "1010000578400",
-  "state": "queued",
+  "reason": "gone from Nayaglobal (Varun agreed to fail it, 22 Dec 2026)",
+  "state": "failed",
   "title": "A4 Coil Sketch Book Art Student Picture Book A5 Toddler Sketch Book Wholesale 8K Watercolor Painting Book Gouache Paper",
   "variant_id": "101000057840000003",
   "visits": 0,
@@ -6498,6 +6501,7 @@
  },
  {
   "asp": 1580,
+  "brand": "BLUEGEARS",
   "cancels": 0,
   "category": "Car Accessories",
   "checks": [
@@ -6507,20 +6511,9 @@
   "history": [],
   "kg": 0.472,
   "kind": "new",
-  "last_errors": [
-   {
-    "attributeNames": [
-     "externally_assigned_product_identifier"
-    ],
-    "categories": [
-     "INVALID_ATTRIBUTE",
-     "MISSING_ATTRIBUTE"
-    ],
-    "code": "8560",
-    "message": "Your product details aren't complete enough to find a matching ASIN or create a new one. To fix this, verify your product identifiers (UPCs should have 12 digits, EANs 13 digits, and ISBNs 10 digits) are correct and include all required product information. You can then either search for your ASIN again or create a new one.",
-    "severity": "ERROR"
-   }
-  ],
+  "last_errors": [],
+  "listed_title": "BLUEGEARS Car Trash Can | Black PP Push-Lid Mini Dustbin for Car Door and Seat Back | 15.5 x 7 x 13.5 cm | Black",
+  "live_on": "2026-12-22",
   "n": 134,
   "notes": "Keepa 21 Dec 2026, car trash bin: 20 sellers, 5,850/month, best rank 110, median price Rs 279. Kind sells big, so passes the 500+/month bar even though our ASP Rs 1,580 is far above competitors.",
   "orders": 0,
@@ -6532,7 +6525,8 @@
    "/Users/varun/base/harness-amazon/work/101000056509100002/final/04.jpg"
   ],
   "product_id": "1010000565091",
-  "state": "queued",
+  "sku": "101000056509100002",
+  "state": "live",
   "title": "Car Trash Can, Door-Mounted, Multifunctional, Large-Capacity Storage Bin, Zhongheng Car Interior Umbrella Storage Bin",
   "variant_id": "101000056509100002",
   "visits": 0,
@@ -6540,6 +6534,7 @@
  },
  {
   "asp": 1600,
+  "brand": "BLUEGEARS",
   "cancels": 0,
   "category": "Car Accessories",
   "checks": [
@@ -6549,20 +6544,9 @@
   "history": [],
   "kg": 0.472,
   "kind": "new",
-  "last_errors": [
-   {
-    "attributeNames": [
-     "externally_assigned_product_identifier"
-    ],
-    "categories": [
-     "INVALID_ATTRIBUTE",
-     "MISSING_ATTRIBUTE"
-    ],
-    "code": "8560",
-    "message": "Your product details aren't complete enough to find a matching ASIN or create a new one. To fix this, verify your product identifiers (UPCs should have 12 digits, EANs 13 digits, and ISBNs 10 digits) are correct and include all required product information. You can then either search for your ASIN again or create a new one.",
-    "severity": "ERROR"
-   }
-  ],
+  "last_errors": [],
+  "listed_title": "BLUEGEARS Car Dustbin | ABS Push-Open Lid Mini Trash Bin for Car Door Pocket and Seat Back | 15.5 x 7 x 13.5 cm | Matte Black",
+  "live_on": "2026-12-22",
   "n": 135,
   "notes": "Keepa 21 Dec 2026, car trash bin: 20 sellers, 5,850/month, best rank 110, median price Rs 279. Kind sells big, passes the 500+/month bar even though our ASP Rs 1,600 is far above competitors.",
   "orders": 0,
@@ -6574,7 +6558,8 @@
    "/Users/varun/base/harness-amazon/work/101000056509100003/final/04.jpg"
   ],
   "product_id": "1010000565091",
-  "state": "queued",
+  "sku": "101000056509100003",
+  "state": "live",
   "title": "Car Trash Can, Door-Mounted, Multifunctional, Large-Capacity Storage Bin, Zhongheng Car Interior Umbrella Storage Bin",
   "variant_id": "101000056509100003",
   "visits": 0,
@@ -6919,6 +6904,7 @@
  },
  {
   "asp": 725,
+  "brand": "BlueSailor",
   "cancels": 0,
   "category": "Storage Furniture",
   "checks": [
@@ -6928,6 +6914,9 @@
   "history": [],
   "kg": 0.05,
   "kind": "new",
+  "last_errors": [],
+  "listed_title": "BlueSailor Silicone Dish Drying Mat | Grey Raised Slot Draining Pad for Kitchen Counter and Sink | Heat Resistant Trivet | 30 x 25 cm",
+  "live_on": "2026-12-22",
   "n": 146,
   "notes": "Term dish drying mat (Keepa, 22 Dec 2026): 20 sellers, 7,200/month, best rank 2,013, median Rs 298; our ASP Rs 725 is above competitors, kind sells well over 500/month.",
   "orders": 0,
@@ -6939,7 +6928,8 @@
    "/Users/varun/base/harness-amazon/work/101000034704000007/size.jpg"
   ],
   "product_id": "1010000347040",
-  "state": "queued",
+  "sku": "101000034704000007",
+  "state": "live",
   "title": "Silicone Kitchen Drain Dish Rack Vegetable and Fruit Sink Water Filter Mat Storage Drying Storage Mat Heat Insulated Placemat Pot Plate Mat",
   "variant_id": "101000034704000007",
   "visits": 0,
@@ -7152,6 +7142,7 @@
  },
  {
   "asp": 1159,
+  "brand": "BlueSailor",
   "cancels": 0,
   "category": null,
   "checks": [
@@ -7161,6 +7152,9 @@
   "history": [],
   "kg": 0.05,
   "kind": "new",
+  "last_errors": [],
+  "listed_title": "BlueSailor Extendable Dish Drying Basket | Stainless Steel Over Sink Draining Rack with Soft Handles | 34 x 25 x 11 cm | Extends to 45 cm",
+  "live_on": "2026-12-22",
   "n": 153,
   "notes": "Term dish drying rack (Keepa, 22 Dec 2026): 20 sellers, 17,550/month, best rank 84, median Rs 584; our ASPs Rs 1,159 (sink basket) and Rs 1,002 (mat with rack) sit above competitors, kind sells far above 500/month.",
   "orders": 0,
@@ -7172,7 +7166,8 @@
    "/Users/varun/base/harness-amazon/work/101000051138100001/size.jpg"
   ],
   "product_id": "1010000511381",
-  "state": "queued",
+  "sku": "101000051138100001",
+  "state": "live",
   "title": "Pabas Draining Basket Stainless Steel Telescopic Draining Rack Sink Drying Dish Rack Telescopic Vegetable Washing Water Direct Selling",
   "variant_id": "101000051138100001",
   "visits": 0,
@@ -7180,6 +7175,7 @@
  },
  {
   "asp": 1002,
+  "brand": "BlueSailor",
   "cancels": 0,
   "category": "Storage Furniture",
   "checks": [
@@ -7189,6 +7185,9 @@
   "history": [],
   "kg": 0.05,
   "kind": "new",
+  "last_errors": [],
+  "listed_title": "BlueSailor Dish Drying Mat with Plate Rack | Grey Microfibre Absorbent Pad with Silicone Plate Holder | For Kitchen Counter and Sink | Foldable",
+  "live_on": "2026-12-22",
   "n": 154,
   "notes": "Term dish drying rack (Keepa, 22 Dec 2026): 20 sellers, 17,550/month, best rank 84, median Rs 584; our ASPs Rs 1,159 (sink basket) and Rs 1,002 (mat with rack) sit above competitors, kind sells far above 500/month.",
   "orders": 0,
@@ -7200,7 +7199,8 @@
    "/Users/varun/base/harness-amazon/work/1010000346970/clean/d442912c2b96.jpg"
   ],
   "product_id": "1010000346970",
-  "state": "queued",
+  "sku": "101000034697000001",
+  "state": "live",
   "title": "Sink Dish Drying Rack Kitchenware Storage Rack Multifunctional Non-Slip Water Absorbent Drying Mat Countertop Storage Rack",
   "variant_id": "101000034697000001",
   "visits": 0,
