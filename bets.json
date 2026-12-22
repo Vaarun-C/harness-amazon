@@ -2033,12 +2033,13 @@
   "order_day": {},
   "order_status": {},
   "orders": 0,
-  "photo_notes": "Real photos of the red glove. Main is the white-background photo padded.",
+  "photo_notes": "Real photos of the red glove. Main is the white-background photo padded. Added 1 images: Nayaglobal photo 5ef22c2ec92c; variant colour Red",
   "photos": [
    "/private/tmp/claude-501/s/227104299381/scratchpad/pets/out/r_main.jpg",
    "/Users/varun/base/harness-amazon/work/1020000001969/clean/5ef22c2ec92c.jpg",
    "/Users/varun/base/harness-amazon/work/1020000001969/clean/55cf40edade0.jpg",
-   "/Users/varun/base/harness-amazon/work/1020000001969/clean/eabe38cced29.jpg"
+   "/Users/varun/base/harness-amazon/work/1020000001969/clean/eabe38cced29.jpg",
+   "/Users/varun/base/harness-amazon/work/102000000196900001/inuse1.jpg"
   ],
   "product_id": "1020000001969",
   "product_type": "HAIR_BRUSH",
@@ -4519,14 +4520,16 @@
   "order_day": {},
   "order_status": {},
   "orders": 0,
-  "photo_notes": "Real photos only. Main is the real pair on white (padded). Images 2-4 real hand shots on dark background; photo with a Chinese overlay dropped. Variant photos show only the pair, white; no dimensions known so no size image.",
+  "photo_notes": "Real photos only. Main is the real pair on white (padded). Images 2-4 real hand shots on dark background; photo with a Chinese overlay dropped. Variant photos show only the pair, white; no dimensions known so no size image. Added 1 images: Nayaglobal in-use photos (how-it-works + lifestyle)",
   "photos": [
    "/private/tmp/claude-501/s/227104299381/scratchpad/garden/g_main.jpg",
    "/Users/varun/base/harness-amazon/work/1010000468323/clean/b4c753c7c3f2.jpg",
    "/Users/varun/base/harness-amazon/work/1010000468323/clean/7ea28a1b51a3.jpg",
-   "/private/tmp/claude-501/s/227104299381/scratchpad/garden/g_p1.jpg"
+   "/private/tmp/claude-501/s/227104299381/scratchpad/garden/g_p1.jpg",
+   "/Users/varun/base/harness-amazon/work/101000046832300012/steps.jpg"
   ],
   "product_id": "1010000468323",
+  "product_type": "PROTECTIVE_GLOVE",
   "sku": "101000046832300012",
   "state": "waiting",
   "title": "Factory white gloves thickened check text play etiquette work gloves labor protection plate beads cotton white gardening cotton gloves",
@@ -5257,14 +5260,17 @@
   "order_day": {},
   "order_status": {},
   "orders": 0,
-  "photo_notes": "black polyester drawstring bag, flat-bottom, 75 x 22 cm; main is the supplier's own white-background photo of this size with the Chinese label and size lines painted out; close-up is a real photo; size and box images drawn from real photo; no AI-edited or recoloured images",
+  "photo_notes": "black polyester drawstring bag, flat-bottom, 75 x 22 cm; main is the supplier's own white-background photo of this size with the Chinese label and size lines painted out; close-up is a real photo; size and box images drawn from real photo; no AI-edited or recoloured images Added 2 images: Nayaglobal in-use photos (how-it-works + lifestyle)",
   "photos": [
    "/private/tmp/claude-501/s/227104299381/scratchpad/travel/yoga_main_1.jpg",
    "/Users/varun/base/harness-amazon/work/1010000463646/clean/df038327d793.jpg",
    "/Users/varun/base/harness-amazon/work/101000046364600001/size.jpg",
-   "/Users/varun/base/harness-amazon/work/101000046364600001/box.jpg"
+   "/Users/varun/base/harness-amazon/work/101000046364600001/box.jpg",
+   "/Users/varun/base/harness-amazon/work/101000046364600001/steps.jpg",
+   "/Users/varun/base/harness-amazon/work/101000046364600001/inuse1.jpg"
   ],
   "product_id": "1010000463646",
+  "product_type": "SPORT_EQUIPMENT_BAG_CASE",
   "sku": "101000046364600001",
   "state": "waiting",
   "title": "In stock polyester round bottom drawstring storage bag umbrella tent tripod bracket fish Rod yoga mat drawstring packing bag",
@@ -5327,14 +5333,17 @@
   "order_day": {},
   "order_status": {},
   "orders": 0,
-  "photo_notes": "black polyester drawstring bag, round-bottom, 70 x 15 cm; main is the supplier's own white-background photo of this size with the Chinese label and size lines painted out; close-up is a real photo; size and box images drawn from real photo; no AI-edited or recoloured images",
+  "photo_notes": "black polyester drawstring bag, round-bottom, 70 x 15 cm; main is the supplier's own white-background photo of this size with the Chinese label and size lines painted out; close-up is a real photo; size and box images drawn from real photo; no AI-edited or recoloured images Added 2 images: Nayaglobal in-use photos (how-it-works + lifestyle)",
   "photos": [
    "/private/tmp/claude-501/s/227104299381/scratchpad/travel/yoga_main_6.jpg",
    "/Users/varun/base/harness-amazon/work/1010000463646/clean/df038327d793.jpg",
    "/Users/varun/base/harness-amazon/work/101000046364600006/size.jpg",
-   "/Users/varun/base/harness-amazon/work/101000046364600006/box.jpg"
+   "/Users/varun/base/harness-amazon/work/101000046364600006/box.jpg",
+   "/Users/varun/base/harness-amazon/work/101000046364600006/steps.jpg",
+   "/Users/varun/base/harness-amazon/work/101000046364600006/inuse1.jpg"
   ],
   "product_id": "1010000463646",
+  "product_type": "SPORT_EQUIPMENT_BAG_CASE",
   "sku": "101000046364600006",
   "state": "waiting",
   "title": "In stock polyester round bottom drawstring storage bag umbrella tent tripod bracket fish Rod yoga mat drawstring packing bag",
@@ -5397,14 +5406,17 @@
   "order_day": {},
   "order_status": {},
   "orders": 0,
-  "photo_notes": "black polyester drawstring bag, round-bottom, 85 x 18 cm; main is the supplier's own white-background photo of this size with the Chinese label and size lines painted out; close-up is a real photo; size and box images drawn from real photo; no AI-edited or recoloured images",
+  "photo_notes": "black polyester drawstring bag, round-bottom, 85 x 18 cm; main is the supplier's own white-background photo of this size with the Chinese label and size lines painted out; close-up is a real photo; size and box images drawn from real photo; no AI-edited or recoloured images Added 2 images: Nayaglobal in-use photos (how-it-works + lifestyle)",
   "photos": [
    "/private/tmp/claude-501/s/227104299381/scratchpad/travel/yoga_main_4.jpg",
    "/Users/varun/base/harness-amazon/work/1010000463646/clean/df038327d793.jpg",
    "/Users/varun/base/harness-amazon/work/101000046364600004/size.jpg",
-   "/Users/varun/base/harness-amazon/work/101000046364600004/box.jpg"
+   "/Users/varun/base/harness-amazon/work/101000046364600004/box.jpg",
+   "/Users/varun/base/harness-amazon/work/101000046364600004/steps.jpg",
+   "/Users/varun/base/harness-amazon/work/101000046364600004/inuse1.jpg"
   ],
   "product_id": "1010000463646",
+  "product_type": "SPORT_EQUIPMENT_BAG_CASE",
   "sku": "101000046364600004",
   "state": "waiting",
   "title": "In stock polyester round bottom drawstring storage bag umbrella tent tripod bracket fish Rod yoga mat drawstring packing bag",
@@ -5467,14 +5479,17 @@
   "order_day": {},
   "order_status": {},
   "orders": 0,
-  "photo_notes": "black polyester drawstring bag, flat-bottom, 100 x 30 cm; main is the supplier's own white-background photo of this size with the Chinese label and size lines painted out; close-up is a real photo; size and box images drawn from real photo; no AI-edited or recoloured images",
+  "photo_notes": "black polyester drawstring bag, flat-bottom, 100 x 30 cm; main is the supplier's own white-background photo of this size with the Chinese label and size lines painted out; close-up is a real photo; size and box images drawn from real photo; no AI-edited or recoloured images Added 2 images: Nayaglobal in-use photos (how-it-works + lifestyle)",
   "photos": [
    "/private/tmp/claude-501/s/227104299381/scratchpad/travel/yoga_main_2.jpg",
    "/Users/varun/base/harness-amazon/work/1010000463646/clean/df038327d793.jpg",
    "/Users/varun/base/harness-amazon/work/101000046364600002/size.jpg",
-   "/Users/varun/base/harness-amazon/work/101000046364600002/box.jpg"
+   "/Users/varun/base/harness-amazon/work/101000046364600002/box.jpg",
+   "/Users/varun/base/harness-amazon/work/101000046364600002/steps.jpg",
+   "/Users/varun/base/harness-amazon/work/101000046364600002/inuse1.jpg"
   ],
   "product_id": "1010000463646",
+  "product_type": "SPORT_EQUIPMENT_BAG_CASE",
   "sku": "101000046364600002",
   "state": "waiting",
   "title": "In stock polyester round bottom drawstring storage bag umbrella tent tripod bracket fish Rod yoga mat drawstring packing bag",
@@ -5537,14 +5552,17 @@
   "order_day": {},
   "order_status": {},
   "orders": 0,
-  "photo_notes": "black polyester drawstring bag, round-bottom, 64 x 11 cm; main is the supplier's own white-background photo of this size with the Chinese label and size lines painted out; close-up is a real photo; size and box images drawn from real photo; no AI-edited or recoloured images",
+  "photo_notes": "black polyester drawstring bag, round-bottom, 64 x 11 cm; main is the supplier's own white-background photo of this size with the Chinese label and size lines painted out; close-up is a real photo; size and box images drawn from real photo; no AI-edited or recoloured images Added 2 images: Nayaglobal in-use photos (how-it-works + lifestyle)",
   "photos": [
    "/private/tmp/claude-501/s/227104299381/scratchpad/travel/yoga_main_5.jpg",
    "/Users/varun/base/harness-amazon/work/1010000463646/clean/df038327d793.jpg",
    "/Users/varun/base/harness-amazon/work/101000046364600005/size.jpg",
-   "/Users/varun/base/harness-amazon/work/101000046364600005/box.jpg"
+   "/Users/varun/base/harness-amazon/work/101000046364600005/box.jpg",
+   "/Users/varun/base/harness-amazon/work/101000046364600005/steps.jpg",
+   "/Users/varun/base/harness-amazon/work/101000046364600005/inuse1.jpg"
   ],
   "product_id": "1010000463646",
+  "product_type": "SPORT_EQUIPMENT_BAG_CASE",
   "sku": "101000046364600005",
   "state": "waiting",
   "title": "In stock polyester round bottom drawstring storage bag umbrella tent tripod bracket fish Rod yoga mat drawstring packing bag",
@@ -5607,14 +5625,17 @@
   "order_day": {},
   "order_status": {},
   "orders": 0,
-  "photo_notes": "black polyester drawstring bag, flat-bottom, 55 x 26 cm; main is the supplier's own white-background photo of this size with the Chinese label and size lines painted out; close-up is a real photo; size and box images drawn from real photo; no AI-edited or recoloured images",
+  "photo_notes": "black polyester drawstring bag, flat-bottom, 55 x 26 cm; main is the supplier's own white-background photo of this size with the Chinese label and size lines painted out; close-up is a real photo; size and box images drawn from real photo; no AI-edited or recoloured images Added 2 images: Nayaglobal in-use photos (how-it-works + lifestyle)",
   "photos": [
    "/private/tmp/claude-501/s/227104299381/scratchpad/travel/yoga_main_7.jpg",
    "/Users/varun/base/harness-amazon/work/1010000463646/clean/df038327d793.jpg",
    "/Users/varun/base/harness-amazon/work/101000046364600007/size.jpg",
-   "/Users/varun/base/harness-amazon/work/101000046364600007/box.jpg"
+   "/Users/varun/base/harness-amazon/work/101000046364600007/box.jpg",
+   "/Users/varun/base/harness-amazon/work/101000046364600007/steps.jpg",
+   "/Users/varun/base/harness-amazon/work/101000046364600007/inuse1.jpg"
   ],
   "product_id": "1010000463646",
+  "product_type": "SPORT_EQUIPMENT_BAG_CASE",
   "sku": "101000046364600007",
   "state": "waiting",
   "title": "In stock polyester round bottom drawstring storage bag umbrella tent tripod bracket fish Rod yoga mat drawstring packing bag",
@@ -5677,14 +5698,17 @@
   "order_day": {},
   "order_status": {},
   "orders": 0,
-  "photo_notes": "black polyester drawstring bag, flat-bottom, 100 x 26 cm; main is the supplier's own white-background photo of this size with the Chinese label and size lines painted out; close-up is a real photo; size and box images drawn from real photo; no AI-edited or recoloured images",
+  "photo_notes": "black polyester drawstring bag, flat-bottom, 100 x 26 cm; main is the supplier's own white-background photo of this size with the Chinese label and size lines painted out; close-up is a real photo; size and box images drawn from real photo; no AI-edited or recoloured images Added 2 images: Nayaglobal in-use photos (how-it-works + lifestyle)",
   "photos": [
    "/private/tmp/claude-501/s/227104299381/scratchpad/travel/yoga_main_8.jpg",
    "/Users/varun/base/harness-amazon/work/1010000463646/clean/df038327d793.jpg",
    "/Users/varun/base/harness-amazon/work/101000046364600008/size.jpg",
-   "/Users/varun/base/harness-amazon/work/101000046364600008/box.jpg"
+   "/Users/varun/base/harness-amazon/work/101000046364600008/box.jpg",
+   "/Users/varun/base/harness-amazon/work/101000046364600008/steps.jpg",
+   "/Users/varun/base/harness-amazon/work/101000046364600008/inuse1.jpg"
   ],
   "product_id": "1010000463646",
+  "product_type": "SPORT_EQUIPMENT_BAG_CASE",
   "sku": "101000046364600008",
   "state": "waiting",
   "title": "In stock polyester round bottom drawstring storage bag umbrella tent tripod bracket fish Rod yoga mat drawstring packing bag",
@@ -5900,14 +5924,16 @@
   "order_day": {},
   "order_status": {},
   "orders": 0,
-  "photo_notes": "Real photos only. Main and top view cut out of this colour's own photo (two stems shown, one cropped per image); size and box images drawn from them with the supplier's stated 7 x 4.5 cm, no AI-edited or recoloured images. Shared arrangement photos left out (they show other plants).",
+  "photo_notes": "Real photos only. Main and top view cut out of this colour's own photo (two stems shown, one cropped per image); size and box images drawn from them with the supplier's stated 7 x 4.5 cm, no AI-edited or recoloured images. Shared arrangement photos left out (they show other plants). Added 1 images: Nayaglobal photo af06fc46db33 (shown in assorted colours); variant colour Lilac Purple",
   "photos": [
    "/private/tmp/claude-501/s/227104299381/scratchpad/garden/s08_main.jpg",
    "/private/tmp/claude-501/s/227104299381/scratchpad/garden/s08_top.jpg",
    "/private/tmp/claude-501/s/227104299381/scratchpad/garden/s08_size_side.jpg",
-   "/private/tmp/claude-501/s/227104299381/scratchpad/garden/s08_box.jpg"
+   "/private/tmp/claude-501/s/227104299381/scratchpad/garden/s08_box.jpg",
+   "/Users/varun/base/harness-amazon/work/101000034597100008/inuse1.jpg"
   ],
   "product_id": "1010000345971",
+  "product_type": "ARTIFICIAL_PLANT",
   "sku": "101000034597100008",
   "state": "waiting",
   "title": "Simulation fleshy flocking flower head artificial fake plant aloe cactus potted combination green plant micro landscape ornaments",
@@ -5970,14 +5996,17 @@
   "order_day": {},
   "order_status": {},
   "orders": 0,
-  "photo_notes": "black polyester drawstring bag, flat bottom, 82 x 24 cm; main is the supplier's own white-background photo of this size (no text on it); close-up is a real photo; size and box images drawn from real photo; no AI-edited or recoloured images",
+  "photo_notes": "black polyester drawstring bag, flat bottom, 82 x 24 cm; main is the supplier's own white-background photo of this size (no text on it); close-up is a real photo; size and box images drawn from real photo; no AI-edited or recoloured images Added 2 images: Nayaglobal in-use photos (how-it-works + lifestyle)",
   "photos": [
    "/private/tmp/claude-501/s/227104299381/scratchpad/travel/yoga_main_3.jpg",
    "/Users/varun/base/harness-amazon/work/1010000463646/clean/df038327d793.jpg",
    "/Users/varun/base/harness-amazon/work/101000046364600003/size.jpg",
-   "/Users/varun/base/harness-amazon/work/101000046364600003/box.jpg"
+   "/Users/varun/base/harness-amazon/work/101000046364600003/box.jpg",
+   "/Users/varun/base/harness-amazon/work/101000046364600003/steps.jpg",
+   "/Users/varun/base/harness-amazon/work/101000046364600003/inuse1.jpg"
   ],
   "product_id": "1010000463646",
+  "product_type": "SPORT_EQUIPMENT_BAG_CASE",
   "sku": "101000046364600003",
   "state": "waiting",
   "title": "In stock polyester round bottom drawstring storage bag umbrella tent tripod bracket fish Rod yoga mat drawstring packing bag",
@@ -6928,13 +6957,12 @@
   "order_day": {},
   "order_status": {},
   "orders": 0,
-  "photo_notes": "Valve vacuum compression bag (PET), size per variant. Photos: own main (stack of valve bags on white), how-to-use steps, size image from the flat bag photo (size from the option, cm), what's in the box. Dropped from the supplier set: banner/promo photos (Spot delivery, gift pump, 75% claims). Hand pump not included. Added 2 images: Nayaglobal photos a255c4dc4a4a (how it works, 4 panels cropped from the four-step photo) and 01ceba629754 (lifestyle crop).",
+  "photo_notes": "Valve vacuum compression bag (PET), size per variant. Photos: own main (stack of valve bags on white), how-to-use steps, size image from the flat bag photo (size from the option, cm), what's in the box. Dropped from the supplier set: banner/promo photos (Spot delivery, gift pump, 75% claims). Hand pump not included. Added 2 images: Nayaglobal photos a255c4dc4a4a (how it works, 4 panels cropped from the four-step photo) and 01ceba629754 (lifestyle crop). Corrected: removed the added how-it-works image (existing slot 2 already shows the four steps).",
   "photos": [
    "/Users/varun/base/harness-amazon/work/101000045683200012/final/01.jpg",
    "/Users/varun/base/harness-amazon/work/101000045683200012/final/02.jpg",
    "/Users/varun/base/harness-amazon/work/101000045683200012/size.jpg",
    "/Users/varun/base/harness-amazon/work/101000045683200004/box.jpg",
-   "/Users/varun/base/harness-amazon/work/101000045683200012/steps.jpg",
    "/Users/varun/base/harness-amazon/work/101000045683200012/inuse1.jpg"
   ],
   "product_id": "1010000456832",
@@ -6983,13 +7011,12 @@
   "order_day": {},
   "order_status": {},
   "orders": 0,
-  "photo_notes": "Valve vacuum compression bag (PET), size per variant. Photos: own main (stack of valve bags on white), how-to-use steps, size image from the flat bag photo (size from the option, cm), what's in the box. Dropped from the supplier set: banner/promo photos (Spot delivery, gift pump, 75% claims). Hand pump not included. Added 2 images: Nayaglobal photos a255c4dc4a4a (how it works, 4 panels cropped from the four-step photo) and 01ceba629754 (lifestyle crop).",
+  "photo_notes": "Valve vacuum compression bag (PET), size per variant. Photos: own main (stack of valve bags on white), how-to-use steps, size image from the flat bag photo (size from the option, cm), what's in the box. Dropped from the supplier set: banner/promo photos (Spot delivery, gift pump, 75% claims). Hand pump not included. Added 2 images: Nayaglobal photos a255c4dc4a4a (how it works, 4 panels cropped from the four-step photo) and 01ceba629754 (lifestyle crop). Corrected: removed the added how-it-works image (existing slot 2 already shows the four steps).",
   "photos": [
    "/Users/varun/base/harness-amazon/work/101000045683200014/final/01.jpg",
    "/Users/varun/base/harness-amazon/work/101000045683200014/final/02.jpg",
    "/Users/varun/base/harness-amazon/work/101000045683200014/size.jpg",
    "/Users/varun/base/harness-amazon/work/101000045683200004/box.jpg",
-   "/Users/varun/base/harness-amazon/work/101000045683200014/steps.jpg",
    "/Users/varun/base/harness-amazon/work/101000045683200014/inuse1.jpg"
   ],
   "product_id": "1010000456832",
@@ -7038,13 +7065,12 @@
   "order_day": {},
   "order_status": {},
   "orders": 0,
-  "photo_notes": "Valve vacuum compression bag (PET), size per variant. Photos: own main (stack of valve bags on white), how-to-use steps, size image from the flat bag photo (size from the option, cm), what's in the box. Dropped from the supplier set: banner/promo photos (Spot delivery, gift pump, 75% claims). Hand pump not included. Added 2 images: Nayaglobal photos a255c4dc4a4a (how it works, 4 panels cropped from the four-step photo) and 01ceba629754 (lifestyle crop).",
+  "photo_notes": "Valve vacuum compression bag (PET), size per variant. Photos: own main (stack of valve bags on white), how-to-use steps, size image from the flat bag photo (size from the option, cm), what's in the box. Dropped from the supplier set: banner/promo photos (Spot delivery, gift pump, 75% claims). Hand pump not included. Added 2 images: Nayaglobal photos a255c4dc4a4a (how it works, 4 panels cropped from the four-step photo) and 01ceba629754 (lifestyle crop). Corrected: removed the added how-it-works image (existing slot 2 already shows the four steps).",
   "photos": [
    "/Users/varun/base/harness-amazon/work/101000045683200016/final/01.jpg",
    "/Users/varun/base/harness-amazon/work/101000045683200016/final/02.jpg",
    "/Users/varun/base/harness-amazon/work/101000045683200016/size.jpg",
    "/Users/varun/base/harness-amazon/work/101000045683200004/box.jpg",
-   "/Users/varun/base/harness-amazon/work/101000045683200016/steps.jpg",
    "/Users/varun/base/harness-amazon/work/101000045683200016/inuse1.jpg"
   ],
   "product_id": "1010000456832",
@@ -7093,13 +7119,12 @@
   "order_day": {},
   "order_status": {},
   "orders": 0,
-  "photo_notes": "Valve vacuum compression bag (PET), size per variant. Photos: own main (stack of valve bags on white), how-to-use steps, size image from the flat bag photo (size from the option, cm), what's in the box. Dropped from the supplier set: banner/promo photos (Spot delivery, gift pump, 75% claims). Hand pump not included. Added 2 images: Nayaglobal photos a255c4dc4a4a (how it works, 4 panels cropped from the four-step photo) and 01ceba629754 (lifestyle crop).",
+  "photo_notes": "Valve vacuum compression bag (PET), size per variant. Photos: own main (stack of valve bags on white), how-to-use steps, size image from the flat bag photo (size from the option, cm), what's in the box. Dropped from the supplier set: banner/promo photos (Spot delivery, gift pump, 75% claims). Hand pump not included. Added 2 images: Nayaglobal photos a255c4dc4a4a (how it works, 4 panels cropped from the four-step photo) and 01ceba629754 (lifestyle crop). Corrected: removed the added how-it-works image (existing slot 2 already shows the four steps).",
   "photos": [
    "/Users/varun/base/harness-amazon/work/101000045683200017/final/01.jpg",
    "/Users/varun/base/harness-amazon/work/101000045683200017/final/02.jpg",
    "/Users/varun/base/harness-amazon/work/101000045683200017/size.jpg",
    "/Users/varun/base/harness-amazon/work/101000045683200004/box.jpg",
-   "/Users/varun/base/harness-amazon/work/101000045683200017/steps.jpg",
    "/Users/varun/base/harness-amazon/work/101000045683200017/inuse1.jpg"
   ],
   "product_id": "1010000456832",
@@ -7148,13 +7173,12 @@
   "order_day": {},
   "order_status": {},
   "orders": 0,
-  "photo_notes": "Valve vacuum compression bag (PET), size per variant. Photos: own main (stack of valve bags on white), how-to-use steps, size image from the flat bag photo (size from the option, cm), what's in the box. Dropped from the supplier set: banner/promo photos (Spot delivery, gift pump, 75% claims). Hand pump not included. Added 2 images: Nayaglobal photos a255c4dc4a4a (how it works, 4 panels cropped from the four-step photo) and 01ceba629754 (lifestyle crop).",
+  "photo_notes": "Valve vacuum compression bag (PET), size per variant. Photos: own main (stack of valve bags on white), how-to-use steps, size image from the flat bag photo (size from the option, cm), what's in the box. Dropped from the supplier set: banner/promo photos (Spot delivery, gift pump, 75% claims). Hand pump not included. Added 2 images: Nayaglobal photos a255c4dc4a4a (how it works, 4 panels cropped from the four-step photo) and 01ceba629754 (lifestyle crop). Corrected: removed the added how-it-works image (existing slot 2 already shows the four steps).",
   "photos": [
    "/Users/varun/base/harness-amazon/work/101000045683200018/final/01.jpg",
    "/Users/varun/base/harness-amazon/work/101000045683200018/final/02.jpg",
    "/Users/varun/base/harness-amazon/work/101000045683200018/size.jpg",
    "/Users/varun/base/harness-amazon/work/101000045683200004/box.jpg",
-   "/Users/varun/base/harness-amazon/work/101000045683200018/steps.jpg",
    "/Users/varun/base/harness-amazon/work/101000045683200018/inuse1.jpg"
   ],
   "product_id": "1010000456832",
@@ -7203,13 +7227,12 @@
   "order_day": {},
   "order_status": {},
   "orders": 0,
-  "photo_notes": "Valve vacuum compression bag (PET), size per variant. Photos: own main (stack of valve bags on white), how-to-use steps, size image from the flat bag photo (size from the option, cm), what's in the box. Dropped from the supplier set: banner/promo photos (Spot delivery, gift pump, 75% claims). Hand pump not included. Added 2 images: Nayaglobal photos a255c4dc4a4a (how it works, 4 panels cropped from the four-step photo) and 01ceba629754 (lifestyle crop).",
+  "photo_notes": "Valve vacuum compression bag (PET), size per variant. Photos: own main (stack of valve bags on white), how-to-use steps, size image from the flat bag photo (size from the option, cm), what's in the box. Dropped from the supplier set: banner/promo photos (Spot delivery, gift pump, 75% claims). Hand pump not included. Added 2 images: Nayaglobal photos a255c4dc4a4a (how it works, 4 panels cropped from the four-step photo) and 01ceba629754 (lifestyle crop). Corrected: removed the added how-it-works image (existing slot 2 already shows the four steps).",
   "photos": [
    "/Users/varun/base/harness-amazon/work/101000045683200019/final/01.jpg",
    "/Users/varun/base/harness-amazon/work/101000045683200019/final/02.jpg",
    "/Users/varun/base/harness-amazon/work/101000045683200019/size.jpg",
    "/Users/varun/base/harness-amazon/work/101000045683200004/box.jpg",
-   "/Users/varun/base/harness-amazon/work/101000045683200019/steps.jpg",
    "/Users/varun/base/harness-amazon/work/101000045683200019/inuse1.jpg"
   ],
   "product_id": "1010000456832",
@@ -7469,14 +7492,16 @@
   "order_day": {},
   "order_status": {},
   "orders": 0,
-  "photo_notes": "Real photos only. Main padded from the plain black pair photo; images 2-3 are the black+beige group shots (this black variant is in them); box image drawn from the real photo. Beige-only photos and the car photo (beige hooks) left out. 1PC variant dropped: every photo shows two hooks, so a 1-hook listing would mislead.",
+  "photo_notes": "Real photos only. Main padded from the plain black pair photo; images 2-3 are the black+beige group shots (this black variant is in them); box image drawn from the real photo. Beige-only photos and the car photo (beige hooks) left out. 1PC variant dropped: every photo shows two hooks, so a 1-hook listing would mislead. Added 1 images: Nayaglobal photo 15876e074308 (shown in beige); variant colour Black",
   "photos": [
    "/Users/varun/base/harness-amazon/work/102000000271100002/final/01.jpg",
    "/Users/varun/base/harness-amazon/work/1020000002711/clean/d54f6a1c5800.jpg",
    "/Users/varun/base/harness-amazon/work/1020000002711/clean/333cf3dca4a9.jpg",
-   "/Users/varun/base/harness-amazon/work/102000000271100002/box.jpg"
+   "/Users/varun/base/harness-amazon/work/102000000271100002/box.jpg",
+   "/Users/varun/base/harness-amazon/work/102000000271100002/inuse1.jpg"
   ],
   "product_id": "1020000002711",
+  "product_type": "TEMPORARY_HANGER_HOOK",
   "sku": "102000000271100002",
   "state": "waiting",
   "title": "Love Washboard Car Headrest Hook Single Pack",
@@ -8669,14 +8694,17 @@
   "order_day": {},
   "order_status": {},
   "orders": 0,
-  "photo_notes": "Real photos only. Main padded from the plain front photo (red supplier corners cropped off); size image drawn from it with 15.5 x 7 x 13.5 cm read off the supplier photo (13.5 tall, 15.5 wide) and its description (7 cm depth); images 3-4 are crops of the in-car collage (the red-cornered panel left out). The photo that says ABS was left out because this variant is PP. Door/seat-back mounting is as the photos show.",
+  "photo_notes": "Real photos only. Main padded from the plain front photo (red supplier corners cropped off); size image drawn from it with 15.5 x 7 x 13.5 cm read off the supplier photo (13.5 tall, 15.5 wide) and its description (7 cm depth); images 3-4 are crops of the in-car collage (the red-cornered panel left out). The photo that says ABS was left out because this variant is PP. Door/seat-back mounting is as the photos show. Added 2 images: Nayaglobal photos eb0d0d151cce, ddb37b60dcb3 (black); variant colour Black",
   "photos": [
    "/Users/varun/base/harness-amazon/work/101000056509100002/final/01.jpg",
    "/Users/varun/base/harness-amazon/work/101000056509100002/size.jpg",
    "/Users/varun/base/harness-amazon/work/101000056509100002/final/03.jpg",
-   "/Users/varun/base/harness-amazon/work/101000056509100002/final/04.jpg"
+   "/Users/varun/base/harness-amazon/work/101000056509100002/final/04.jpg",
+   "/Users/varun/base/harness-amazon/work/101000056509100002/steps.jpg",
+   "/Users/varun/base/harness-amazon/work/101000056509100002/inuse1.jpg"
   ],
   "product_id": "1010000565091",
+  "product_type": "TRASH_CAN",
   "sku": "101000056509100002",
   "state": "waiting",
   "title": "Car Trash Can, Door-Mounted, Multifunctional, Large-Capacity Storage Bin, Zhongheng Car Interior Umbrella Storage Bin",
@@ -8721,14 +8749,17 @@
   "order_day": {},
   "order_status": {},
   "orders": 0,
-  "photo_notes": "Same product and photos as the PP variant 101000056509100002 (only the material differs: ABS here). Real photos only; main padded from the plain front photo; size image drawn with 15.5 x 7 x 13.5 cm from the supplier photo and description; images 3-4 are crops of the in-car collage. Photo with the waterproof caption left out (R15).",
+  "photo_notes": "Same product and photos as the PP variant 101000056509100002 (only the material differs: ABS here). Real photos only; main padded from the plain front photo; size image drawn with 15.5 x 7 x 13.5 cm from the supplier photo and description; images 3-4 are crops of the in-car collage. Photo with the waterproof caption left out (R15). Added 2 images: Nayaglobal photos eb0d0d151cce, ddb37b60dcb3 (black); variant colour Black",
   "photos": [
    "/Users/varun/base/harness-amazon/work/101000056509100003/final/01.jpg",
    "/Users/varun/base/harness-amazon/work/101000056509100003/size.jpg",
    "/Users/varun/base/harness-amazon/work/101000056509100003/final/03.jpg",
-   "/Users/varun/base/harness-amazon/work/101000056509100003/final/04.jpg"
+   "/Users/varun/base/harness-amazon/work/101000056509100003/final/04.jpg",
+   "/Users/varun/base/harness-amazon/work/101000056509100003/steps.jpg",
+   "/Users/varun/base/harness-amazon/work/101000056509100003/inuse1.jpg"
   ],
   "product_id": "1010000565091",
+  "product_type": "TRASH_CAN",
   "sku": "101000056509100003",
   "state": "waiting",
   "title": "Car Trash Can, Door-Mounted, Multifunctional, Large-Capacity Storage Bin, Zhongheng Car Interior Umbrella Storage Bin",
@@ -8774,13 +8805,15 @@
   "order_day": {},
   "order_status": {},
   "orders": 0,
-  "photo_notes": "Black stainless rocker garlic press. Main is the supplier's white photo (pad). Size image is the supplier's own 10.5 x 4.5 x 7 cm photo. API weight exactly 50 g and no weight on any photo: weight estimated.",
+  "photo_notes": "Black stainless rocker garlic press. Main is the supplier's white photo (pad). Size image is the supplier's own 10.5 x 4.5 x 7 cm photo. API weight exactly 50 g and no weight on any photo: weight estimated. Added 2 images: Nayaglobal photos d3ea9583b2a2, 62fb4f73fff3, 6b569f55df2a; variant colour Black",
   "photos": [
    "/Users/varun/base/harness-amazon/work/101000021827100001/final/01.jpg",
    "/Users/varun/base/harness-amazon/work/1010000218271/clean/d3ea9583b2a2.jpg",
    "/Users/varun/base/harness-amazon/work/1010000218271/clean/62fb4f73fff3.jpg",
    "/Users/varun/base/harness-amazon/work/1010000218271/clean/6b569f55df2a.jpg",
-   "/Users/varun/base/harness-amazon/work/1010000218271/clean/57c75c28223e.jpg"
+   "/Users/varun/base/harness-amazon/work/1010000218271/clean/57c75c28223e.jpg",
+   "/Users/varun/base/harness-amazon/work/101000021827100001/steps.jpg",
+   "/Users/varun/base/harness-amazon/work/101000021827100001/inuse1.jpg"
   ],
   "product_id": "1010000218271",
   "product_type": "GARLIC_PRESS",
@@ -9768,12 +9801,14 @@
   "order_day": {},
   "order_status": {},
   "orders": 0,
-  "photo_notes": "Grey microfibre drying mat with a silicone plate rack. Main is the supplier's white photo (pad); images 2-4 are the supplier's use and close-up photos. No size or weight anywhere (API 50 g): about 40 x 40 cm and 400 g estimated from the use photos.",
+  "photo_notes": "Grey microfibre drying mat with a silicone plate rack. Main is the supplier's white photo (pad); images 2-4 are the supplier's use and close-up photos. No size or weight anywhere (API 50 g): about 40 x 40 cm and 400 g estimated from the use photos. Added 2 images: Nayaglobal photos 7eef061f304a, cdf16f440f34; variant colour Grey",
   "photos": [
    "/Users/varun/base/harness-amazon/work/101000034697000001/final/01.jpg",
    "/Users/varun/base/harness-amazon/work/1010000346970/clean/cdf16f440f34.jpg",
    "/Users/varun/base/harness-amazon/work/1010000346970/clean/7eef061f304a.jpg",
-   "/Users/varun/base/harness-amazon/work/1010000346970/clean/d442912c2b96.jpg"
+   "/Users/varun/base/harness-amazon/work/1010000346970/clean/d442912c2b96.jpg",
+   "/Users/varun/base/harness-amazon/work/101000034697000001/steps.jpg",
+   "/Users/varun/base/harness-amazon/work/101000034697000001/inuse1.jpg"
   ],
   "product_id": "1010000346970",
   "product_type": "DISH_DRYING_MAT",
@@ -12253,13 +12288,15 @@
   "n": 209,
   "notes": "Keepa 'slow feeder dog bowl' (22 Dec): 20 sellers, 1,250 units/month, best rank 198, median Rs 299; our ASP ~Rs 1,433+ is above theirs, but the kind sells over the 500/month bar and a 2-in-1 cage-mounted lick plate with moving puzzle parts is a niche variant.",
   "orders": 0,
-  "photo_notes": "Gray variant: main cut out of the gray photo with the dogs cropped off (checked, whole plate, no leftovers). Images 2-5 are real photos with English captions (callouts, size 23 cm x 2 cm figure, cage fit, multipurpose use). No recolour. Blue and sunflower mat shots left out.",
+  "photo_notes": "Gray variant: main cut out of the gray photo with the dogs cropped off (checked, whole plate, no leftovers). Images 2-5 are real photos with English captions (callouts, size 23 cm x 2 cm figure, cage fit, multipurpose use). No recolour. Blue and sunflower mat shots left out. Added 2 images: Nayaglobal photos ec123a62f551, c49eeac6ecb2; variant colour Gray",
   "photos": [
    "/Users/varun/base/harness-amazon/work/102000000215900001/final/01.jpg",
    "/Users/varun/base/harness-amazon/work/1020000002159/clean/2d62c74b5a38.jpg",
    "/Users/varun/base/harness-amazon/work/1020000002159/clean/ce1ad7d12045.jpg",
    "/Users/varun/base/harness-amazon/work/1020000002159/clean/ec123a62f551.jpg",
-   "/Users/varun/base/harness-amazon/work/1020000002159/clean/a0daf8ab89df.jpg"
+   "/Users/varun/base/harness-amazon/work/1020000002159/clean/a0daf8ab89df.jpg",
+   "/Users/varun/base/harness-amazon/work/102000000215900001/steps.jpg",
+   "/Users/varun/base/harness-amazon/work/102000000215900001/inuse1.jpg"
   ],
   "product_id": "1020000002159",
   "product_type": "PET_FEEDER",
@@ -12634,12 +12671,14 @@
   "n": 219,
   "notes": "Keepa 'dog toothbrush' (22 Dec): 20 sellers, 2,050 units/month, best rank 787, median Rs 238; our ASP Rs 339 above theirs; kind sells over the 500/month bar.",
   "orders": 0,
-  "photo_notes": "Own-colour (orange) main padded from the supplier's white-background photo; size image (5.2 x 2 cm, from the options) and what's in the box drawn from it; the three-colour group photo shows this colour. Supplier banner photo with the Yingte logo and the toothpaste-tube photos left out; the product itself carries no logo. Other six colours not listed (no photo of their colour besides the main).",
+  "photo_notes": "Own-colour (orange) main padded from the supplier's white-background photo; size image (5.2 x 2 cm, from the options) and what's in the box drawn from it; the three-colour group photo shows this colour. Supplier banner photo with the Yingte logo and the toothpaste-tube photos left out; the product itself carries no logo. Other six colours not listed (no photo of their colour besides the main). Added 2 images: Nayaglobal photos 00e362e4e61e, b7bbb3a8c108 (shown in green); variant colour Orange",
   "photos": [
    "/Users/varun/base/harness-amazon/work/101000048391400006/final/01.jpg",
    "/Users/varun/base/harness-amazon/work/101000048391400006/size.jpg",
    "/Users/varun/base/harness-amazon/work/101000048391400006/box.jpg",
-   "/Users/varun/base/harness-amazon/work/1010000483914/clean/672ad3806581.jpg"
+   "/Users/varun/base/harness-amazon/work/1010000483914/clean/672ad3806581.jpg",
+   "/Users/varun/base/harness-amazon/work/101000048391400006/steps.jpg",
+   "/Users/varun/base/harness-amazon/work/101000048391400006/inuse1.jpg"
   ],
   "product_id": "1010000483914",
   "product_type": "PET_SUPPLIES",
@@ -12669,12 +12708,14 @@
   "n": 220,
   "notes": "Keepa 'dog toothbrush' (22 Dec): 20 sellers, 2,050 units/month, best rank 787, median Rs 238; our ASP Rs 339 above theirs; kind sells over the 500/month bar.",
   "orders": 0,
-  "photo_notes": "Own-colour (green) main padded from the supplier's white-background photo; size image (5.2 x 2 cm, from the options) and what's in the box drawn from it; the three-colour group photo shows this colour. Supplier banner photo with the Yingte logo and the toothpaste-tube photos left out; the product itself carries no logo. Other six colours not listed (no photo of their colour besides the main).",
+  "photo_notes": "Own-colour (green) main padded from the supplier's white-background photo; size image (5.2 x 2 cm, from the options) and what's in the box drawn from it; the three-colour group photo shows this colour. Supplier banner photo with the Yingte logo and the toothpaste-tube photos left out; the product itself carries no logo. Other six colours not listed (no photo of their colour besides the main). Added 2 images: Nayaglobal photos 00e362e4e61e, b7bbb3a8c108 (shown in green); variant colour Green",
   "photos": [
    "/Users/varun/base/harness-amazon/work/101000048391400007/final/01.jpg",
    "/Users/varun/base/harness-amazon/work/101000048391400007/size.jpg",
    "/Users/varun/base/harness-amazon/work/101000048391400007/box.jpg",
-   "/Users/varun/base/harness-amazon/work/1010000483914/clean/672ad3806581.jpg"
+   "/Users/varun/base/harness-amazon/work/1010000483914/clean/672ad3806581.jpg",
+   "/Users/varun/base/harness-amazon/work/101000048391400007/steps.jpg",
+   "/Users/varun/base/harness-amazon/work/101000048391400007/inuse1.jpg"
   ],
   "product_id": "1010000483914",
   "product_type": "PET_SUPPLIES",
@@ -12704,12 +12745,14 @@
   "n": 221,
   "notes": "Keepa 'dog toothbrush' (22 Dec): 20 sellers, 2,050 units/month, best rank 787, median Rs 238; our ASP Rs 339 above theirs; kind sells over the 500/month bar.",
   "orders": 0,
-  "photo_notes": "Own-colour (blue) main padded from the supplier's white-background photo; size image (5.2 x 2 cm, from the options) and what's in the box drawn from it; the three-colour group photo shows this colour. Supplier banner photo with the Yingte logo and the toothpaste-tube photos left out; the product itself carries no logo. Other six colours not listed (no photo of their colour besides the main).",
+  "photo_notes": "Own-colour (blue) main padded from the supplier's white-background photo; size image (5.2 x 2 cm, from the options) and what's in the box drawn from it; the three-colour group photo shows this colour. Supplier banner photo with the Yingte logo and the toothpaste-tube photos left out; the product itself carries no logo. Other six colours not listed (no photo of their colour besides the main). Added 2 images: Nayaglobal photos 00e362e4e61e, b7bbb3a8c108 (shown in green); variant colour Blue",
   "photos": [
    "/Users/varun/base/harness-amazon/work/101000048391400008/final/01.jpg",
    "/Users/varun/base/harness-amazon/work/101000048391400008/size.jpg",
    "/Users/varun/base/harness-amazon/work/101000048391400008/box.jpg",
-   "/Users/varun/base/harness-amazon/work/1010000483914/clean/672ad3806581.jpg"
+   "/Users/varun/base/harness-amazon/work/1010000483914/clean/672ad3806581.jpg",
+   "/Users/varun/base/harness-amazon/work/101000048391400008/steps.jpg",
+   "/Users/varun/base/harness-amazon/work/101000048391400008/inuse1.jpg"
   ],
   "product_id": "1010000483914",
   "product_type": "PET_SUPPLIES",
