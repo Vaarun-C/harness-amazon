@@ -41890,13 +41890,14 @@
  },
  {
   "asin": "B0HX9YJFM5",
-  "asp": 1809,
+  "asp": 685,
   "brand": "BLUETAILS",
   "cancels": 0,
   "category": "Pet Supplies",
   "checks": [
    "Price doubt: knitted pet sweater priced well above the Rs 299-398 shoppers pay (dearer check)",
-   "Weight: Nayaglobal says 0.5 kg, the supplier's size table says 40 g (+ bag). Priced on 0.5 kg (Rs 1809); on 60 g it would be Rs 685. Lower it?"
+   "Weight: Nayaglobal says 0.5 kg, the supplier's size table says 40 g (+ bag). Priced on 0.5 kg (Rs 1809); on 60 g it would be Rs 685. Lower it?",
+   "priced on 0.06 kg (supplier's size table on the description images says 40 g, plus 20 g for the bag): Rs 685"
   ],
   "cost": {
    "claude_tokens": 1127464,
@@ -41935,7 +41936,7 @@
     "visits": 0
    }
   ],
-  "kg": 0.5,
+  "kg": 0.06,
   "kind": "new",
   "last_errors": [],
   "listed_title": "BLUETAILS Knitted Dog Sweater for Small Dogs and Cats | Burgundy Reindeer Christmas Winter Jumper with Turtleneck | Size No. 6, Chest 22-28 cm | Puppy and Kitten Clothes",
@@ -41959,6 +41960,8 @@
   "product_type": "PET_APPAREL",
   "sku": "101000002130600066",
   "state": "waiting",
+  "supplier_asp": 1809,
+  "supplier_kg": 0.5,
   "title": "New pet sweater factory direct supply autumn and winter cat dog clothes than bear Corgi wool sweater cross-border",
   "variant_id": "101000002130600066",
   "visits": 0,
@@ -41966,13 +41969,14 @@
  },
  {
   "asin": "B0HX9TGLJ1",
-  "asp": 1866,
+  "asp": 771,
   "brand": "BLUETAILS",
   "cancels": 0,
   "category": "Pet Supplies",
   "checks": [
    "Price doubt: knitted pet sweater priced well above the Rs 299-398 shoppers pay (dearer check)",
-   "Weight: Nayaglobal says 0.5 kg, the supplier's size table says 64 g (+ bag). Priced on 0.5 kg (Rs 1866); on 85 g it would be Rs 771. Lower it?"
+   "Weight: Nayaglobal says 0.5 kg, the supplier's size table says 64 g (+ bag). Priced on 0.5 kg (Rs 1866); on 85 g it would be Rs 771. Lower it?",
+   "priced on 0.085 kg (supplier's size table on the description images says 64 g, plus 20 g for the bag): Rs 771"
   ],
   "cost": {
    "claude_tokens": 2279068,
@@ -42011,7 +42015,7 @@
     "visits": 0
    }
   ],
-  "kg": 0.5,
+  "kg": 0.085,
   "kind": "new",
   "last_errors": [],
   "listed_title": "BLUETAILS Knitted Dog Sweater for Small Dogs and Cats | Burgundy Reindeer Christmas Winter Jumper with Turtleneck | Size No. 10, Chest 28-35 cm | Puppy and Kitten Clothes",
@@ -42035,6 +42039,8 @@
   "product_type": "PET_APPAREL",
   "sku": "101000002130600058",
   "state": "waiting",
+  "supplier_asp": 1866,
+  "supplier_kg": 0.5,
   "title": "New pet sweater factory direct supply autumn and winter cat dog clothes than bear Corgi wool sweater cross-border",
   "variant_id": "101000002130600058",
   "visits": 0,
@@ -42042,13 +42048,14 @@
  },
  {
   "asin": "B0HXB6WFYY",
-  "asp": 1809,
+  "asp": 685,
   "brand": "BLUETAILS",
   "cancels": 0,
   "category": "Pet Supplies",
   "checks": [
    "Price doubt: knitted pet sweater priced well above the Rs 299-398 shoppers pay (dearer check)",
-   "Weight: Nayaglobal says 0.5 kg, the supplier's size table says 40 g (+ bag). Priced on 0.5 kg (Rs 1809); on 60 g it would be Rs 685. Lower it?"
+   "Weight: Nayaglobal says 0.5 kg, the supplier's size table says 40 g (+ bag). Priced on 0.5 kg (Rs 1809); on 60 g it would be Rs 685. Lower it?",
+   "priced on 0.06 kg (supplier's size table on the description images says 40 g, plus 20 g for the bag): Rs 685"
   ],
   "cost": {
    "modal_usd": 0.0
@@ -42084,7 +42091,7 @@
     "visits": 0
    }
   ],
-  "kg": 0.5,
+  "kg": 0.06,
   "kind": "new",
   "last_errors": [],
   "listed_title": "BLUETAILS Knitted Dog Sweater for Small Dogs and Cats | Red Strawberry Christmas Winter Jumper with Turtleneck | Size No. 6, Chest 22-28 cm | Puppy and Kitten Clothes",
@@ -42108,6 +42115,8 @@
   "product_type": "PET_APPAREL",
   "sku": "101000002130600067",
   "state": "waiting",
+  "supplier_asp": 1809,
+  "supplier_kg": 0.5,
   "title": "New pet sweater factory direct supply autumn and winter cat dog clothes than bear Corgi wool sweater cross-border",
   "variant_id": "101000002130600067",
   "visits": 0,
@@ -42115,13 +42124,14 @@
  },
  {
   "asin": "B0HXB1FL4G",
-  "asp": 1866,
+  "asp": 771,
   "brand": "BLUETAILS",
   "cancels": 0,
   "category": "Pet Supplies",
   "checks": [
    "Price doubt: knitted pet sweater priced well above the Rs 299-398 shoppers pay (dearer check)",
-   "Weight: Nayaglobal says 0.5 kg, the supplier's size table says 64 g (+ bag). Priced on 0.5 kg (Rs 1866); on 85 g it would be Rs 771. Lower it?"
+   "Weight: Nayaglobal says 0.5 kg, the supplier's size table says 64 g (+ bag). Priced on 0.5 kg (Rs 1866); on 85 g it would be Rs 771. Lower it?",
+   "priced on 0.085 kg (supplier's size table on the description images says 64 g, plus 20 g for the bag): Rs 771"
   ],
   "cost": {
    "modal_usd": 0.0
@@ -42157,7 +42167,7 @@
     "visits": 0
    }
   ],
-  "kg": 0.5,
+  "kg": 0.085,
   "kind": "new",
   "last_errors": [],
   "listed_title": "BLUETAILS Knitted Dog Sweater for Small Dogs and Cats | Red Strawberry Christmas Winter Jumper with Turtleneck | Size No. 10, Chest 28-35 cm | Puppy and Kitten Clothes",
@@ -42181,6 +42191,8 @@
   "product_type": "PET_APPAREL",
   "sku": "101000002130600059",
   "state": "waiting",
+  "supplier_asp": 1866,
+  "supplier_kg": 0.5,
   "title": "New pet sweater factory direct supply autumn and winter cat dog clothes than bear Corgi wool sweater cross-border",
   "variant_id": "101000002130600059",
   "visits": 0,
@@ -42188,13 +42200,14 @@
  },
  {
   "asin": "B0HXB42NWW",
-  "asp": 1809,
+  "asp": 685,
   "brand": "BLUETAILS",
   "cancels": 0,
   "category": "Pet Supplies",
   "checks": [
    "Price doubt: knitted pet sweater priced well above the Rs 299-398 shoppers pay (dearer check)",
-   "Weight: Nayaglobal says 0.5 kg, the supplier's size table says 40 g (+ bag). Priced on 0.5 kg (Rs 1809); on 60 g it would be Rs 685. Lower it?"
+   "Weight: Nayaglobal says 0.5 kg, the supplier's size table says 40 g (+ bag). Priced on 0.5 kg (Rs 1809); on 60 g it would be Rs 685. Lower it?",
+   "priced on 0.06 kg (supplier's size table on the description images says 40 g, plus 20 g for the bag): Rs 685"
   ],
   "cost": {
    "modal_usd": 0.0
@@ -42230,7 +42243,7 @@
     "visits": 0
    }
   ],
-  "kg": 0.5,
+  "kg": 0.06,
   "kind": "new",
   "last_errors": [],
   "listed_title": "BLUETAILS Knitted Dog Sweater for Small Dogs and Cats | Green Daisy Christmas Winter Jumper with Turtleneck | Size No. 6, Chest 22-28 cm | Puppy and Kitten Clothes",
@@ -42254,6 +42267,8 @@
   "product_type": "PET_APPAREL",
   "sku": "101000002130600068",
   "state": "waiting",
+  "supplier_asp": 1809,
+  "supplier_kg": 0.5,
   "title": "New pet sweater factory direct supply autumn and winter cat dog clothes than bear Corgi wool sweater cross-border",
   "variant_id": "101000002130600068",
   "visits": 0,
@@ -42261,13 +42276,14 @@
  },
  {
   "asin": "B0HX9ZF3P3",
-  "asp": 1866,
+  "asp": 771,
   "brand": "BLUETAILS",
   "cancels": 0,
   "category": "Pet Supplies",
   "checks": [
    "Price doubt: knitted pet sweater priced well above the Rs 299-398 shoppers pay (dearer check)",
-   "Weight: Nayaglobal says 0.5 kg, the supplier's size table says 64 g (+ bag). Priced on 0.5 kg (Rs 1866); on 85 g it would be Rs 771. Lower it?"
+   "Weight: Nayaglobal says 0.5 kg, the supplier's size table says 64 g (+ bag). Priced on 0.5 kg (Rs 1866); on 85 g it would be Rs 771. Lower it?",
+   "priced on 0.085 kg (supplier's size table on the description images says 64 g, plus 20 g for the bag): Rs 771"
   ],
   "cost": {
    "modal_usd": 0.0
@@ -42303,7 +42319,7 @@
     "visits": 0
    }
   ],
-  "kg": 0.5,
+  "kg": 0.085,
   "kind": "new",
   "last_errors": [],
   "listed_title": "BLUETAILS Knitted Dog Sweater for Small Dogs and Cats | Green Daisy Christmas Winter Jumper with Turtleneck | Size No. 10, Chest 28-35 cm | Puppy and Kitten Clothes",
@@ -42327,6 +42343,8 @@
   "product_type": "PET_APPAREL",
   "sku": "101000002130600060",
   "state": "waiting",
+  "supplier_asp": 1866,
+  "supplier_kg": 0.5,
   "title": "New pet sweater factory direct supply autumn and winter cat dog clothes than bear Corgi wool sweater cross-border",
   "variant_id": "101000002130600060",
   "visits": 0,
@@ -42334,13 +42352,14 @@
  },
  {
   "asin": "B0HXB9P2YZ",
-  "asp": 1809,
+  "asp": 685,
   "brand": "BLUETAILS",
   "cancels": 0,
   "category": "Pet Supplies",
   "checks": [
    "Price doubt: knitted pet sweater priced well above the Rs 299-398 shoppers pay (dearer check)",
-   "Weight: Nayaglobal says 0.5 kg, the supplier's size table says 40 g (+ bag). Priced on 0.5 kg (Rs 1809); on 60 g it would be Rs 685. Lower it?"
+   "Weight: Nayaglobal says 0.5 kg, the supplier's size table says 40 g (+ bag). Priced on 0.5 kg (Rs 1809); on 60 g it would be Rs 685. Lower it?",
+   "priced on 0.06 kg (supplier's size table on the description images says 40 g, plus 20 g for the bag): Rs 685"
   ],
   "cost": {
    "modal_usd": 0.0
@@ -42376,7 +42395,7 @@
     "visits": 0
    }
   ],
-  "kg": 0.5,
+  "kg": 0.06,
   "kind": "new",
   "last_errors": [],
   "listed_title": "BLUETAILS Knitted Dog Sweater for Small Dogs and Cats | Maple Leaf Christmas Winter Jumper with Turtleneck | Size No. 6, Chest 22-28 cm | Puppy and Kitten Clothes",
@@ -42400,6 +42419,8 @@
   "product_type": "PET_APPAREL",
   "sku": "101000002130600069",
   "state": "waiting",
+  "supplier_asp": 1809,
+  "supplier_kg": 0.5,
   "title": "New pet sweater factory direct supply autumn and winter cat dog clothes than bear Corgi wool sweater cross-border",
   "variant_id": "101000002130600069",
   "visits": 0,
@@ -42407,13 +42428,14 @@
  },
  {
   "asin": "B0HXB6JH3Z",
-  "asp": 1866,
+  "asp": 771,
   "brand": "BLUETAILS",
   "cancels": 0,
   "category": "Pet Supplies",
   "checks": [
    "Price doubt: knitted pet sweater priced well above the Rs 299-398 shoppers pay (dearer check)",
-   "Weight: Nayaglobal says 0.5 kg, the supplier's size table says 64 g (+ bag). Priced on 0.5 kg (Rs 1866); on 85 g it would be Rs 771. Lower it?"
+   "Weight: Nayaglobal says 0.5 kg, the supplier's size table says 64 g (+ bag). Priced on 0.5 kg (Rs 1866); on 85 g it would be Rs 771. Lower it?",
+   "priced on 0.085 kg (supplier's size table on the description images says 64 g, plus 20 g for the bag): Rs 771"
   ],
   "cost": {
    "modal_usd": 0.0
@@ -42449,7 +42471,7 @@
     "visits": 0
    }
   ],
-  "kg": 0.5,
+  "kg": 0.085,
   "kind": "new",
   "last_errors": [],
   "listed_title": "BLUETAILS Knitted Dog Sweater for Small Dogs and Cats | Maple Leaf Christmas Winter Jumper with Turtleneck | Size No. 10, Chest 28-35 cm | Puppy and Kitten Clothes",
@@ -42473,6 +42495,8 @@
   "product_type": "PET_APPAREL",
   "sku": "101000002130600061",
   "state": "waiting",
+  "supplier_asp": 1866,
+  "supplier_kg": 0.5,
   "title": "New pet sweater factory direct supply autumn and winter cat dog clothes than bear Corgi wool sweater cross-border",
   "variant_id": "101000002130600061",
   "visits": 0,
@@ -42480,13 +42504,14 @@
  },
  {
   "asin": "B0HX9Y4XQP",
-  "asp": 1809,
+  "asp": 685,
   "brand": "BLUETAILS",
   "cancels": 0,
   "category": "Pet Supplies",
   "checks": [
    "Price doubt: knitted pet sweater priced well above the Rs 299-398 shoppers pay (dearer check)",
-   "Weight: Nayaglobal says 0.5 kg, the supplier's size table says 40 g (+ bag). Priced on 0.5 kg (Rs 1809); on 60 g it would be Rs 685. Lower it?"
+   "Weight: Nayaglobal says 0.5 kg, the supplier's size table says 40 g (+ bag). Priced on 0.5 kg (Rs 1809); on 60 g it would be Rs 685. Lower it?",
+   "priced on 0.06 kg (supplier's size table on the description images says 40 g, plus 20 g for the bag): Rs 685"
   ],
   "cost": {
    "modal_usd": 0.0
@@ -42522,7 +42547,7 @@
     "visits": 0
    }
   ],
-  "kg": 0.5,
+  "kg": 0.06,
   "kind": "new",
   "last_errors": [],
   "listed_title": "BLUETAILS Knitted Dog Sweater for Small Dogs and Cats | Navy Reindeer Christmas Winter Jumper with Turtleneck | Size No. 6, Chest 22-28 cm | Puppy and Kitten Clothes",
@@ -42546,6 +42571,8 @@
   "product_type": "PET_APPAREL",
   "sku": "101000002130600070",
   "state": "waiting",
+  "supplier_asp": 1809,
+  "supplier_kg": 0.5,
   "title": "New pet sweater factory direct supply autumn and winter cat dog clothes than bear Corgi wool sweater cross-border",
   "variant_id": "101000002130600070",
   "visits": 0,
@@ -42553,13 +42580,14 @@
  },
  {
   "asin": "B0HX9ZV38L",
-  "asp": 1866,
+  "asp": 771,
   "brand": "BLUETAILS",
   "cancels": 0,
   "category": "Pet Supplies",
   "checks": [
    "Price doubt: knitted pet sweater priced well above the Rs 299-398 shoppers pay (dearer check)",
-   "Weight: Nayaglobal says 0.5 kg, the supplier's size table says 64 g (+ bag). Priced on 0.5 kg (Rs 1866); on 85 g it would be Rs 771. Lower it?"
+   "Weight: Nayaglobal says 0.5 kg, the supplier's size table says 64 g (+ bag). Priced on 0.5 kg (Rs 1866); on 85 g it would be Rs 771. Lower it?",
+   "priced on 0.085 kg (supplier's size table on the description images says 64 g, plus 20 g for the bag): Rs 771"
   ],
   "cost": {
    "modal_usd": 0.0
@@ -42595,7 +42623,7 @@
     "visits": 0
    }
   ],
-  "kg": 0.5,
+  "kg": 0.085,
   "kind": "new",
   "last_errors": [],
   "listed_title": "BLUETAILS Knitted Dog Sweater for Small Dogs and Cats | Navy Reindeer Christmas Winter Jumper with Turtleneck | Size No. 10, Chest 28-35 cm | Puppy and Kitten Clothes",
@@ -42619,6 +42647,8 @@
   "product_type": "PET_APPAREL",
   "sku": "101000002130600062",
   "state": "waiting",
+  "supplier_asp": 1866,
+  "supplier_kg": 0.5,
   "title": "New pet sweater factory direct supply autumn and winter cat dog clothes than bear Corgi wool sweater cross-border",
   "variant_id": "101000002130600062",
   "visits": 0,
@@ -42626,13 +42656,14 @@
  },
  {
   "asin": "B0HX9Z4J22",
-  "asp": 1809,
+  "asp": 685,
   "brand": "BLUETAILS",
   "cancels": 0,
   "category": "Pet Supplies",
   "checks": [
    "Price doubt: knitted pet sweater priced well above the Rs 299-398 shoppers pay (dearer check)",
-   "Weight: Nayaglobal says 0.5 kg, the supplier's size table says 40 g (+ bag). Priced on 0.5 kg (Rs 1809); on 60 g it would be Rs 685. Lower it?"
+   "Weight: Nayaglobal says 0.5 kg, the supplier's size table says 40 g (+ bag). Priced on 0.5 kg (Rs 1809); on 60 g it would be Rs 685. Lower it?",
+   "priced on 0.06 kg (supplier's size table on the description images says 40 g, plus 20 g for the bag): Rs 685"
   ],
   "cost": {
    "modal_usd": 0.0
@@ -42668,7 +42699,7 @@
     "visits": 0
    }
   ],
-  "kg": 0.5,
+  "kg": 0.06,
   "kind": "new",
   "last_errors": [],
   "listed_title": "BLUETAILS Knitted Dog Sweater for Small Dogs and Cats | Grey Bunny Christmas Winter Jumper with Turtleneck | Size No. 6, Chest 22-28 cm | Puppy and Kitten Clothes",
@@ -42692,6 +42723,8 @@
   "product_type": "PET_APPAREL",
   "sku": "101000002130600071",
   "state": "waiting",
+  "supplier_asp": 1809,
+  "supplier_kg": 0.5,
   "title": "New pet sweater factory direct supply autumn and winter cat dog clothes than bear Corgi wool sweater cross-border",
   "variant_id": "101000002130600071",
   "visits": 0,
@@ -42699,13 +42732,14 @@
  },
  {
   "asin": "B0HXB5XFTB",
-  "asp": 1866,
+  "asp": 771,
   "brand": "BLUETAILS",
   "cancels": 0,
   "category": "Pet Supplies",
   "checks": [
    "Price doubt: knitted pet sweater priced well above the Rs 299-398 shoppers pay (dearer check)",
-   "Weight: Nayaglobal says 0.5 kg, the supplier's size table says 64 g (+ bag). Priced on 0.5 kg (Rs 1866); on 85 g it would be Rs 771. Lower it?"
+   "Weight: Nayaglobal says 0.5 kg, the supplier's size table says 64 g (+ bag). Priced on 0.5 kg (Rs 1866); on 85 g it would be Rs 771. Lower it?",
+   "priced on 0.085 kg (supplier's size table on the description images says 64 g, plus 20 g for the bag): Rs 771"
   ],
   "cost": {
    "modal_usd": 0.0
@@ -42741,7 +42775,7 @@
     "visits": 0
    }
   ],
-  "kg": 0.5,
+  "kg": 0.085,
   "kind": "new",
   "last_errors": [],
   "listed_title": "BLUETAILS Knitted Dog Sweater for Small Dogs and Cats | Grey Bunny Christmas Winter Jumper with Turtleneck | Size No. 10, Chest 28-35 cm | Puppy and Kitten Clothes",
@@ -42765,6 +42799,8 @@
   "product_type": "PET_APPAREL",
   "sku": "101000002130600063",
   "state": "waiting",
+  "supplier_asp": 1866,
+  "supplier_kg": 0.5,
   "title": "New pet sweater factory direct supply autumn and winter cat dog clothes than bear Corgi wool sweater cross-border",
   "variant_id": "101000002130600063",
   "visits": 0,
@@ -42772,13 +42808,14 @@
  },
  {
   "asin": "B0HXB1FDMB",
-  "asp": 1809,
+  "asp": 685,
   "brand": "BLUETAILS",
   "cancels": 0,
   "category": "Pet Supplies",
   "checks": [
    "Price doubt: knitted pet sweater priced well above the Rs 299-398 shoppers pay (dearer check)",
-   "Weight: Nayaglobal says 0.5 kg, the supplier's size table says 40 g (+ bag). Priced on 0.5 kg (Rs 1809); on 60 g it would be Rs 685. Lower it?"
+   "Weight: Nayaglobal says 0.5 kg, the supplier's size table says 40 g (+ bag). Priced on 0.5 kg (Rs 1809); on 60 g it would be Rs 685. Lower it?",
+   "priced on 0.06 kg (supplier's size table on the description images says 40 g, plus 20 g for the bag): Rs 685"
   ],
   "cost": {
    "modal_usd": 0.0
@@ -42814,7 +42851,7 @@
     "visits": 0
    }
   ],
-  "kg": 0.5,
+  "kg": 0.06,
   "kind": "new",
   "last_errors": [],
   "listed_title": "BLUETAILS Knitted Dog Sweater for Small Dogs and Cats | Grey Reindeer Christmas Winter Jumper with Turtleneck | Size No. 6, Chest 22-28 cm | Puppy and Kitten Clothes",
@@ -42838,6 +42875,8 @@
   "product_type": "PET_APPAREL",
   "sku": "101000002130600072",
   "state": "waiting",
+  "supplier_asp": 1809,
+  "supplier_kg": 0.5,
   "title": "New pet sweater factory direct supply autumn and winter cat dog clothes than bear Corgi wool sweater cross-border",
   "variant_id": "101000002130600072",
   "visits": 0,
@@ -42845,13 +42884,14 @@
  },
  {
   "asin": "B0HX9TH72Y",
-  "asp": 1866,
+  "asp": 771,
   "brand": "BLUETAILS",
   "cancels": 0,
   "category": "Pet Supplies",
   "checks": [
    "Price doubt: knitted pet sweater priced well above the Rs 299-398 shoppers pay (dearer check)",
-   "Weight: Nayaglobal says 0.5 kg, the supplier's size table says 64 g (+ bag). Priced on 0.5 kg (Rs 1866); on 85 g it would be Rs 771. Lower it?"
+   "Weight: Nayaglobal says 0.5 kg, the supplier's size table says 64 g (+ bag). Priced on 0.5 kg (Rs 1866); on 85 g it would be Rs 771. Lower it?",
+   "priced on 0.085 kg (supplier's size table on the description images says 64 g, plus 20 g for the bag): Rs 771"
   ],
   "cost": {
    "modal_usd": 0.0
@@ -42887,7 +42927,7 @@
     "visits": 0
    }
   ],
-  "kg": 0.5,
+  "kg": 0.085,
   "kind": "new",
   "last_errors": [],
   "listed_title": "BLUETAILS Knitted Dog Sweater for Small Dogs and Cats | Grey Reindeer Christmas Winter Jumper with Turtleneck | Size No. 10, Chest 28-35 cm | Puppy and Kitten Clothes",
@@ -42911,6 +42951,8 @@
   "product_type": "PET_APPAREL",
   "sku": "101000002130600064",
   "state": "waiting",
+  "supplier_asp": 1866,
+  "supplier_kg": 0.5,
   "title": "New pet sweater factory direct supply autumn and winter cat dog clothes than bear Corgi wool sweater cross-border",
   "variant_id": "101000002130600064",
   "visits": 0,
@@ -44447,13 +44489,14 @@
  },
  {
   "asin": "B0HXB6G1NY",
-  "asp": 1789,
+  "asp": 654,
   "brand": "BLUETAILS",
   "cancels": 0,
   "category": "Pet Supplies",
   "checks": [
    "Price doubt: knitted pet sweater priced well above the Rs 299-399 shoppers pay (dearer check)",
-   "Weight: Nayaglobal says 0.5 kg, the supplier's size table says 36 g (+ bag). Priced on 0.5 kg (Rs 1789); on 56 g it would be Rs 654. Lower it?"
+   "Weight: Nayaglobal says 0.5 kg, the supplier's size table says 36 g (+ bag). Priced on 0.5 kg (Rs 1789); on 56 g it would be Rs 654. Lower it?",
+   "priced on 0.056 kg (supplier's size table on the description images says 36 g, plus 20 g for the bag): Rs 654"
   ],
   "cost": {
    "claude_tokens": 1135363,
@@ -44478,7 +44521,7 @@
     "visits": 0
    }
   ],
-  "kg": 0.5,
+  "kg": 0.056,
   "kind": "new",
   "last_errors": [],
   "listed_title": "BLUETAILS Knitted Dog Sweater for Small Dogs and Cats | Burgundy Reindeer Christmas Winter Jumper with Turtleneck | Size No. 4, Chest 18-22 cm | Puppy and Kitten Clothes",
@@ -44502,6 +44545,8 @@
   "product_type": "PET_APPAREL",
   "sku": "101000002130600074",
   "state": "waiting",
+  "supplier_asp": 1789,
+  "supplier_kg": 0.5,
   "title": "New pet sweater factory direct supply autumn and winter cat dog clothes than bear Corgi wool sweater cross-border",
   "variant_id": "101000002130600074",
   "visits": 0,
@@ -44509,13 +44554,14 @@
  },
  {
   "asin": "B0HX9XTL8J",
-  "asp": 1789,
+  "asp": 654,
   "brand": "BLUETAILS",
   "cancels": 0,
   "category": "Pet Supplies",
   "checks": [
    "Price doubt: knitted pet sweater priced well above the Rs 299-399 shoppers pay (dearer check)",
-   "Weight: Nayaglobal says 0.5 kg, the supplier's size table says 36 g (+ bag). Priced on 0.5 kg (Rs 1789); on 56 g it would be Rs 654. Lower it?"
+   "Weight: Nayaglobal says 0.5 kg, the supplier's size table says 36 g (+ bag). Priced on 0.5 kg (Rs 1789); on 56 g it would be Rs 654. Lower it?",
+   "priced on 0.056 kg (supplier's size table on the description images says 36 g, plus 20 g for the bag): Rs 654"
   ],
   "cost": {
    "modal_usd": 0.0
@@ -44537,7 +44583,7 @@
     "visits": 0
    }
   ],
-  "kg": 0.5,
+  "kg": 0.056,
   "kind": "new",
   "last_errors": [],
   "listed_title": "BLUETAILS Knitted Dog Sweater for Small Dogs and Cats | Red Strawberry Christmas Winter Jumper with Turtleneck | Size No. 4, Chest 18-22 cm | Puppy and Kitten Clothes",
@@ -44561,6 +44607,8 @@
   "product_type": "PET_APPAREL",
   "sku": "101000002130600075",
   "state": "waiting",
+  "supplier_asp": 1789,
+  "supplier_kg": 0.5,
   "title": "New pet sweater factory direct supply autumn and winter cat dog clothes than bear Corgi wool sweater cross-border",
   "variant_id": "101000002130600075",
   "visits": 0,
@@ -44568,13 +44616,14 @@
  },
  {
   "asin": "B0HXB347B8",
-  "asp": 1789,
+  "asp": 654,
   "brand": "BLUETAILS",
   "cancels": 0,
   "category": "Pet Supplies",
   "checks": [
    "Price doubt: knitted pet sweater priced well above the Rs 299-399 shoppers pay (dearer check)",
-   "Weight: Nayaglobal says 0.5 kg, the supplier's size table says 36 g (+ bag). Priced on 0.5 kg (Rs 1789); on 56 g it would be Rs 654. Lower it?"
+   "Weight: Nayaglobal says 0.5 kg, the supplier's size table says 36 g (+ bag). Priced on 0.5 kg (Rs 1789); on 56 g it would be Rs 654. Lower it?",
+   "priced on 0.056 kg (supplier's size table on the description images says 36 g, plus 20 g for the bag): Rs 654"
   ],
   "cost": {
    "modal_usd": 0.0
@@ -44596,7 +44645,7 @@
     "visits": 0
    }
   ],
-  "kg": 0.5,
+  "kg": 0.056,
   "kind": "new",
   "last_errors": [],
   "listed_title": "BLUETAILS Knitted Dog Sweater for Small Dogs and Cats | Green Daisy Christmas Winter Jumper with Turtleneck | Size No. 4, Chest 18-22 cm | Puppy and Kitten Clothes",
@@ -44620,6 +44669,8 @@
   "product_type": "PET_APPAREL",
   "sku": "101000002130600076",
   "state": "waiting",
+  "supplier_asp": 1789,
+  "supplier_kg": 0.5,
   "title": "New pet sweater factory direct supply autumn and winter cat dog clothes than bear Corgi wool sweater cross-border",
   "variant_id": "101000002130600076",
   "visits": 0,
@@ -44627,13 +44678,14 @@
  },
  {
   "asin": "B0HXB6RZDM",
-  "asp": 1789,
+  "asp": 654,
   "brand": "BLUETAILS",
   "cancels": 0,
   "category": "Pet Supplies",
   "checks": [
    "Price doubt: knitted pet sweater priced well above the Rs 299-399 shoppers pay (dearer check)",
-   "Weight: Nayaglobal says 0.5 kg, the supplier's size table says 36 g (+ bag). Priced on 0.5 kg (Rs 1789); on 56 g it would be Rs 654. Lower it?"
+   "Weight: Nayaglobal says 0.5 kg, the supplier's size table says 36 g (+ bag). Priced on 0.5 kg (Rs 1789); on 56 g it would be Rs 654. Lower it?",
+   "priced on 0.056 kg (supplier's size table on the description images says 36 g, plus 20 g for the bag): Rs 654"
   ],
   "cost": {
    "modal_usd": 0.0
@@ -44655,7 +44707,7 @@
     "visits": 0
    }
   ],
-  "kg": 0.5,
+  "kg": 0.056,
   "kind": "new",
   "last_errors": [],
   "listed_title": "BLUETAILS Knitted Dog Sweater for Small Dogs and Cats | Maple Leaf Christmas Winter Jumper with Turtleneck | Size No. 4, Chest 18-22 cm | Puppy and Kitten Clothes",
@@ -44679,6 +44731,8 @@
   "product_type": "PET_APPAREL",
   "sku": "101000002130600077",
   "state": "waiting",
+  "supplier_asp": 1789,
+  "supplier_kg": 0.5,
   "title": "New pet sweater factory direct supply autumn and winter cat dog clothes than bear Corgi wool sweater cross-border",
   "variant_id": "101000002130600077",
   "visits": 0,
@@ -44686,13 +44740,14 @@
  },
  {
   "asin": "B0HXB2LVXW",
-  "asp": 1789,
+  "asp": 654,
   "brand": "BLUETAILS",
   "cancels": 0,
   "category": "Pet Supplies",
   "checks": [
    "Price doubt: knitted pet sweater priced well above the Rs 299-399 shoppers pay (dearer check)",
-   "Weight: Nayaglobal says 0.5 kg, the supplier's size table says 36 g (+ bag). Priced on 0.5 kg (Rs 1789); on 56 g it would be Rs 654. Lower it?"
+   "Weight: Nayaglobal says 0.5 kg, the supplier's size table says 36 g (+ bag). Priced on 0.5 kg (Rs 1789); on 56 g it would be Rs 654. Lower it?",
+   "priced on 0.056 kg (supplier's size table on the description images says 36 g, plus 20 g for the bag): Rs 654"
   ],
   "cost": {
    "modal_usd": 0.0
@@ -44714,7 +44769,7 @@
     "visits": 0
    }
   ],
-  "kg": 0.5,
+  "kg": 0.056,
   "kind": "new",
   "last_errors": [],
   "listed_title": "BLUETAILS Knitted Dog Sweater for Small Dogs and Cats | Navy Reindeer Christmas Winter Jumper with Turtleneck | Size No. 4, Chest 18-22 cm | Puppy and Kitten Clothes",
@@ -44738,6 +44793,8 @@
   "product_type": "PET_APPAREL",
   "sku": "101000002130600078",
   "state": "waiting",
+  "supplier_asp": 1789,
+  "supplier_kg": 0.5,
   "title": "New pet sweater factory direct supply autumn and winter cat dog clothes than bear Corgi wool sweater cross-border",
   "variant_id": "101000002130600078",
   "visits": 0,
@@ -44745,13 +44802,14 @@
  },
  {
   "asin": "B0HXB735GG",
-  "asp": 1789,
+  "asp": 654,
   "brand": "BLUETAILS",
   "cancels": 0,
   "category": "Pet Supplies",
   "checks": [
    "Price doubt: knitted pet sweater priced well above the Rs 299-399 shoppers pay (dearer check)",
-   "Weight: Nayaglobal says 0.5 kg, the supplier's size table says 36 g (+ bag). Priced on 0.5 kg (Rs 1789); on 56 g it would be Rs 654. Lower it?"
+   "Weight: Nayaglobal says 0.5 kg, the supplier's size table says 36 g (+ bag). Priced on 0.5 kg (Rs 1789); on 56 g it would be Rs 654. Lower it?",
+   "priced on 0.056 kg (supplier's size table on the description images says 36 g, plus 20 g for the bag): Rs 654"
   ],
   "cost": {
    "modal_usd": 0.0
@@ -44773,7 +44831,7 @@
     "visits": 0
    }
   ],
-  "kg": 0.5,
+  "kg": 0.056,
   "kind": "new",
   "last_errors": [],
   "listed_title": "BLUETAILS Knitted Dog Sweater for Small Dogs and Cats | Grey Bunny Christmas Winter Jumper with Turtleneck | Size No. 4, Chest 18-22 cm | Puppy and Kitten Clothes",
@@ -44797,6 +44855,8 @@
   "product_type": "PET_APPAREL",
   "sku": "101000002130600079",
   "state": "waiting",
+  "supplier_asp": 1789,
+  "supplier_kg": 0.5,
   "title": "New pet sweater factory direct supply autumn and winter cat dog clothes than bear Corgi wool sweater cross-border",
   "variant_id": "101000002130600079",
   "visits": 0,
@@ -44804,13 +44864,14 @@
  },
  {
   "asin": "B0HXB8C8BV",
-  "asp": 1789,
+  "asp": 654,
   "brand": "BLUETAILS",
   "cancels": 0,
   "category": "Pet Supplies",
   "checks": [
    "Price doubt: knitted pet sweater priced well above the Rs 299-399 shoppers pay (dearer check)",
-   "Weight: Nayaglobal says 0.5 kg, the supplier's size table says 36 g (+ bag). Priced on 0.5 kg (Rs 1789); on 56 g it would be Rs 654. Lower it?"
+   "Weight: Nayaglobal says 0.5 kg, the supplier's size table says 36 g (+ bag). Priced on 0.5 kg (Rs 1789); on 56 g it would be Rs 654. Lower it?",
+   "priced on 0.056 kg (supplier's size table on the description images says 36 g, plus 20 g for the bag): Rs 654"
   ],
   "cost": {
    "modal_usd": 0.0
@@ -44832,7 +44893,7 @@
     "visits": 0
    }
   ],
-  "kg": 0.5,
+  "kg": 0.056,
   "kind": "new",
   "last_errors": [],
   "listed_title": "BLUETAILS Knitted Dog Sweater for Small Dogs and Cats | Grey Reindeer Christmas Winter Jumper with Turtleneck | Size No. 4, Chest 18-22 cm | Puppy and Kitten Clothes",
@@ -44856,6 +44917,8 @@
   "product_type": "PET_APPAREL",
   "sku": "101000002130600080",
   "state": "waiting",
+  "supplier_asp": 1789,
+  "supplier_kg": 0.5,
   "title": "New pet sweater factory direct supply autumn and winter cat dog clothes than bear Corgi wool sweater cross-border",
   "variant_id": "101000002130600080",
   "visits": 0,
@@ -44863,13 +44926,14 @@
  },
  {
   "asin": "B0HXB1LPNR",
-  "asp": 1844,
+  "asp": 746,
   "brand": "BLUETAILS",
   "cancels": 0,
   "category": "Pet Supplies",
   "checks": [
    "Price doubt: knitted pet sweater priced well above the Rs 299-399 shoppers pay (dearer check)",
-   "Weight: Nayaglobal says 0.5 kg, the supplier's size table says 49 g (+ bag). Priced on 0.5 kg (Rs 1844); on 70 g it would be Rs 746. Lower it?"
+   "Weight: Nayaglobal says 0.5 kg, the supplier's size table says 49 g (+ bag). Priced on 0.5 kg (Rs 1844); on 70 g it would be Rs 746. Lower it?",
+   "priced on 0.07 kg (supplier's size table on the description images says 49 g, plus 20 g for the bag): Rs 746"
   ],
   "cost": {
    "claude_tokens": 1135363,
@@ -44894,7 +44958,7 @@
     "visits": 0
    }
   ],
-  "kg": 0.5,
+  "kg": 0.07,
   "kind": "new",
   "last_errors": [],
   "listed_title": "BLUETAILS Knitted Dog Sweater for Small Dogs and Cats | Burgundy Reindeer Christmas Winter Jumper with Turtleneck | Size No. 8, Chest 25-32 cm | Puppy and Kitten Clothes",
@@ -44918,6 +44982,8 @@
   "product_type": "PET_APPAREL",
   "sku": "101000002130600082",
   "state": "waiting",
+  "supplier_asp": 1844,
+  "supplier_kg": 0.5,
   "title": "New pet sweater factory direct supply autumn and winter cat dog clothes than bear Corgi wool sweater cross-border",
   "variant_id": "101000002130600082",
   "visits": 0,
@@ -44925,13 +44991,14 @@
  },
  {
   "asin": "B0HX9YVJYH",
-  "asp": 1844,
+  "asp": 746,
   "brand": "BLUETAILS",
   "cancels": 0,
   "category": "Pet Supplies",
   "checks": [
    "Price doubt: knitted pet sweater priced well above the Rs 299-399 shoppers pay (dearer check)",
-   "Weight: Nayaglobal says 0.5 kg, the supplier's size table says 49 g (+ bag). Priced on 0.5 kg (Rs 1844); on 70 g it would be Rs 746. Lower it?"
+   "Weight: Nayaglobal says 0.5 kg, the supplier's size table says 49 g (+ bag). Priced on 0.5 kg (Rs 1844); on 70 g it would be Rs 746. Lower it?",
+   "priced on 0.07 kg (supplier's size table on the description images says 49 g, plus 20 g for the bag): Rs 746"
   ],
   "cost": {
    "modal_usd": 0.0
@@ -44953,7 +45020,7 @@
     "visits": 0
    }
   ],
-  "kg": 0.5,
+  "kg": 0.07,
   "kind": "new",
   "last_errors": [],
   "listed_title": "BLUETAILS Knitted Dog Sweater for Small Dogs and Cats | Red Strawberry Christmas Winter Jumper with Turtleneck | Size No. 8, Chest 25-32 cm | Puppy and Kitten Clothes",
@@ -44977,6 +45044,8 @@
   "product_type": "PET_APPAREL",
   "sku": "101000002130600083",
   "state": "waiting",
+  "supplier_asp": 1844,
+  "supplier_kg": 0.5,
   "title": "New pet sweater factory direct supply autumn and winter cat dog clothes than bear Corgi wool sweater cross-border",
   "variant_id": "101000002130600083",
   "visits": 0,
@@ -44984,13 +45053,14 @@
  },
  {
   "asin": "B0HXB6QPN8",
-  "asp": 1844,
+  "asp": 746,
   "brand": "BLUETAILS",
   "cancels": 0,
   "category": "Pet Supplies",
   "checks": [
    "Price doubt: knitted pet sweater priced well above the Rs 299-399 shoppers pay (dearer check)",
-   "Weight: Nayaglobal says 0.5 kg, the supplier's size table says 49 g (+ bag). Priced on 0.5 kg (Rs 1844); on 70 g it would be Rs 746. Lower it?"
+   "Weight: Nayaglobal says 0.5 kg, the supplier's size table says 49 g (+ bag). Priced on 0.5 kg (Rs 1844); on 70 g it would be Rs 746. Lower it?",
+   "priced on 0.07 kg (supplier's size table on the description images says 49 g, plus 20 g for the bag): Rs 746"
   ],
   "cost": {
    "modal_usd": 0.0
@@ -45012,7 +45082,7 @@
     "visits": 0
    }
   ],
-  "kg": 0.5,
+  "kg": 0.07,
   "kind": "new",
   "last_errors": [],
   "listed_title": "BLUETAILS Knitted Dog Sweater for Small Dogs and Cats | Green Daisy Christmas Winter Jumper with Turtleneck | Size No. 8, Chest 25-32 cm | Puppy and Kitten Clothes",
@@ -45036,6 +45106,8 @@
   "product_type": "PET_APPAREL",
   "sku": "101000002130600084",
   "state": "waiting",
+  "supplier_asp": 1844,
+  "supplier_kg": 0.5,
   "title": "New pet sweater factory direct supply autumn and winter cat dog clothes than bear Corgi wool sweater cross-border",
   "variant_id": "101000002130600084",
   "visits": 0,
@@ -45043,13 +45115,14 @@
  },
  {
   "asin": "B0HXB5ZHPJ",
-  "asp": 1844,
+  "asp": 746,
   "brand": "BLUETAILS",
   "cancels": 0,
   "category": "Pet Supplies",
   "checks": [
    "Price doubt: knitted pet sweater priced well above the Rs 299-399 shoppers pay (dearer check)",
-   "Weight: Nayaglobal says 0.5 kg, the supplier's size table says 49 g (+ bag). Priced on 0.5 kg (Rs 1844); on 70 g it would be Rs 746. Lower it?"
+   "Weight: Nayaglobal says 0.5 kg, the supplier's size table says 49 g (+ bag). Priced on 0.5 kg (Rs 1844); on 70 g it would be Rs 746. Lower it?",
+   "priced on 0.07 kg (supplier's size table on the description images says 49 g, plus 20 g for the bag): Rs 746"
   ],
   "cost": {
    "modal_usd": 0.0
@@ -45071,7 +45144,7 @@
     "visits": 0
    }
   ],
-  "kg": 0.5,
+  "kg": 0.07,
   "kind": "new",
   "last_errors": [],
   "listed_title": "BLUETAILS Knitted Dog Sweater for Small Dogs and Cats | Maple Leaf Christmas Winter Jumper with Turtleneck | Size No. 8, Chest 25-32 cm | Puppy and Kitten Clothes",
@@ -45095,6 +45168,8 @@
   "product_type": "PET_APPAREL",
   "sku": "101000002130600085",
   "state": "waiting",
+  "supplier_asp": 1844,
+  "supplier_kg": 0.5,
   "title": "New pet sweater factory direct supply autumn and winter cat dog clothes than bear Corgi wool sweater cross-border",
   "variant_id": "101000002130600085",
   "visits": 0,
@@ -45102,13 +45177,14 @@
  },
  {
   "asin": "B0HXB16FLW",
-  "asp": 1844,
+  "asp": 746,
   "brand": "BLUETAILS",
   "cancels": 0,
   "category": "Pet Supplies",
   "checks": [
    "Price doubt: knitted pet sweater priced well above the Rs 299-399 shoppers pay (dearer check)",
-   "Weight: Nayaglobal says 0.5 kg, the supplier's size table says 49 g (+ bag). Priced on 0.5 kg (Rs 1844); on 70 g it would be Rs 746. Lower it?"
+   "Weight: Nayaglobal says 0.5 kg, the supplier's size table says 49 g (+ bag). Priced on 0.5 kg (Rs 1844); on 70 g it would be Rs 746. Lower it?",
+   "priced on 0.07 kg (supplier's size table on the description images says 49 g, plus 20 g for the bag): Rs 746"
   ],
   "cost": {
    "modal_usd": 0.0
@@ -45130,7 +45206,7 @@
     "visits": 0
    }
   ],
-  "kg": 0.5,
+  "kg": 0.07,
   "kind": "new",
   "last_errors": [],
   "listed_title": "BLUETAILS Knitted Dog Sweater for Small Dogs and Cats | Navy Reindeer Christmas Winter Jumper with Turtleneck | Size No. 8, Chest 25-32 cm | Puppy and Kitten Clothes",
@@ -45154,6 +45230,8 @@
   "product_type": "PET_APPAREL",
   "sku": "101000002130600086",
   "state": "waiting",
+  "supplier_asp": 1844,
+  "supplier_kg": 0.5,
   "title": "New pet sweater factory direct supply autumn and winter cat dog clothes than bear Corgi wool sweater cross-border",
   "variant_id": "101000002130600086",
   "visits": 0,
@@ -45161,13 +45239,14 @@
  },
  {
   "asin": "B0HXB3HH5Y",
-  "asp": 1844,
+  "asp": 746,
   "brand": "BLUETAILS",
   "cancels": 0,
   "category": "Pet Supplies",
   "checks": [
    "Price doubt: knitted pet sweater priced well above the Rs 299-399 shoppers pay (dearer check)",
-   "Weight: Nayaglobal says 0.5 kg, the supplier's size table says 49 g (+ bag). Priced on 0.5 kg (Rs 1844); on 70 g it would be Rs 746. Lower it?"
+   "Weight: Nayaglobal says 0.5 kg, the supplier's size table says 49 g (+ bag). Priced on 0.5 kg (Rs 1844); on 70 g it would be Rs 746. Lower it?",
+   "priced on 0.07 kg (supplier's size table on the description images says 49 g, plus 20 g for the bag): Rs 746"
   ],
   "cost": {
    "modal_usd": 0.0
@@ -45189,7 +45268,7 @@
     "visits": 0
    }
   ],
-  "kg": 0.5,
+  "kg": 0.07,
   "kind": "new",
   "last_errors": [],
   "listed_title": "BLUETAILS Knitted Dog Sweater for Small Dogs and Cats | Grey Bunny Christmas Winter Jumper with Turtleneck | Size No. 8, Chest 25-32 cm | Puppy and Kitten Clothes",
@@ -45213,6 +45292,8 @@
   "product_type": "PET_APPAREL",
   "sku": "101000002130600087",
   "state": "waiting",
+  "supplier_asp": 1844,
+  "supplier_kg": 0.5,
   "title": "New pet sweater factory direct supply autumn and winter cat dog clothes than bear Corgi wool sweater cross-border",
   "variant_id": "101000002130600087",
   "visits": 0,
@@ -45220,13 +45301,14 @@
  },
  {
   "asin": "B0HXB8JK1F",
-  "asp": 1844,
+  "asp": 746,
   "brand": "BLUETAILS",
   "cancels": 0,
   "category": "Pet Supplies",
   "checks": [
    "Price doubt: knitted pet sweater priced well above the Rs 299-399 shoppers pay (dearer check)",
-   "Weight: Nayaglobal says 0.5 kg, the supplier's size table says 49 g (+ bag). Priced on 0.5 kg (Rs 1844); on 70 g it would be Rs 746. Lower it?"
+   "Weight: Nayaglobal says 0.5 kg, the supplier's size table says 49 g (+ bag). Priced on 0.5 kg (Rs 1844); on 70 g it would be Rs 746. Lower it?",
+   "priced on 0.07 kg (supplier's size table on the description images says 49 g, plus 20 g for the bag): Rs 746"
   ],
   "cost": {
    "modal_usd": 0.0
@@ -45248,7 +45330,7 @@
     "visits": 0
    }
   ],
-  "kg": 0.5,
+  "kg": 0.07,
   "kind": "new",
   "last_errors": [],
   "listed_title": "BLUETAILS Knitted Dog Sweater for Small Dogs and Cats | Grey Reindeer Christmas Winter Jumper with Turtleneck | Size No. 8, Chest 25-32 cm | Puppy and Kitten Clothes",
@@ -45272,6 +45354,8 @@
   "product_type": "PET_APPAREL",
   "sku": "101000002130600088",
   "state": "waiting",
+  "supplier_asp": 1844,
+  "supplier_kg": 0.5,
   "title": "New pet sweater factory direct supply autumn and winter cat dog clothes than bear Corgi wool sweater cross-border",
   "variant_id": "101000002130600088",
   "visits": 0,
@@ -45279,13 +45363,14 @@
  },
  {
   "asin": "B0HXB6ZYWL",
-  "asp": 1908,
+  "asp": 825,
   "brand": "BLUETAILS",
   "cancels": 0,
   "category": "Pet Supplies",
   "checks": [
    "Price doubt: knitted pet sweater priced well above the Rs 299-399 shoppers pay (dearer check)",
-   "Weight: Nayaglobal says 0.5 kg, the supplier's size table says 70 g (+ bag). Priced on 0.5 kg (Rs 1908); on 90 g it would be Rs 825. Lower it?"
+   "Weight: Nayaglobal says 0.5 kg, the supplier's size table says 70 g (+ bag). Priced on 0.5 kg (Rs 1908); on 90 g it would be Rs 825. Lower it?",
+   "priced on 0.09 kg (supplier's size table on the description images says 70 g, plus 20 g for the bag): Rs 825"
   ],
   "cost": {
    "claude_tokens": 1135363,
@@ -45310,7 +45395,7 @@
     "visits": 0
    }
   ],
-  "kg": 0.5,
+  "kg": 0.09,
   "kind": "new",
   "last_errors": [],
   "listed_title": "BLUETAILS Knitted Dog Sweater for Small Dogs and Cats | Burgundy Reindeer Christmas Winter Jumper with Turtleneck | Size No. 12, Chest 32-40 cm | Puppy and Kitten Clothes",
@@ -45334,6 +45419,8 @@
   "product_type": "PET_APPAREL",
   "sku": "101000002130600090",
   "state": "waiting",
+  "supplier_asp": 1908,
+  "supplier_kg": 0.5,
   "title": "New pet sweater factory direct supply autumn and winter cat dog clothes than bear Corgi wool sweater cross-border",
   "variant_id": "101000002130600090",
   "visits": 0,
@@ -45341,13 +45428,14 @@
  },
  {
   "asin": "B0HXB1ZQZM",
-  "asp": 1908,
+  "asp": 825,
   "brand": "BLUETAILS",
   "cancels": 0,
   "category": "Pet Supplies",
   "checks": [
    "Price doubt: knitted pet sweater priced well above the Rs 299-399 shoppers pay (dearer check)",
-   "Weight: Nayaglobal says 0.5 kg, the supplier's size table says 70 g (+ bag). Priced on 0.5 kg (Rs 1908); on 90 g it would be Rs 825. Lower it?"
+   "Weight: Nayaglobal says 0.5 kg, the supplier's size table says 70 g (+ bag). Priced on 0.5 kg (Rs 1908); on 90 g it would be Rs 825. Lower it?",
+   "priced on 0.09 kg (supplier's size table on the description images says 70 g, plus 20 g for the bag): Rs 825"
   ],
   "cost": {
    "modal_usd": 0.0
@@ -45369,7 +45457,7 @@
     "visits": 0
    }
   ],
-  "kg": 0.5,
+  "kg": 0.09,
   "kind": "new",
   "last_errors": [],
   "listed_title": "BLUETAILS Knitted Dog Sweater for Small Dogs and Cats | Red Strawberry Christmas Winter Jumper with Turtleneck | Size No. 12, Chest 32-40 cm | Puppy and Kitten Clothes",
@@ -45393,6 +45481,8 @@
   "product_type": "PET_APPAREL",
   "sku": "101000002130600091",
   "state": "waiting",
+  "supplier_asp": 1908,
+  "supplier_kg": 0.5,
   "title": "New pet sweater factory direct supply autumn and winter cat dog clothes than bear Corgi wool sweater cross-border",
   "variant_id": "101000002130600091",
   "visits": 0,
@@ -45400,13 +45490,14 @@
  },
  {
   "asin": "B0HX9MX2WS",
-  "asp": 1908,
+  "asp": 825,
   "brand": "BLUETAILS",
   "cancels": 0,
   "category": "Pet Supplies",
   "checks": [
    "Price doubt: knitted pet sweater priced well above the Rs 299-399 shoppers pay (dearer check)",
-   "Weight: Nayaglobal says 0.5 kg, the supplier's size table says 70 g (+ bag). Priced on 0.5 kg (Rs 1908); on 90 g it would be Rs 825. Lower it?"
+   "Weight: Nayaglobal says 0.5 kg, the supplier's size table says 70 g (+ bag). Priced on 0.5 kg (Rs 1908); on 90 g it would be Rs 825. Lower it?",
+   "priced on 0.09 kg (supplier's size table on the description images says 70 g, plus 20 g for the bag): Rs 825"
   ],
   "cost": {
    "modal_usd": 0.0
@@ -45428,7 +45519,7 @@
     "visits": 0
    }
   ],
-  "kg": 0.5,
+  "kg": 0.09,
   "kind": "new",
   "last_errors": [],
   "listed_title": "BLUETAILS Knitted Dog Sweater for Small Dogs and Cats | Green Daisy Christmas Winter Jumper with Turtleneck | Size No. 12, Chest 32-40 cm | Puppy and Kitten Clothes",
@@ -45452,6 +45543,8 @@
   "product_type": "PET_APPAREL",
   "sku": "101000002130600092",
   "state": "waiting",
+  "supplier_asp": 1908,
+  "supplier_kg": 0.5,
   "title": "New pet sweater factory direct supply autumn and winter cat dog clothes than bear Corgi wool sweater cross-border",
   "variant_id": "101000002130600092",
   "visits": 0,
@@ -45459,13 +45552,14 @@
  },
  {
   "asin": "B0HX9YTV9W",
-  "asp": 1908,
+  "asp": 825,
   "brand": "BLUETAILS",
   "cancels": 0,
   "category": "Pet Supplies",
   "checks": [
    "Price doubt: knitted pet sweater priced well above the Rs 299-399 shoppers pay (dearer check)",
-   "Weight: Nayaglobal says 0.5 kg, the supplier's size table says 70 g (+ bag). Priced on 0.5 kg (Rs 1908); on 90 g it would be Rs 825. Lower it?"
+   "Weight: Nayaglobal says 0.5 kg, the supplier's size table says 70 g (+ bag). Priced on 0.5 kg (Rs 1908); on 90 g it would be Rs 825. Lower it?",
+   "priced on 0.09 kg (supplier's size table on the description images says 70 g, plus 20 g for the bag): Rs 825"
   ],
   "cost": {
    "modal_usd": 0.0
@@ -45487,7 +45581,7 @@
     "visits": 0
    }
   ],
-  "kg": 0.5,
+  "kg": 0.09,
   "kind": "new",
   "last_errors": [],
   "listed_title": "BLUETAILS Knitted Dog Sweater for Small Dogs and Cats | Maple Leaf Christmas Winter Jumper with Turtleneck | Size No. 12, Chest 32-40 cm | Puppy and Kitten Clothes",
@@ -45511,6 +45605,8 @@
   "product_type": "PET_APPAREL",
   "sku": "101000002130600093",
   "state": "waiting",
+  "supplier_asp": 1908,
+  "supplier_kg": 0.5,
   "title": "New pet sweater factory direct supply autumn and winter cat dog clothes than bear Corgi wool sweater cross-border",
   "variant_id": "101000002130600093",
   "visits": 0,
@@ -45518,13 +45614,14 @@
  },
  {
   "asin": "B0HX9X77T5",
-  "asp": 1908,
+  "asp": 825,
   "brand": "BLUETAILS",
   "cancels": 0,
   "category": "Pet Supplies",
   "checks": [
    "Price doubt: knitted pet sweater priced well above the Rs 299-399 shoppers pay (dearer check)",
-   "Weight: Nayaglobal says 0.5 kg, the supplier's size table says 70 g (+ bag). Priced on 0.5 kg (Rs 1908); on 90 g it would be Rs 825. Lower it?"
+   "Weight: Nayaglobal says 0.5 kg, the supplier's size table says 70 g (+ bag). Priced on 0.5 kg (Rs 1908); on 90 g it would be Rs 825. Lower it?",
+   "priced on 0.09 kg (supplier's size table on the description images says 70 g, plus 20 g for the bag): Rs 825"
   ],
   "cost": {
    "modal_usd": 0.0
@@ -45546,7 +45643,7 @@
     "visits": 0
    }
   ],
-  "kg": 0.5,
+  "kg": 0.09,
   "kind": "new",
   "last_errors": [],
   "listed_title": "BLUETAILS Knitted Dog Sweater for Small Dogs and Cats | Navy Reindeer Christmas Winter Jumper with Turtleneck | Size No. 12, Chest 32-40 cm | Puppy and Kitten Clothes",
@@ -45570,6 +45667,8 @@
   "product_type": "PET_APPAREL",
   "sku": "101000002130600094",
   "state": "waiting",
+  "supplier_asp": 1908,
+  "supplier_kg": 0.5,
   "title": "New pet sweater factory direct supply autumn and winter cat dog clothes than bear Corgi wool sweater cross-border",
   "variant_id": "101000002130600094",
   "visits": 0,
@@ -45577,13 +45676,14 @@
  },
  {
   "asin": "B0HX9XK4HN",
-  "asp": 1908,
+  "asp": 825,
   "brand": "BLUETAILS",
   "cancels": 0,
   "category": "Pet Supplies",
   "checks": [
    "Price doubt: knitted pet sweater priced well above the Rs 299-399 shoppers pay (dearer check)",
-   "Weight: Nayaglobal says 0.5 kg, the supplier's size table says 70 g (+ bag). Priced on 0.5 kg (Rs 1908); on 90 g it would be Rs 825. Lower it?"
+   "Weight: Nayaglobal says 0.5 kg, the supplier's size table says 70 g (+ bag). Priced on 0.5 kg (Rs 1908); on 90 g it would be Rs 825. Lower it?",
+   "priced on 0.09 kg (supplier's size table on the description images says 70 g, plus 20 g for the bag): Rs 825"
   ],
   "cost": {
    "modal_usd": 0.0
@@ -45605,7 +45705,7 @@
     "visits": 0
    }
   ],
-  "kg": 0.5,
+  "kg": 0.09,
   "kind": "new",
   "last_errors": [],
   "listed_title": "BLUETAILS Knitted Dog Sweater for Small Dogs and Cats | Grey Bunny Christmas Winter Jumper with Turtleneck | Size No. 12, Chest 32-40 cm | Puppy and Kitten Clothes",
@@ -45629,6 +45729,8 @@
   "product_type": "PET_APPAREL",
   "sku": "101000002130600095",
   "state": "waiting",
+  "supplier_asp": 1908,
+  "supplier_kg": 0.5,
   "title": "New pet sweater factory direct supply autumn and winter cat dog clothes than bear Corgi wool sweater cross-border",
   "variant_id": "101000002130600095",
   "visits": 0,
@@ -45636,13 +45738,14 @@
  },
  {
   "asin": "B0HXB5JQBD",
-  "asp": 1908,
+  "asp": 825,
   "brand": "BLUETAILS",
   "cancels": 0,
   "category": "Pet Supplies",
   "checks": [
    "Price doubt: knitted pet sweater priced well above the Rs 299-399 shoppers pay (dearer check)",
-   "Weight: Nayaglobal says 0.5 kg, the supplier's size table says 70 g (+ bag). Priced on 0.5 kg (Rs 1908); on 90 g it would be Rs 825. Lower it?"
+   "Weight: Nayaglobal says 0.5 kg, the supplier's size table says 70 g (+ bag). Priced on 0.5 kg (Rs 1908); on 90 g it would be Rs 825. Lower it?",
+   "priced on 0.09 kg (supplier's size table on the description images says 70 g, plus 20 g for the bag): Rs 825"
   ],
   "cost": {
    "modal_usd": 0.0
@@ -45664,7 +45767,7 @@
     "visits": 0
    }
   ],
-  "kg": 0.5,
+  "kg": 0.09,
   "kind": "new",
   "last_errors": [],
   "listed_title": "BLUETAILS Knitted Dog Sweater for Small Dogs and Cats | Grey Reindeer Christmas Winter Jumper with Turtleneck | Size No. 12, Chest 32-40 cm | Puppy and Kitten Clothes",
@@ -45688,6 +45791,8 @@
   "product_type": "PET_APPAREL",
   "sku": "101000002130600096",
   "state": "waiting",
+  "supplier_asp": 1908,
+  "supplier_kg": 0.5,
   "title": "New pet sweater factory direct supply autumn and winter cat dog clothes than bear Corgi wool sweater cross-border",
   "variant_id": "101000002130600096",
   "visits": 0,
@@ -45695,13 +45800,14 @@
  },
  {
   "asin": "B0HX9X8XVN",
-  "asp": 1953,
+  "asp": 923,
   "brand": "BLUETAILS",
   "cancels": 0,
   "category": "Pet Supplies",
   "checks": [
    "Price doubt: knitted pet sweater priced well above the Rs 299-399 shoppers pay (dearer check)",
-   "Weight: Nayaglobal says 0.5 kg, the supplier's size table says 89 g (+ bag). Priced on 0.5 kg (Rs 1953); on 110 g it would be Rs 923. Lower it?"
+   "Weight: Nayaglobal says 0.5 kg, the supplier's size table says 89 g (+ bag). Priced on 0.5 kg (Rs 1953); on 110 g it would be Rs 923. Lower it?",
+   "priced on 0.11 kg (supplier's size table on the description images says 89 g, plus 20 g for the bag): Rs 923"
   ],
   "cost": {
    "modal_usd": 0.0
@@ -45723,7 +45829,7 @@
     "visits": 0
    }
   ],
-  "kg": 0.5,
+  "kg": 0.11,
   "kind": "new",
   "last_errors": [],
   "listed_title": "BLUETAILS Knitted Dog Sweater for Small Dogs and Cats | Burgundy Reindeer Christmas Winter Jumper with Turtleneck | Size No. 14, Chest 35-45 cm | Puppy and Kitten Clothes",
@@ -45747,6 +45853,8 @@
   "product_type": "PET_APPAREL",
   "sku": "101000002130600098",
   "state": "waiting",
+  "supplier_asp": 1953,
+  "supplier_kg": 0.5,
   "title": "New pet sweater factory direct supply autumn and winter cat dog clothes than bear Corgi wool sweater cross-border",
   "variant_id": "101000002130600098",
   "visits": 0,
@@ -45754,13 +45862,14 @@
  },
  {
   "asin": "B0HXB8MNV6",
-  "asp": 1953,
+  "asp": 923,
   "brand": "BLUETAILS",
   "cancels": 0,
   "category": "Pet Supplies",
   "checks": [
    "Price doubt: knitted pet sweater priced well above the Rs 299-399 shoppers pay (dearer check)",
-   "Weight: Nayaglobal says 0.5 kg, the supplier's size table says 89 g (+ bag). Priced on 0.5 kg (Rs 1953); on 110 g it would be Rs 923. Lower it?"
+   "Weight: Nayaglobal says 0.5 kg, the supplier's size table says 89 g (+ bag). Priced on 0.5 kg (Rs 1953); on 110 g it would be Rs 923. Lower it?",
+   "priced on 0.11 kg (supplier's size table on the description images says 89 g, plus 20 g for the bag): Rs 923"
   ],
   "cost": {
    "modal_usd": 0.0
@@ -45782,7 +45891,7 @@
     "visits": 0
    }
   ],
-  "kg": 0.5,
+  "kg": 0.11,
   "kind": "new",
   "last_errors": [],
   "listed_title": "BLUETAILS Knitted Dog Sweater for Small Dogs and Cats | Red Strawberry Christmas Winter Jumper with Turtleneck | Size No. 14, Chest 35-45 cm | Puppy and Kitten Clothes",
@@ -45806,6 +45915,8 @@
   "product_type": "PET_APPAREL",
   "sku": "101000002130600099",
   "state": "waiting",
+  "supplier_asp": 1953,
+  "supplier_kg": 0.5,
   "title": "New pet sweater factory direct supply autumn and winter cat dog clothes than bear Corgi wool sweater cross-border",
   "variant_id": "101000002130600099",
   "visits": 0,
@@ -45813,13 +45924,14 @@
  },
  {
   "asin": "B0HXBBBDDB",
-  "asp": 1953,
+  "asp": 923,
   "brand": "BLUETAILS",
   "cancels": 0,
   "category": "Pet Supplies",
   "checks": [
    "Price doubt: knitted pet sweater priced well above the Rs 299-399 shoppers pay (dearer check)",
-   "Weight: Nayaglobal says 0.5 kg, the supplier's size table says 89 g (+ bag). Priced on 0.5 kg (Rs 1953); on 110 g it would be Rs 923. Lower it?"
+   "Weight: Nayaglobal says 0.5 kg, the supplier's size table says 89 g (+ bag). Priced on 0.5 kg (Rs 1953); on 110 g it would be Rs 923. Lower it?",
+   "priced on 0.11 kg (supplier's size table on the description images says 89 g, plus 20 g for the bag): Rs 923"
   ],
   "cost": {
    "modal_usd": 0.0
@@ -45841,7 +45953,7 @@
     "visits": 0
    }
   ],
-  "kg": 0.5,
+  "kg": 0.11,
   "kind": "new",
   "last_errors": [],
   "listed_title": "BLUETAILS Knitted Dog Sweater for Small Dogs and Cats | Green Daisy Christmas Winter Jumper with Turtleneck | Size No. 14, Chest 35-45 cm | Puppy and Kitten Clothes",
@@ -45865,6 +45977,8 @@
   "product_type": "PET_APPAREL",
   "sku": "101000002130600100",
   "state": "waiting",
+  "supplier_asp": 1953,
+  "supplier_kg": 0.5,
   "title": "New pet sweater factory direct supply autumn and winter cat dog clothes than bear Corgi wool sweater cross-border",
   "variant_id": "101000002130600100",
   "visits": 0,
@@ -45872,13 +45986,14 @@
  },
  {
   "asin": "B0HX9YXJT5",
-  "asp": 1953,
+  "asp": 923,
   "brand": "BLUETAILS",
   "cancels": 0,
   "category": "Pet Supplies",
   "checks": [
    "Price doubt: knitted pet sweater priced well above the Rs 299-399 shoppers pay (dearer check)",
-   "Weight: Nayaglobal says 0.5 kg, the supplier's size table says 89 g (+ bag). Priced on 0.5 kg (Rs 1953); on 110 g it would be Rs 923. Lower it?"
+   "Weight: Nayaglobal says 0.5 kg, the supplier's size table says 89 g (+ bag). Priced on 0.5 kg (Rs 1953); on 110 g it would be Rs 923. Lower it?",
+   "priced on 0.11 kg (supplier's size table on the description images says 89 g, plus 20 g for the bag): Rs 923"
   ],
   "cost": {
    "modal_usd": 0.0
@@ -45900,7 +46015,7 @@
     "visits": 0
    }
   ],
-  "kg": 0.5,
+  "kg": 0.11,
   "kind": "new",
   "last_errors": [],
   "listed_title": "BLUETAILS Knitted Dog Sweater for Small Dogs and Cats | Maple Leaf Christmas Winter Jumper with Turtleneck | Size No. 14, Chest 35-45 cm | Puppy and Kitten Clothes",
@@ -45924,6 +46039,8 @@
   "product_type": "PET_APPAREL",
   "sku": "101000002130600101",
   "state": "waiting",
+  "supplier_asp": 1953,
+  "supplier_kg": 0.5,
   "title": "New pet sweater factory direct supply autumn and winter cat dog clothes than bear Corgi wool sweater cross-border",
   "variant_id": "101000002130600101",
   "visits": 0,
@@ -45931,13 +46048,14 @@
  },
  {
   "asin": "B0HXBBCL57",
-  "asp": 1953,
+  "asp": 923,
   "brand": "BLUETAILS",
   "cancels": 0,
   "category": "Pet Supplies",
   "checks": [
    "Price doubt: knitted pet sweater priced well above the Rs 299-399 shoppers pay (dearer check)",
-   "Weight: Nayaglobal says 0.5 kg, the supplier's size table says 89 g (+ bag). Priced on 0.5 kg (Rs 1953); on 110 g it would be Rs 923. Lower it?"
+   "Weight: Nayaglobal says 0.5 kg, the supplier's size table says 89 g (+ bag). Priced on 0.5 kg (Rs 1953); on 110 g it would be Rs 923. Lower it?",
+   "priced on 0.11 kg (supplier's size table on the description images says 89 g, plus 20 g for the bag): Rs 923"
   ],
   "cost": {
    "modal_usd": 0.0
@@ -45959,7 +46077,7 @@
     "visits": 0
    }
   ],
-  "kg": 0.5,
+  "kg": 0.11,
   "kind": "new",
   "last_errors": [],
   "listed_title": "BLUETAILS Knitted Dog Sweater for Small Dogs and Cats | Navy Reindeer Christmas Winter Jumper with Turtleneck | Size No. 14, Chest 35-45 cm | Puppy and Kitten Clothes",
@@ -45983,6 +46101,8 @@
   "product_type": "PET_APPAREL",
   "sku": "101000002130600102",
   "state": "waiting",
+  "supplier_asp": 1953,
+  "supplier_kg": 0.5,
   "title": "New pet sweater factory direct supply autumn and winter cat dog clothes than bear Corgi wool sweater cross-border",
   "variant_id": "101000002130600102",
   "visits": 0,
@@ -45990,13 +46110,14 @@
  },
  {
   "asin": "B0HX9ZD2KD",
-  "asp": 1953,
+  "asp": 923,
   "brand": "BLUETAILS",
   "cancels": 0,
   "category": "Pet Supplies",
   "checks": [
    "Price doubt: knitted pet sweater priced well above the Rs 299-399 shoppers pay (dearer check)",
-   "Weight: Nayaglobal says 0.5 kg, the supplier's size table says 89 g (+ bag). Priced on 0.5 kg (Rs 1953); on 110 g it would be Rs 923. Lower it?"
+   "Weight: Nayaglobal says 0.5 kg, the supplier's size table says 89 g (+ bag). Priced on 0.5 kg (Rs 1953); on 110 g it would be Rs 923. Lower it?",
+   "priced on 0.11 kg (supplier's size table on the description images says 89 g, plus 20 g for the bag): Rs 923"
   ],
   "cost": {
    "modal_usd": 0.0
@@ -46018,7 +46139,7 @@
     "visits": 0
    }
   ],
-  "kg": 0.5,
+  "kg": 0.11,
   "kind": "new",
   "last_errors": [],
   "listed_title": "BLUETAILS Knitted Dog Sweater for Small Dogs and Cats | Grey Bunny Christmas Winter Jumper with Turtleneck | Size No. 14, Chest 35-45 cm | Puppy and Kitten Clothes",
@@ -46042,6 +46163,8 @@
   "product_type": "PET_APPAREL",
   "sku": "101000002130600103",
   "state": "waiting",
+  "supplier_asp": 1953,
+  "supplier_kg": 0.5,
   "title": "New pet sweater factory direct supply autumn and winter cat dog clothes than bear Corgi wool sweater cross-border",
   "variant_id": "101000002130600103",
   "visits": 0,
@@ -46049,13 +46172,14 @@
  },
  {
   "asin": "B0HXB357KB",
-  "asp": 1953,
+  "asp": 923,
   "brand": "BLUETAILS",
   "cancels": 0,
   "category": "Pet Supplies",
   "checks": [
    "Price doubt: knitted pet sweater priced well above the Rs 299-399 shoppers pay (dearer check)",
-   "Weight: Nayaglobal says 0.5 kg, the supplier's size table says 89 g (+ bag). Priced on 0.5 kg (Rs 1953); on 110 g it would be Rs 923. Lower it?"
+   "Weight: Nayaglobal says 0.5 kg, the supplier's size table says 89 g (+ bag). Priced on 0.5 kg (Rs 1953); on 110 g it would be Rs 923. Lower it?",
+   "priced on 0.11 kg (supplier's size table on the description images says 89 g, plus 20 g for the bag): Rs 923"
   ],
   "cost": {
    "modal_usd": 0.0
@@ -46077,7 +46201,7 @@
     "visits": 0
    }
   ],
-  "kg": 0.5,
+  "kg": 0.11,
   "kind": "new",
   "last_errors": [],
   "listed_title": "BLUETAILS Knitted Dog Sweater for Small Dogs and Cats | Grey Reindeer Christmas Winter Jumper with Turtleneck | Size No. 14, Chest 35-45 cm | Puppy and Kitten Clothes",
@@ -46101,6 +46225,8 @@
   "product_type": "PET_APPAREL",
   "sku": "101000002130600104",
   "state": "waiting",
+  "supplier_asp": 1953,
+  "supplier_kg": 0.5,
   "title": "New pet sweater factory direct supply autumn and winter cat dog clothes than bear Corgi wool sweater cross-border",
   "variant_id": "101000002130600104",
   "visits": 0,
@@ -46108,13 +46234,14 @@
  },
  {
   "asin": "B0HXB9WRYT",
-  "asp": 1999,
+  "asp": 982,
   "brand": "BLUETAILS",
   "cancels": 0,
   "category": "Pet Supplies",
   "checks": [
    "Price doubt: knitted pet sweater priced well above the Rs 299-399 shoppers pay (dearer check)",
-   "Weight: Nayaglobal says 0.5 kg, the supplier's size table says 95 g (+ bag). Priced on 0.5 kg (Rs 1999); on 115 g it would be Rs 982. Lower it?"
+   "Weight: Nayaglobal says 0.5 kg, the supplier's size table says 95 g (+ bag). Priced on 0.5 kg (Rs 1999); on 115 g it would be Rs 982. Lower it?",
+   "priced on 0.115 kg (supplier's size table on the description images says 95 g, plus 20 g for the bag): Rs 982"
   ],
   "cost": {
    "modal_usd": 0.0
@@ -46136,7 +46263,7 @@
     "visits": 0
    }
   ],
-  "kg": 0.5,
+  "kg": 0.115,
   "kind": "new",
   "last_errors": [],
   "listed_title": "BLUETAILS Knitted Dog Sweater for Small Dogs and Cats | Burgundy Reindeer Christmas Winter Jumper with Turtleneck | Size No. 16, Chest 38-50 cm | Puppy and Kitten Clothes",
@@ -46160,6 +46287,8 @@
   "product_type": "PET_APPAREL",
   "sku": "101000002130600106",
   "state": "waiting",
+  "supplier_asp": 1999,
+  "supplier_kg": 0.5,
   "title": "New pet sweater factory direct supply autumn and winter cat dog clothes than bear Corgi wool sweater cross-border",
   "variant_id": "101000002130600106",
   "visits": 0,
@@ -46167,13 +46296,14 @@
  },
  {
   "asin": "B0HX9TR56B",
-  "asp": 1999,
+  "asp": 982,
   "brand": "BLUETAILS",
   "cancels": 0,
   "category": "Pet Supplies",
   "checks": [
    "Price doubt: knitted pet sweater priced well above the Rs 299-399 shoppers pay (dearer check)",
-   "Weight: Nayaglobal says 0.5 kg, the supplier's size table says 95 g (+ bag). Priced on 0.5 kg (Rs 1999); on 115 g it would be Rs 982. Lower it?"
+   "Weight: Nayaglobal says 0.5 kg, the supplier's size table says 95 g (+ bag). Priced on 0.5 kg (Rs 1999); on 115 g it would be Rs 982. Lower it?",
+   "priced on 0.115 kg (supplier's size table on the description images says 95 g, plus 20 g for the bag): Rs 982"
   ],
   "cost": {
    "modal_usd": 0.0
@@ -46195,7 +46325,7 @@
     "visits": 0
    }
   ],
-  "kg": 0.5,
+  "kg": 0.115,
   "kind": "new",
   "last_errors": [],
   "listed_title": "BLUETAILS Knitted Dog Sweater for Small Dogs and Cats | Red Strawberry Christmas Winter Jumper with Turtleneck | Size No. 16, Chest 38-50 cm | Puppy and Kitten Clothes",
@@ -46219,6 +46349,8 @@
   "product_type": "PET_APPAREL",
   "sku": "101000002130600107",
   "state": "waiting",
+  "supplier_asp": 1999,
+  "supplier_kg": 0.5,
   "title": "New pet sweater factory direct supply autumn and winter cat dog clothes than bear Corgi wool sweater cross-border",
   "variant_id": "101000002130600107",
   "visits": 0,
@@ -46226,13 +46358,14 @@
  },
  {
   "asin": "B0HXBGM3M3",
-  "asp": 1999,
+  "asp": 982,
   "brand": "BLUETAILS",
   "cancels": 0,
   "category": "Pet Supplies",
   "checks": [
    "Price doubt: knitted pet sweater priced well above the Rs 299-399 shoppers pay (dearer check)",
-   "Weight: Nayaglobal says 0.5 kg, the supplier's size table says 95 g (+ bag). Priced on 0.5 kg (Rs 1999); on 115 g it would be Rs 982. Lower it?"
+   "Weight: Nayaglobal says 0.5 kg, the supplier's size table says 95 g (+ bag). Priced on 0.5 kg (Rs 1999); on 115 g it would be Rs 982. Lower it?",
+   "priced on 0.115 kg (supplier's size table on the description images says 95 g, plus 20 g for the bag): Rs 982"
   ],
   "cost": {
    "modal_usd": 0.0
@@ -46254,7 +46387,7 @@
     "visits": 0
    }
   ],
-  "kg": 0.5,
+  "kg": 0.115,
   "kind": "new",
   "last_errors": [],
   "listed_title": "BLUETAILS Knitted Dog Sweater for Small Dogs and Cats | Green Daisy Christmas Winter Jumper with Turtleneck | Size No. 16, Chest 38-50 cm | Puppy and Kitten Clothes",
@@ -46278,6 +46411,8 @@
   "product_type": "PET_APPAREL",
   "sku": "101000002130600108",
   "state": "waiting",
+  "supplier_asp": 1999,
+  "supplier_kg": 0.5,
   "title": "New pet sweater factory direct supply autumn and winter cat dog clothes than bear Corgi wool sweater cross-border",
   "variant_id": "101000002130600108",
   "visits": 0,
@@ -46285,13 +46420,14 @@
  },
  {
   "asin": "B0HX9XR8G5",
-  "asp": 1999,
+  "asp": 982,
   "brand": "BLUETAILS",
   "cancels": 0,
   "category": "Pet Supplies",
   "checks": [
    "Price doubt: knitted pet sweater priced well above the Rs 299-399 shoppers pay (dearer check)",
-   "Weight: Nayaglobal says 0.5 kg, the supplier's size table says 95 g (+ bag). Priced on 0.5 kg (Rs 1999); on 115 g it would be Rs 982. Lower it?"
+   "Weight: Nayaglobal says 0.5 kg, the supplier's size table says 95 g (+ bag). Priced on 0.5 kg (Rs 1999); on 115 g it would be Rs 982. Lower it?",
+   "priced on 0.115 kg (supplier's size table on the description images says 95 g, plus 20 g for the bag): Rs 982"
   ],
   "cost": {
    "modal_usd": 0.0
@@ -46313,7 +46449,7 @@
     "visits": 0
    }
   ],
-  "kg": 0.5,
+  "kg": 0.115,
   "kind": "new",
   "last_errors": [],
   "listed_title": "BLUETAILS Knitted Dog Sweater for Small Dogs and Cats | Maple Leaf Christmas Winter Jumper with Turtleneck | Size No. 16, Chest 38-50 cm | Puppy and Kitten Clothes",
@@ -46337,6 +46473,8 @@
   "product_type": "PET_APPAREL",
   "sku": "101000002130600109",
   "state": "waiting",
+  "supplier_asp": 1999,
+  "supplier_kg": 0.5,
   "title": "New pet sweater factory direct supply autumn and winter cat dog clothes than bear Corgi wool sweater cross-border",
   "variant_id": "101000002130600109",
   "visits": 0,
@@ -46344,13 +46482,14 @@
  },
  {
   "asin": "B0HXB8V1SB",
-  "asp": 1999,
+  "asp": 982,
   "brand": "BLUETAILS",
   "cancels": 0,
   "category": "Pet Supplies",
   "checks": [
    "Price doubt: knitted pet sweater priced well above the Rs 299-399 shoppers pay (dearer check)",
-   "Weight: Nayaglobal says 0.5 kg, the supplier's size table says 95 g (+ bag). Priced on 0.5 kg (Rs 1999); on 115 g it would be Rs 982. Lower it?"
+   "Weight: Nayaglobal says 0.5 kg, the supplier's size table says 95 g (+ bag). Priced on 0.5 kg (Rs 1999); on 115 g it would be Rs 982. Lower it?",
+   "priced on 0.115 kg (supplier's size table on the description images says 95 g, plus 20 g for the bag): Rs 982"
   ],
   "cost": {
    "modal_usd": 0.0
@@ -46372,7 +46511,7 @@
     "visits": 0
    }
   ],
-  "kg": 0.5,
+  "kg": 0.115,
   "kind": "new",
   "last_errors": [],
   "listed_title": "BLUETAILS Knitted Dog Sweater for Small Dogs and Cats | Navy Reindeer Christmas Winter Jumper with Turtleneck | Size No. 16, Chest 38-50 cm | Puppy and Kitten Clothes",
@@ -46396,6 +46535,8 @@
   "product_type": "PET_APPAREL",
   "sku": "101000002130600110",
   "state": "waiting",
+  "supplier_asp": 1999,
+  "supplier_kg": 0.5,
   "title": "New pet sweater factory direct supply autumn and winter cat dog clothes than bear Corgi wool sweater cross-border",
   "variant_id": "101000002130600110",
   "visits": 0,
@@ -46403,13 +46544,14 @@
  },
  {
   "asin": "B0HXBCGX12",
-  "asp": 1999,
+  "asp": 982,
   "brand": "BLUETAILS",
   "cancels": 0,
   "category": "Pet Supplies",
   "checks": [
    "Price doubt: knitted pet sweater priced well above the Rs 299-399 shoppers pay (dearer check)",
-   "Weight: Nayaglobal says 0.5 kg, the supplier's size table says 95 g (+ bag). Priced on 0.5 kg (Rs 1999); on 115 g it would be Rs 982. Lower it?"
+   "Weight: Nayaglobal says 0.5 kg, the supplier's size table says 95 g (+ bag). Priced on 0.5 kg (Rs 1999); on 115 g it would be Rs 982. Lower it?",
+   "priced on 0.115 kg (supplier's size table on the description images says 95 g, plus 20 g for the bag): Rs 982"
   ],
   "cost": {
    "modal_usd": 0.0
@@ -46431,7 +46573,7 @@
     "visits": 0
    }
   ],
-  "kg": 0.5,
+  "kg": 0.115,
   "kind": "new",
   "last_errors": [],
   "listed_title": "BLUETAILS Knitted Dog Sweater for Small Dogs and Cats | Grey Bunny Christmas Winter Jumper with Turtleneck | Size No. 16, Chest 38-50 cm | Puppy and Kitten Clothes",
@@ -46455,6 +46597,8 @@
   "product_type": "PET_APPAREL",
   "sku": "101000002130600111",
   "state": "waiting",
+  "supplier_asp": 1999,
+  "supplier_kg": 0.5,
   "title": "New pet sweater factory direct supply autumn and winter cat dog clothes than bear Corgi wool sweater cross-border",
   "variant_id": "101000002130600111",
   "visits": 0,
@@ -46462,13 +46606,14 @@
  },
  {
   "asin": "B0HXB8QF8N",
-  "asp": 1999,
+  "asp": 982,
   "brand": "BLUETAILS",
   "cancels": 0,
   "category": "Pet Supplies",
   "checks": [
    "Price doubt: knitted pet sweater priced well above the Rs 299-399 shoppers pay (dearer check)",
-   "Weight: Nayaglobal says 0.5 kg, the supplier's size table says 95 g (+ bag). Priced on 0.5 kg (Rs 1999); on 115 g it would be Rs 982. Lower it?"
+   "Weight: Nayaglobal says 0.5 kg, the supplier's size table says 95 g (+ bag). Priced on 0.5 kg (Rs 1999); on 115 g it would be Rs 982. Lower it?",
+   "priced on 0.115 kg (supplier's size table on the description images says 95 g, plus 20 g for the bag): Rs 982"
   ],
   "cost": {
    "modal_usd": 0.0
@@ -46490,7 +46635,7 @@
     "visits": 0
    }
   ],
-  "kg": 0.5,
+  "kg": 0.115,
   "kind": "new",
   "last_errors": [],
   "listed_title": "BLUETAILS Knitted Dog Sweater for Small Dogs and Cats | Grey Reindeer Christmas Winter Jumper with Turtleneck | Size No. 16, Chest 38-50 cm | Puppy and Kitten Clothes",
@@ -46514,6 +46659,8 @@
   "product_type": "PET_APPAREL",
   "sku": "101000002130600112",
   "state": "waiting",
+  "supplier_asp": 1999,
+  "supplier_kg": 0.5,
   "title": "New pet sweater factory direct supply autumn and winter cat dog clothes than bear Corgi wool sweater cross-border",
   "variant_id": "101000002130600112",
   "visits": 0,

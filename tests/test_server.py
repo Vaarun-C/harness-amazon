@@ -9,7 +9,7 @@ from harness import amazon, bets, images, keepa, nayaglobal, price
 TOOLS = {"cheap_funnel", "listing_costs", "check_bet", "candidates", "variant_photos", "photo_grid", "prep_photo", "check_main", "ai_edit",
          "save_photo_verdict", "demand", "save_demand", "rules", "product_type", "list_bet", "enhance_candidates",
          "enhance_bet", "bets_find", "bets_summary", "claude_usage", "next_batch", "size_photo", "box_photo", "features_photo",
-         "required_attributes", "search_check", "revert_price", "steps_photo", "inuse_photo", "add_photos", "make_family", "set_photos", "family_photo", "run_options", "start_run", "selection_plan", "size_chart_photo", "description_photos"}
+         "required_attributes", "search_check", "revert_price", "reprice", "steps_photo", "inuse_photo", "add_photos", "make_family", "set_photos", "family_photo", "run_options", "start_run", "selection_plan", "size_chart_photo", "description_photos"}
 
 DRAFT = {"title": "BlueSailor Box", "bullets": ["a"] * 5, "description": "d" * 1000, "keywords": "k", "hsn": "1",
          "weight_g": 100, "product_type": "HOME"}
@@ -326,3 +326,16 @@ def test_photos_showing_brand_or_bulky_size_are_dropped():
 def test_protected_brand_read_off_photos_drops_the_product():
     kept, dropped = server._drop_branded([{"id": "a", "check_logo": "", "text": ["drew"]}, {"id": "b", "check_logo": "", "text": ["Soft fleece"]}])
     assert [v["id"] for v in kept] == ["b"] and dropped["brand_on_photos"] == ["a"]
+
+
+def test_list_bet_lowers_the_price_on_a_photo_weight_and_reprice_changes_a_live_bet(store, monkeypatch):
+    path, sent = store
+    patched = []
+    monkeypatch.setattr(amazon, "patch_listing", lambda sku, pt, patches, preview=False: patched.append(patches) or {"status": "ACCEPTED", "issues": []})
+    server.save_photo_verdict("V1", ["main.jpg"], "clean")
+    server.save_demand(["V1"], "sells")
+    server.list_bet("V1", DRAFT | {"weight_g": 100})
+    bet = saved(path)[0]
+    assert (bet["kg"], bet["asp"], bet["supplier_kg"]) == (0.1, price.asp(1.0, 0.1), 0.2)
+    assert server.reprice([bet["n"]], 150, "size table") == [{"bet": bet["n"], "asp": price.asp(1.0, 0.15)}]
+    assert saved(path)[0]["kg"] == 0.15 and saved(path)[0]["supplier_kg"] == 0.2 and "size table" in saved(path)[0]["checks"][-1]
