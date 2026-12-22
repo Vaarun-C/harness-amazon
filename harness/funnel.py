@@ -130,24 +130,46 @@ def next_batch(queries, size=50, existing=None, tried_path=None):
                     found = nayaglobal.variants(row["id"])
                 except nayaglobal.Gone:
                     found = []
-                for v in found:
-                    if v["id"] in tried:
-                        continue
-                    if len(kept) >= stop:
-                        break
-                    reason = "already a bet" if v["id"] in taken else reject(v)
-                    if not reason and len(found) > 1 and not any(v["options"].values()):
-                        reason = "no options"  # siblings can't be told apart
-                    tried[v["id"]] = reason or "sent"
-                    if not reason:
-                        v["weight_doubt"] = v["weight_kg"] == 0.05
-                        v["check_logo"] = supplier_brand(v)
-                        v["term"] = query
-                        kept.append(v)
+                kept += _take(found, tried, taken, query, stop - len(kept))
                 if all(v["id"] in tried for v in found):
                     done.add(row["id"])
             if all(r["id"] in done for r in products):
                 state["pages"][query] = page + 1 if more else 0
+    _save(path, state, done, tried)
+    return kept
+
+
+def _take(found, tried, taken, term, room):
+    kept = []
+    for v in found:
+        if v["id"] in tried:
+            continue
+        if len(kept) >= room:
+            break
+        reason = "already a bet" if v["id"] in taken else reject(v)
+        if not reason and len(found) > 1 and not any(v["options"].values()):
+            reason = "no options"  # siblings can't be told apart
+        tried[v["id"]] = reason or "sent"
+        if not reason:
+            v["weight_doubt"] = v["weight_kg"] == 0.05
+            v["check_logo"] = supplier_brand(v)
+            v["term"] = term
+            kept.append(v)
+    return kept
+
+
+def siblings(product_ids, size=50, tried_path=None):
+    # untried variants of products we already bet on: their photos are mostly built already
+    path = tried_path or TRIED
+    state = json.loads(path.read_text()) if path.exists() else {"products": [], "variants": {}, "pages": {}}
+    tried, taken, kept = state["variants"], {b["variant_id"] for b in bets.load()}, []
+    for pid in product_ids:
+        kept += _take(nayaglobal.variants(pid), tried, taken, f"siblings of {pid}", size - len(kept))
+    _save(path, state, set(state["products"]), tried)
+    return kept
+
+
+def _save(path, state, done, tried):
     path.parent.mkdir(exist_ok=True)
     with bets.locked():  # merge with what parallel batches wrote meanwhile
         now = json.loads(path.read_text()) if path.exists() else {"products": [], "variants": {}, "pages": {}}
@@ -155,4 +177,3 @@ def next_batch(queries, size=50, existing=None, tried_path=None):
         state["variants"] = now["variants"] | tried
         state["pages"] = now["pages"] | state["pages"]
         path.write_text(json.dumps(state, indent=0))
-    return kept

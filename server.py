@@ -92,14 +92,26 @@ def next_batch(queries: list[str], size: int = 50, min_monthly: int = 1000) -> d
     terms = {q: checks[q] if checks[q]["skip"] else checks[q] | _demand_facts(keepa.demand(q)) for q in queries}
     good = [q for q in queries if not checks[q]["skip"] and terms[q]["monthly_sold"] >= min_monthly]
     kept = funnel.next_batch(good, size) if good else []
+    return {"terms": terms, "skipped": {q: checks[q]["skip"] or f"sells under {min_monthly} a month" for q in queries if q not in good}} | _survivors(kept, checks)
+
+
+@mcp.tool()
+def sibling_batch(product_ids: list[str], size: int = 50) -> dict:
+    """Like next_batch, for untried variants (other sizes, colours, sets) of products we already bet on: their live
+    siblings' listing text and many of their images can be reused."""
+    if why := run.check(source="nayaglobal"):
+        return {"refused": why}
+    return _survivors(funnel.siblings(product_ids, size), {})
+
+
+def _survivors(kept, checks):
     with bets.locked():
         known = {v["id"]: v for v in _kept()} | {v["id"]: v for v in kept}
         LATEST.write_text(json.dumps({"kept": list(known.values())}, ensure_ascii=False))
     variants, auto_dropped = _drop_branded(_with_photos(kept))
     shared = funnel.shared_photos(variants)
     variants = [v | {"dearer": selection.dearer(v["asp"], checks.get(v["term"])), "shared_photos": v["id"] in shared} for v in variants]
-    return {"terms": terms, "skipped": {q: checks[q]["skip"] or f"sells under {min_monthly} a month" for q in queries if q not in good},
-            "auto_dropped": auto_dropped, "variants": variants}
+    return {"auto_dropped": auto_dropped, "variants": variants}
 
 
 def _demand_facts(r):

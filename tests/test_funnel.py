@@ -155,3 +155,11 @@ def test_brand_misread_by_ocr_still_counts():
     assert funnel.brand_on_photos("DADAGOU", ["DaDaGon"])
     assert not funnel.brand_on_photos("DADAGOU", ["Daisy print"])
     assert not funnel.brand_on_photos("Mori", ["More warmth"])
+
+
+def test_siblings_takes_untried_variants_of_bet_products(fake, tmp_path, monkeypatch):
+    monkeypatch.setattr(funnel.bets, "load", lambda: [{"variant_id": "V4"}])
+    tried = tmp_path / "tried.json"
+    kept = funnel.siblings(["P4"], tried_path=tried)
+    assert [(v["id"], v["term"]) for v in kept] == [("V5", "siblings of P4")]
+    assert funnel.siblings(["P4"], tried_path=tried) == []
