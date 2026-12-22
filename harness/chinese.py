@@ -1,11 +1,12 @@
 import hashlib
-import os
 import re
 from functools import cache
 from pathlib import Path
 
 import numpy as np
 from PIL import Image
+
+from . import remote
 
 HAN = re.compile(r"[\u3400-\u9fff\uf900-\ufaff]")
 _raw = {}  # md5 of the photo -> [[text, score, box], ...]
@@ -33,10 +34,7 @@ def prefetch(paths):
     if not todo:
         return
     try:
-        os.environ.setdefault("MODAL_PROFILE", "flex4bois")
-        import modal
-        reader = modal.Cls.from_name("harness-ocr", "Reader")()
-        out = list(reader.read.map([Path(p).read_bytes() for p in todo.values()]))
+        out = remote.grouped("harness-ocr", "Reader", "read_many", [Path(p).read_bytes() for p in todo.values()])
         _raw.update(zip(todo, out))
     except Exception as e:
         print("Modal OCR failed, reading locally:", e)

@@ -8,7 +8,9 @@ image = (modal.Image.debian_slim(python_version="3.12")
 app = modal.App("harness-upscale", image=image)
 
 
-@app.cls(gpu="L4", scaledown_window=120, timeout=900)
+# A10: cheapest per photo of all Modal GPUs for this model (1.55 s, $0.00043, 22 Dec 2026 benchmark)
+# ~88% of the old bill was containers starting or idling for a photo or two: callers send groups (upscale_many)
+@app.cls(gpu="A10", scaledown_window=30, timeout=900)
 class Upscaler:
     @modal.enter()
     def load(self):
@@ -31,3 +33,7 @@ class Upscaler:
         out = io.BytesIO()
         big.save(out, "JPEG", quality=95)
         return out.getvalue()
+
+    @modal.method()
+    def upscale_many(self, jpgs: list[bytes], longest: int = 1600) -> list[bytes]:
+        return [self.upscale.local(j, longest) for j in jpgs]

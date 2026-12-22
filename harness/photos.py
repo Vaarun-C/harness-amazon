@@ -1,21 +1,18 @@
 import hashlib
-import os
 from pathlib import Path
 
 import cv2
 import numpy as np
 from PIL import Image, ImageDraw
 
-from . import chinese, drawn, images, recolour, translate
+from . import chinese, drawn, images, recolour, remote, translate
 
 ON_PRODUCT = 0.3
 SIZE = 1600
 
 
 def _remote_upscale(jpgs):
-    os.environ.setdefault("MODAL_PROFILE", "flex4bois")
-    import modal
-    return list(modal.Cls.from_name("harness-upscale", "Upscaler")().upscale.map(jpgs))
+    return remote.grouped("harness-upscale", "Upscaler", "upscale_many", jpgs)
 
 
 def upscale(paths):

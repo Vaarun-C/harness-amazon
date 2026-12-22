@@ -9,7 +9,7 @@ image = (modal.Image.debian_slim(python_version="3.12")
 app = modal.App("harness-translate", image=image)
 
 
-@app.cls(gpu="L4", scaledown_window=120, timeout=900)
+@app.cls(gpu="L4", scaledown_window=30, timeout=900)
 class Translator:
     @modal.enter()
     def load(self):

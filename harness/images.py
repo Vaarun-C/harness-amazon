@@ -14,6 +14,7 @@ import httpx
 import numpy as np
 from PIL import Image, ImageDraw
 
+from . import remote
 from .config import ROOT, env
 
 WORK = ROOT / "work"
@@ -109,9 +110,7 @@ def prefetch_masks(paths):
     if not todo:
         return
     try:
-        os.environ.setdefault("MODAL_PROFILE", "flex4bois")
-        import modal
-        out = list(modal.Cls.from_name("harness-ocr", "Masker")().mask.map([Path(p).read_bytes() for p in todo.values()]))
+        out = remote.grouped("harness-ocr", "Masker", "mask_many", [Path(p).read_bytes() for p in todo.values()])
         for k, (shape, bits) in zip(todo, out):
             _masks[k] = np.unpackbits(np.frombuffer(bits, np.uint8))[:shape[0] * shape[1]].reshape(shape).astype(bool)
     except Exception as e:

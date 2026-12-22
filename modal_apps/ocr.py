@@ -6,7 +6,7 @@ image = (modal.Image.debian_slim(python_version="3.12")
 app = modal.App("harness-ocr", image=image)
 
 
-@app.cls(cpu=2, scaledown_window=120, timeout=600)
+@app.cls(cpu=2, scaledown_window=30, timeout=600)
 class Reader:
     @modal.enter()
     def load(self):
@@ -19,13 +19,17 @@ class Reader:
         boxes = out.boxes.tolist() if out.boxes is not None else []
         return [[t, float(s), b] for t, s, b in zip(out.txts or (), out.scores or (), boxes)]
 
+    @modal.method()
+    def read_many(self, jpgs: list[bytes]) -> list:
+        return [self.read.local(j) for j in jpgs]
+
 
 masks = modal.Image.debian_slim(python_version="3.12").pip_install(
     "rembg==2.0.94", "onnxruntime==1.32.0", "pillow", "numpy").run_commands(
     "python -c \"from rembg import new_session; new_session('isnet-general-use')\"")
 
 
-@app.cls(image=masks, cpu=4, memory=4096, scaledown_window=120, timeout=600)
+@app.cls(image=masks, cpu=4, memory=4096, scaledown_window=30, timeout=600)
 class Masker:
     @modal.enter()
     def load(self):
@@ -41,3 +45,7 @@ class Masker:
         im = Image.open(io.BytesIO(jpg)).convert("RGB")
         m = np.array(remove(im, session=self.session, post_process_mask=True))[:, :, 3] > 20
         return m.shape, np.packbits(m).tobytes()
+
+    @modal.method()
+    def mask_many(self, jpgs: list[bytes]) -> list:
+        return [self.mask.local(j) for j in jpgs]
