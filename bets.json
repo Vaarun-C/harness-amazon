@@ -1845,14 +1845,15 @@
   "order_day": {},
   "order_status": {},
   "orders": 0,
-  "photo_notes": "Photos: main is a cutout of the blue cloud from a real photo; the same photo with its Chinese colour label painted out; two real photos (held against a coat, hung beside a pink one). Dropped the photo with a badge on a child's bag.",
+  "photo_notes": "Photos: main is a cutout of the blue cloud from a real photo; the same photo with its Chinese colour label painted out; two real photos (held against a coat, hung beside a pink one). Dropped the photo with a badge on a child's bag. Images replaced: R98: group photo with colours not sold here cropped or dropped",
   "photos": [
    "/Users/varun/base/harness-amazon/work/101000024457200002/main.jpg",
    "/Users/varun/base/harness-amazon/work/101000024457200002/scene.jpg",
    "work/1010000244572/clean/13943d386d33.jpg",
-   "work/1010000244572/clean/9801ddb03c2f.jpg"
+   "/Users/varun/base/harness-amazon/work/101000024457200002/colours_60.jpg"
   ],
   "product_id": "1010000244572",
+  "product_type": "LINT_REMOVER",
   "sku": "101000024457200002",
   "state": "waiting",
   "title": "Creative Cloud-Shaped Tear-Off Lint Remover for Home Use, Portable Sticky Roller for Clothes and Pet Hair, Lint Roller for Dust Removal",
@@ -3860,14 +3861,15 @@
   "orders": 0,
   "parent_from": "101000044956100002",
   "parent_sku": "1010000449561-P394",
-  "photo_notes": "blue TPE resistance band loop; main cut out from this colour's own photo (Chinese caption on its background removed by the cutout); group photo shows the colour in a spread of loops; size and box images drawn from the real band photo, lay-flat length is half the 60 cm loop; no AI-edited or recoloured images",
+  "photo_notes": "blue TPE resistance band loop; main cut out from this colour's own photo (Chinese caption on its background removed by the cutout); group photo shows the colour in a spread of loops; size and box images drawn from the real band photo, lay-flat length is half the 60 cm loop; no AI-edited or recoloured images Images replaced: R98: group photo with colours not sold here cropped or dropped",
   "photos": [
-   "/private/tmp/claude-501/s/227104299381/scratchpad/travel/band_2.jpg",
-   "/private/tmp/claude-501/s/227104299381/scratchpad/travel/band_group.jpg",
+   "/Users/varun/base/harness-amazon/work/101000044956100002/final/01.jpg",
+   "/Users/varun/base/harness-amazon/work/1010000449561-P394/family.jpg",
    "/Users/varun/base/harness-amazon/work/101000044956100002/size.jpg",
    "/Users/varun/base/harness-amazon/work/101000044956100002/box.jpg"
   ],
   "product_id": "1010000449561",
+  "product_type": "EXERCISE_BAND",
   "sku": "101000044956100002",
   "state": "waiting",
   "title": "Elastic Band Yoga Resistance Band Resistance Elastic Band Hip Training Resistance Band Fitness Equipment Yoga Resistance Band",
@@ -4667,15 +4669,16 @@
   "orders": 0,
   "parent_from": "101000044956100002",
   "parent_sku": "1010000449561-P394",
-  "photo_notes": "green TPE resistance band loop; main cut out from this colour's own photo (Chinese caption on its background removed by the cutout); group photo shows the colour in a spread of loops; size and box images drawn from the real band photo, lay-flat length is half the 60 cm loop; no AI-edited or recoloured images",
+  "photo_notes": "green TPE resistance band loop; main cut out from this colour's own photo (Chinese caption on its background removed by the cutout); group photo shows the colour in a spread of loops; size and box images drawn from the real band photo, lay-flat length is half the 60 cm loop; no AI-edited or recoloured images Images replaced: R98: group photo with colours not sold here cropped or dropped",
   "photos": [
-   "/private/tmp/claude-501/s/227104299381/scratchpad/travel/band_7.jpg",
-   "/private/tmp/claude-501/s/227104299381/scratchpad/travel/band_marked.jpg",
-   "/private/tmp/claude-501/s/227104299381/scratchpad/travel/band_group.jpg",
+   "/Users/varun/base/harness-amazon/work/101000044956100007/final/01.jpg",
+   "/Users/varun/base/harness-amazon/work/101000044956100007/colours_113.jpg",
+   "/Users/varun/base/harness-amazon/work/1010000449561-P394/family.jpg",
    "/Users/varun/base/harness-amazon/work/101000044956100007/size.jpg",
    "/Users/varun/base/harness-amazon/work/101000044956100007/box.jpg"
   ],
   "product_id": "1010000449561",
+  "product_type": "EXERCISE_BAND",
   "sku": "101000044956100007",
   "state": "waiting",
   "title": "Elastic Band Yoga Resistance Band Resistance Elastic Band Hip Training Resistance Band Fitness Equipment Yoga Resistance Band",
@@ -4738,15 +4741,15 @@
   "order_day": {},
   "order_status": {},
   "orders": 0,
-  "photo_notes": "blue TPE resistance band loop; main cut out from this colour's own photo (Chinese caption on its background removed by the cutout); group photo shows the colour in a spread of loops; size and box images drawn from the real band photo, lay-flat length is half the 60 cm loop; no AI-edited or recoloured images",
+  "photo_notes": "blue TPE resistance band loop; main cut out from this colour's own photo (Chinese caption on its background removed by the cutout); group photo shows the colour in a spread of loops; size and box images drawn from the real band photo, lay-flat length is half the 60 cm loop; no AI-edited or recoloured images Images replaced: R98: group photo with colours not sold here cropped or dropped",
   "photos": [
-   "/private/tmp/claude-501/s/227104299381/scratchpad/travel/band_8.jpg",
-   "/private/tmp/claude-501/s/227104299381/scratchpad/travel/band_marked.jpg",
-   "/private/tmp/claude-501/s/227104299381/scratchpad/travel/band_group.jpg",
+   "/Users/varun/base/harness-amazon/work/101000044956100008/final/01.jpg",
+   "/Users/varun/base/harness-amazon/work/101000044956100008/colours_113.jpg",
    "/Users/varun/base/harness-amazon/work/101000044956100008/size.jpg",
    "/Users/varun/base/harness-amazon/work/101000044956100008/box.jpg"
   ],
   "product_id": "1010000449561",
+  "product_type": "EXERCISE_BAND",
   "sku": "101000044956100008",
   "state": "waiting",
   "title": "Elastic Band Yoga Resistance Band Resistance Elastic Band Hip Training Resistance Band Fitness Equipment Yoga Resistance Band",
@@ -7595,11 +7598,10 @@
   "order_day": {},
   "order_status": {},
   "orders": 0,
-  "photo_notes": "Real photos only. Main padded from the plain black pair photo; images 2-3 are the black+beige group shots (this black variant is in them); box image drawn from the real photo. Beige-only photos and the car photo (beige hooks) left out. 1PC variant dropped: every photo shows two hooks, so a 1-hook listing would mislead. Added 1 images: Nayaglobal photo 15876e074308 (shown in beige); variant colour Black",
+  "photo_notes": "Real photos only. Main padded from the plain black pair photo; images 2-3 are the black+beige group shots (this black variant is in them); box image drawn from the real photo. Beige-only photos and the car photo (beige hooks) left out. 1PC variant dropped: every photo shows two hooks, so a 1-hook listing would mislead. Added 1 images: Nayaglobal photo 15876e074308 (shown in beige); variant colour Black Images replaced: R98: group photo with colours not sold here cropped or dropped",
   "photos": [
    "/Users/varun/base/harness-amazon/work/102000000271100002/final/01.jpg",
-   "/Users/varun/base/harness-amazon/work/1020000002711/clean/d54f6a1c5800.jpg",
-   "/Users/varun/base/harness-amazon/work/1020000002711/clean/333cf3dca4a9.jpg",
+   "/Users/varun/base/harness-amazon/work/102000000271100002/colours_211.jpg",
    "/Users/varun/base/harness-amazon/work/102000000271100002/box.jpg",
    "/Users/varun/base/harness-amazon/work/102000000271100002/inuse1.jpg"
   ],
@@ -7651,12 +7653,12 @@
   "orders": 0,
   "parent_from": "102000000229400001",
   "parent_sku": "1020000002294-P872",
-  "photo_notes": "Red dispenser: own-colour main (padded), size image from description (9 x 4.5 cm body, 31 g), box image, all-colours group photo. Photos 8-15 of other colours not used; no recoloured images. Added 1 images: Nayaglobal photo a719239e31e5 (how it works, shown in brown); variant colour Red",
+  "photo_notes": "Red dispenser: own-colour main (padded), size image from description (9 x 4.5 cm body, 31 g), box image, all-colours group photo. Photos 8-15 of other colours not used; no recoloured images. Added 1 images: Nayaglobal photo a719239e31e5 (how it works, shown in brown); variant colour Red Images replaced: R98: group photo with colours not sold here cropped or dropped",
   "photos": [
    "/Users/varun/base/harness-amazon/work/102000000229400001/main.jpg",
    "/Users/varun/base/harness-amazon/work/102000000229400001/size.jpg",
    "/Users/varun/base/harness-amazon/work/102000000229400001/box.jpg",
-   "/Users/varun/base/harness-amazon/work/102000000229400001/group.jpg",
+   "/Users/varun/base/harness-amazon/work/102000000229400001/colours_217.jpg",
    "/Users/varun/base/harness-amazon/work/102000000229400001/steps.jpg"
   ],
   "product_id": "1020000002294",
@@ -7707,12 +7709,12 @@
   "orders": 0,
   "parent_from": "102000000229400001",
   "parent_sku": "1020000002294-P872",
-  "photo_notes": "Pink dispenser: own-colour main (padded), size image from description (9 x 4.5 cm body, 31 g), box image, all-colours group photo. Photos 8-15 of other colours not used; no recoloured images. Added 1 images: Nayaglobal photo a719239e31e5 (how it works, shown in brown); variant colour Pink",
+  "photo_notes": "Pink dispenser: own-colour main (padded), size image from description (9 x 4.5 cm body, 31 g), box image, all-colours group photo. Photos 8-15 of other colours not used; no recoloured images. Added 1 images: Nayaglobal photo a719239e31e5 (how it works, shown in brown); variant colour Pink Images replaced: R98: group photo with colours not sold here cropped or dropped",
   "photos": [
    "/Users/varun/base/harness-amazon/work/102000000229400002/main.jpg",
    "/Users/varun/base/harness-amazon/work/102000000229400002/size.jpg",
    "/Users/varun/base/harness-amazon/work/102000000229400002/box.jpg",
-   "/Users/varun/base/harness-amazon/work/102000000229400002/group.jpg",
+   "/Users/varun/base/harness-amazon/work/102000000229400001/colours_217.jpg",
    "/Users/varun/base/harness-amazon/work/102000000229400002/steps.jpg"
   ],
   "product_id": "1020000002294",
@@ -7763,12 +7765,12 @@
   "orders": 0,
   "parent_from": "102000000229400001",
   "parent_sku": "1020000002294-P872",
-  "photo_notes": "Purple dispenser: own-colour main (padded), size image from description (9 x 4.5 cm body, 31 g), box image, all-colours group photo. Photos 8-15 of other colours not used; no recoloured images. Added 1 images: Nayaglobal photo a719239e31e5 (how it works, shown in brown); variant colour Purple",
+  "photo_notes": "Purple dispenser: own-colour main (padded), size image from description (9 x 4.5 cm body, 31 g), box image, all-colours group photo. Photos 8-15 of other colours not used; no recoloured images. Added 1 images: Nayaglobal photo a719239e31e5 (how it works, shown in brown); variant colour Purple Images replaced: R98: group photo with colours not sold here cropped or dropped",
   "photos": [
    "/Users/varun/base/harness-amazon/work/102000000229400003/main.jpg",
    "/Users/varun/base/harness-amazon/work/102000000229400003/size.jpg",
    "/Users/varun/base/harness-amazon/work/102000000229400003/box.jpg",
-   "/Users/varun/base/harness-amazon/work/102000000229400003/group.jpg",
+   "/Users/varun/base/harness-amazon/work/102000000229400001/colours_217.jpg",
    "/Users/varun/base/harness-amazon/work/102000000229400003/steps.jpg"
   ],
   "product_id": "1020000002294",
@@ -7819,12 +7821,12 @@
   "orders": 0,
   "parent_from": "102000000229400001",
   "parent_sku": "1020000002294-P872",
-  "photo_notes": "Brown dispenser: own-colour main (padded), size image from description (9 x 4.5 cm body, 31 g), box image, all-colours group photo. Photos 8-15 of other colours not used; no recoloured images. Added 1 images: Nayaglobal photo a719239e31e5 (how it works, shown in brown); variant colour Brown",
+  "photo_notes": "Brown dispenser: own-colour main (padded), size image from description (9 x 4.5 cm body, 31 g), box image, all-colours group photo. Photos 8-15 of other colours not used; no recoloured images. Added 1 images: Nayaglobal photo a719239e31e5 (how it works, shown in brown); variant colour Brown Images replaced: R98: group photo with colours not sold here cropped or dropped",
   "photos": [
    "/Users/varun/base/harness-amazon/work/102000000229400004/main.jpg",
    "/Users/varun/base/harness-amazon/work/102000000229400004/size.jpg",
    "/Users/varun/base/harness-amazon/work/102000000229400004/box.jpg",
-   "/Users/varun/base/harness-amazon/work/102000000229400004/group.jpg",
+   "/Users/varun/base/harness-amazon/work/102000000229400001/colours_217.jpg",
    "/Users/varun/base/harness-amazon/work/102000000229400004/steps.jpg"
   ],
   "product_id": "1020000002294",
@@ -7875,12 +7877,12 @@
   "orders": 0,
   "parent_from": "102000000229400001",
   "parent_sku": "1020000002294-P872",
-  "photo_notes": "Black dispenser: own-colour main (padded), size image from description (9 x 4.5 cm body, 31 g), box image, all-colours group photo. Photos 8-15 of other colours not used; no recoloured images. Added 1 images: Nayaglobal photo a719239e31e5 (how it works, shown in brown); variant colour Black",
+  "photo_notes": "Black dispenser: own-colour main (padded), size image from description (9 x 4.5 cm body, 31 g), box image, all-colours group photo. Photos 8-15 of other colours not used; no recoloured images. Added 1 images: Nayaglobal photo a719239e31e5 (how it works, shown in brown); variant colour Black Images replaced: R98: group photo with colours not sold here cropped or dropped",
   "photos": [
    "/Users/varun/base/harness-amazon/work/102000000229400005/main.jpg",
    "/Users/varun/base/harness-amazon/work/102000000229400005/size.jpg",
    "/Users/varun/base/harness-amazon/work/102000000229400005/box.jpg",
-   "/Users/varun/base/harness-amazon/work/102000000229400005/group.jpg",
+   "/Users/varun/base/harness-amazon/work/102000000229400001/colours_217.jpg",
    "/Users/varun/base/harness-amazon/work/102000000229400005/steps.jpg"
   ],
   "product_id": "1020000002294",
@@ -7931,12 +7933,12 @@
   "orders": 0,
   "parent_from": "102000000229400001",
   "parent_sku": "1020000002294-P872",
-  "photo_notes": "Dark Blue dispenser: own-colour main (padded), size image from description (9 x 4.5 cm body, 31 g), box image, all-colours group photo. Photos 8-15 of other colours not used; no recoloured images. Added 1 images: Nayaglobal photo a719239e31e5 (how it works, shown in brown); variant colour Dark Blue",
+  "photo_notes": "Dark Blue dispenser: own-colour main (padded), size image from description (9 x 4.5 cm body, 31 g), box image, all-colours group photo. Photos 8-15 of other colours not used; no recoloured images. Added 1 images: Nayaglobal photo a719239e31e5 (how it works, shown in brown); variant colour Dark Blue Images replaced: R98: group photo with colours not sold here cropped or dropped",
   "photos": [
    "/Users/varun/base/harness-amazon/work/102000000229400006/main.jpg",
    "/Users/varun/base/harness-amazon/work/102000000229400006/size.jpg",
    "/Users/varun/base/harness-amazon/work/102000000229400006/box.jpg",
-   "/Users/varun/base/harness-amazon/work/102000000229400006/group.jpg",
+   "/Users/varun/base/harness-amazon/work/102000000229400001/colours_217.jpg",
    "/Users/varun/base/harness-amazon/work/102000000229400006/steps.jpg"
   ],
   "product_id": "1020000002294",
@@ -7987,12 +7989,12 @@
   "orders": 0,
   "parent_from": "102000000229400001",
   "parent_sku": "1020000002294-P872",
-  "photo_notes": "Light Blue dispenser: own-colour main (padded), size image from description (9 x 4.5 cm body, 31 g), box image, all-colours group photo. Photos 8-15 of other colours not used; no recoloured images. Added 1 images: Nayaglobal photo a719239e31e5 (how it works, shown in brown); variant colour Light Blue",
+  "photo_notes": "Light Blue dispenser: own-colour main (padded), size image from description (9 x 4.5 cm body, 31 g), box image, all-colours group photo. Photos 8-15 of other colours not used; no recoloured images. Added 1 images: Nayaglobal photo a719239e31e5 (how it works, shown in brown); variant colour Light Blue Images replaced: R98: group photo with colours not sold here cropped or dropped",
   "photos": [
    "/Users/varun/base/harness-amazon/work/102000000229400007/main.jpg",
    "/Users/varun/base/harness-amazon/work/102000000229400007/size.jpg",
    "/Users/varun/base/harness-amazon/work/102000000229400007/box.jpg",
-   "/Users/varun/base/harness-amazon/work/102000000229400007/group.jpg",
+   "/Users/varun/base/harness-amazon/work/102000000229400001/colours_217.jpg",
    "/Users/varun/base/harness-amazon/work/102000000229400007/steps.jpg"
   ],
   "product_id": "1020000002294",
@@ -8043,12 +8045,12 @@
   "orders": 0,
   "parent_from": "102000000229400001",
   "parent_sku": "1020000002294-P872",
-  "photo_notes": "Gray dispenser: own-colour main (padded), size image from description (9 x 4.5 cm body, 31 g), box image, all-colours group photo. Photos 8-15 of other colours not used; no recoloured images. Added 1 images: Nayaglobal photo a719239e31e5 (how it works, shown in brown); variant colour Gray",
+  "photo_notes": "Gray dispenser: own-colour main (padded), size image from description (9 x 4.5 cm body, 31 g), box image, all-colours group photo. Photos 8-15 of other colours not used; no recoloured images. Added 1 images: Nayaglobal photo a719239e31e5 (how it works, shown in brown); variant colour Gray Images replaced: R98: group photo with colours not sold here cropped or dropped",
   "photos": [
    "/Users/varun/base/harness-amazon/work/102000000229400008/main.jpg",
    "/Users/varun/base/harness-amazon/work/102000000229400008/size.jpg",
    "/Users/varun/base/harness-amazon/work/102000000229400008/box.jpg",
-   "/Users/varun/base/harness-amazon/work/102000000229400008/group.jpg",
+   "/Users/varun/base/harness-amazon/work/102000000229400001/colours_217.jpg",
    "/Users/varun/base/harness-amazon/work/102000000229400008/steps.jpg"
   ],
   "product_id": "1020000002294",
@@ -8099,12 +8101,12 @@
   "orders": 0,
   "parent_from": "102000000229400001",
   "parent_sku": "1020000002294-P872",
-  "photo_notes": "Sand dispenser: own-colour main (padded), size image from description (9 x 4.5 cm body, 31 g), box image, all-colours group photo. Photos 8-15 of other colours not used; no recoloured images. Added 1 images: Nayaglobal photo a719239e31e5 (how it works, shown in brown); variant colour Sand",
+  "photo_notes": "Sand dispenser: own-colour main (padded), size image from description (9 x 4.5 cm body, 31 g), box image, all-colours group photo. Photos 8-15 of other colours not used; no recoloured images. Added 1 images: Nayaglobal photo a719239e31e5 (how it works, shown in brown); variant colour Sand Images replaced: R98: group photo with colours not sold here cropped or dropped",
   "photos": [
    "/Users/varun/base/harness-amazon/work/102000000229400009/main.jpg",
    "/Users/varun/base/harness-amazon/work/102000000229400009/size.jpg",
    "/Users/varun/base/harness-amazon/work/102000000229400009/box.jpg",
-   "/Users/varun/base/harness-amazon/work/102000000229400009/group.jpg",
+   "/Users/varun/base/harness-amazon/work/102000000229400001/colours_217.jpg",
    "/Users/varun/base/harness-amazon/work/102000000229400009/steps.jpg"
   ],
   "product_id": "1020000002294",
@@ -8155,12 +8157,12 @@
   "orders": 0,
   "parent_from": "102000000229400001",
   "parent_sku": "1020000002294-P872",
-  "photo_notes": "Yellow dispenser: own-colour main (padded), size image from description (9 x 4.5 cm body, 31 g), box image, all-colours group photo. Photos 8-15 of other colours not used; no recoloured images. Added 1 images: Nayaglobal photo a719239e31e5 (how it works, shown in brown); variant colour Yellow",
+  "photo_notes": "Yellow dispenser: own-colour main (padded), size image from description (9 x 4.5 cm body, 31 g), box image, all-colours group photo. Photos 8-15 of other colours not used; no recoloured images. Added 1 images: Nayaglobal photo a719239e31e5 (how it works, shown in brown); variant colour Yellow Images replaced: R98: group photo with colours not sold here cropped or dropped",
   "photos": [
    "/Users/varun/base/harness-amazon/work/102000000229400010/main.jpg",
    "/Users/varun/base/harness-amazon/work/102000000229400010/size.jpg",
    "/Users/varun/base/harness-amazon/work/102000000229400010/box.jpg",
-   "/Users/varun/base/harness-amazon/work/102000000229400010/group.jpg",
+   "/Users/varun/base/harness-amazon/work/102000000229400001/colours_217.jpg",
    "/Users/varun/base/harness-amazon/work/102000000229400010/steps.jpg"
   ],
   "product_id": "1020000002294",
@@ -8472,14 +8474,15 @@
   "orders": 0,
   "parent_from": "101000023024900006",
   "parent_sku": "1010000230249-P611",
-  "photo_notes": "Real photos: main padded from the variant's own photo; size image drawn from the 8x8 cm spec; box image drawn from the main photo; colour range photo (group, supplier photos with logos and RIZI brand text dropped).",
+  "photo_notes": "Real photos: main padded from the variant's own photo; size image drawn from the 8x8 cm spec; box image drawn from the main photo; colour range photo (group, supplier photos with logos and RIZI brand text dropped). Images replaced: R98: group photo with colours not sold here cropped or dropped",
   "photos": [
    "/Users/varun/base/harness-amazon/work/101000023024900006/final/01.jpg",
    "/Users/varun/base/harness-amazon/work/101000023024900006/size.jpg",
    "/Users/varun/base/harness-amazon/work/101000023024900006/box.jpg",
-   "/Users/varun/base/harness-amazon/work/1010000230249/clean/98fa6c90e61f.jpg"
+   "/Users/varun/base/harness-amazon/work/101000023024900006/colours_259.jpg"
   ],
   "product_id": "1010000230249",
+  "product_type": "SWEATBAND",
   "sku": "101000023024900006",
   "state": "waiting",
   "title": "Sports sweat-absorbent hand guard cotton basketball badminton wristband fitness running sprain protection joint towel wrist guard",
@@ -8526,14 +8529,15 @@
   "orders": 0,
   "parent_from": "101000023024900006",
   "parent_sku": "1010000230249-P611",
-  "photo_notes": "Real photos: main padded from the variant's own photo; size image drawn from the 8x8 cm spec; box image drawn from the main photo; colour range photo (group, supplier photos with logos and RIZI brand text dropped).",
+  "photo_notes": "Real photos: main padded from the variant's own photo; size image drawn from the 8x8 cm spec; box image drawn from the main photo; colour range photo (group, supplier photos with logos and RIZI brand text dropped). Images replaced: R98: group photo with colours not sold here cropped or dropped",
   "photos": [
    "/Users/varun/base/harness-amazon/work/101000023024900007/final/01.jpg",
    "/Users/varun/base/harness-amazon/work/101000023024900007/size.jpg",
    "/Users/varun/base/harness-amazon/work/101000023024900007/box.jpg",
-   "/Users/varun/base/harness-amazon/work/1010000230249/clean/98fa6c90e61f.jpg"
+   "/Users/varun/base/harness-amazon/work/101000023024900006/colours_259.jpg"
   ],
   "product_id": "1010000230249",
+  "product_type": "SWEATBAND",
   "sku": "101000023024900007",
   "state": "waiting",
   "title": "Sports sweat-absorbent hand guard cotton basketball badminton wristband fitness running sprain protection joint towel wrist guard",
@@ -8995,12 +8999,10 @@
   "orders": 0,
   "parent_from": "101000046550000001",
   "parent_sku": "1010000465500-P406",
-  "photo_notes": "Soap dish, gray blue. Main is the variant's own real photo (dimension lines and text removed; cutout). Images 2-4 are real group shots of the 4 colours with this one in them; the photo with a branded-looking soap bar was left out. Size 10.5 x 7.5 x 2 cm from the supplier's own photo; box and size images drawn from the real photo. Chinese cosmetic print photo was dropped by the cleaner. Added 1 images: how-it-works only, crops of Nayaglobal photos 826e4b54a5ff + a6194ece2e20 (both already in listing; the other lifestyle photo shows soap with lettering)",
+  "photo_notes": "Soap dish, gray blue. Main is the variant's own real photo (dimension lines and text removed; cutout). Images 2-4 are real group shots of the 4 colours with this one in them; the photo with a branded-looking soap bar was left out. Size 10.5 x 7.5 x 2 cm from the supplier's own photo; box and size images drawn from the real photo. Chinese cosmetic print photo was dropped by the cleaner. Added 1 images: how-it-works only, crops of Nayaglobal photos 826e4b54a5ff + a6194ece2e20 (both already in listing; the other lifestyle photo shows soap with lettering) Images replaced: R98: group photo with colours not sold here cropped or dropped",
   "photos": [
    "/Users/varun/base/harness-amazon/work/101000046550000001/final/01.jpg",
-   "/Users/varun/base/harness-amazon/work/1010000465500/clean/826e4b54a5ff.jpg",
-   "/Users/varun/base/harness-amazon/work/1010000465500/clean/a6194ece2e20.jpg",
-   "/Users/varun/base/harness-amazon/work/1010000465500/clean/e23cc0fd5efc.jpg",
+   "/Users/varun/base/harness-amazon/work/1010000465500-P406/family.jpg",
    "/Users/varun/base/harness-amazon/work/101000046550000001/size.jpg",
    "/Users/varun/base/harness-amazon/work/101000046550000001/box.jpg",
    "/Users/varun/base/harness-amazon/work/101000046550000001/steps.jpg"
@@ -9053,12 +9055,10 @@
   "orders": 0,
   "parent_from": "101000046550000001",
   "parent_sku": "1010000465500-P406",
-  "photo_notes": "Soap dish, khaki. Main is the variant's own real photo (dimension lines and text removed; cutout). Images 2-4 are real group shots of the 4 colours with this one in them; the photo with a branded-looking soap bar was left out. Size 10.5 x 7.5 x 2 cm from the supplier's own photo; box and size images drawn from the real photo. Chinese cosmetic print photo was dropped by the cleaner. Added 1 images: how-it-works only, crops of Nayaglobal photos 826e4b54a5ff + a6194ece2e20 (both already in listing; the other lifestyle photo shows soap with lettering), shown in grey blue",
+  "photo_notes": "Soap dish, khaki. Main is the variant's own real photo (dimension lines and text removed; cutout). Images 2-4 are real group shots of the 4 colours with this one in them; the photo with a branded-looking soap bar was left out. Size 10.5 x 7.5 x 2 cm from the supplier's own photo; box and size images drawn from the real photo. Chinese cosmetic print photo was dropped by the cleaner. Added 1 images: how-it-works only, crops of Nayaglobal photos 826e4b54a5ff + a6194ece2e20 (both already in listing; the other lifestyle photo shows soap with lettering), shown in grey blue Images replaced: R98: group photo with colours not sold here cropped or dropped",
   "photos": [
    "/Users/varun/base/harness-amazon/work/101000046550000002/final/01.jpg",
-   "/Users/varun/base/harness-amazon/work/1010000465500/clean/826e4b54a5ff.jpg",
-   "/Users/varun/base/harness-amazon/work/1010000465500/clean/a6194ece2e20.jpg",
-   "/Users/varun/base/harness-amazon/work/1010000465500/clean/e23cc0fd5efc.jpg",
+   "/Users/varun/base/harness-amazon/work/1010000465500-P406/family.jpg",
    "/Users/varun/base/harness-amazon/work/101000046550000002/size.jpg",
    "/Users/varun/base/harness-amazon/work/101000046550000002/box.jpg",
    "/Users/varun/base/harness-amazon/work/101000046550000002/steps.jpg"
@@ -9111,12 +9111,10 @@
   "orders": 0,
   "parent_from": "101000046550000001",
   "parent_sku": "1010000465500-P406",
-  "photo_notes": "Soap dish, light green. Main is the variant's own real photo (dimension lines and text removed; cutout). Images 2-4 are real group shots of the 4 colours with this one in them; the photo with a branded-looking soap bar was left out. Size 10.5 x 7.5 x 2 cm from the supplier's own photo; box and size images drawn from the real photo. Chinese cosmetic print photo was dropped by the cleaner. Added 1 images: how-it-works only, crops of Nayaglobal photos 826e4b54a5ff + a6194ece2e20 (both already in listing; the other lifestyle photo shows soap with lettering), shown in grey blue",
+  "photo_notes": "Soap dish, light green. Main is the variant's own real photo (dimension lines and text removed; cutout). Images 2-4 are real group shots of the 4 colours with this one in them; the photo with a branded-looking soap bar was left out. Size 10.5 x 7.5 x 2 cm from the supplier's own photo; box and size images drawn from the real photo. Chinese cosmetic print photo was dropped by the cleaner. Added 1 images: how-it-works only, crops of Nayaglobal photos 826e4b54a5ff + a6194ece2e20 (both already in listing; the other lifestyle photo shows soap with lettering), shown in grey blue Images replaced: R98: group photo with colours not sold here cropped or dropped",
   "photos": [
    "/Users/varun/base/harness-amazon/work/101000046550000003/final/01.jpg",
-   "/Users/varun/base/harness-amazon/work/1010000465500/clean/826e4b54a5ff.jpg",
-   "/Users/varun/base/harness-amazon/work/1010000465500/clean/a6194ece2e20.jpg",
-   "/Users/varun/base/harness-amazon/work/1010000465500/clean/e23cc0fd5efc.jpg",
+   "/Users/varun/base/harness-amazon/work/1010000465500-P406/family.jpg",
    "/Users/varun/base/harness-amazon/work/101000046550000003/size.jpg",
    "/Users/varun/base/harness-amazon/work/101000046550000003/box.jpg",
    "/Users/varun/base/harness-amazon/work/101000046550000003/steps.jpg"
@@ -9167,11 +9165,9 @@
   "order_day": {},
   "order_status": {},
   "orders": 0,
-  "photo_notes": "Yellow bristles, transparent handle (supplier's white photo, pad). Images 2 and 3 are the supplier's group photos with this brush in them. Length not given anywhere, no size image; weight 21 g from the API. Added 2 images: Nayaglobal oil dipping and basting photos; shown in orange",
+  "photo_notes": "Yellow bristles, transparent handle (supplier's white photo, pad). Images 2 and 3 are the supplier's group photos with this brush in them. Length not given anywhere, no size image; weight 21 g from the API. Added 2 images: Nayaglobal oil dipping and basting photos; shown in orange Images replaced: R98: group photo with colours not sold here cropped or dropped",
   "photos": [
    "/Users/varun/base/harness-amazon/work/101000013845400001/final/01.jpg",
-   "/Users/varun/base/harness-amazon/work/1010000138454/clean/2fd57596b7c8.jpg",
-   "/Users/varun/base/harness-amazon/work/1010000138454/clean/7defafed72bf.jpg",
    "/Users/varun/base/harness-amazon/work/101000013845400001/box.jpg",
    "/Users/varun/base/harness-amazon/work/101000013845400001/steps.jpg",
    "/Users/varun/base/harness-amazon/work/101000013845400001/inuse1.jpg"
@@ -9553,13 +9549,12 @@
   "orders": 0,
   "parent_from": "101000082891000001",
   "parent_sku": "1010000828910-P523",
-  "photo_notes": "Foldable resin headband (Nayaglobal 82891000). Main: this colour's open band cut from its own photo (crop excludes the folded stack, card prop and other items); image 2 is its own photo (open band + folded stack); then real group photos that show this colour; last drawn what's in the box. No size image: only a 6 x 5 x 0.5 cm figure (API, probably folded/package), open-band size not stated. Pink: own photo, group photo with the pink band, held pink band, hand group. Added 3 images: Nayaglobal photos 5d3b171dfcec, f40e96f29282 (how it works, shown in pink), f413fc884090 (shown in assorted colours), f40e96f29282 (shown in pink); variant colour Pink",
+  "photo_notes": "Foldable resin headband (Nayaglobal 82891000). Main: this colour's open band cut from its own photo (crop excludes the folded stack, card prop and other items); image 2 is its own photo (open band + folded stack); then real group photos that show this colour; last drawn what's in the box. No size image: only a 6 x 5 x 0.5 cm figure (API, probably folded/package), open-band size not stated. Pink: own photo, group photo with the pink band, held pink band, hand group. Added 3 images: Nayaglobal photos 5d3b171dfcec, f40e96f29282 (how it works, shown in pink), f413fc884090 (shown in assorted colours), f40e96f29282 (shown in pink); variant colour Pink Images replaced: R98: group photo with colours not sold here cropped or dropped",
   "photos": [
    "/Users/varun/base/harness-amazon/work/101000082891000001/final/01.jpg",
    "/Users/varun/base/harness-amazon/work/1010000828910/clean/5d3b171dfcec.jpg",
-   "/Users/varun/base/harness-amazon/work/1010000828910/clean/f2aad0973282.jpg",
+   "/Users/varun/base/harness-amazon/work/1010000828910-P523/family.jpg",
    "/Users/varun/base/harness-amazon/work/1010000828910/clean/f40e96f29282.jpg",
-   "/Users/varun/base/harness-amazon/work/1010000828910/clean/f413fc884090.jpg",
    "/Users/varun/base/harness-amazon/work/101000082891000001/box.jpg",
    "/Users/varun/base/harness-amazon/work/101000082891000001/steps.jpg",
    "/Users/varun/base/harness-amazon/work/101000082891000001/inuse1.jpg",
@@ -9613,11 +9608,11 @@
   "orders": 0,
   "parent_from": "101000082891000001",
   "parent_sku": "1010000828910-P523",
-  "photo_notes": "Foldable resin headband (Nayaglobal 82891000). Main: this colour's open band cut from its own photo (crop excludes the folded stack, card prop and other items); image 2 is its own photo (open band + folded stack); then real group photos that show this colour; last drawn what's in the box. No size image: only a 6 x 5 x 0.5 cm figure (API, probably folded/package), open-band size not stated. Black: own photo, hand group with black, black+grey stacks in a dish. Added 3 images: Nayaglobal photos 5d3b171dfcec, f40e96f29282 (how it works, shown in pink), f413fc884090 (shown in assorted colours), f40e96f29282 (shown in pink); variant colour Black",
+  "photo_notes": "Foldable resin headband (Nayaglobal 82891000). Main: this colour's open band cut from its own photo (crop excludes the folded stack, card prop and other items); image 2 is its own photo (open band + folded stack); then real group photos that show this colour; last drawn what's in the box. No size image: only a 6 x 5 x 0.5 cm figure (API, probably folded/package), open-band size not stated. Black: own photo, hand group with black, black+grey stacks in a dish. Added 3 images: Nayaglobal photos 5d3b171dfcec, f40e96f29282 (how it works, shown in pink), f413fc884090 (shown in assorted colours), f40e96f29282 (shown in pink); variant colour Black Images replaced: R98: group photo with colours not sold here cropped or dropped",
   "photos": [
    "/Users/varun/base/harness-amazon/work/101000082891000002/final/01.jpg",
    "/Users/varun/base/harness-amazon/work/1010000828910/clean/8fb7d8e483ae.jpg",
-   "/Users/varun/base/harness-amazon/work/1010000828910/clean/f413fc884090.jpg",
+   "/Users/varun/base/harness-amazon/work/1010000828910-P523/family.jpg",
    "/Users/varun/base/harness-amazon/work/1010000828910/clean/817f6d9e2ff7.jpg",
    "/Users/varun/base/harness-amazon/work/101000082891000002/box.jpg",
    "/Users/varun/base/harness-amazon/work/101000082891000002/steps.jpg",
@@ -9673,11 +9668,11 @@
   "orders": 0,
   "parent_from": "101000082891000001",
   "parent_sku": "1010000828910-P523",
-  "photo_notes": "Foldable resin headband (Nayaglobal 82891000). Main: this colour's open band cut from its own photo (crop excludes the folded stack, card prop and other items); image 2 is its own photo (open band + folded stack); then real group photos that show this colour; last drawn what's in the box. No size image: only a 6 x 5 x 0.5 cm figure (API, probably folded/package), open-band size not stated. Grey (taupe-grey in the photo): own photo, group photo with the taupe band. Added 3 images: Nayaglobal photos 5d3b171dfcec, f40e96f29282 (how it works, shown in pink), f413fc884090 (shown in assorted colours), f40e96f29282 (shown in pink); variant colour Taupe Grey",
+  "photo_notes": "Foldable resin headband (Nayaglobal 82891000). Main: this colour's open band cut from its own photo (crop excludes the folded stack, card prop and other items); image 2 is its own photo (open band + folded stack); then real group photos that show this colour; last drawn what's in the box. No size image: only a 6 x 5 x 0.5 cm figure (API, probably folded/package), open-band size not stated. Grey (taupe-grey in the photo): own photo, group photo with the taupe band. Added 3 images: Nayaglobal photos 5d3b171dfcec, f40e96f29282 (how it works, shown in pink), f413fc884090 (shown in assorted colours), f40e96f29282 (shown in pink); variant colour Taupe Grey Images replaced: R98: group photo with colours not sold here cropped or dropped",
   "photos": [
    "/Users/varun/base/harness-amazon/work/101000082891000003/final/01.jpg",
    "/Users/varun/base/harness-amazon/work/1010000828910/clean/329146ddb60a.jpg",
-   "/Users/varun/base/harness-amazon/work/1010000828910/clean/f2aad0973282.jpg",
+   "/Users/varun/base/harness-amazon/work/1010000828910-P523/family.jpg",
    "/Users/varun/base/harness-amazon/work/101000082891000003/box.jpg",
    "/Users/varun/base/harness-amazon/work/101000082891000003/steps.jpg",
    "/Users/varun/base/harness-amazon/work/101000082891000003/inuse1.jpg",
@@ -9732,11 +9727,11 @@
   "orders": 0,
   "parent_from": "101000082891000001",
   "parent_sku": "1010000828910-P523",
-  "photo_notes": "Foldable resin headband (Nayaglobal 82891000). Main: this colour's open band cut from its own photo (crop excludes the folded stack, card prop and other items); image 2 is its own photo (open band + folded stack); then real group photos that show this colour; last drawn what's in the box. No size image: only a 6 x 5 x 0.5 cm figure (API, probably folded/package), open-band size not stated. Khaki (caramel tan): own photo, hand group with the tan band. Added 3 images: Nayaglobal photos 5d3b171dfcec, f40e96f29282 (how it works, shown in pink), f413fc884090 (shown in assorted colours), f40e96f29282 (shown in pink); variant colour Khaki Brown",
+  "photo_notes": "Foldable resin headband (Nayaglobal 82891000). Main: this colour's open band cut from its own photo (crop excludes the folded stack, card prop and other items); image 2 is its own photo (open band + folded stack); then real group photos that show this colour; last drawn what's in the box. No size image: only a 6 x 5 x 0.5 cm figure (API, probably folded/package), open-band size not stated. Khaki (caramel tan): own photo, hand group with the tan band. Added 3 images: Nayaglobal photos 5d3b171dfcec, f40e96f29282 (how it works, shown in pink), f413fc884090 (shown in assorted colours), f40e96f29282 (shown in pink); variant colour Khaki Brown Images replaced: R98: group photo with colours not sold here cropped or dropped",
   "photos": [
    "/Users/varun/base/harness-amazon/work/101000082891000005/final/01.jpg",
    "/Users/varun/base/harness-amazon/work/1010000828910/clean/f8317b67fd4c.jpg",
-   "/Users/varun/base/harness-amazon/work/1010000828910/clean/f413fc884090.jpg",
+   "/Users/varun/base/harness-amazon/work/1010000828910-P523/family.jpg",
    "/Users/varun/base/harness-amazon/work/101000082891000005/box.jpg",
    "/Users/varun/base/harness-amazon/work/101000082891000005/steps.jpg",
    "/Users/varun/base/harness-amazon/work/101000082891000005/inuse1.jpg",
@@ -9791,10 +9786,10 @@
   "orders": 0,
   "parent_from": "101000047974700001",
   "parent_sku": "1010000479747-P539",
-  "photo_notes": "Matte claw clip, pale green (Nayaglobal 47974700). Main cut from its own photo (very pale on white, faint edge, R42 outline not added). Image 2 real group photo with the clip in it; size drawn from API 9.5 x 5.5 x 4 cm (colour name says 9 cm); box drawn. Worn/spec photos show brown: not used. Added 2 images: Nayaglobal in-hair photo (beige clip) and black clip on cloth; shown in beige/black where differing; no how-it-works (no use shown)",
+  "photo_notes": "Matte claw clip, pale green (Nayaglobal 47974700). Main cut from its own photo (very pale on white, faint edge, R42 outline not added). Image 2 real group photo with the clip in it; size drawn from API 9.5 x 5.5 x 4 cm (colour name says 9 cm); box drawn. Worn/spec photos show brown: not used. Added 2 images: Nayaglobal in-hair photo (beige clip) and black clip on cloth; shown in beige/black where differing; no how-it-works (no use shown) Images replaced: R98: group photo with colours not sold here cropped or dropped",
   "photos": [
    "/Users/varun/base/harness-amazon/work/101000047974700001/final/01.jpg",
-   "/Users/varun/base/harness-amazon/work/1010000479747/clean/d3ec0e177bac.jpg",
+   "/Users/varun/base/harness-amazon/work/1010000479747-P539/family.jpg",
    "/Users/varun/base/harness-amazon/work/101000047974700001/size.jpg",
    "/Users/varun/base/harness-amazon/work/101000047974700001/box.jpg",
    "/Users/varun/base/harness-amazon/work/101000047974700001/inuse1.jpg",
@@ -9848,11 +9843,10 @@
   "orders": 0,
   "parent_from": "101000047974700001",
   "parent_sku": "1010000479747-P539",
-  "photo_notes": "Matte black claw clip (Nayaglobal 47974700). Main cut from its own photo; images 2-3 real group photos with the black clip in them; size drawn from API 9.5 x 5.5 x 4 cm; box drawn. Worn/spec photos show brown: not used. Added 2 images: Nayaglobal in-hair photo (beige clip) and black clip on cloth; shown in beige/black where differing; no how-it-works (no use shown)",
+  "photo_notes": "Matte black claw clip (Nayaglobal 47974700). Main cut from its own photo; images 2-3 real group photos with the black clip in them; size drawn from API 9.5 x 5.5 x 4 cm; box drawn. Worn/spec photos show brown: not used. Added 2 images: Nayaglobal in-hair photo (beige clip) and black clip on cloth; shown in beige/black where differing; no how-it-works (no use shown) Images replaced: R98: group photo with colours not sold here cropped or dropped",
   "photos": [
    "/Users/varun/base/harness-amazon/work/101000047974700002/final/01.jpg",
-   "/Users/varun/base/harness-amazon/work/1010000479747/clean/96214dc1a226.jpg",
-   "/Users/varun/base/harness-amazon/work/1010000479747/clean/d3ec0e177bac.jpg",
+   "/Users/varun/base/harness-amazon/work/1010000479747-P539/family.jpg",
    "/Users/varun/base/harness-amazon/work/101000047974700002/size.jpg",
    "/Users/varun/base/harness-amazon/work/101000047974700002/box.jpg",
    "/Users/varun/base/harness-amazon/work/101000047974700002/inuse1.jpg",
@@ -10063,12 +10057,12 @@
   "order_day": {},
   "order_status": {},
   "orders": 0,
-  "photo_notes": "Black window groove brush with slide-out scoop. Main: supplier white-background photo (pad). Images 2-3 show the black unit; image 4 shows black and blue together. Blue variant dropped: only 3 real photos, and its hand photo shows a different body. Added 2 images: Nayaglobal photos 04 (in hand, dustpan slid out) and 02 (on wooden table); no how-it-works image: no portrait-friendly in-use photos",
+  "photo_notes": "Black window groove brush with slide-out scoop. Main: supplier white-background photo (pad). Images 2-3 show the black unit; image 4 shows black and blue together. Blue variant dropped: only 3 real photos, and its hand photo shows a different body. Added 2 images: Nayaglobal photos 04 (in hand, dustpan slid out) and 02 (on wooden table); no how-it-works image: no portrait-friendly in-use photos Images replaced: R98: group photo with colours not sold here cropped or dropped",
   "photos": [
    "/Users/varun/base/harness-amazon/work/101000015239000001/main.jpg",
    "/Users/varun/base/harness-amazon/work/1010000152390/clean/cfe77c58460e.jpg",
    "/Users/varun/base/harness-amazon/work/1010000152390/clean/3ad2f7c69144.jpg",
-   "/Users/varun/base/harness-amazon/work/1010000152390/clean/4e380e92e0a3.jpg",
+   "/Users/varun/base/harness-amazon/work/101000015239000001/colours_360.jpg",
    "/Users/varun/base/harness-amazon/work/101000015239000001/inuse1.jpg",
    "/Users/varun/base/harness-amazon/work/101000015239000001/inuse2.jpg"
   ],
@@ -10415,10 +10409,10 @@
   "orders": 0,
   "parent_from": "101000044430100002",
   "parent_sku": "1010000444301-P1463",
-  "photo_notes": "Laptop sleeve. Own-colour photo on white as main; group photo of all four colours cropped above the supplier promo text; size image drawn from the supplier size chart (internal size is 0.5-1 cm less); box image drawn. Added 1 images: Nayaglobal photo a33aef9814a1 (how it works, shown in pink); variant colour Light Grey",
+  "photo_notes": "Laptop sleeve. Own-colour photo on white as main; group photo of all four colours cropped above the supplier promo text; size image drawn from the supplier size chart (internal size is 0.5-1 cm less); box image drawn. Added 1 images: Nayaglobal photo a33aef9814a1 (how it works, shown in pink); variant colour Light Grey Images replaced: R98: group photo with colours not sold here cropped or dropped",
   "photos": [
    "/Users/varun/base/harness-amazon/work/101000044430100002/main.jpg",
-   "/Users/varun/base/harness-amazon/work/r3cables/sleeve_group.jpg",
+   "/Users/varun/base/harness-amazon/work/101000044430100002/colours_388.jpg",
    "/Users/varun/base/harness-amazon/work/101000044430100002/size.jpg",
    "/Users/varun/base/harness-amazon/work/101000044430100002/box.jpg",
    "/Users/varun/base/harness-amazon/work/101000044430100002/steps.jpg"
@@ -10464,10 +10458,10 @@
   "orders": 0,
   "parent_from": "101000044430100006",
   "parent_sku": "1010000444301-P1572",
-  "photo_notes": "Laptop sleeve. Own-colour photo on white as main; group photo of all four colours cropped above the supplier promo text; size image drawn from the supplier size chart (internal size is 0.5-1 cm less); box image drawn. Added 1 images: Nayaglobal photo a33aef9814a1 (how it works, shown in pink); variant colour Dark Grey",
+  "photo_notes": "Laptop sleeve. Own-colour photo on white as main; group photo of all four colours cropped above the supplier promo text; size image drawn from the supplier size chart (internal size is 0.5-1 cm less); box image drawn. Added 1 images: Nayaglobal photo a33aef9814a1 (how it works, shown in pink); variant colour Dark Grey Images replaced: R98: group photo with colours not sold here cropped or dropped",
   "photos": [
    "/Users/varun/base/harness-amazon/work/101000044430100006/main.jpg",
-   "/Users/varun/base/harness-amazon/work/r3cables/sleeve_group.jpg",
+   "/Users/varun/base/harness-amazon/work/101000044430100006/colours_388.jpg",
    "/Users/varun/base/harness-amazon/work/101000044430100006/size.jpg",
    "/Users/varun/base/harness-amazon/work/101000044430100006/box.jpg",
    "/Users/varun/base/harness-amazon/work/101000044430100006/steps.jpg"
@@ -10511,10 +10505,9 @@
   "order_day": {},
   "order_status": {},
   "orders": 0,
-  "photo_notes": "Laptop sleeve. Own-colour photo on white as main; group photo of all four colours cropped above the supplier promo text; size image drawn from the supplier size chart (internal size is 0.5-1 cm less); box image drawn. Added 1 images: Nayaglobal photo a33aef9814a1 (how it works, shown in pink); variant colour Black",
+  "photo_notes": "Laptop sleeve. Own-colour photo on white as main; group photo of all four colours cropped above the supplier promo text; size image drawn from the supplier size chart (internal size is 0.5-1 cm less); box image drawn. Added 1 images: Nayaglobal photo a33aef9814a1 (how it works, shown in pink); variant colour Black Images replaced: R98: group photo with colours not sold here cropped or dropped",
   "photos": [
    "/Users/varun/base/harness-amazon/work/101000044430100007/main.jpg",
-   "/Users/varun/base/harness-amazon/work/r3cables/sleeve_group.jpg",
    "/Users/varun/base/harness-amazon/work/101000044430100007/size.jpg",
    "/Users/varun/base/harness-amazon/work/101000044430100007/box.jpg",
    "/Users/varun/base/harness-amazon/work/101000044430100007/steps.jpg"
@@ -10560,10 +10553,10 @@
   "orders": 0,
   "parent_from": "101000044430100002",
   "parent_sku": "1010000444301-P1463",
-  "photo_notes": "Laptop sleeve. Own-colour photo on white as main; group photo of all four colours cropped above the supplier promo text; size image drawn from the supplier size chart (internal size is 0.5-1 cm less); box image drawn. Real in-use photo (pink). Added 1 images: Nayaglobal photo a33aef9814a1 (how it works, shown in pink); variant colour Pink",
+  "photo_notes": "Laptop sleeve. Own-colour photo on white as main; group photo of all four colours cropped above the supplier promo text; size image drawn from the supplier size chart (internal size is 0.5-1 cm less); box image drawn. Real in-use photo (pink). Added 1 images: Nayaglobal photo a33aef9814a1 (how it works, shown in pink); variant colour Pink Images replaced: R98: group photo with colours not sold here cropped or dropped",
   "photos": [
    "/Users/varun/base/harness-amazon/work/101000044430100011/main.jpg",
-   "/Users/varun/base/harness-amazon/work/r3cables/sleeve_group.jpg",
+   "/Users/varun/base/harness-amazon/work/101000044430100002/colours_388.jpg",
    "/Users/varun/base/harness-amazon/work/r3cables/sleeve_pink_life.jpg",
    "/Users/varun/base/harness-amazon/work/101000044430100011/size.jpg",
    "/Users/varun/base/harness-amazon/work/101000044430100011/box.jpg",
@@ -10610,10 +10603,10 @@
   "orders": 0,
   "parent_from": "101000044430100006",
   "parent_sku": "1010000444301-P1572",
-  "photo_notes": "Laptop sleeve. Own-colour photo on white as main; group photo of all four colours cropped above the supplier promo text; size image drawn from the supplier size chart (internal size is 0.5-1 cm less); box image drawn. Real in-use photo (pink). Added 1 images: Nayaglobal photo a33aef9814a1 (how it works, shown in pink); variant colour Pink",
+  "photo_notes": "Laptop sleeve. Own-colour photo on white as main; group photo of all four colours cropped above the supplier promo text; size image drawn from the supplier size chart (internal size is 0.5-1 cm less); box image drawn. Real in-use photo (pink). Added 1 images: Nayaglobal photo a33aef9814a1 (how it works, shown in pink); variant colour Pink Images replaced: R98: group photo with colours not sold here cropped or dropped",
   "photos": [
    "/Users/varun/base/harness-amazon/work/101000044430100012/main.jpg",
-   "/Users/varun/base/harness-amazon/work/r3cables/sleeve_group.jpg",
+   "/Users/varun/base/harness-amazon/work/101000044430100006/colours_388.jpg",
    "/Users/varun/base/harness-amazon/work/r3cables/sleeve_pink_life.jpg",
    "/Users/varun/base/harness-amazon/work/101000044430100012/size.jpg",
    "/Users/varun/base/harness-amazon/work/101000044430100012/box.jpg",
@@ -10660,10 +10653,10 @@
   "orders": 0,
   "parent_from": "101000053110300002",
   "parent_sku": "1010000531103-P585",
-  "photo_notes": "Matte keel claw clip, Cream White (Nayaglobal 53110300). Main cut from the variant's own photo (crop below the photo-card prop). Image 2 real group photo with this design/colour in it; size drawn from API 11 x 4.3 x 4.7 cm; box drawn. Added 1 images: Nayaglobal photo 00e4ecbfbf24 (group lifestyle, this colour among those shown). No how-it-works: photos show no use. Corrected: removed the added lifestyle image (same photo as an existing slot).",
+  "photo_notes": "Matte keel claw clip, Cream White (Nayaglobal 53110300). Main cut from the variant's own photo (crop below the photo-card prop). Image 2 real group photo with this design/colour in it; size drawn from API 11 x 4.3 x 4.7 cm; box drawn. Added 1 images: Nayaglobal photo 00e4ecbfbf24 (group lifestyle, this colour among those shown). No how-it-works: photos show no use. Corrected: removed the added lifestyle image (same photo as an existing slot). Images replaced: R98: group photo with colours not sold here cropped or dropped",
   "photos": [
    "/Users/varun/base/harness-amazon/work/101000053110300002/final/01.jpg",
-   "/Users/varun/base/harness-amazon/work/1010000531103/clean/00e4ecbfbf24.jpg",
+   "/Users/varun/base/harness-amazon/work/1010000531103-P585/family.jpg",
    "/Users/varun/base/harness-amazon/work/101000053110300002/size.jpg",
    "/Users/varun/base/harness-amazon/work/101000053110300002/box.jpg"
   ],
@@ -10708,13 +10701,13 @@
   "orders": 0,
   "parent_from": "101000053110300002",
   "parent_sku": "1010000531103-P585",
-  "photo_notes": "Matte keel claw clip, Sand Beige (Nayaglobal 53110300). Main cut from the variant's own photo (crop below the photo-card prop). Image 2 real group photo with this design/colour in it; size drawn from API 11 x 4.3 x 4.7 cm; box drawn. Added 1 images: Nayaglobal photo 00e4ecbfbf24 (group lifestyle, this colour among those shown). No how-it-works: photos show no use.",
+  "photo_notes": "Matte keel claw clip, Sand Beige (Nayaglobal 53110300). Main cut from the variant's own photo (crop below the photo-card prop). Image 2 real group photo with this design/colour in it; size drawn from API 11 x 4.3 x 4.7 cm; box drawn. Added 1 images: Nayaglobal photo 00e4ecbfbf24 (group lifestyle, this colour among those shown). No how-it-works: photos show no use. Images replaced: R98: group photo with colours not sold here cropped or dropped",
   "photos": [
    "/Users/varun/base/harness-amazon/work/101000053110300003/final/01.jpg",
    "/Users/varun/base/harness-amazon/work/1010000531103/clean/e92a8c6a065a.jpg",
    "/Users/varun/base/harness-amazon/work/101000053110300003/size.jpg",
    "/Users/varun/base/harness-amazon/work/101000053110300003/box.jpg",
-   "/Users/varun/base/harness-amazon/work/101000053110300003/inuse1.jpg"
+   "/Users/varun/base/harness-amazon/work/1010000531103-P585/family.jpg"
   ],
   "product_id": "1010000531103",
   "product_type": "HAIR_CLIP",
@@ -10757,10 +10750,10 @@
   "orders": 0,
   "parent_from": "101000053110300002",
   "parent_sku": "1010000531103-P585",
-  "photo_notes": "Matte keel claw clip, Light Coffee Brown (Nayaglobal 53110300). Main cut from the variant's own photo (crop below the photo-card prop). Image 2 real group photo with this design/colour in it; size drawn from API 11 x 4.3 x 4.7 cm; box drawn. Added 1 images: Nayaglobal photo 00e4ecbfbf24 (group lifestyle, this colour among those shown). No how-it-works: photos show no use. Corrected: removed the added lifestyle image (same photo as an existing slot).",
+  "photo_notes": "Matte keel claw clip, Light Coffee Brown (Nayaglobal 53110300). Main cut from the variant's own photo (crop below the photo-card prop). Image 2 real group photo with this design/colour in it; size drawn from API 11 x 4.3 x 4.7 cm; box drawn. Added 1 images: Nayaglobal photo 00e4ecbfbf24 (group lifestyle, this colour among those shown). No how-it-works: photos show no use. Corrected: removed the added lifestyle image (same photo as an existing slot). Images replaced: R98: group photo with colours not sold here cropped or dropped",
   "photos": [
    "/Users/varun/base/harness-amazon/work/101000053110300004/final/01.jpg",
-   "/Users/varun/base/harness-amazon/work/1010000531103/clean/00e4ecbfbf24.jpg",
+   "/Users/varun/base/harness-amazon/work/1010000531103-P585/family.jpg",
    "/Users/varun/base/harness-amazon/work/101000053110300004/size.jpg",
    "/Users/varun/base/harness-amazon/work/101000053110300004/box.jpg"
   ],
@@ -10805,10 +10798,10 @@
   "orders": 0,
   "parent_from": "101000053110300002",
   "parent_sku": "1010000531103-P585",
-  "photo_notes": "Matte keel claw clip, Dark Coffee Brown (Nayaglobal 53110300). Main cut from the variant's own photo (crop below the photo-card prop). Image 2 real group photo with this design/colour in it; size drawn from API 11 x 4.3 x 4.7 cm; box drawn. Added 1 images: Nayaglobal photo 00e4ecbfbf24 (group lifestyle, this colour among those shown). No how-it-works: photos show no use. Corrected: removed the added lifestyle image (same photo as an existing slot).",
+  "photo_notes": "Matte keel claw clip, Dark Coffee Brown (Nayaglobal 53110300). Main cut from the variant's own photo (crop below the photo-card prop). Image 2 real group photo with this design/colour in it; size drawn from API 11 x 4.3 x 4.7 cm; box drawn. Added 1 images: Nayaglobal photo 00e4ecbfbf24 (group lifestyle, this colour among those shown). No how-it-works: photos show no use. Corrected: removed the added lifestyle image (same photo as an existing slot). Images replaced: R98: group photo with colours not sold here cropped or dropped",
   "photos": [
    "/Users/varun/base/harness-amazon/work/101000053110300005/final/01.jpg",
-   "/Users/varun/base/harness-amazon/work/1010000531103/clean/00e4ecbfbf24.jpg",
+   "/Users/varun/base/harness-amazon/work/1010000531103-P585/family.jpg",
    "/Users/varun/base/harness-amazon/work/101000053110300005/size.jpg",
    "/Users/varun/base/harness-amazon/work/101000053110300005/box.jpg"
   ],
@@ -10853,10 +10846,10 @@
   "orders": 0,
   "parent_from": "101000053110300007",
   "parent_sku": "1010000531103-P536",
-  "photo_notes": "Matte square claw clip, Black (Nayaglobal 53110300). Main cut from the variant's own photo (crop below the photo-card prop). Image 2 real group photo with this design/colour in it; size drawn from API 8.5 x 3.8 x 4.5 cm; box drawn. Added 1 images: Nayaglobal photo bddcad496e42 (group lifestyle, this colour among those shown). No how-it-works: photos show no use. Corrected: removed the added lifestyle image (same photo as an existing slot).",
+  "photo_notes": "Matte square claw clip, Black (Nayaglobal 53110300). Main cut from the variant's own photo (crop below the photo-card prop). Image 2 real group photo with this design/colour in it; size drawn from API 8.5 x 3.8 x 4.5 cm; box drawn. Added 1 images: Nayaglobal photo bddcad496e42 (group lifestyle, this colour among those shown). No how-it-works: photos show no use. Corrected: removed the added lifestyle image (same photo as an existing slot). Images replaced: R98: group photo with colours not sold here cropped or dropped",
   "photos": [
    "/Users/varun/base/harness-amazon/work/101000053110300007/final/01.jpg",
-   "/Users/varun/base/harness-amazon/work/1010000531103/clean/bddcad496e42.jpg",
+   "/Users/varun/base/harness-amazon/work/1010000531103-P536/family.jpg",
    "/Users/varun/base/harness-amazon/work/101000053110300007/size.jpg",
    "/Users/varun/base/harness-amazon/work/101000053110300007/box.jpg"
   ],
@@ -10901,10 +10894,10 @@
   "orders": 0,
   "parent_from": "101000053110300007",
   "parent_sku": "1010000531103-P536",
-  "photo_notes": "Matte square claw clip, Cream White (Nayaglobal 53110300). Main cut from the variant's own photo (crop below the photo-card prop). Image 2 real group photo with this design/colour in it; size drawn from API 8.5 x 3.8 x 4.5 cm; box drawn. Added 1 images: Nayaglobal photo bddcad496e42 (group lifestyle, this colour among those shown). No how-it-works: photos show no use. Corrected: removed the added lifestyle image (same photo as an existing slot).",
+  "photo_notes": "Matte square claw clip, Cream White (Nayaglobal 53110300). Main cut from the variant's own photo (crop below the photo-card prop). Image 2 real group photo with this design/colour in it; size drawn from API 8.5 x 3.8 x 4.5 cm; box drawn. Added 1 images: Nayaglobal photo bddcad496e42 (group lifestyle, this colour among those shown). No how-it-works: photos show no use. Corrected: removed the added lifestyle image (same photo as an existing slot). Images replaced: R98: group photo with colours not sold here cropped or dropped",
   "photos": [
    "/Users/varun/base/harness-amazon/work/101000053110300008/final/01.jpg",
-   "/Users/varun/base/harness-amazon/work/1010000531103/clean/bddcad496e42.jpg",
+   "/Users/varun/base/harness-amazon/work/1010000531103-P536/family.jpg",
    "/Users/varun/base/harness-amazon/work/101000053110300008/size.jpg",
    "/Users/varun/base/harness-amazon/work/101000053110300008/box.jpg"
   ],
@@ -10950,10 +10943,10 @@
   "orders": 0,
   "parent_from": "101000053110300007",
   "parent_sku": "1010000531103-P536",
-  "photo_notes": "Matte square claw clip, Sand Beige (Nayaglobal 53110300). Main cut from the variant's own photo (crop below the photo-card prop). Image 2 real group photo with this design/colour in it; size drawn from API 8.5 x 3.8 x 4.5 cm; box drawn. Added 1 images: Nayaglobal photo bddcad496e42 (group lifestyle, this colour among those shown). No how-it-works: photos show no use. Corrected: removed the added lifestyle image (same photo as an existing slot).",
+  "photo_notes": "Matte square claw clip, Sand Beige (Nayaglobal 53110300). Main cut from the variant's own photo (crop below the photo-card prop). Image 2 real group photo with this design/colour in it; size drawn from API 8.5 x 3.8 x 4.5 cm; box drawn. Added 1 images: Nayaglobal photo bddcad496e42 (group lifestyle, this colour among those shown). No how-it-works: photos show no use. Corrected: removed the added lifestyle image (same photo as an existing slot). Images replaced: R98: group photo with colours not sold here cropped or dropped",
   "photos": [
    "/Users/varun/base/harness-amazon/work/101000053110300009/final/01.jpg",
-   "/Users/varun/base/harness-amazon/work/1010000531103/clean/bddcad496e42.jpg",
+   "/Users/varun/base/harness-amazon/work/1010000531103-P536/family.jpg",
    "/Users/varun/base/harness-amazon/work/101000053110300009/size.jpg",
    "/Users/varun/base/harness-amazon/work/101000053110300009/box.jpg"
   ],
@@ -10999,10 +10992,10 @@
   "orders": 0,
   "parent_from": "101000053110300007",
   "parent_sku": "1010000531103-P536",
-  "photo_notes": "Matte square claw clip, Khaki Brown (Nayaglobal 53110300). Main cut from the variant's own photo (crop below the photo-card prop). Image 2 real group photo with this design/colour in it; size drawn from API 8.5 x 3.8 x 4.5 cm; box drawn. Added 1 images: Nayaglobal photo bddcad496e42 (group lifestyle, this colour among those shown). No how-it-works: photos show no use. Corrected: removed the added lifestyle image (same photo as an existing slot).",
+  "photo_notes": "Matte square claw clip, Khaki Brown (Nayaglobal 53110300). Main cut from the variant's own photo (crop below the photo-card prop). Image 2 real group photo with this design/colour in it; size drawn from API 8.5 x 3.8 x 4.5 cm; box drawn. Added 1 images: Nayaglobal photo bddcad496e42 (group lifestyle, this colour among those shown). No how-it-works: photos show no use. Corrected: removed the added lifestyle image (same photo as an existing slot). Images replaced: R98: group photo with colours not sold here cropped or dropped",
   "photos": [
    "/Users/varun/base/harness-amazon/work/101000053110300010/final/01.jpg",
-   "/Users/varun/base/harness-amazon/work/1010000531103/clean/bddcad496e42.jpg",
+   "/Users/varun/base/harness-amazon/work/1010000531103-P536/family.jpg",
    "/Users/varun/base/harness-amazon/work/101000053110300010/size.jpg",
    "/Users/varun/base/harness-amazon/work/101000053110300010/box.jpg"
   ],
@@ -11533,11 +11526,11 @@
   "order_day": {},
   "order_status": {},
   "orders": 0,
-  "photo_notes": "Red round silicone egg ring. Main is the red ring cropped from the supplier's white group photo (pad, others cropped off). Images 2 and 3 are the supplier's group photos with this ring in them (the dimension one carries English labels). Size 10.5 x 10.5 x 2 cm, 28 g from the supplier's size chart, which is hand-measured by their own note. Added 1 images: lifestyle only: crop of Nayaglobal photo 7840d3a9bbf6 (egg in pan), shown in blue heart shape; only one use photo, no how-it-works",
+  "photo_notes": "Red round silicone egg ring. Main is the red ring cropped from the supplier's white group photo (pad, others cropped off). Images 2 and 3 are the supplier's group photos with this ring in them (the dimension one carries English labels). Size 10.5 x 10.5 x 2 cm, 28 g from the supplier's size chart, which is hand-measured by their own note. Added 1 images: lifestyle only: crop of Nayaglobal photo 7840d3a9bbf6 (egg in pan), shown in blue heart shape; only one use photo, no how-it-works Images replaced: R98: group photo with colours not sold here cropped or dropped",
   "photos": [
    "/Users/varun/base/harness-amazon/work/101000059116500005/final/01.jpg",
-   "/Users/varun/base/harness-amazon/work/1010000591165/clean/66c67993318c.jpg",
-   "/Users/varun/base/harness-amazon/work/1010000591165/clean/6d3dbaa12f2f.jpg",
+   "/Users/varun/base/harness-amazon/work/101000059116500005/colours_427.jpg",
+   "/Users/varun/base/harness-amazon/work/101000059116500005/colours_428.jpg",
    "/Users/varun/base/harness-amazon/work/101000059116500005/size.jpg",
    "/Users/varun/base/harness-amazon/work/101000059116500005/box.jpg",
    "/Users/varun/base/harness-amazon/work/101000059116500005/inuse1.jpg"
@@ -11581,14 +11574,12 @@
   "order_day": {},
   "order_status": {},
   "orders": 0,
-  "photo_notes": "Yellow-topped shoe brush with red textured handle. Main: own white-background photo (pad). Image 2 close-ups cut from it; image 3 the brushes beside a shoe (this one included); image 4 the four-colour group on white. Blue-only and in-hand photos left out (other variants alone). Six pastel siblings (Nordic green/blue/powder) dropped: one low-res photo each, no dimensions. Added 3 images: Nayaglobal in-use photos (how-it-works + lifestyle); shown in blue and red",
+  "photo_notes": "Yellow-topped shoe brush with red textured handle. Main: own white-background photo (pad). Image 2 close-ups cut from it; image 3 the brushes beside a shoe (this one included); image 4 the four-colour group on white. Blue-only and in-hand photos left out (other variants alone). Six pastel siblings (Nordic green/blue/powder) dropped: one low-res photo each, no dimensions. Added 3 images: Nayaglobal in-use photos (how-it-works + lifestyle); shown in blue and red Images replaced: R98: group photo with colours not sold here cropped or dropped",
   "photos": [
    "/Users/varun/base/harness-amazon/work/101000037094900008/main.jpg",
    "/Users/varun/base/harness-amazon/work/101000037094900008/features.jpg",
-   "/Users/varun/base/harness-amazon/work/1010000370949/clean/0d786cc25def.jpg",
-   "/Users/varun/base/harness-amazon/work/1010000370949/clean/b5ada9fe7b2c.jpg",
+   "/Users/varun/base/harness-amazon/work/101000037094900008/colours_434.jpg",
    "/Users/varun/base/harness-amazon/work/101000037094900008/steps.jpg",
-   "/Users/varun/base/harness-amazon/work/101000037094900008/inuse1.jpg",
    "/Users/varun/base/harness-amazon/work/101000037094900008/inuse2.jpg"
   ],
   "product_id": "1010000370949",
@@ -12633,15 +12624,13 @@
   "n": 211,
   "notes": "Keepa 'catnip toy' (22 Dec): 20 sellers, 3,550 units/month, best rank 184, median Rs 274; our ASP Rs 389 above theirs; big-selling kind, passes the relaxed 500/month bar.",
   "orders": 0,
-  "photo_notes": "Green-eared grey mouse: main padded from the white photo; size image drawn from it with 6.5 x 2 x 5.5 cm read off the supplier size photo; kitten photo and three-mice photo (English caption) are real. The other colours (orange, light, dark, blue, pink) have no photo of their own and were not listed. Added 3 images: Nayaglobal photos 03 (kitten, grey mouse dangled) and 04 (cat with several mouse variants of the same toy) for how-it-works and lifestyle; no colour caption (grey mouse matches; photo 04 also shows other colour variants)",
+  "photo_notes": "Green-eared grey mouse: main padded from the white photo; size image drawn from it with 6.5 x 2 x 5.5 cm read off the supplier size photo; kitten photo and three-mice photo (English caption) are real. The other colours (orange, light, dark, blue, pink) have no photo of their own and were not listed. Added 3 images: Nayaglobal photos 03 (kitten, grey mouse dangled) and 04 (cat with several mouse variants of the same toy) for how-it-works and lifestyle; no colour caption (grey mouse matches; photo 04 also shows other colour variants) Images replaced: R98: group photo with colours not sold here cropped or dropped",
   "photos": [
    "/Users/varun/base/harness-amazon/work/101000002148500001/final/01.jpg",
    "/Users/varun/base/harness-amazon/work/101000002148500001/size.jpg",
    "/Users/varun/base/harness-amazon/work/1010000021485/clean/2c444e6d4901.jpg",
-   "/Users/varun/base/harness-amazon/work/1010000021485/clean/b2d5a274d590.jpg",
    "/Users/varun/base/harness-amazon/work/101000002148500001/steps.jpg",
-   "/Users/varun/base/harness-amazon/work/101000002148500001/inuse1.jpg",
-   "/Users/varun/base/harness-amazon/work/101000002148500001/inuse2.jpg"
+   "/Users/varun/base/harness-amazon/work/101000002148500001/inuse1.jpg"
   ],
   "product_id": "1010000021485",
   "product_type": "PET_TOY",
@@ -12674,13 +12663,12 @@
   "orders": 0,
   "parent_from": "101000033711100005",
   "parent_sku": "1010000337111-P690",
-  "photo_notes": "Real photos of the green hanger: main padded from the supplier's white-background shot, in use on a rod, size image drawn from the white shot (estimated size), group shot with green in front, close-up of the stacked bars, hook close-up. The supplier's recoloured hook photo is left out (green still showing at the bottom). Added 1 images: Nayaglobal photos b909f810b999 + f2c174f42531 (how it works). Shown in pink and blue.",
+  "photo_notes": "Real photos of the green hanger: main padded from the supplier's white-background shot, in use on a rod, size image drawn from the white shot (estimated size), group shot with green in front, close-up of the stacked bars, hook close-up. The supplier's recoloured hook photo is left out (green still showing at the bottom). Added 1 images: Nayaglobal photos b909f810b999 + f2c174f42531 (how it works). Shown in pink and blue. Images replaced: R98: group photo with colours not sold here cropped or dropped",
   "photos": [
    "/Users/varun/base/harness-amazon/work/101000033711100005/final/01.jpg",
    "/Users/varun/base/harness-amazon/work/1010000337111/clean/994fd1000995.jpg",
    "/Users/varun/base/harness-amazon/work/101000033711100005/size.jpg",
-   "/Users/varun/base/harness-amazon/work/1010000337111/clean/e71a3fb94bb6.jpg",
-   "/Users/varun/base/harness-amazon/work/1010000337111/clean/74f0061340b1.jpg",
+   "/Users/varun/base/harness-amazon/work/1010000337111-P690/family.jpg",
    "/Users/varun/base/harness-amazon/work/1010000337111/clean/cbce816b098b.jpg",
    "/Users/varun/base/harness-amazon/work/101000033711100005/steps.jpg"
   ],
@@ -12715,13 +12703,12 @@
   "orders": 0,
   "parent_from": "101000033711100005",
   "parent_sku": "1010000337111-P690",
-  "photo_notes": "Real photos of the blue hanger: main is a cutout of its own photo on a rod (hook looks natural, no residue), in use photo, size image drawn from the cutout (estimated size), group shot, close-up of stacked bars. Supplier's recoloured hook photo left out. Added 1 images: Nayaglobal photos b909f810b999 + f2c174f42531 (how it works). Shown in pink.",
+  "photo_notes": "Real photos of the blue hanger: main is a cutout of its own photo on a rod (hook looks natural, no residue), in use photo, size image drawn from the cutout (estimated size), group shot, close-up of stacked bars. Supplier's recoloured hook photo left out. Added 1 images: Nayaglobal photos b909f810b999 + f2c174f42531 (how it works). Shown in pink. Images replaced: R98: group photo with colours not sold here cropped or dropped",
   "photos": [
    "/Users/varun/base/harness-amazon/work/101000033711100004/final/01.jpg",
    "/Users/varun/base/harness-amazon/work/1010000337111/clean/926828f48473.jpg",
    "/Users/varun/base/harness-amazon/work/101000033711100004/size.jpg",
-   "/Users/varun/base/harness-amazon/work/1010000337111/clean/e71a3fb94bb6.jpg",
-   "/Users/varun/base/harness-amazon/work/1010000337111/clean/74f0061340b1.jpg",
+   "/Users/varun/base/harness-amazon/work/1010000337111-P690/family.jpg",
    "/Users/varun/base/harness-amazon/work/101000033711100004/steps.jpg"
   ],
   "product_id": "1010000337111",
@@ -12943,17 +12930,16 @@
   "n": 219,
   "notes": "Keepa 'dog toothbrush' (22 Dec): 20 sellers, 2,050 units/month, best rank 787, median Rs 238; our ASP Rs 339 above theirs; kind sells over the 500/month bar.",
   "orders": 0,
-  "photo_notes": "Own-colour (orange) main padded from the supplier's white-background photo; size image (5.2 x 2 cm, from the options) and what's in the box drawn from it; the three-colour group photo shows this colour. Supplier banner photo with the Yingte logo and the toothpaste-tube photos left out; the product itself carries no logo. Other six colours not listed (no photo of their colour besides the main). Added 2 images: Nayaglobal photos 00e362e4e61e, b7bbb3a8c108 (shown in green); variant colour Orange",
+  "photo_notes": "Own-colour (orange) main padded from the supplier's white-background photo; size image (5.2 x 2 cm, from the options) and what's in the box drawn from it; the three-colour group photo shows this colour. Supplier banner photo with the Yingte logo and the toothpaste-tube photos left out; the product itself carries no logo. Other six colours not listed (no photo of their colour besides the main). Added 2 images: Nayaglobal photos 00e362e4e61e, b7bbb3a8c108 (shown in green); variant colour Orange Images replaced: R98: group photo with colours not sold here cropped or dropped",
   "photos": [
    "/Users/varun/base/harness-amazon/work/101000048391400006/final/01.jpg",
    "/Users/varun/base/harness-amazon/work/101000048391400006/size.jpg",
    "/Users/varun/base/harness-amazon/work/101000048391400006/box.jpg",
-   "/Users/varun/base/harness-amazon/work/1010000483914/clean/672ad3806581.jpg",
    "/Users/varun/base/harness-amazon/work/101000048391400006/steps.jpg",
    "/Users/varun/base/harness-amazon/work/101000048391400006/inuse1.jpg"
   ],
   "product_id": "1010000483914",
-  "product_type": "PET_SUPPLIES",
+  "product_type": "TOOTHBRUSH",
   "sku": "101000048391400006",
   "state": "live",
   "title": "Pet Toothbrush Dog Cat Brushing Teeth Cleaning Finger Cover Toothbrush Dog Cat Pet Supplies Toothbrush Manufacturer Wholesale Direct Sales",
@@ -12980,12 +12966,12 @@
   "n": 220,
   "notes": "Keepa 'dog toothbrush' (22 Dec): 20 sellers, 2,050 units/month, best rank 787, median Rs 238; our ASP Rs 339 above theirs; kind sells over the 500/month bar.",
   "orders": 0,
-  "photo_notes": "Own-colour (green) main padded from the supplier's white-background photo; size image (5.2 x 2 cm, from the options) and what's in the box drawn from it; the three-colour group photo shows this colour. Supplier banner photo with the Yingte logo and the toothpaste-tube photos left out; the product itself carries no logo. Other six colours not listed (no photo of their colour besides the main). Added 2 images: Nayaglobal photos 00e362e4e61e, b7bbb3a8c108 (shown in green); variant colour Green",
+  "photo_notes": "Own-colour (green) main padded from the supplier's white-background photo; size image (5.2 x 2 cm, from the options) and what's in the box drawn from it; the three-colour group photo shows this colour. Supplier banner photo with the Yingte logo and the toothpaste-tube photos left out; the product itself carries no logo. Other six colours not listed (no photo of their colour besides the main). Added 2 images: Nayaglobal photos 00e362e4e61e, b7bbb3a8c108 (shown in green); variant colour Green Images replaced: R98: group photo with colours not sold here cropped or dropped",
   "photos": [
    "/Users/varun/base/harness-amazon/work/101000048391400007/final/01.jpg",
    "/Users/varun/base/harness-amazon/work/101000048391400007/size.jpg",
    "/Users/varun/base/harness-amazon/work/101000048391400007/box.jpg",
-   "/Users/varun/base/harness-amazon/work/1010000483914/clean/672ad3806581.jpg",
+   "/Users/varun/base/harness-amazon/work/101000048391400007/colours_517.jpg",
    "/Users/varun/base/harness-amazon/work/101000048391400007/steps.jpg",
    "/Users/varun/base/harness-amazon/work/101000048391400007/inuse1.jpg"
   ],
@@ -13017,12 +13003,12 @@
   "n": 221,
   "notes": "Keepa 'dog toothbrush' (22 Dec): 20 sellers, 2,050 units/month, best rank 787, median Rs 238; our ASP Rs 339 above theirs; kind sells over the 500/month bar.",
   "orders": 0,
-  "photo_notes": "Own-colour (blue) main padded from the supplier's white-background photo; size image (5.2 x 2 cm, from the options) and what's in the box drawn from it; the three-colour group photo shows this colour. Supplier banner photo with the Yingte logo and the toothpaste-tube photos left out; the product itself carries no logo. Other six colours not listed (no photo of their colour besides the main). Added 2 images: Nayaglobal photos 00e362e4e61e, b7bbb3a8c108 (shown in green); variant colour Blue",
+  "photo_notes": "Own-colour (blue) main padded from the supplier's white-background photo; size image (5.2 x 2 cm, from the options) and what's in the box drawn from it; the three-colour group photo shows this colour. Supplier banner photo with the Yingte logo and the toothpaste-tube photos left out; the product itself carries no logo. Other six colours not listed (no photo of their colour besides the main). Added 2 images: Nayaglobal photos 00e362e4e61e, b7bbb3a8c108 (shown in green); variant colour Blue Images replaced: R98: group photo with colours not sold here cropped or dropped",
   "photos": [
    "/Users/varun/base/harness-amazon/work/101000048391400008/final/01.jpg",
    "/Users/varun/base/harness-amazon/work/101000048391400008/size.jpg",
    "/Users/varun/base/harness-amazon/work/101000048391400008/box.jpg",
-   "/Users/varun/base/harness-amazon/work/1010000483914/clean/672ad3806581.jpg",
+   "/Users/varun/base/harness-amazon/work/101000048391400008/colours_517.jpg",
    "/Users/varun/base/harness-amazon/work/101000048391400008/steps.jpg",
    "/Users/varun/base/harness-amazon/work/101000048391400008/inuse1.jpg"
   ],
@@ -13246,10 +13232,10 @@
   "orders": 0,
   "parent_from": "101000057814400001",
   "parent_sku": "1010000578144-P476",
-  "photo_notes": "Real own-colour photo cut out onto white (main); group photo of all colours; fabric close-up cropped from the main (heavily enlarged); box image. Photos 2 and 3 of the supplier (Chinese on the bag; another print) dropped.",
+  "photo_notes": "Real own-colour photo cut out onto white (main); group photo of all colours; fabric close-up cropped from the main (heavily enlarged); box image. Photos 2 and 3 of the supplier (Chinese on the bag; another print) dropped. Images replaced: R98: group photo with colours not sold here cropped or dropped",
   "photos": [
    "/Users/varun/base/harness-amazon/work/101000057814400001/final/01.jpg",
-   "/Users/varun/base/harness-amazon/work/101000057814400001/final/02.jpg",
+   "/Users/varun/base/harness-amazon/work/101000057814400001/colours_545.jpg",
    "/Users/varun/base/harness-amazon/work/101000057814400001/final/03.jpg",
    "/Users/varun/base/harness-amazon/work/101000057814400001/box.jpg"
   ],
@@ -13286,10 +13272,10 @@
   "orders": 0,
   "parent_from": "101000057814400001",
   "parent_sku": "1010000578144-P476",
-  "photo_notes": "Real own-colour photo cut out onto white (main); group photo of all colours; fabric close-up cropped from the main (heavily enlarged); box image. Photos 2 and 3 of the supplier (Chinese on the bag; another print) dropped.",
+  "photo_notes": "Real own-colour photo cut out onto white (main); group photo of all colours; fabric close-up cropped from the main (heavily enlarged); box image. Photos 2 and 3 of the supplier (Chinese on the bag; another print) dropped. Images replaced: R98: group photo with colours not sold here cropped or dropped",
   "photos": [
    "/Users/varun/base/harness-amazon/work/101000057814400002/final/01.jpg",
-   "/Users/varun/base/harness-amazon/work/101000057814400002/final/02.jpg",
+   "/Users/varun/base/harness-amazon/work/101000057814400001/colours_545.jpg",
    "/Users/varun/base/harness-amazon/work/101000057814400002/final/03.jpg",
    "/Users/varun/base/harness-amazon/work/101000057814400002/box.jpg"
   ],
@@ -13326,10 +13312,10 @@
   "orders": 0,
   "parent_from": "101000057814400001",
   "parent_sku": "1010000578144-P476",
-  "photo_notes": "Real own-colour photo cut out onto white (main); group photo of all colours; fabric close-up cropped from the main (heavily enlarged); box image. Photos 2 and 3 of the supplier (Chinese on the bag; another print) dropped.",
+  "photo_notes": "Real own-colour photo cut out onto white (main); group photo of all colours; fabric close-up cropped from the main (heavily enlarged); box image. Photos 2 and 3 of the supplier (Chinese on the bag; another print) dropped. Images replaced: R98: group photo with colours not sold here cropped or dropped",
   "photos": [
    "/Users/varun/base/harness-amazon/work/101000057814400004/final/01.jpg",
-   "/Users/varun/base/harness-amazon/work/101000057814400004/final/02.jpg",
+   "/Users/varun/base/harness-amazon/work/101000057814400001/colours_545.jpg",
    "/Users/varun/base/harness-amazon/work/101000057814400004/final/03.jpg",
    "/Users/varun/base/harness-amazon/work/101000057814400004/box.jpg"
   ],
@@ -13366,10 +13352,10 @@
   "orders": 0,
   "parent_from": "101000057814400001",
   "parent_sku": "1010000578144-P476",
-  "photo_notes": "Real own-colour photo cut out onto white (main); group photo of all colours; fabric close-up cropped from the main (heavily enlarged); box image. Photos 2 and 3 of the supplier (Chinese on the bag; another print) dropped.",
+  "photo_notes": "Real own-colour photo cut out onto white (main); group photo of all colours; fabric close-up cropped from the main (heavily enlarged); box image. Photos 2 and 3 of the supplier (Chinese on the bag; another print) dropped. Images replaced: R98: group photo with colours not sold here cropped or dropped",
   "photos": [
    "/Users/varun/base/harness-amazon/work/101000057814400005/final/01.jpg",
-   "/Users/varun/base/harness-amazon/work/101000057814400005/final/02.jpg",
+   "/Users/varun/base/harness-amazon/work/101000057814400001/colours_545.jpg",
    "/Users/varun/base/harness-amazon/work/101000057814400005/final/03.jpg",
    "/Users/varun/base/harness-amazon/work/101000057814400005/box.jpg"
   ],
@@ -13406,10 +13392,10 @@
   "orders": 0,
   "parent_from": "101000057814400001",
   "parent_sku": "1010000578144-P476",
-  "photo_notes": "Real own-colour photo cut out onto white (main); group photo of all colours; fabric close-up cropped from the main (heavily enlarged); box image. Photos 2 and 3 of the supplier (Chinese on the bag; another print) dropped.",
+  "photo_notes": "Real own-colour photo cut out onto white (main); group photo of all colours; fabric close-up cropped from the main (heavily enlarged); box image. Photos 2 and 3 of the supplier (Chinese on the bag; another print) dropped. Images replaced: R98: group photo with colours not sold here cropped or dropped",
   "photos": [
    "/Users/varun/base/harness-amazon/work/101000057814400006/final/01.jpg",
-   "/Users/varun/base/harness-amazon/work/101000057814400006/final/02.jpg",
+   "/Users/varun/base/harness-amazon/work/101000057814400001/colours_545.jpg",
    "/Users/varun/base/harness-amazon/work/101000057814400006/final/03.jpg",
    "/Users/varun/base/harness-amazon/work/101000057814400006/box.jpg"
   ],
@@ -13446,10 +13432,10 @@
   "orders": 0,
   "parent_from": "101000057814400001",
   "parent_sku": "1010000578144-P476",
-  "photo_notes": "Real own-colour photo cut out onto white (main); group photo of all colours; fabric close-up cropped from the main (heavily enlarged); box image. Photos 2 and 3 of the supplier (Chinese on the bag; another print) dropped.",
+  "photo_notes": "Real own-colour photo cut out onto white (main); group photo of all colours; fabric close-up cropped from the main (heavily enlarged); box image. Photos 2 and 3 of the supplier (Chinese on the bag; another print) dropped. Images replaced: R98: group photo with colours not sold here cropped or dropped",
   "photos": [
    "/Users/varun/base/harness-amazon/work/101000057814400007/final/01.jpg",
-   "/Users/varun/base/harness-amazon/work/101000057814400007/final/02.jpg",
+   "/Users/varun/base/harness-amazon/work/101000057814400001/colours_545.jpg",
    "/Users/varun/base/harness-amazon/work/101000057814400007/final/03.jpg",
    "/Users/varun/base/harness-amazon/work/101000057814400007/box.jpg"
   ],
@@ -13486,10 +13472,10 @@
   "orders": 0,
   "parent_from": "101000057814400001",
   "parent_sku": "1010000578144-P476",
-  "photo_notes": "Real own-colour photo cut out onto white (main); group photo of all colours; fabric close-up cropped from the main (heavily enlarged); box image. Photos 2 and 3 of the supplier (Chinese on the bag; another print) dropped.",
+  "photo_notes": "Real own-colour photo cut out onto white (main); group photo of all colours; fabric close-up cropped from the main (heavily enlarged); box image. Photos 2 and 3 of the supplier (Chinese on the bag; another print) dropped. Images replaced: R98: group photo with colours not sold here cropped or dropped",
   "photos": [
    "/Users/varun/base/harness-amazon/work/101000057814400008/final/01.jpg",
-   "/Users/varun/base/harness-amazon/work/101000057814400008/final/02.jpg",
+   "/Users/varun/base/harness-amazon/work/101000057814400001/colours_545.jpg",
    "/Users/varun/base/harness-amazon/work/101000057814400008/final/03.jpg",
    "/Users/varun/base/harness-amazon/work/101000057814400008/box.jpg"
   ],
@@ -13920,10 +13906,10 @@
   "orders": 0,
   "parent_from": "101000000003700001",
   "parent_sku": "1010000000037-P625",
-  "photo_notes": "Own-colour supplier photo on white as main (pad); group photos that show this colour; features crops and box drawn from the real photo. No size image: dimensions are the package's.",
+  "photo_notes": "Own-colour supplier photo on white as main (pad); group photos that show this colour; features crops and box drawn from the real photo. No size image: dimensions are the package's. Images replaced: R98: group photo with colours not sold here cropped or dropped",
   "photos": [
    "/Users/varun/base/harness-amazon/work/101000000003700001/final/01.jpg",
-   "/Users/varun/base/harness-amazon/work/1010000000037/clean/19f88068f7e5.jpg",
+   "/Users/varun/base/harness-amazon/work/101000000003700001/colours_596.jpg",
    "/Users/varun/base/harness-amazon/work/101000000003700001/features.jpg",
    "/Users/varun/base/harness-amazon/work/101000000003700001/box.jpg"
   ],
@@ -13957,12 +13943,12 @@
   "orders": 0,
   "parent_from": "101000000003700001",
   "parent_sku": "1010000000037-P625",
-  "photo_notes": "Own-colour supplier photo on white as main (pad); group photos that show this colour; features crops and box drawn from the real photo. No size image: dimensions are the package's.",
+  "photo_notes": "Own-colour supplier photo on white as main (pad); group photos that show this colour; features crops and box drawn from the real photo. No size image: dimensions are the package's. Images replaced: R98: group photo with colours not sold here cropped or dropped",
   "photos": [
    "/Users/varun/base/harness-amazon/work/101000000003700002/final/01.jpg",
    "/Users/varun/base/harness-amazon/work/1010000000037/clean/77548f34f3c3.jpg",
-   "/Users/varun/base/harness-amazon/work/1010000000037/clean/19f88068f7e5.jpg",
-   "/Users/varun/base/harness-amazon/work/1010000000037/clean/e7d78a309967.jpg",
+   "/Users/varun/base/harness-amazon/work/101000000003700001/colours_596.jpg",
+   "/Users/varun/base/harness-amazon/work/101000000003700002/colours_600.jpg",
    "/Users/varun/base/harness-amazon/work/101000000003700002/features.jpg",
    "/Users/varun/base/harness-amazon/work/101000000003700002/box.jpg"
   ],
@@ -13996,12 +13982,12 @@
   "orders": 0,
   "parent_from": "101000000003700001",
   "parent_sku": "1010000000037-P625",
-  "photo_notes": "Own-colour supplier photo on white as main (pad); group photos that show this colour; features crops and box drawn from the real photo. No size image: dimensions are the package's.",
+  "photo_notes": "Own-colour supplier photo on white as main (pad); group photos that show this colour; features crops and box drawn from the real photo. No size image: dimensions are the package's. Images replaced: R98: group photo with colours not sold here cropped or dropped",
   "photos": [
    "/Users/varun/base/harness-amazon/work/101000000003700004/final/01.jpg",
    "/Users/varun/base/harness-amazon/work/1010000000037/clean/77548f34f3c3.jpg",
-   "/Users/varun/base/harness-amazon/work/1010000000037/clean/19f88068f7e5.jpg",
-   "/Users/varun/base/harness-amazon/work/1010000000037/clean/e7d78a309967.jpg",
+   "/Users/varun/base/harness-amazon/work/101000000003700001/colours_596.jpg",
+   "/Users/varun/base/harness-amazon/work/101000000003700002/colours_600.jpg",
    "/Users/varun/base/harness-amazon/work/101000000003700004/features.jpg",
    "/Users/varun/base/harness-amazon/work/101000000003700004/box.jpg"
   ],
@@ -14035,11 +14021,11 @@
   "orders": 0,
   "parent_from": "101000000003700001",
   "parent_sku": "1010000000037-P625",
-  "photo_notes": "Own-colour supplier photo on white as main (pad); group photos that show this colour; features crops and box drawn from the real photo. No size image: dimensions are the package's.",
+  "photo_notes": "Own-colour supplier photo on white as main (pad); group photos that show this colour; features crops and box drawn from the real photo. No size image: dimensions are the package's. Images replaced: R98: group photo with colours not sold here cropped or dropped",
   "photos": [
    "/Users/varun/base/harness-amazon/work/101000000003700005/final/01.jpg",
    "/Users/varun/base/harness-amazon/work/1010000000037/clean/77548f34f3c3.jpg",
-   "/Users/varun/base/harness-amazon/work/1010000000037/clean/19f88068f7e5.jpg",
+   "/Users/varun/base/harness-amazon/work/101000000003700001/colours_596.jpg",
    "/Users/varun/base/harness-amazon/work/101000000003700005/features.jpg",
    "/Users/varun/base/harness-amazon/work/101000000003700005/box.jpg"
   ],
@@ -14383,12 +14369,12 @@
   "orders": 0,
   "parent_from": "101000056480600003",
   "parent_sku": "1010000564806-P562",
-  "photo_notes": "Main: own photo with the Chinese caption painted out, cut onto white (grey outline R42 for the white body). Size 11.5 x 1.2 cm is the figure printed on the supplier photo; the pen is cropped from the 8-colour group photo. Group photo and close-ups are real photos (Chinese-free). Added 1 images: Nayaglobal in-use photos (how-it-works + lifestyle)",
+  "photo_notes": "Main: own photo with the Chinese caption painted out, cut onto white (grey outline R42 for the white body). Size 11.5 x 1.2 cm is the figure printed on the supplier photo; the pen is cropped from the 8-colour group photo. Group photo and close-ups are real photos (Chinese-free). Added 1 images: Nayaglobal in-use photos (how-it-works + lifestyle) Images replaced: R98: group photo with colours not sold here cropped or dropped",
   "photos": [
    "/Users/varun/base/harness-amazon/work/101000056480600003/final/01.jpg",
    "/Users/varun/base/harness-amazon/work/101000056480600003/size.jpg",
-   "/Users/varun/base/harness-amazon/work/1010000564806/clean/822acb8b105f.jpg",
-   "/Users/varun/base/harness-amazon/work/101000056480600003/features.jpg",
+   "/Users/varun/base/harness-amazon/work/101000056480600003/colours_646.jpg",
+   "/Users/varun/base/harness-amazon/work/1010000564806-P562/family.jpg",
    "/Users/varun/base/harness-amazon/work/101000056480600003/inuse1.jpg"
   ],
   "product_id": "1010000564806",
@@ -14421,12 +14407,12 @@
   "orders": 0,
   "parent_from": "101000056480600003",
   "parent_sku": "1010000564806-P562",
-  "photo_notes": "Main: own photo with the Chinese caption painted out, cut onto white (grey outline R42 for the white body). Size 11.5 x 1.2 cm is the figure printed on the supplier photo; the pen is cropped from the 8-colour group photo. Group photo and close-ups are real photos (Chinese-free). Added 1 images: Nayaglobal in-use photos (how-it-works + lifestyle)",
+  "photo_notes": "Main: own photo with the Chinese caption painted out, cut onto white (grey outline R42 for the white body). Size 11.5 x 1.2 cm is the figure printed on the supplier photo; the pen is cropped from the 8-colour group photo. Group photo and close-ups are real photos (Chinese-free). Added 1 images: Nayaglobal in-use photos (how-it-works + lifestyle) Images replaced: R98: group photo with colours not sold here cropped or dropped",
   "photos": [
    "/Users/varun/base/harness-amazon/work/101000056480600005/final/01.jpg",
    "/Users/varun/base/harness-amazon/work/101000056480600005/size.jpg",
-   "/Users/varun/base/harness-amazon/work/1010000564806/clean/822acb8b105f.jpg",
-   "/Users/varun/base/harness-amazon/work/101000056480600005/features.jpg",
+   "/Users/varun/base/harness-amazon/work/101000056480600003/colours_646.jpg",
+   "/Users/varun/base/harness-amazon/work/1010000564806-P562/family.jpg",
    "/Users/varun/base/harness-amazon/work/101000056480600005/inuse1.jpg"
   ],
   "product_id": "1010000564806",
@@ -14459,12 +14445,12 @@
   "orders": 0,
   "parent_from": "101000056480600003",
   "parent_sku": "1010000564806-P562",
-  "photo_notes": "Main: own photo with the Chinese caption painted out, cut onto white (grey outline R42 for the white body). Size 11.5 x 1.2 cm is the figure printed on the supplier photo; the pen is cropped from the 8-colour group photo. Group photo and close-ups are real photos (Chinese-free). Added 1 images: Nayaglobal in-use photos (how-it-works + lifestyle)",
+  "photo_notes": "Main: own photo with the Chinese caption painted out, cut onto white (grey outline R42 for the white body). Size 11.5 x 1.2 cm is the figure printed on the supplier photo; the pen is cropped from the 8-colour group photo. Group photo and close-ups are real photos (Chinese-free). Added 1 images: Nayaglobal in-use photos (how-it-works + lifestyle) Images replaced: R98: group photo with colours not sold here cropped or dropped",
   "photos": [
    "/Users/varun/base/harness-amazon/work/101000056480600006/final/01.jpg",
    "/Users/varun/base/harness-amazon/work/101000056480600006/size.jpg",
-   "/Users/varun/base/harness-amazon/work/1010000564806/clean/822acb8b105f.jpg",
-   "/Users/varun/base/harness-amazon/work/101000056480600006/features.jpg",
+   "/Users/varun/base/harness-amazon/work/101000056480600003/colours_646.jpg",
+   "/Users/varun/base/harness-amazon/work/1010000564806-P562/family.jpg",
    "/Users/varun/base/harness-amazon/work/101000056480600006/inuse1.jpg"
   ],
   "product_id": "1010000564806",
@@ -14807,12 +14793,11 @@
   "n": 267,
   "notes": "Demand (Keepa, 22 Dec 2026): s hook hanger 6,250 a month on Amazon.in, best rank 146, median Rs 209, 20 sellers. Our ASP Rs 432-450 is above the median for a single hook but the kind sells strongly: a bet.",
   "orders": 0,
-  "photo_notes": "Real photos of the black 10 cm flat S hook: main is the variant's own white-background photo with the size label painted out, size image drawn from it (length from the option, width estimated), group shots of the hook range. Photos with the diamond-end hooks left out. Added 1 images: how-it-works only, from Nayaglobal photos 20dd8eaca612 + 7ce7a90fb013 (both already in listing; no other in-use photos without diamond-end design), shown in gold",
+  "photo_notes": "Real photos of the black 10 cm flat S hook: main is the variant's own white-background photo with the size label painted out, size image drawn from it (length from the option, width estimated), group shots of the hook range. Photos with the diamond-end hooks left out. Added 1 images: how-it-works only, from Nayaglobal photos 20dd8eaca612 + 7ce7a90fb013 (both already in listing; no other in-use photos without diamond-end design), shown in gold Images replaced: R98: group photo with colours not sold here cropped or dropped",
   "photos": [
    "/Users/varun/base/harness-amazon/work/101000046630400001/final/01.jpg",
    "/Users/varun/base/harness-amazon/work/101000046630400001/size.jpg",
-   "/Users/varun/base/harness-amazon/work/1010000466304/clean/20dd8eaca612.jpg",
-   "/Users/varun/base/harness-amazon/work/1010000466304/clean/af583f16eabd.jpg",
+   "/Users/varun/base/harness-amazon/work/101000046630400001/colours_678_black.jpg",
    "/Users/varun/base/harness-amazon/work/101000046630400001/steps.jpg"
   ],
   "product_id": "1010000466304",
@@ -14844,14 +14829,13 @@
   "n": 268,
   "notes": "Demand (Keepa, 22 Dec 2026): s hook hanger 6,250 a month on Amazon.in, best rank 146, median Rs 209, 20 sellers. Our ASP Rs 432-450 is above the median for a single hook but the kind sells strongly: a bet.",
   "orders": 0,
-  "photo_notes": "Real photos of the gold 10 cm flat S hook: main is the variant's own white-background photo with the size label painted out, size image drawn from it (length from the option, width estimated), group shots of the hook range. Photos with the diamond-end hooks left out. Added 1 images: how-it-works only, from Nayaglobal photos 20dd8eaca612 + 7ce7a90fb013 (both already in listing; no other in-use photos without diamond-end design)",
+  "photo_notes": "Real photos of the gold 10 cm flat S hook: main is the variant's own white-background photo with the size label painted out, size image drawn from it (length from the option, width estimated), group shots of the hook range. Photos with the diamond-end hooks left out. Added 1 images: how-it-works only, from Nayaglobal photos 20dd8eaca612 + 7ce7a90fb013 (both already in listing; no other in-use photos without diamond-end design) Images replaced: R98: group photo with colours not sold here cropped or dropped",
   "photos": [
    "/Users/varun/base/harness-amazon/work/101000046630400002/final/01.jpg",
    "/Users/varun/base/harness-amazon/work/101000046630400002/size.jpg",
-   "/Users/varun/base/harness-amazon/work/1010000466304/clean/20dd8eaca612.jpg",
    "/Users/varun/base/harness-amazon/work/1010000466304/clean/7ce7a90fb013.jpg",
-   "/Users/varun/base/harness-amazon/work/1010000466304/clean/af583f16eabd.jpg",
-   "/Users/varun/base/harness-amazon/work/101000046630400002/steps.jpg"
+   "/Users/varun/base/harness-amazon/work/101000046630400002/colours_678_gold.jpg",
+   "/Users/varun/base/harness-amazon/work/101000046630400002/colours_682.jpg"
   ],
   "product_id": "1010000466304",
   "product_type": "STORAGE_HOOK",
@@ -14882,12 +14866,11 @@
   "n": 269,
   "notes": "Demand (Keepa, 22 Dec 2026): s hook hanger 6,250 a month on Amazon.in, best rank 146, median Rs 209, 20 sellers. Our ASP Rs 432-450 is above the median for a single hook but the kind sells strongly: a bet.",
   "orders": 0,
-  "photo_notes": "Real photos of the black 20 cm flat S hook: main is the variant's own white-background photo with the size label painted out, size image drawn from it (length from the option, width estimated), group shots of the hook range. Photos with the diamond-end hooks left out. Added 1 images: how-it-works only, from Nayaglobal photos 20dd8eaca612 + 7ce7a90fb013 (both already in listing; no other in-use photos without diamond-end design), shown in gold",
+  "photo_notes": "Real photos of the black 20 cm flat S hook: main is the variant's own white-background photo with the size label painted out, size image drawn from it (length from the option, width estimated), group shots of the hook range. Photos with the diamond-end hooks left out. Added 1 images: how-it-works only, from Nayaglobal photos 20dd8eaca612 + 7ce7a90fb013 (both already in listing; no other in-use photos without diamond-end design), shown in gold Images replaced: R98: group photo with colours not sold here cropped or dropped",
   "photos": [
    "/Users/varun/base/harness-amazon/work/101000046630400004/final/01.jpg",
    "/Users/varun/base/harness-amazon/work/101000046630400004/size.jpg",
-   "/Users/varun/base/harness-amazon/work/1010000466304/clean/20dd8eaca612.jpg",
-   "/Users/varun/base/harness-amazon/work/1010000466304/clean/af583f16eabd.jpg",
+   "/Users/varun/base/harness-amazon/work/101000046630400001/colours_678_black.jpg",
    "/Users/varun/base/harness-amazon/work/101000046630400004/steps.jpg"
   ],
   "product_id": "1010000466304",
@@ -14919,14 +14902,13 @@
   "n": 270,
   "notes": "Demand (Keepa, 22 Dec 2026): s hook hanger 6,250 a month on Amazon.in, best rank 146, median Rs 209, 20 sellers. Our ASP Rs 432-450 is above the median for a single hook but the kind sells strongly: a bet.",
   "orders": 0,
-  "photo_notes": "Real photos of the gold 20 cm flat S hook: main is the variant's own white-background photo with the size label painted out, size image drawn from it (length from the option, width estimated), group shots of the hook range. Photos with the diamond-end hooks left out. Added 1 images: how-it-works only, from Nayaglobal photos 20dd8eaca612 + 7ce7a90fb013 (both already in listing; no other in-use photos without diamond-end design)",
+  "photo_notes": "Real photos of the gold 20 cm flat S hook: main is the variant's own white-background photo with the size label painted out, size image drawn from it (length from the option, width estimated), group shots of the hook range. Photos with the diamond-end hooks left out. Added 1 images: how-it-works only, from Nayaglobal photos 20dd8eaca612 + 7ce7a90fb013 (both already in listing; no other in-use photos without diamond-end design) Images replaced: R98: group photo with colours not sold here cropped or dropped",
   "photos": [
    "/Users/varun/base/harness-amazon/work/101000046630400005/final/01.jpg",
    "/Users/varun/base/harness-amazon/work/101000046630400005/size.jpg",
-   "/Users/varun/base/harness-amazon/work/1010000466304/clean/20dd8eaca612.jpg",
    "/Users/varun/base/harness-amazon/work/1010000466304/clean/7ce7a90fb013.jpg",
-   "/Users/varun/base/harness-amazon/work/1010000466304/clean/af583f16eabd.jpg",
-   "/Users/varun/base/harness-amazon/work/101000046630400005/steps.jpg"
+   "/Users/varun/base/harness-amazon/work/101000046630400002/colours_678_gold.jpg",
+   "/Users/varun/base/harness-amazon/work/101000046630400002/colours_682.jpg"
   ],
   "product_id": "1010000466304",
   "product_type": "STORAGE_HOOK",
@@ -14958,12 +14940,12 @@
   "orders": 0,
   "parent_from": "101000056480600003",
   "parent_sku": "1010000564806-P562",
-  "photo_notes": "Main: own photo with the Chinese caption and the inset painted out, cut onto white with grey outline. Size 11.5 x 1.2 cm from the supplier photo figure. Group photo and close-ups are real photos. Added 1 images: Nayaglobal in-use photos (how-it-works + lifestyle)",
+  "photo_notes": "Main: own photo with the Chinese caption and the inset painted out, cut onto white with grey outline. Size 11.5 x 1.2 cm from the supplier photo figure. Group photo and close-ups are real photos. Added 1 images: Nayaglobal in-use photos (how-it-works + lifestyle) Images replaced: R98: group photo with colours not sold here cropped or dropped",
   "photos": [
    "/Users/varun/base/harness-amazon/work/101000056480600008/final/01.jpg",
    "/Users/varun/base/harness-amazon/work/101000056480600008/size.jpg",
-   "/Users/varun/base/harness-amazon/work/1010000564806/clean/822acb8b105f.jpg",
-   "/Users/varun/base/harness-amazon/work/101000056480600008/features.jpg",
+   "/Users/varun/base/harness-amazon/work/101000056480600003/colours_646.jpg",
+   "/Users/varun/base/harness-amazon/work/1010000564806-P562/family.jpg",
    "/Users/varun/base/harness-amazon/work/101000056480600008/inuse1.jpg"
   ],
   "product_id": "1010000564806",
@@ -14997,11 +14979,11 @@
   "orders": 0,
   "parent_from": "101000057591700010",
   "parent_sku": "1010000575917-P364",
-  "photo_notes": "Real photos of the navy blue drawstring shoe bag: main is the variant's own photo padded onto white (frame line cropped off), size image drawn from it (27 x 36 cm from the option, thickness estimated), the supplier's six-colour group shot, and a features image of the drawstring top and clear window cropped from the real photo. Photos with Chinese on the product left out.",
+  "photo_notes": "Real photos of the navy blue drawstring shoe bag: main is the variant's own photo padded onto white (frame line cropped off), size image drawn from it (27 x 36 cm from the option, thickness estimated), the supplier's six-colour group shot, and a features image of the drawstring top and clear window cropped from the real photo. Photos with Chinese on the product left out. Images replaced: R98: group photo with colours not sold here cropped or dropped",
   "photos": [
    "/Users/varun/base/harness-amazon/work/101000057591700010/final/01.jpg",
    "/Users/varun/base/harness-amazon/work/101000057591700010/size.jpg",
-   "/Users/varun/base/harness-amazon/work/1010000575917/clean/ca4c8d125e21.jpg",
+   "/Users/varun/base/harness-amazon/work/101000057591700010/colours_687.jpg",
    "/Users/varun/base/harness-amazon/work/101000057591700010/features.jpg"
   ],
   "product_id": "1010000575917",
@@ -15037,11 +15019,11 @@
   "orders": 0,
   "parent_from": "101000057591700010",
   "parent_sku": "1010000575917-P364",
-  "photo_notes": "Real photos of the blue drawstring shoe bag: main is the variant's own photo padded onto white (frame line cropped off), size image drawn from it (27 x 36 cm from the option, thickness estimated), the supplier's six-colour group shot, and a features image of the drawstring top and clear window cropped from the real photo. Photos with Chinese on the product left out.",
+  "photo_notes": "Real photos of the blue drawstring shoe bag: main is the variant's own photo padded onto white (frame line cropped off), size image drawn from it (27 x 36 cm from the option, thickness estimated), the supplier's six-colour group shot, and a features image of the drawstring top and clear window cropped from the real photo. Photos with Chinese on the product left out. Images replaced: R98: group photo with colours not sold here cropped or dropped",
   "photos": [
    "/Users/varun/base/harness-amazon/work/101000057591700014/final/01.jpg",
    "/Users/varun/base/harness-amazon/work/101000057591700014/size.jpg",
-   "/Users/varun/base/harness-amazon/work/1010000575917/clean/ca4c8d125e21.jpg",
+   "/Users/varun/base/harness-amazon/work/101000057591700010/colours_687.jpg",
    "/Users/varun/base/harness-amazon/work/101000057591700014/features.jpg"
   ],
   "product_id": "1010000575917",
@@ -15077,11 +15059,11 @@
   "orders": 0,
   "parent_from": "101000057591700010",
   "parent_sku": "1010000575917-P364",
-  "photo_notes": "Real photos of the pink drawstring shoe bag: main is the variant's own photo padded onto white (frame line cropped off), size image drawn from it (27 x 36 cm from the option, thickness estimated), the supplier's six-colour group shot, and a features image of the drawstring top and clear window cropped from the real photo. Photos with Chinese on the product left out.",
+  "photo_notes": "Real photos of the pink drawstring shoe bag: main is the variant's own photo padded onto white (frame line cropped off), size image drawn from it (27 x 36 cm from the option, thickness estimated), the supplier's six-colour group shot, and a features image of the drawstring top and clear window cropped from the real photo. Photos with Chinese on the product left out. Images replaced: R98: group photo with colours not sold here cropped or dropped",
   "photos": [
    "/Users/varun/base/harness-amazon/work/101000057591700018/final/01.jpg",
    "/Users/varun/base/harness-amazon/work/101000057591700018/size.jpg",
-   "/Users/varun/base/harness-amazon/work/1010000575917/clean/ca4c8d125e21.jpg",
+   "/Users/varun/base/harness-amazon/work/101000057591700010/colours_687.jpg",
    "/Users/varun/base/harness-amazon/work/101000057591700018/features.jpg"
   ],
   "product_id": "1010000575917",
@@ -15117,11 +15099,11 @@
   "orders": 0,
   "parent_from": "101000057591700010",
   "parent_sku": "1010000575917-P364",
-  "photo_notes": "Real photos of the white with a green print drawstring shoe bag: main is the variant's own photo padded onto white (frame line cropped off), size image drawn from it (27 x 36 cm from the option, thickness estimated), the supplier's six-colour group shot, and a features image of the drawstring top and clear window cropped from the real photo. Photos with Chinese on the product left out.",
+  "photo_notes": "Real photos of the white with a green print drawstring shoe bag: main is the variant's own photo padded onto white (frame line cropped off), size image drawn from it (27 x 36 cm from the option, thickness estimated), the supplier's six-colour group shot, and a features image of the drawstring top and clear window cropped from the real photo. Photos with Chinese on the product left out. Images replaced: R98: group photo with colours not sold here cropped or dropped",
   "photos": [
    "/Users/varun/base/harness-amazon/work/101000057591700022/final/01.jpg",
    "/Users/varun/base/harness-amazon/work/101000057591700022/size.jpg",
-   "/Users/varun/base/harness-amazon/work/1010000575917/clean/ca4c8d125e21.jpg",
+   "/Users/varun/base/harness-amazon/work/101000057591700010/colours_687.jpg",
    "/Users/varun/base/harness-amazon/work/101000057591700022/features.jpg"
   ],
   "product_id": "1010000575917",
