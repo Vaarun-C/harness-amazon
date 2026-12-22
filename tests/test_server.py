@@ -319,8 +319,9 @@ def test_photos_showing_brand_or_bulky_size_are_dropped():
     keep = {"id": "a", "check_logo": "Mori", "text": ["Size: 20*10*5cm"]}
     branded = {"id": "b", "check_logo": "DADAGOU", "text": ["DaDaGou"]}
     bulky = {"id": "c", "check_logo": "", "text": ["Size:61*40*9cm"]}
-    kept, dropped = server._drop_branded([keep, branded, bulky])
-    assert kept == [keep] and dropped == {"brand_on_photos": ["b"], "size_on_photos_over_2kg": ["c"]}
+    band = {"id": "d", "check_logo": "", "text": ["600*50*0.9"]}  # OCR lost the mm
+    kept, dropped = server._drop_branded([keep, branded, bulky, band])
+    assert kept == [keep, band] and dropped == {"brand_on_photos": ["b"], "size_on_photos_over_2kg": ["c"]}
 
 
 def test_protected_brand_read_off_photos_drops_the_product():
