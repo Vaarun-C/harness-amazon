@@ -77,9 +77,9 @@ def _path(sku):
     return "/listings/2021-08-01/items/{seller}/" + quote(sku, safe="")
 
 
-def put_listing(sku, ptype, attributes, preview=False):
+def put_listing(sku, ptype, attributes, preview=False, requirements="LISTING"):
     params = {"includedData": "issues", **({"mode": "VALIDATION_PREVIEW"} if preview else {})}
-    reply = call("PUT", _path(sku), params, {"productType": ptype, "requirements": "LISTING", "attributes": attributes})
+    reply = call("PUT", _path(sku), params, {"productType": ptype, "requirements": requirements, "attributes": attributes})
     return {"status": reply.get("status"), "issues": reply.get("issues") or []}
 
 
@@ -188,3 +188,30 @@ def skus_for(asins):
             for summary in item.get("summaries", []):
                 found[summary["asin"]] = item["sku"]
     return found
+
+
+# a parent carries the product's text and images but no offer; what makes one variant itself stays on the children
+CHILD_ONLY = {"purchasable_offer", "fulfillment_availability", "color", "size", "model_number", "part_number",
+              "parentage_level", "child_parent_sku_relationship", "variation_theme", "merchant_suggested_asin",
+              "externally_assigned_product_identifier", "list_price", "item_weight"}
+
+
+def variation_theme(children):
+    differ = [k for k in ("color", "size") if len({json.dumps(c.get(k, [{}])[0].get("value")) for c in children}) > 1]
+    return "/".join(k.upper() for k in differ) or None
+
+
+def parent_attributes(child, title, theme):
+    a = {k: v for k, v in child.items() if k not in CHILD_ONLY}
+    a["item_name"] = _text(title)
+    a.setdefault("batteries_required", _value(False))  # nothing with batteries is sold (rules)
+    a["parentage_level"] = _value("parent")
+    a["variation_theme"] = [{"name": theme, "marketplace_id": IN}]
+    return a
+
+
+def child_patches(parent_sku, theme):
+    return [{"op": "replace", "path": "/attributes/parentage_level", "value": _value("child")},
+            {"op": "replace", "path": "/attributes/child_parent_sku_relationship",
+             "value": [{"child_relationship_type": "variation", "parent_sku": parent_sku, "marketplace_id": IN}]},
+            {"op": "replace", "path": "/attributes/variation_theme", "value": [{"name": theme, "marketplace_id": IN}]}]

@@ -158,6 +158,36 @@ def inuse_photo(variant_id: str, photo: str, caption: str, crop: list[float] | N
 
 
 @mcp.tool()
+def make_family(variant_ids: list[str], parent_variant_id: str, parent_title: str) -> dict:
+    """Group live variants of one product at one price under an Amazon parent listing. The parent (no offer, its own
+    SKU) copies parent_variant_id's text and images with parent_title (the title without the colour or size); every
+    variant, the chosen one included, becomes a child. The theme is whichever of colour and size differ."""
+    items = {b["variant_id"]: b for b in bets.load()}
+    family = [items.get(v) for v in variant_ids]
+    if parent_variant_id not in variant_ids or not all(b and b.get("asin") for b in family):
+        return {"refused": "every variant must be live, and the parent one of them"}
+    if len({(b["product_id"], b["asp"]) for b in family}) > 1:
+        return {"refused": "a family is one product at one price"}
+    listings = {b["variant_id"]: amazon.listing(judge.sku(b)) for b in family}
+    ptypes = {r["summaries"][0]["productType"] for r in listings.values()}
+    theme = amazon.variation_theme([r["attributes"] for r in listings.values()])
+    if len(ptypes) > 1 or not theme:
+        return {"refused": f"children need one product type ({sorted(ptypes)}) and a colour or size that differs"}
+    ptype, parent_sku = ptypes.pop(), f"{family[0]['product_id']}-P{family[0]['asp']}"
+    attrs = amazon.parent_attributes(listings[parent_variant_id]["attributes"], parent_title, theme)
+    for preview in (True, False):
+        reply = amazon.put_listing(parent_sku, ptype, attrs, preview, requirements="LISTING_PRODUCT_ONLY")
+        if amazon.errors(reply):
+            return {"refused": amazon.errors(reply)}
+    children = {judge.sku(b): amazon.patch_listing(judge.sku(b), ptype, amazon.child_patches(parent_sku, theme)) for b in family}
+    with bets.edit() as all_items:
+        for v in variant_ids:
+            bets.update(all_items, v, parent_sku=parent_sku)
+    return {"parent_sku": parent_sku, "theme": theme,
+            "children": {s: amazon.errors(r) or r["status"] for s, r in children.items()}}
+
+
+@mcp.tool()
 def add_photos(variant_id: str, photos: list[str], notes: str) -> dict:
     """Add images to a bet that is already live on Amazon, after its current ones (up to 9 in all)."""
     bet = next((b for b in bets.load() if b["variant_id"] == variant_id), None)

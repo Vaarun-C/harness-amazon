@@ -73,7 +73,11 @@ orders, cancels and the notes saying why we bet. Don't guess numbers; they come 
    in the draft, or `package_cm` ([l, w, h] packed, from the photos) to price on volumetric weight (Varun's choice
    for absurd weights). `list_bet` reprices with it, refuses anything at Rs 3,000 or more or 2 kg or more, and shows
    the override under "Prices Claude changed" on the tracker, where Varun can revert it.
-7. Repeat from 1 with new terms until at least 500 bets are live.
+7. Variation families: after listing, variants of one product at the same price go under one Amazon parent:
+   `make_family(variant_ids, parent_variant_id, parent_title)`. Pick the variant with the best photos as the
+   parent; parent_title is its title without the colour or size. List them with one product type and a colour or
+   size that differs, or Amazon can't group them.
+8. Repeat from 1 with new terms until at least 500 bets are live.
 
 ## Adding images to live bets
 `add_photos(variant_id, photos, notes)` appends images (built with `inuse_photo` / `steps_photo`) to a listing that

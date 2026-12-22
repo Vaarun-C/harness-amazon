@@ -9,7 +9,7 @@ from harness import amazon, bets, images, keepa, nayaglobal, price
 TOOLS = {"cheap_funnel", "check_bet", "candidates", "variant_photos", "photo_grid", "prep_photo", "check_main", "ai_edit",
          "save_photo_verdict", "demand", "save_demand", "rules", "product_type", "list_bet", "enhance_candidates",
          "enhance_bet", "bets_find", "bets_summary", "claude_usage", "next_batch", "size_photo", "box_photo", "features_photo",
-         "required_attributes", "search_check", "revert_price", "steps_photo", "inuse_photo", "add_photos"}
+         "required_attributes", "search_check", "revert_price", "steps_photo", "inuse_photo", "add_photos", "make_family"}
 
 DRAFT = {"title": "BlueSailor Box", "bullets": ["a"] * 5, "description": "d" * 1000, "keywords": "k", "hsn": "1",
          "weight_g": 100, "product_type": "HOME"}
@@ -270,3 +270,25 @@ def test_add_photos_appends_to_a_live_listing(store, monkeypatch):
     assert server.add_photos("V1", ["steps.jpg"], "how it works") == {"images": 3, "status": "ACCEPTED"}
     assert [p["path"] for p in patched[-1]] == ["/attributes/other_product_image_locator_1", "/attributes/other_product_image_locator_2"]
     assert saved(path)[0]["photos"][-1] == "steps.jpg" and "how it works" in saved(path)[0]["photo_notes"]
+
+
+def test_make_family_puts_a_parent_and_links_the_children(store, monkeypatch):
+    path, _ = store
+    with bets.edit() as items:
+        for v, colour in (("V1", "Red"), ("V2", "Blue")):
+            items.append({"n": len(items) + 1, "variant_id": v, "product_id": "P1", "asp": 499, "asin": "B" + v, "state": "waiting",
+                          "photos": ["m.jpg"], "history": []})
+    attrs = {"V1": {"item_name": [{"value": "Red box"}], "color": [{"value": "Red"}], "purchasable_offer": [1]},
+             "V2": {"item_name": [{"value": "Blue box"}], "color": [{"value": "Blue"}]}}
+    monkeypatch.setattr(amazon, "listing", lambda sku: {"summaries": [{"productType": "HOME"}], "attributes": attrs[sku]})
+    put, patched = [], []
+    monkeypatch.setattr(amazon, "put_listing", lambda sku, pt, a, preview=False, requirements="LISTING": put.append((sku, a, preview, requirements)) or {"status": "ACCEPTED", "issues": []})
+    monkeypatch.setattr(amazon, "patch_listing", lambda sku, pt, p, preview=False: patched.append((sku, p)) or {"status": "ACCEPTED", "issues": []})
+    out = server.make_family(["V1", "V2"], "V1", "BlueSailor Box")
+    assert out["parent_sku"] == "P1-P499" and out["theme"] == "COLOR"
+    sku, a, preview, req = put[-1]
+    assert not preview and req == "LISTING_PRODUCT_ONLY" and "purchasable_offer" not in a and "color" not in a
+    assert a["item_name"][0]["value"] == "BlueSailor Box" and a["parentage_level"][0]["value"] == "parent"
+    assert {s for s, _ in patched} == {"V1", "V2"} and patched[0][1][1]["value"][0]["parent_sku"] == "P1-P499"
+    assert {b["parent_sku"] for b in saved(path)} == {"P1-P499"}
+    assert "refused" in server.make_family(["V1", "V2"], "V3", "x")
