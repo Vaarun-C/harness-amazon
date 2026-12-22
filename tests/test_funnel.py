@@ -149,3 +149,9 @@ def test_shared_photos_ignores_sizes_written_in_any_option():
     vs = [{"id": "a", "options": {"Color": "S about 45 cm", "Specifications": "Husky"}, "photos": ["1.jpg"]},
           {"id": "b", "options": {"Color": "M about 55 cm", "Specifications": "Husky"}, "photos": ["1.jpg"]}]
     assert funnel.shared_photos(vs) == set()
+
+
+def test_brand_misread_by_ocr_still_counts():
+    assert funnel.brand_on_photos("DADAGOU", ["DaDaGon"])
+    assert not funnel.brand_on_photos("DADAGOU", ["Daisy print"])
+    assert not funnel.brand_on_photos("Mori", ["More warmth"])

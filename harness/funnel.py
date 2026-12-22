@@ -42,7 +42,24 @@ WATERMARKS = ("小红书", "抖音", "淘宝", "xiaohongshu", "rednote", "douyin
 def brand_on_photos(brand, texts):
     """The supplier's brand, or a shop's social-app watermark, read off the photos: such a product is dropped (R72)."""
     b = _alnum(brand or "")
-    return any((len(b) >= 4 and b in _alnum(t)) or any(w in t.lower() for w in WATERMARKS) for t in texts)
+    return any((len(b) >= 4 and _near(b, _alnum(t))) or any(w in t.lower() for w in WATERMARKS) for t in texts)
+
+
+def _near(brand, text):
+    # OCR misreads a letter or two ("DaDaGon" for DADAGOU): any window of the text within 1 edit per 4 letters
+    if brand in text:
+        return True
+    n, slack = len(brand), len(brand) // 4
+    return n >= 6 and any(_edits(brand, text[i:i + n]) <= slack for i in range(max(1, len(text) - n + 1)))
+
+
+def _edits(a, b):
+    row = list(range(len(b) + 1))
+    for i, x in enumerate(a, 1):
+        prev, row[0] = row[0], i
+        for j, y in enumerate(b, 1):
+            prev, row[j] = row[j], min(row[j] + 1, row[j - 1] + 1, prev + (x != y))
+    return row[-1]
 
 
 def shared_photos(variants):
