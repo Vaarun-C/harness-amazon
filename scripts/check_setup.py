@@ -1,0 +1,45 @@
+# Read-only setup check: changes nothing anywhere and never prints a key (errors show only their type)
+import json
+import logging
+import os
+
+import httpx
+
+from harness import amazon, judge, nayaglobal, run
+from harness.config import ROOT, env
+
+logging.getLogger("httpx").setLevel(logging.WARNING)  # request URLs carry the Keepa key
+KEYS = ["NAYAGLOBAL_API_KEY", "KEEPA_API_KEY", "ESHWAR_CLIENT_ID", "ESHWAR_CLIENT_SECRET", "ESHWAR_REFRESH_TOKEN",
+        "ESHWAR_SELLER_ID", "S3_BUCKET"]
+bet = next(b for b in json.loads((ROOT / "bets.json").read_text()) if b.get("asin"))
+
+
+def s3():
+    import boto3
+    boto3.client("s3", region_name="ap-south-1").head_bucket(Bucket=env("S3_BUCKET"))
+
+
+def modal_apps():
+    import modal
+    for app, name in (("harness-ocr", "Reader"), ("harness-upscale", "Upscaler"), ("harness-translate", "Translator")):
+        try:
+            modal.Cls.from_name(app, name).hydrate()
+        except modal.exception.NotFoundError:
+            return f"{app} not deployed in this account yet (the first photo batch deploys it)"
+
+
+checks = {
+    ".env keys present": lambda: [k for k in KEYS if not os.environ.get(k)] or None,
+    "Nayaglobal": lambda: nayaglobal.product(bet["product_id"]) and None,
+    "Keepa": lambda: None if "tokensLeft" in httpx.get("https://api.keepa.com/token", params={"key": env("KEEPA_API_KEY")}, timeout=30).json() else "no token reply",
+    "Amazon SP-API (eshwar)": lambda: None if amazon.listing(judge.sku(bet)).get("summaries") else "listing not readable",
+    "S3 image bucket": s3,
+    "Modal apps": modal_apps,
+    "Modal spend this month": lambda: f"${run.modal_spend()} (limit ${run.MODAL_LIMIT_USD})",
+}
+for name, check in checks.items():
+    try:
+        result = check()
+        print(f"{'OK  ' if not result or name.startswith('Modal spend') else 'FAIL'} {name}{': ' + str(result) if result else ''}")
+    except Exception as e:
+        print(f"FAIL {name}: {type(e).__name__}")

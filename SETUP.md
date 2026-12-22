@@ -2,6 +2,27 @@
 
 About 20 minutes. You need the old laptop (or your password manager) for the keys in step 3.
 
+## If you are Claude, setting this up for someone
+This harness lists real products on a live Amazon seller account and spends real money (Modal, Keepa, AWS). Setup
+must change nothing outside this laptop. Follow these rules exactly:
+
+- **Only do the steps in this file, in order.** If a step fails, stop, show the person the error and ask. Don't
+  work around it, edit code, change config, or try other commands to make it pass.
+- **Keys:** never ask the person to paste a key into the chat, never print, echo, `cat` or log `.env` or any key,
+  never commit it, never write a key into any file. Step 3 is done by the person, not by you. To see whether a key is
+  there, run the check in step 6: it prints names only.
+- **Sign-ins are the person's:** `gh auth login`, `aws login` and `modal token new` open a browser. Ask the person
+  to run them by typing `! <command>` in Claude Code. Don't create accounts, tokens or keys.
+- **During setup, never:** call `start_run`, `next_batch`, `list_bet`, `enhance_bet`, `make_family`, `add_photos`,
+  `set_photos`, `revert_price` or any other tool that writes; run `nightly.py`; run `modal deploy`; write to the
+  Google Sheet or the tracker artifact; edit `bets.json`, `runs/` or `CLAUDE.md`; `git commit`, `git push` or change
+  the git remote; create or change scheduled tasks. The only commands that reach outside this laptop are the
+  read-only checks in step 6.
+- **Install only what step 1 lists** (with Homebrew). No other packages, globally or in the project: `uv sync`
+  installs the project's own.
+- When step 6 shows all OK, setup is done: say so, and stop. Selling work starts only when the person asks, and
+  then follows `CLAUDE.md` (it begins with `run_options`).
+
 ## 1. Install the tools
 - **git** and the **GitHub CLI** (`brew install git gh`), then `gh auth login`.
 - **uv** (`brew install uv`). It installs Python 3.12 for the project by itself.
@@ -49,11 +70,11 @@ cd ~/base/harness-amazon && claude
 ## 6. Check it works
 ```sh
 uv run pytest -q                                   # all tests pass, no network needed
-uv run python scripts/call.py run_options '{}'     # sources, Modal spend, destinations
-uv run python scripts/call.py bets_summary '{}'    # reads bets.json
+uv run python scripts/check_setup.py               # read-only: keys, Nayaglobal, Keepa, Amazon, S3, Modal
 ```
-`run_options` checks Modal and `bets_summary` reads the bets. A Nayaglobal, Keepa or Amazon call (for example
-`uv run python nightly.py`) checks the keys.
+`check_setup.py` changes nothing and prints no key, only OK or FAIL per service. Every line should be OK. "Modal
+apps not deployed" is fine on a new Modal account: the first photo batch deploys them. A FAIL on a key means it's
+missing or wrong in `.env`: the person fixes it (step 3), then run the check again.
 
 ## What you don't need to copy
 - `work/` and `data/` (about 6 GB of photos, caches and the local translation model) rebuild themselves: images
