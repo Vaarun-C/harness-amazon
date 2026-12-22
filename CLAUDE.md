@@ -80,10 +80,12 @@ orders, cancels and the notes saying why we bet. Don't guess numbers; they come 
    `list_bet(variant_id, draft)`: title (starts with the brand: BLUETAILS animal products, BLUEGEARS car and bike,
    BlueSailor everything else), 5 bullets, ~1,000-character description, search terms, HSN, `product_type`,
    and `extra` for colour, size, dimensions. Fix preview errors and call again.
-   When Nayaglobal's weight looks wrong (1 g, exactly 50 g: placeholders), put your checked or estimated `weight_g`
-   in the draft, or `package_cm` ([l, w, h] packed, from the photos) to price on volumetric weight (Varun's choice
-   for absurd weights). A weight or size on Nayaglobal's images (photos, description size tables) always beats the API's,
-   up or down (R96): put it in `weight_g`; for live bets, `reprice(bets, weight_g, source)`. `list_bet` reprices with it, refuses anything at Rs 3,000 or more or 2 kg or more, and shows
+   When Nayaglobal's weight looks wrong (1 g, exactly 50 g: placeholders), put the `weight_g` an image shows
+   in the draft, or `package_cm` ([l, w, h] packed, as an image shows it), with `weight_source` naming that image. Never
+   price on an estimate: with no figure on any image, keep Nayaglobal's weight and `check_bet` it. Volumetric
+   pricing is Varun's choice for absurd weights. A weight or size on Nayaglobal's images (photos, description size tables) always beats the API's,
+   up or down (R96): put it in `weight_g`; for live bets, `reprice(bets, weight_g, source)`. `list_bet`
+   refuses anything at Rs 3,000 or more or 2 kg or more, and shows
    the override under "Prices Claude changed" on the tracker, where Varun can revert it.
 7. Variation families: after listing, variants of one product at the same price go under one Amazon parent:
    `make_family(variant_ids, parent_variant_id, parent_title)`. Pick the variant with the best photos as the

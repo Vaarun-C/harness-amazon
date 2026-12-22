@@ -12,7 +12,7 @@ TOOLS = {"cheap_funnel", "listing_costs", "check_bet", "candidates", "variant_ph
          "required_attributes", "search_check", "revert_price", "reprice", "steps_photo", "inuse_photo", "add_photos", "make_family", "set_photos", "family_photo", "run_options", "start_run", "selection_plan", "size_chart_photo", "description_photos"}
 
 DRAFT = {"title": "BlueSailor Box", "bullets": ["a"] * 5, "description": "d" * 1000, "keywords": "k", "hsn": "1",
-         "weight_g": 100, "product_type": "HOME"}
+         "product_type": "HOME"}
 
 
 @pytest.fixture
@@ -231,8 +231,8 @@ def test_list_bet_reprices_with_the_drafts_weight_and_refuses_over_the_cap(store
     path, sent = store
     server.save_photo_verdict("V1", ["main.jpg"], "clean")
     server.save_demand(["V1"], "sells")
-    assert "over the Rs 3000" in server.list_bet("V1", DRAFT | {"weight_g": 1500})["refused"]
-    assert server.list_bet("V1", DRAFT | {"weight_g": 400})["state"] == "live"
+    assert "over the Rs 3000" in server.list_bet("V1", DRAFT | {"weight_g": 1500, "weight_source": "size table"})["refused"]
+    assert server.list_bet("V1", DRAFT | {"weight_g": 400, "weight_source": "size table"})["state"] == "live"
     bet = saved(path)[0]
     assert (bet["kg"], bet["asp"], bet["supplier_kg"], bet["supplier_asp"]) == (0.4, price.asp(1.0, 0.4), 0.2, price.asp(1.0, 0.2))
 
@@ -243,7 +243,7 @@ def test_revert_price_goes_back_to_nayaglobals_weight(store, monkeypatch):
     monkeypatch.setattr(amazon, "patch_listing", lambda sku, pt, patches, preview=False: patched.append((pt, patches)) or {"status": "ACCEPTED", "issues": []})
     server.save_photo_verdict("V1", ["main.jpg"], "clean")
     server.save_demand(["V1"], "sells")
-    server.list_bet("V1", DRAFT | {"weight_g": 400})
+    server.list_bet("V1", DRAFT | {"weight_g": 400, "weight_source": "size table"})
     n = saved(path)[0]["n"]
     assert server.revert_price([n]) == [{"bet": n, "asp": price.asp(1.0, 0.2)}]
     assert patched[0][0] == "HOME" and patched[0][1][0]["value"][0]["our_price"][0]["schedule"][0]["value_with_tax"] == price.asp(1.0, 0.2)
@@ -255,7 +255,7 @@ def test_list_bet_can_price_on_volumetric_weight(store):
     path, sent = store
     server.save_photo_verdict("V1", ["main.jpg"], "clean")
     server.save_demand(["V1"], "sells")
-    assert server.list_bet("V1", DRAFT | {"package_cm": [20, 10, 10]})["state"] == "live"
+    assert server.list_bet("V1", DRAFT | {"package_cm": [20, 10, 10], "weight_source": "size table"})["state"] == "live"
     bet = saved(path)[0]
     assert bet["kg"] == 0.4 and bet["asp"] == price.asp(1.0, 0.4) and "volumetric, packed 20 x 10 x 10 cm" in bet["checks"][-1]
 
@@ -334,8 +334,16 @@ def test_list_bet_lowers_the_price_on_a_photo_weight_and_reprice_changes_a_live_
     monkeypatch.setattr(amazon, "patch_listing", lambda sku, pt, patches, preview=False: patched.append(patches) or {"status": "ACCEPTED", "issues": []})
     server.save_photo_verdict("V1", ["main.jpg"], "clean")
     server.save_demand(["V1"], "sells")
-    server.list_bet("V1", DRAFT | {"weight_g": 100})
+    server.list_bet("V1", DRAFT | {"weight_g": 100, "weight_source": "size table"})
     bet = saved(path)[0]
     assert (bet["kg"], bet["asp"], bet["supplier_kg"]) == (0.1, price.asp(1.0, 0.1), 0.2)
     assert server.reprice([bet["n"]], 150, "size table") == [{"bet": bet["n"], "asp": price.asp(1.0, 0.15)}]
     assert saved(path)[0]["kg"] == 0.15 and saved(path)[0]["supplier_kg"] == 0.2 and "size table" in saved(path)[0]["checks"][-1]
+
+
+def test_a_weight_without_its_source_is_refused(store):
+    server.save_photo_verdict("V1", ["main.jpg"], "clean")
+    server.save_demand(["V1"], "sells")
+    assert "weight_source" in server.list_bet("V1", DRAFT | {"weight_g": 100})["refused"]
+    assert "weight_source" in server.list_bet("V1", DRAFT | {"package_cm": [20, 10, 10]})["refused"]
+    assert "refused" in server.reprice([1], 100, " ")[0]

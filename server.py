@@ -407,8 +407,9 @@ def required_attributes(product_type: str) -> list[str]:
 
 @mcp.tool()
 def list_bet(variant_id: str, draft: dict) -> dict:
-    """Publish a queued bet. draft: title, bullets (5), description, keywords, hsn, product_type, optional weight_g,
-    package_cm ([l, w, h] packed: prices on volumetric weight when Nayaglobal's weight is a placeholder) and
+    """Publish a queued bet. draft: title, bullets (5), description, keywords, hsn, product_type, optional weight_g or
+    package_cm ([l, w, h] packed: volumetric, only for placeholder weights), each with weight_source (the photo or size
+    table it was read from; never an estimate), and
     extra (attribute name -> list of values, e.g. color, size, item_length_width_height), brand when the rule picks wrong. Runs Amazon's preview first."""
     if why := run.check(destination="amazon_in_eshwar"):
         return {"refused": why}
@@ -431,17 +432,20 @@ def list_bet(variant_id: str, draft: dict) -> dict:
             bets.update(items, variant_id, state="failed", reason="gone from Nayaglobal")
         return {"state": "failed", "reason": "gone from Nayaglobal"}
     # R96: a weight read off the photos or size table (weight_g) beats Nayaglobal's, up or down; a packed size
-    # (volumetric, for placeholder weights) only raises it
+    # (volumetric, for placeholder weights) only raises it. Either needs the image it was read from: never a guess.
     box = draft.get("package_cm")
+    if (box or draft.get("weight_g")) and not draft.get("weight_source"):
+        return {"refused": "weight_g or package_cm needs weight_source: the photo or size table it was read from (no guesses)"}
     if box:
         kg = round(max(bet["kg"], price.chargeable_kg(0, dict(zip(("length", "width", "height"), box)))), 3)
     else:
         kg = round(draft["weight_g"] / 1000, 3) if draft.get("weight_g") else bet["kg"]
-    draft.setdefault("weight_g", round((bet.get("weight_kg") or kg) * 1000))
+    draft = {"weight_g": round((bet.get("weight_kg") or kg) * 1000)} | draft
+    source = draft.get("weight_source", "")
     asp = price.asp(supplied["price"]["amount"], kg)
     # the tracker shows this override and lets Varun go back to Nayaglobal's figure (revert_price)
     override = {"supplier_kg": bet["kg"], "supplier_asp": price.asp(supplied["price"]["amount"], bet["kg"]),
-                "checks": bet.get("checks", []) + [f"priced on {kg} kg ({'volumetric, packed ' + ' x '.join(map(str, box)) + ' cm' if box else 'weight from the photos or size table'}); Nayaglobal said {bet['kg']} kg"]} if kg != bet["kg"] else {}
+                "checks": bet.get("checks", []) + [f"priced on {kg} kg ({'volumetric, packed ' + ' x '.join(map(str, box)) + ' cm' if box else 'weight'}, from {source}); Nayaglobal said {bet['kg']} kg"]} if kg != bet["kg"] else {}
     if asp >= price.MAX_ASP or kg >= price.MAX_KG:
         return {"refused": f"Rs {asp} at {kg} kg chargeable is over the Rs {price.MAX_ASP} / {price.MAX_KG} kg caps"}
     brand = draft.get("brand") or amazon.brand({"top": bet.get("category", "")}, bet["title"])
@@ -493,10 +497,12 @@ def revert_price(bets_numbers: list[int]) -> list[dict]:
 
 @mcp.tool()
 def reprice(bets_numbers: list[int], weight_g: int, source: str) -> list[dict]:
-    """Reprice live bets on a weight read off the photos or the description's size table (R96), up or down; source says
-    where it was read. Shows under "Prices Claude changed" on the tracker, where Varun can revert it."""
+    """Reprice live bets on a weight read off the photos or the description's size table (R96), up or down; source names
+    the image it was read from (never an estimate). Shows under "Prices Claude changed" on the tracker, where Varun can revert it."""
     if why := run.check(destination="amazon_in_eshwar"):
         return [{"refused": why}]
+    if not source.strip():
+        return [{"refused": "source must name the photo or size table the weight was read from (no guesses)"}]
     kg = round(weight_g / 1000, 3)
     return [_reprice(n, kg, f"priced on {kg} kg ({source}): Rs {{asp}}") for n in bets_numbers]
 
