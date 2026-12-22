@@ -13347,6 +13347,7 @@
  },
  {
   "asp": 1513,
+  "brand": "BlueSailor",
   "cancels": 0,
   "category": "Storage Furniture",
   "checks": [
@@ -13356,6 +13357,9 @@
   "history": [],
   "kg": 0.3,
   "kind": "new",
+  "last_errors": [],
+  "listed_title": "BlueSailor Insulated Lunch Bag | Navy Blue Oxford Cloth Cooler Bag with Shoulder Strap | Double Zip Top | 29 x 20 x 22 cm",
+  "live_on": "2026-12-22",
   "n": 248,
   "notes": "Keepa 22 Dec 2026, 'insulated lunch bag': 20 sellers, 11,900/month, best rank 24, median Rs 288. Ours Rs 1,513 is 5x the median: a price experiment, kind sells far above the bar.",
   "orders": 0,
@@ -13370,7 +13374,9 @@
    "/Users/varun/base/harness-amazon/work/101000024886100001/box.jpg"
   ],
   "product_id": "1010000248861",
-  "state": "queued",
+  "product_type": "MEAL_HOLDER",
+  "sku": "101000024886100001",
+  "state": "live",
   "title": "Portable Lunch Box Bag with Rice, Thickeneded Lunch Box, Insulated Meal Bag, Oxford Cloth Lunch Bag, Lunch Bag for Office Workers",
   "variant_id": "101000024886100001",
   "visits": 0,
@@ -13378,6 +13384,7 @@
  },
  {
   "asp": 1513,
+  "brand": "BlueSailor",
   "cancels": 0,
   "category": "Storage Furniture",
   "checks": [
@@ -13387,6 +13394,9 @@
   "history": [],
   "kg": 0.3,
   "kind": "new",
+  "last_errors": [],
+  "listed_title": "BlueSailor Insulated Lunch Bag | Black Oxford Cloth Cooler Bag with Shoulder Strap | Double Zip Top | 29 x 20 x 22 cm",
+  "live_on": "2026-12-22",
   "n": 249,
   "notes": "Keepa 22 Dec 2026, 'insulated lunch bag': 20 sellers, 11,900/month, best rank 24, median Rs 288. Ours Rs 1,513 is 5x the median: a price experiment, kind sells far above the bar.",
   "orders": 0,
@@ -13398,7 +13408,9 @@
    "/Users/varun/base/harness-amazon/work/101000024886100002/box.jpg"
   ],
   "product_id": "1010000248861",
-  "state": "queued",
+  "product_type": "MEAL_HOLDER",
+  "sku": "101000024886100002",
+  "state": "live",
   "title": "Portable Lunch Box Bag with Rice, Thickeneded Lunch Box, Insulated Meal Bag, Oxford Cloth Lunch Bag, Lunch Bag for Office Workers",
   "variant_id": "101000024886100002",
   "visits": 0,
@@ -13406,6 +13418,7 @@
  },
  {
   "asp": 1513,
+  "brand": "BlueSailor",
   "cancels": 0,
   "category": "Storage Furniture",
   "checks": [
@@ -13415,6 +13428,9 @@
   "history": [],
   "kg": 0.3,
   "kind": "new",
+  "last_errors": [],
+  "listed_title": "BlueSailor Insulated Lunch Bag | Grey Oxford Cloth Cooler Bag with Shoulder Strap | Double Zip Top | 29 x 20 x 22 cm",
+  "live_on": "2026-12-22",
   "n": 250,
   "notes": "Keepa 22 Dec 2026, 'insulated lunch bag': 20 sellers, 11,900/month, best rank 24, median Rs 288. Ours Rs 1,513 is 5x the median: a price experiment, kind sells far above the bar.",
   "orders": 0,
@@ -13426,14 +13442,17 @@
    "/Users/varun/base/harness-amazon/work/101000024886100004/box.jpg"
   ],
   "product_id": "1010000248861",
-  "state": "queued",
+  "product_type": "MEAL_HOLDER",
+  "sku": "101000024886100004",
+  "state": "live",
   "title": "Portable Lunch Box Bag with Rice, Thickeneded Lunch Box, Insulated Meal Bag, Oxford Cloth Lunch Bag, Lunch Bag for Office Workers",
   "variant_id": "101000024886100004",
   "visits": 0,
   "weight_kg": 0.3
  },
  {
-  "asp": 707,
+  "asp": 523,
+  "brand": "BlueSailor",
   "cancels": 0,
   "category": "Jewellery",
   "checks": [
@@ -13443,6 +13462,9 @@
   "history": [],
   "kg": 0.064,
   "kind": "new",
+  "last_errors": [],
+  "listed_title": "BlueSailor Soft Glasses Case | Blue Grey Leather-Look Slip-In Pouch for Spectacles and Sunglasses | Stitched Edge | 15.3 x 7 cm",
+  "live_on": "2026-12-22",
   "n": 251,
   "notes": "Keepa 22 Dec 2026, 'glasses case': 20 sellers, 1,600/month, best rank 1,830, median Rs 289. Ours Rs 707 (relaxed bar: about 1,000/month is fine).",
   "orders": 0,
@@ -13454,14 +13476,17 @@
    "/Users/varun/base/harness-amazon/work/101000044796700001/box.jpg"
   ],
   "product_id": "1010000447967",
-  "state": "queued",
+  "product_type": "EYEGLASS_CASE",
+  "sku": "101000044796700001",
+  "state": "live",
   "title": "Hot Selling New Glasses Case Soft Leather Glasses Bag Reading Glasses Leather Bag Waterproof Leather Case Affordable Direct Sales Wholesale ",
   "variant_id": "101000044796700001",
   "visits": 0,
   "weight_kg": 0.023
  },
  {
-  "asp": 707,
+  "asp": 523,
+  "brand": "BlueSailor",
   "cancels": 0,
   "category": "Jewellery",
   "checks": [
@@ -13471,6 +13496,9 @@
   "history": [],
   "kg": 0.064,
   "kind": "new",
+  "last_errors": [],
+  "listed_title": "BlueSailor Soft Glasses Case | Black Leather-Look Slip-In Pouch for Spectacles and Sunglasses | Stitched Edge | 15.3 x 7 cm",
+  "live_on": "2026-12-22",
   "n": 252,
   "notes": "Keepa 22 Dec 2026, 'glasses case': 20 sellers, 1,600/month, best rank 1,830, median Rs 289. Ours Rs 707 (relaxed bar: about 1,000/month is fine).",
   "orders": 0,
@@ -13482,14 +13510,17 @@
    "/Users/varun/base/harness-amazon/work/101000044796700002/box.jpg"
   ],
   "product_id": "1010000447967",
-  "state": "queued",
+  "product_type": "EYEGLASS_CASE",
+  "sku": "101000044796700002",
+  "state": "live",
   "title": "Hot Selling New Glasses Case Soft Leather Glasses Bag Reading Glasses Leather Bag Waterproof Leather Case Affordable Direct Sales Wholesale ",
   "variant_id": "101000044796700002",
   "visits": 0,
   "weight_kg": 0.023
  },
  {
-  "asp": 707,
+  "asp": 523,
+  "brand": "BlueSailor",
   "cancels": 0,
   "category": "Jewellery",
   "checks": [
@@ -13499,6 +13530,9 @@
   "history": [],
   "kg": 0.064,
   "kind": "new",
+  "last_errors": [],
+  "listed_title": "BlueSailor Soft Glasses Case | Tan Brown Leather-Look Slip-In Pouch for Spectacles and Sunglasses | Stitched Edge | 15.3 x 7 cm",
+  "live_on": "2026-12-22",
   "n": 253,
   "notes": "Keepa 22 Dec 2026, 'glasses case': 20 sellers, 1,600/month, best rank 1,830, median Rs 289. Ours Rs 707 (relaxed bar: about 1,000/month is fine).",
   "orders": 0,
@@ -13510,7 +13544,9 @@
    "/Users/varun/base/harness-amazon/work/101000044796700003/box.jpg"
   ],
   "product_id": "1010000447967",
-  "state": "queued",
+  "product_type": "EYEGLASS_CASE",
+  "sku": "101000044796700003",
+  "state": "live",
   "title": "Hot Selling New Glasses Case Soft Leather Glasses Bag Reading Glasses Leather Bag Waterproof Leather Case Affordable Direct Sales Wholesale ",
   "variant_id": "101000044796700003",
   "visits": 0,
@@ -13518,6 +13554,7 @@
  },
  {
   "asp": 812,
+  "brand": "BlueSailor",
   "cancels": 0,
   "category": "Storage Furniture",
   "checks": [
@@ -13527,6 +13564,9 @@
   "history": [],
   "kg": 0.205,
   "kind": "new",
+  "last_errors": [],
+  "listed_title": "BlueSailor Transparent Pencil Storage Box with Lid | Clear Stationery Organizer with Snap Locks | 19 x 9 x 6 cm | 1 Piece",
+  "live_on": "2026-12-22",
   "n": 254,
   "notes": "Keepa 22 Dec 2026, 'large capacity pencil case': 20 sellers, 2,850/month, best rank 78, median Rs 299. Ours Rs 812 (above median; kind sells 5x the bar).",
   "orders": 0,
@@ -13538,7 +13578,9 @@
    "/Users/varun/base/harness-amazon/work/101000025556300001/box.jpg"
   ],
   "product_id": "1010000255563",
-  "state": "queued",
+  "product_type": "STORAGE_BOX",
+  "sku": "101000025556300001",
+  "state": "live",
   "title": "Pencil storage box large capacity transparent stationery storage box pen container color lead children's crayon painting sketch pencil case",
   "variant_id": "101000025556300001",
   "visits": 0,
@@ -13580,6 +13622,7 @@
  },
  {
   "asp": 562,
+  "brand": "BlueSailor",
   "cancels": 0,
   "category": "Office Products",
   "checks": [
@@ -13589,6 +13632,9 @@
   "history": [],
   "kg": 0.05,
   "kind": "new",
+  "last_errors": [],
+  "listed_title": "BlueSailor Black Whiteboard Marker Pen | Dry-Erase Marker with Eraser Cap | Water-Based Ink 3 mm Tip | 11.5 cm | for Office, School and Home",
+  "live_on": "2026-12-22",
   "n": 256,
   "notes": "Keepa whiteboard marker: 20 sellers, 7,900 units/month, best rank 123, median Rs 186. Ours is a single pen at Rs 562-665 (8-pen set Rs 665), well above competitors, but the kind sells far above the 500/month bar (relaxed demand rule).",
   "orders": 0,
@@ -13600,7 +13646,9 @@
    "/Users/varun/base/harness-amazon/work/101000056480600003/features.jpg"
   ],
   "product_id": "1010000564806",
-  "state": "queued",
+  "product_type": "MARKING_PEN",
+  "sku": "101000056480600003",
+  "state": "live",
   "title": "Water-Based Erasable Whiteboard Pen Children's Graffiti Small Painting Pen Color Magnetic Non-Marking Marker Pen Set Wholesale",
   "variant_id": "101000056480600003",
   "visits": 0,
@@ -13608,6 +13656,7 @@
  },
  {
   "asp": 562,
+  "brand": "BlueSailor",
   "cancels": 0,
   "category": "Office Products",
   "checks": [
@@ -13617,6 +13666,9 @@
   "history": [],
   "kg": 0.05,
   "kind": "new",
+  "last_errors": [],
+  "listed_title": "BlueSailor Dark Blue Whiteboard Marker Pen | Dry-Erase Marker with Magnetic Eraser Cap | Water-Based Ink | 11.5 cm | for Office, School and Home",
+  "live_on": "2026-12-22",
   "n": 257,
   "notes": "Keepa whiteboard marker: 20 sellers, 7,900 units/month, best rank 123, median Rs 186. Ours is a single pen at Rs 562-665 (8-pen set Rs 665), well above competitors, but the kind sells far above the 500/month bar (relaxed demand rule).",
   "orders": 0,
@@ -13628,7 +13680,9 @@
    "/Users/varun/base/harness-amazon/work/101000056480600005/features.jpg"
   ],
   "product_id": "1010000564806",
-  "state": "queued",
+  "product_type": "MARKING_PEN",
+  "sku": "101000056480600005",
+  "state": "live",
   "title": "Water-Based Erasable Whiteboard Pen Children's Graffiti Small Painting Pen Color Magnetic Non-Marking Marker Pen Set Wholesale",
   "variant_id": "101000056480600005",
   "visits": 0,
@@ -13636,6 +13690,7 @@
  },
  {
   "asp": 562,
+  "brand": "BlueSailor",
   "cancels": 0,
   "category": "Office Products",
   "checks": [
@@ -13645,6 +13700,9 @@
   "history": [],
   "kg": 0.05,
   "kind": "new",
+  "last_errors": [],
+  "listed_title": "BlueSailor Red Whiteboard Marker Pen | Dry-Erase Marker with Magnetic Eraser Cap | Water-Based Ink 3 mm Tip | 11.5 cm | for Office and School",
+  "live_on": "2026-12-22",
   "n": 258,
   "notes": "Keepa whiteboard marker: 20 sellers, 7,900 units/month, best rank 123, median Rs 186. Ours is a single pen at Rs 562-665 (8-pen set Rs 665), well above competitors, but the kind sells far above the 500/month bar (relaxed demand rule).",
   "orders": 0,
@@ -13656,23 +13714,30 @@
    "/Users/varun/base/harness-amazon/work/101000056480600006/features.jpg"
   ],
   "product_id": "1010000564806",
-  "state": "queued",
+  "product_type": "MARKING_PEN",
+  "sku": "101000056480600006",
+  "state": "live",
   "title": "Water-Based Erasable Whiteboard Pen Children's Graffiti Small Painting Pen Color Magnetic Non-Marking Marker Pen Set Wholesale",
   "variant_id": "101000056480600006",
   "visits": 0,
   "weight_kg": 0.05
  },
  {
-  "asp": 665,
+  "asp": 749,
+  "brand": "BlueSailor",
   "cancels": 0,
   "category": "Office Products",
   "checks": [
-   "Pack count 8 pens (photo shows 8 colours; supplier says 8-colour bag). Weight 64 g from Nayaglobal, 8 pens likely ~100 g: priced with 110 g estimate. Price about 3x the Rs 186 median. Main and image 2 are near-identical views of the same set."
+   "Pack count 8 pens (photo shows 8 colours; supplier says 8-colour bag). Weight 64 g from Nayaglobal, 8 pens likely ~100 g: priced with 110 g estimate. Price about 3x the Rs 186 median. Main and image 2 are near-identical views of the same set.",
+   "priced on 0.11 kg (estimated weight); Nayaglobal said 0.064 kg"
   ],
   "created": "2026-12-22",
   "history": [],
-  "kg": 0.064,
+  "kg": 0.11,
   "kind": "new",
+  "last_errors": [],
+  "listed_title": "BlueSailor Whiteboard Marker Pens Set of 8 | Dry-Erase Markers with Magnetic Eraser Caps | 8 Colours Water-Based Ink | 11.5 cm | Office and School",
+  "live_on": "2026-12-22",
   "n": 259,
   "notes": "Keepa whiteboard marker: 20 sellers, 7,900 units/month, best rank 123, median Rs 186. Ours is a single pen at Rs 562-665 (8-pen set Rs 665), well above competitors, but the kind sells far above the 500/month bar (relaxed demand rule).",
   "orders": 0,
@@ -13684,10 +13749,183 @@
    "/Users/varun/base/harness-amazon/work/101000056480600007/box.jpg"
   ],
   "product_id": "1010000564806",
-  "state": "queued",
+  "product_type": "MARKING_PEN",
+  "sku": "101000056480600007",
+  "state": "live",
+  "supplier_asp": 665,
+  "supplier_kg": 0.064,
   "title": "Water-Based Erasable Whiteboard Pen Children's Graffiti Small Painting Pen Color Magnetic Non-Marking Marker Pen Set Wholesale",
   "variant_id": "101000056480600007",
   "visits": 0,
   "weight_kg": 0.064
+ },
+ {
+  "asp": 651,
+  "cancels": 0,
+  "category": null,
+  "checks": [
+   "Estimated dimensions: 30 x 25 cm for the inflated pillow is my estimate (no dimensions on photos or description). Price doubt: ASP Rs 651 vs Rs 299 median. Only one real photo of this colour (black has two)."
+  ],
+  "created": "2026-12-22",
+  "history": [],
+  "kg": 0.09,
+  "kind": "new",
+  "n": 260,
+  "notes": "Demand (Keepa, neck pillow, 22 Dec 2026): 20 sellers, 19,500 units/month, best rank 4, median price Rs 299; our ASP Rs 651 is above theirs but the kind sells far above the 500/month bar.",
+  "orders": 0,
+  "photo_notes": "Real supplier photo of this colour cut out as main; valve and snap close-ups cropped from it; size and box images drawn from it. Photos showing other colours (teal, grey, woman wearing grey) left out. Size 30 x 25 cm is an estimate.",
+  "photos": [
+   "/Users/varun/base/harness-amazon/work/101000030929400004/final/01.jpg",
+   "/Users/varun/base/harness-amazon/work/101000030929400004/features.jpg",
+   "/Users/varun/base/harness-amazon/work/101000030929400004/size.jpg",
+   "/Users/varun/base/harness-amazon/work/101000030929400004/box.jpg"
+  ],
+  "product_id": "1010000309294",
+  "state": "queued",
+  "title": "Inflatable Pillow, Travel Portable Neck Pillow, Press-Inflatable Neck Pillow, U-Shaped Pillow, Travel Neck Pillow, Nap Pillow, Airplane Pill",
+  "variant_id": "101000030929400004",
+  "visits": 0,
+  "weight_kg": 0.09
+ },
+ {
+  "asp": 651,
+  "cancels": 0,
+  "category": null,
+  "checks": [
+   "Estimated dimensions: 30 x 25 cm for the inflated pillow is my estimate (no dimensions on photos or description). Price doubt: ASP Rs 651 vs Rs 299 median. Only one real photo of this colour (black has two)."
+  ],
+  "created": "2026-12-22",
+  "history": [],
+  "kg": 0.09,
+  "kind": "new",
+  "n": 261,
+  "notes": "Demand (Keepa, neck pillow, 22 Dec 2026): 20 sellers, 19,500 units/month, best rank 4, median price Rs 299; our ASP Rs 651 is above theirs but the kind sells far above the 500/month bar.",
+  "orders": 0,
+  "photo_notes": "Real supplier photo of this colour cut out as main; valve and snap close-ups cropped from it; size and box images drawn from it. Photos showing other colours (teal, grey, woman wearing grey) left out. Size 30 x 25 cm is an estimate.",
+  "photos": [
+   "/Users/varun/base/harness-amazon/work/101000030929400005/final/01.jpg",
+   "/Users/varun/base/harness-amazon/work/101000030929400005/features.jpg",
+   "/Users/varun/base/harness-amazon/work/101000030929400005/size.jpg",
+   "/Users/varun/base/harness-amazon/work/101000030929400005/box.jpg"
+  ],
+  "product_id": "1010000309294",
+  "state": "queued",
+  "title": "Inflatable Pillow, Travel Portable Neck Pillow, Press-Inflatable Neck Pillow, U-Shaped Pillow, Travel Neck Pillow, Nap Pillow, Airplane Pill",
+  "variant_id": "101000030929400005",
+  "visits": 0,
+  "weight_kg": 0.09
+ },
+ {
+  "asp": 651,
+  "cancels": 0,
+  "category": null,
+  "checks": [
+   "Estimated dimensions: 30 x 25 cm for the inflated pillow is my estimate (no dimensions on photos or description). Price doubt: ASP Rs 651 vs Rs 299 median. Only one real photo of this colour (black has two)."
+  ],
+  "created": "2026-12-22",
+  "history": [],
+  "kg": 0.09,
+  "kind": "new",
+  "n": 262,
+  "notes": "Demand (Keepa, neck pillow, 22 Dec 2026): 20 sellers, 19,500 units/month, best rank 4, median price Rs 299; our ASP Rs 651 is above theirs but the kind sells far above the 500/month bar.",
+  "orders": 0,
+  "photo_notes": "Real supplier photo of this colour cut out as main; valve and snap close-ups cropped from it; size and box images drawn from it. Photos showing other colours (teal, grey, woman wearing grey) left out. Size 30 x 25 cm is an estimate. Second image is the supplier's front view of the same black pillow.",
+  "photos": [
+   "/Users/varun/base/harness-amazon/work/101000030929400002/final/01.jpg",
+   "/Users/varun/base/harness-amazon/work/101000030929400002/final/02.jpg",
+   "/Users/varun/base/harness-amazon/work/101000030929400002/features.jpg",
+   "/Users/varun/base/harness-amazon/work/101000030929400002/size.jpg",
+   "/Users/varun/base/harness-amazon/work/101000030929400002/box.jpg"
+  ],
+  "product_id": "1010000309294",
+  "state": "queued",
+  "title": "Inflatable Pillow, Travel Portable Neck Pillow, Press-Inflatable Neck Pillow, U-Shaped Pillow, Travel Neck Pillow, Nap Pillow, Airplane Pill",
+  "variant_id": "101000030929400002",
+  "visits": 0,
+  "weight_kg": 0.09
+ },
+ {
+  "asp": 759,
+  "cancels": 0,
+  "category": "Pet Supplies",
+  "checks": [
+   "Design look-alike: geodesic hollow dog ball is a common shape (similar to JW Hol-ee Roller); no logo or name used. Near-duplicate: three colours listed. Weight 146 g per Nayaglobal; dimensions 9 cm from option text."
+  ],
+  "created": "2026-12-22",
+  "history": [],
+  "kg": 0.146,
+  "kind": "new",
+  "n": 263,
+  "notes": "Keepa 'dog squeaky toy' / 'dog ball toy' (22 Dec): 20 sellers, 3,900 and 5,800 units/month, best rank 116-118, median Rs 250; our ASP Rs 759 is above theirs but the kind sells far over the 500/month bar.",
+  "orders": 0,
+  "photo_notes": "Own-colour (red) real photo cut out (bell and whole ball visible, checked); size (9 cm from the options) and what's in the box drawn from it; the dog photo shows red, blue and green balls with English caption. Recoloured photo and the other colour's photos not used. Other colours (purple, yellow, orange) and ball-in-ball variants not listed (no own-colour photos besides the main).",
+  "photos": [
+   "/Users/varun/base/harness-amazon/work/101000058936500002/final/01.jpg",
+   "/Users/varun/base/harness-amazon/work/101000058936500002/size.jpg",
+   "/Users/varun/base/harness-amazon/work/101000058936500002/box.jpg",
+   "/Users/varun/base/harness-amazon/work/1010000589365/clean/36e089e9dc0a.jpg"
+  ],
+  "product_id": "1010000589365",
+  "state": "queued",
+  "title": "Dog Chew Toy, Cat Self-Entertainment Sound-Making Tpr Ball, Pet Dropshipping Source Manufacturer, Dog Squeaky Ball",
+  "variant_id": "101000058936500002",
+  "visits": 0,
+  "weight_kg": 0.053
+ },
+ {
+  "asp": 759,
+  "cancels": 0,
+  "category": "Pet Supplies",
+  "checks": [
+   "Design look-alike: geodesic hollow dog ball is a common shape (similar to JW Hol-ee Roller); no logo or name used. Near-duplicate: three colours listed. Weight 146 g per Nayaglobal; dimensions 9 cm from option text."
+  ],
+  "created": "2026-12-22",
+  "history": [],
+  "kg": 0.146,
+  "kind": "new",
+  "n": 264,
+  "notes": "Keepa 'dog squeaky toy' / 'dog ball toy' (22 Dec): 20 sellers, 3,900 and 5,800 units/month, best rank 116-118, median Rs 250; our ASP Rs 759 is above theirs but the kind sells far over the 500/month bar.",
+  "orders": 0,
+  "photo_notes": "Own-colour (blue) real photo cut out (bell and whole ball visible, checked); size (9 cm from the options) and what's in the box drawn from it; the dog photo shows red, blue and green balls with English caption. Recoloured photo and the other colour's photos not used. Other colours (purple, yellow, orange) and ball-in-ball variants not listed (no own-colour photos besides the main).",
+  "photos": [
+   "/Users/varun/base/harness-amazon/work/101000058936500008/final/01.jpg",
+   "/Users/varun/base/harness-amazon/work/101000058936500008/size.jpg",
+   "/Users/varun/base/harness-amazon/work/101000058936500008/box.jpg",
+   "/Users/varun/base/harness-amazon/work/1010000589365/clean/36e089e9dc0a.jpg"
+  ],
+  "product_id": "1010000589365",
+  "state": "queued",
+  "title": "Dog Chew Toy, Cat Self-Entertainment Sound-Making Tpr Ball, Pet Dropshipping Source Manufacturer, Dog Squeaky Ball",
+  "variant_id": "101000058936500008",
+  "visits": 0,
+  "weight_kg": 0.063
+ },
+ {
+  "asp": 759,
+  "cancels": 0,
+  "category": "Pet Supplies",
+  "checks": [
+   "Design look-alike: geodesic hollow dog ball is a common shape (similar to JW Hol-ee Roller); no logo or name used. Near-duplicate: three colours listed. Weight 146 g per Nayaglobal; dimensions 9 cm from option text."
+  ],
+  "created": "2026-12-22",
+  "history": [],
+  "kg": 0.146,
+  "kind": "new",
+  "n": 265,
+  "notes": "Keepa 'dog squeaky toy' / 'dog ball toy' (22 Dec): 20 sellers, 3,900 and 5,800 units/month, best rank 116-118, median Rs 250; our ASP Rs 759 is above theirs but the kind sells far over the 500/month bar.",
+  "orders": 0,
+  "photo_notes": "Own-colour (green) real photo cut out (bell and whole ball visible, checked); size (9 cm from the options) and what's in the box drawn from it; the dog photo shows red, blue and green balls with English caption. Recoloured photo and the other colour's photos not used. Other colours (purple, yellow, orange) and ball-in-ball variants not listed (no own-colour photos besides the main).",
+  "photos": [
+   "/Users/varun/base/harness-amazon/work/101000058936500010/final/01.jpg",
+   "/Users/varun/base/harness-amazon/work/101000058936500010/size.jpg",
+   "/Users/varun/base/harness-amazon/work/101000058936500010/box.jpg",
+   "/Users/varun/base/harness-amazon/work/1010000589365/clean/36e089e9dc0a.jpg"
+  ],
+  "product_id": "1010000589365",
+  "state": "queued",
+  "title": "Dog Chew Toy, Cat Self-Entertainment Sound-Making Tpr Ball, Pet Dropshipping Source Manufacturer, Dog Squeaky Ball",
+  "variant_id": "101000058936500010",
+  "visits": 0,
+  "weight_kg": 0.063
  }
 ]
