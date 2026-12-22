@@ -1210,36 +1210,19 @@
  },
  {
   "asp": 1000,
+  "brand": "BlueSailor",
   "cancels": 0,
   "category": null,
+  "checks": [
+   "Neck pillow listed with ESTIMATED inflated size 38 x 27 x 11 cm (item_length_width_height); Nayaglobal has no dimensions, only the folded pack size. Brand BlueSailor (travel pillow, not a car part). Please confirm or correct."
+  ],
   "created": "2026-12-21",
   "history": [],
   "kg": 0.18,
   "kind": "new",
-  "last_errors": [
-   {
-    "attributeNames": [
-     "pattern"
-    ],
-    "categories": [
-     "MISSING_ATTRIBUTE"
-    ],
-    "code": "90220",
-    "message": "'Pattern' is required but missing.",
-    "severity": "ERROR"
-   },
-   {
-    "attributeNames": [
-     "item_length_width"
-    ],
-    "categories": [
-     "MISSING_ATTRIBUTE"
-    ],
-    "code": "90220",
-    "message": "'Item Width Unit' is required but missing.",
-    "severity": "ERROR"
-   }
-  ],
+  "last_errors": [],
+  "listed_title": "BlueSailor Inflatable Neck Pillow | Light Grey Press-to-Inflate U-Shaped Travel Pillow | Flocked Surface with Snap Buttons | for Car, Flight and Train",
+  "live_on": "2026-12-22",
   "n": 20,
   "notes": "Sells big: 'inflatable neck pillow' on Amazon.in has 20 sellers, about 7,550 units a month across the top 20, best rank 5, median price Rs 273 ('car neck pillow' as a whole: 17,750 a month). Our ASP Rs 1,000 is well above; we bet a press-to-inflate pump pillow at 85 g stands out among blow-up ones.",
   "orders": 0,
@@ -1252,7 +1235,8 @@
    "/Users/varun/base/harness-amazon/work/101000030180900002/box.jpg"
   ],
   "product_id": "1010000301809",
-  "state": "queued",
+  "sku": "101000030180900002",
+  "state": "live",
   "title": "Outdoor Inflatable U-shaped Pillow Travel Portable Neck Pillow Car Aircraft Press U-shaped Pillow Head Neck Protection Travel Artifact",
   "variant_id": "101000030180900002",
   "visits": 0,
@@ -5181,6 +5165,7 @@
  },
  {
   "asp": 606,
+  "brand": "BlueSailor",
   "cancels": 0,
   "category": "Storage Furniture",
   "checks": [
@@ -5190,6 +5175,9 @@
   "history": [],
   "kg": 0.101,
   "kind": "new",
+  "last_errors": [],
+  "listed_title": "BlueSailor Vacuum Storage Bag with Valve | Transparent PET Compression Bag for Quilts and Clothes | 40 x 60 cm | Hand Pump Not Included | 1 Piece",
+  "live_on": "2026-12-22",
   "n": 93,
   "notes": "Keepa 21 Dec 2026, term 'vacuum storage bag': 20 competing products, about 23,000 units/month, best rank 22, median price Rs 599. Big-selling kind, so passes even priced above competitors (our ASP Rs 409-1000 depending on size; competitors Rs 599 median).",
   "orders": 0,
@@ -5201,7 +5189,8 @@
    "/Users/varun/base/harness-amazon/work/101000045683200004/box.jpg"
   ],
   "product_id": "1010000456832",
-  "state": "queued",
+  "sku": "101000045683200004",
+  "state": "live",
   "title": "Cross-border transparent vacuum compression bag seasonal clothes storage bag clothes quilt storage bag hand roll thick explosion-proof",
   "variant_id": "101000045683200004",
   "visits": 0,
@@ -5209,6 +5198,7 @@
  },
  {
   "asp": 633,
+  "brand": "BlueSailor",
   "cancels": 0,
   "category": "Storage Furniture",
   "checks": [
@@ -5218,6 +5208,9 @@
   "history": [],
   "kg": 0.101,
   "kind": "new",
+  "last_errors": [],
+  "listed_title": "BlueSailor Vacuum Storage Bag with Valve | Transparent PET Compression Bag for Quilts and Clothes | 50 x 70 cm | Hand Pump Not Included | 1 Piece",
+  "live_on": "2026-12-22",
   "n": 94,
   "notes": "Keepa 21 Dec 2026, term 'vacuum storage bag': 20 competing products, about 23,000 units/month, best rank 22, median price Rs 599. Big-selling kind, so passes even priced above competitors (our ASP Rs 409-1000 depending on size; competitors Rs 599 median).",
   "orders": 0,
@@ -5229,7 +5222,8 @@
    "/Users/varun/base/harness-amazon/work/101000045683200004/box.jpg"
   ],
   "product_id": "1010000456832",
-  "state": "queued",
+  "sku": "101000045683200005",
+  "state": "live",
   "title": "Cross-border transparent vacuum compression bag seasonal clothes storage bag clothes quilt storage bag hand roll thick explosion-proof",
   "variant_id": "101000045683200005",
   "visits": 0,
@@ -5237,6 +5231,7 @@
  },
  {
   "asp": 648,
+  "brand": "BlueSailor",
   "cancels": 0,
   "category": "Storage Furniture",
   "checks": [
@@ -5246,6 +5241,9 @@
   "history": [],
   "kg": 0.101,
   "kind": "new",
+  "last_errors": [],
+  "listed_title": "BlueSailor Vacuum Storage Bag with Valve | Transparent PET Compression Bag for Quilts and Clothes | 60 x 80 cm | Hand Pump Not Included | 1 Piece",
+  "live_on": "2026-12-22",
   "n": 95,
   "notes": "Keepa 21 Dec 2026, term 'vacuum storage bag': 20 competing products, about 23,000 units/month, best rank 22, median price Rs 599. Big-selling kind, so passes even priced above competitors (our ASP Rs 409-1000 depending on size; competitors Rs 599 median).",
   "orders": 0,
@@ -5257,7 +5255,8 @@
    "/Users/varun/base/harness-amazon/work/101000045683200004/box.jpg"
   ],
   "product_id": "1010000456832",
-  "state": "queued",
+  "sku": "101000045683200006",
+  "state": "live",
   "title": "Cross-border transparent vacuum compression bag seasonal clothes storage bag clothes quilt storage bag hand roll thick explosion-proof",
   "variant_id": "101000045683200006",
   "visits": 0,
@@ -5265,6 +5264,7 @@
  },
  {
   "asp": 741,
+  "brand": "BlueSailor",
   "cancels": 0,
   "category": "Storage Furniture",
   "checks": [
@@ -5274,6 +5274,9 @@
   "history": [],
   "kg": 0.125,
   "kind": "new",
+  "last_errors": [],
+  "listed_title": "BlueSailor Vacuum Storage Bag with Valve | Transparent PET Compression Bag for Quilts and Clothes | 70 x 100 cm | Hand Pump Not Included | 1 Piece",
+  "live_on": "2026-12-22",
   "n": 96,
   "notes": "Keepa 21 Dec 2026, term 'vacuum storage bag': 20 competing products, about 23,000 units/month, best rank 22, median price Rs 599. Big-selling kind, so passes even priced above competitors (our ASP Rs 409-1000 depending on size; competitors Rs 599 median).",
   "orders": 0,
@@ -5285,7 +5288,8 @@
    "/Users/varun/base/harness-amazon/work/101000045683200004/box.jpg"
   ],
   "product_id": "1010000456832",
-  "state": "queued",
+  "sku": "101000045683200007",
+  "state": "live",
   "title": "Cross-border transparent vacuum compression bag seasonal clothes storage bag clothes quilt storage bag hand roll thick explosion-proof",
   "variant_id": "101000045683200007",
   "visits": 0,
@@ -5293,6 +5297,7 @@
  },
  {
   "asp": 726,
+  "brand": "BlueSailor",
   "cancels": 0,
   "category": "Storage Furniture",
   "checks": [
@@ -5302,6 +5307,9 @@
   "history": [],
   "kg": 0.13,
   "kind": "new",
+  "last_errors": [],
+  "listed_title": "BlueSailor Vacuum Storage Bag with Valve | Transparent PET Compression Bag for Quilts and Clothes | 80 x 100 cm | Hand Pump Not Included | 1 Piece",
+  "live_on": "2026-12-22",
   "n": 97,
   "notes": "Keepa 21 Dec 2026, term 'vacuum storage bag': 20 competing products, about 23,000 units/month, best rank 22, median price Rs 599. Big-selling kind, so passes even priced above competitors (our ASP Rs 409-1000 depending on size; competitors Rs 599 median).",
   "orders": 0,
@@ -5313,7 +5321,8 @@
    "/Users/varun/base/harness-amazon/work/101000045683200004/box.jpg"
   ],
   "product_id": "1010000456832",
-  "state": "queued",
+  "sku": "101000045683200008",
+  "state": "live",
   "title": "Cross-border transparent vacuum compression bag seasonal clothes storage bag clothes quilt storage bag hand roll thick explosion-proof",
   "variant_id": "101000045683200008",
   "visits": 0,
@@ -5321,6 +5330,7 @@
  },
  {
   "asp": 780,
+  "brand": "BlueSailor",
   "cancels": 0,
   "category": "Storage Furniture",
   "checks": [
@@ -5330,6 +5340,9 @@
   "history": [],
   "kg": 0.144,
   "kind": "new",
+  "last_errors": [],
+  "listed_title": "BlueSailor Vacuum Storage Bag with Valve | Transparent PET Compression Bag for Quilts and Clothes | 80 x 110 cm | Hand Pump Not Included | 1 Piece",
+  "live_on": "2026-12-22",
   "n": 98,
   "notes": "Keepa 21 Dec 2026, term 'vacuum storage bag': 20 competing products, about 23,000 units/month, best rank 22, median price Rs 599. Big-selling kind, so passes even priced above competitors (our ASP Rs 409-1000 depending on size; competitors Rs 599 median).",
   "orders": 0,
@@ -5341,7 +5354,8 @@
    "/Users/varun/base/harness-amazon/work/101000045683200004/box.jpg"
   ],
   "product_id": "1010000456832",
-  "state": "queued",
+  "sku": "101000045683200009",
+  "state": "live",
   "title": "Cross-border transparent vacuum compression bag seasonal clothes storage bag clothes quilt storage bag hand roll thick explosion-proof",
   "variant_id": "101000045683200009",
   "visits": 0,
@@ -5349,6 +5363,7 @@
  },
  {
   "asp": 829,
+  "brand": "BlueSailor",
   "cancels": 0,
   "category": "Storage Furniture",
   "checks": [
@@ -5358,6 +5373,9 @@
   "history": [],
   "kg": 0.158,
   "kind": "new",
+  "last_errors": [],
+  "listed_title": "BlueSailor Vacuum Storage Bag with Valve | Transparent PET Compression Bag for Quilts and Clothes | 80 x 120 cm | Hand Pump Not Included | 1 Piece",
+  "live_on": "2026-12-22",
   "n": 99,
   "notes": "Keepa 21 Dec 2026, term 'vacuum storage bag': 20 competing products, about 23,000 units/month, best rank 22, median price Rs 599. Big-selling kind, so passes even priced above competitors (our ASP Rs 409-1000 depending on size; competitors Rs 599 median).",
   "orders": 0,
@@ -5369,7 +5387,8 @@
    "/Users/varun/base/harness-amazon/work/101000045683200004/box.jpg"
   ],
   "product_id": "1010000456832",
-  "state": "queued",
+  "sku": "101000045683200011",
+  "state": "live",
   "title": "Cross-border transparent vacuum compression bag seasonal clothes storage bag clothes quilt storage bag hand roll thick explosion-proof",
   "variant_id": "101000045683200011",
   "visits": 0,
@@ -5377,6 +5396,7 @@
  },
  {
   "asp": 1000,
+  "brand": "BlueSailor",
   "cancels": 0,
   "category": "Storage Furniture",
   "checks": [
@@ -5386,6 +5406,9 @@
   "history": [],
   "kg": 0.204,
   "kind": "new",
+  "last_errors": [],
+  "listed_title": "BlueSailor Vacuum Storage Bag with Valve | Transparent PET Compression Bag for Quilts and Clothes | 100 x 130 cm | Hand Pump Not Included | 1 Piece",
+  "live_on": "2026-12-22",
   "n": 100,
   "notes": "Keepa 21 Dec 2026, term 'vacuum storage bag': 20 competing products, about 23,000 units/month, best rank 22, median price Rs 599. Big-selling kind, so passes even priced above competitors (our ASP Rs 409-1000 depending on size; competitors Rs 599 median).",
   "orders": 0,
@@ -5397,7 +5420,8 @@
    "/Users/varun/base/harness-amazon/work/101000045683200004/box.jpg"
   ],
   "product_id": "1010000456832",
-  "state": "queued",
+  "sku": "101000045683200012",
+  "state": "live",
   "title": "Cross-border transparent vacuum compression bag seasonal clothes storage bag clothes quilt storage bag hand roll thick explosion-proof",
   "variant_id": "101000045683200012",
   "visits": 0,
@@ -5405,6 +5429,7 @@
  },
  {
   "asp": 435,
+  "brand": "BlueSailor",
   "cancels": 0,
   "category": "Storage Furniture",
   "checks": [
@@ -5414,6 +5439,9 @@
   "history": [],
   "kg": 0.038,
   "kind": "new",
+  "last_errors": [],
+  "listed_title": "BlueSailor Vacuum Storage Bag with Valve | Transparent PET Compression Bag for Quilts and Clothes | 35 x 50 cm | Hand Pump Not Included | 1 Piece",
+  "live_on": "2026-12-22",
   "n": 101,
   "notes": "Keepa 21 Dec 2026, term 'vacuum storage bag': 20 competing products, about 23,000 units/month, best rank 22, median price Rs 599. Big-selling kind, so passes even priced above competitors (our ASP Rs 409-1000 depending on size; competitors Rs 599 median).",
   "orders": 0,
@@ -5425,7 +5453,8 @@
    "/Users/varun/base/harness-amazon/work/101000045683200004/box.jpg"
   ],
   "product_id": "1010000456832",
-  "state": "queued",
+  "sku": "101000045683200014",
+  "state": "live",
   "title": "Cross-border transparent vacuum compression bag seasonal clothes storage bag clothes quilt storage bag hand roll thick explosion-proof",
   "variant_id": "101000045683200014",
   "visits": 0,
@@ -5433,6 +5462,7 @@
  },
  {
   "asp": 975,
+  "brand": "BlueSailor",
   "cancels": 0,
   "category": "Storage Furniture",
   "checks": [
@@ -5442,6 +5472,9 @@
   "history": [],
   "kg": 0.2,
   "kind": "new",
+  "last_errors": [],
+  "listed_title": "BlueSailor Vacuum Storage Bag with Valve | Transparent PET Compression Bag for Quilts and Clothes | 100 x 120 cm | Hand Pump Not Included | 1 Piece",
+  "live_on": "2026-12-22",
   "n": 102,
   "notes": "Keepa 21 Dec 2026, term 'vacuum storage bag': 20 competing products, about 23,000 units/month, best rank 22, median price Rs 599. Big-selling kind, so passes even priced above competitors (our ASP Rs 409-1000 depending on size; competitors Rs 599 median).",
   "orders": 0,
@@ -5453,7 +5486,8 @@
    "/Users/varun/base/harness-amazon/work/101000045683200004/box.jpg"
   ],
   "product_id": "1010000456832",
-  "state": "queued",
+  "sku": "101000045683200016",
+  "state": "live",
   "title": "Cross-border transparent vacuum compression bag seasonal clothes storage bag clothes quilt storage bag hand roll thick explosion-proof",
   "variant_id": "101000045683200016",
   "visits": 0,
@@ -5461,6 +5495,7 @@
  },
  {
   "asp": 451,
+  "brand": "BlueSailor",
   "cancels": 0,
   "category": "Storage Furniture",
   "checks": [
@@ -5470,6 +5505,9 @@
   "history": [],
   "kg": 0.043,
   "kind": "new",
+  "last_errors": [],
+  "listed_title": "BlueSailor Vacuum Storage Bag with Valve | Transparent PET Compression Bag for Quilts and Clothes | 40 x 50 cm | Hand Pump Not Included | 1 Piece",
+  "live_on": "2026-12-22",
   "n": 103,
   "notes": "Keepa 21 Dec 2026, term 'vacuum storage bag': 20 competing products, about 23,000 units/month, best rank 22, median price Rs 599. Big-selling kind, so passes even priced above competitors (our ASP Rs 409-1000 depending on size; competitors Rs 599 median).",
   "orders": 0,
@@ -5481,7 +5519,8 @@
    "/Users/varun/base/harness-amazon/work/101000045683200004/box.jpg"
   ],
   "product_id": "1010000456832",
-  "state": "queued",
+  "sku": "101000045683200017",
+  "state": "live",
   "title": "Cross-border transparent vacuum compression bag seasonal clothes storage bag clothes quilt storage bag hand roll thick explosion-proof",
   "variant_id": "101000045683200017",
   "visits": 0,
@@ -5489,6 +5528,7 @@
  },
  {
   "asp": 623,
+  "brand": "BlueSailor",
   "cancels": 0,
   "category": "Storage Furniture",
   "checks": [
@@ -5498,6 +5538,9 @@
   "history": [],
   "kg": 0.101,
   "kind": "new",
+  "last_errors": [],
+  "listed_title": "BlueSailor Vacuum Storage Bag with Valve | Transparent PET Compression Bag for Quilts and Clothes | 50 x 60 cm | Hand Pump Not Included | 1 Piece",
+  "live_on": "2026-12-22",
   "n": 104,
   "notes": "Keepa 21 Dec 2026, term 'vacuum storage bag': 20 competing products, about 23,000 units/month, best rank 22, median price Rs 599. Big-selling kind, so passes even priced above competitors (our ASP Rs 409-1000 depending on size; competitors Rs 599 median).",
   "orders": 0,
@@ -5509,7 +5552,8 @@
    "/Users/varun/base/harness-amazon/work/101000045683200004/box.jpg"
   ],
   "product_id": "1010000456832",
-  "state": "queued",
+  "sku": "101000045683200018",
+  "state": "live",
   "title": "Cross-border transparent vacuum compression bag seasonal clothes storage bag clothes quilt storage bag hand roll thick explosion-proof",
   "variant_id": "101000045683200018",
   "visits": 0,
@@ -5517,6 +5561,7 @@
  },
  {
   "asp": 409,
+  "brand": "BlueSailor",
   "cancels": 0,
   "category": "Storage Furniture",
   "checks": [
@@ -5526,6 +5571,9 @@
   "history": [],
   "kg": 0.03,
   "kind": "new",
+  "last_errors": [],
+  "listed_title": "BlueSailor Vacuum Storage Bag with Valve | Transparent PET Compression Bag for Quilts and Clothes | 30 x 40 cm | Hand Pump Not Included | 1 Piece",
+  "live_on": "2026-12-22",
   "n": 105,
   "notes": "Keepa 21 Dec 2026, term 'vacuum storage bag': 20 competing products, about 23,000 units/month, best rank 22, median price Rs 599. Big-selling kind, so passes even priced above competitors (our ASP Rs 409-1000 depending on size; competitors Rs 599 median).",
   "orders": 0,
@@ -5537,7 +5585,8 @@
    "/Users/varun/base/harness-amazon/work/101000045683200004/box.jpg"
   ],
   "product_id": "1010000456832",
-  "state": "queued",
+  "sku": "101000045683200019",
+  "state": "live",
   "title": "Cross-border transparent vacuum compression bag seasonal clothes storage bag clothes quilt storage bag hand roll thick explosion-proof",
   "variant_id": "101000045683200019",
   "visits": 0,
@@ -5545,6 +5594,7 @@
  },
  {
   "asp": 1531,
+  "brand": "BlueSailor",
   "cancels": 0,
   "category": null,
   "checks": [
@@ -5554,6 +5604,9 @@
   "history": [],
   "kg": 0.1,
   "kind": "new",
+  "last_errors": [],
+  "listed_title": "BlueSailor Brass Garden Tap with Hose Quick Connector | Long Orange Lever Ball Valve Bib Tap | Threaded Wall Inlet | for Balcony and Washing Machine",
+  "live_on": "2026-12-22",
   "n": 106,
   "notes": "Keepa 'garden hose nozzle' (4,250/month): 20 sellers, best rank 74, median Rs 225. Our ASP Rs 1,531 is far above; kind sells big so it passes the 500+/month bar.",
   "orders": 0,
@@ -5565,7 +5618,8 @@
    "/Users/varun/base/harness-amazon/work/1010000025396/clean/f200a9e952d2.jpg"
   ],
   "product_id": "1010000025396",
-  "state": "queued",
+  "sku": "101000002539600001",
+  "state": "live",
   "title": "Cross-border Balcony Mop Pool Water Nozzle All-copper Large Ball Core Outdoor Garden Hose Anti-freeze Cracking Household Single-cooling Tap",
   "variant_id": "101000002539600001",
   "visits": 0,
@@ -5573,6 +5627,7 @@
  },
  {
   "asp": 380,
+  "brand": "BlueSailor",
   "cancels": 0,
   "category": "Office Products",
   "checks": [
@@ -5582,6 +5637,9 @@
   "history": [],
   "kg": 0.02,
   "kind": "new",
+  "last_errors": [],
+  "listed_title": "BlueSailor Gold Foil Washi Tape | Metallic Decorative Paper Tape | 15 mm x 5 m Single Roll | for Journals, Gift Wrap and Crafts",
+  "live_on": "2026-12-22",
   "n": 107,
   "notes": "Keepa 'washi tape' Amazon.in: 20 sellers, about 1,050 units a month, best rank 6,409, median price Rs 240. Our ASP Rs 380 is above competitors but the kind sells over Varun's 500/month bar and foil metallic colours are a niche among mostly printed washi. 1 roll, 5 m x 15 mm, 20 g.",
   "orders": 0,
@@ -5594,7 +5652,8 @@
    "/Users/varun/base/harness-amazon/work/1010000484162/clean/20ee95bd926f.jpg"
   ],
   "product_id": "1010000484162",
-  "state": "queued",
+  "sku": "101000048416200001",
+  "state": "live",
   "title": "Rose Gold Hot Stamping and Silver Washi Tape Cross-Border Supply Pure Color DIY Decorative Hand Ledger Tape",
   "variant_id": "101000048416200001",
   "visits": 0,
@@ -5602,6 +5661,7 @@
  },
  {
   "asp": 380,
+  "brand": "BlueSailor",
   "cancels": 0,
   "category": "Office Products",
   "checks": [
@@ -5611,6 +5671,9 @@
   "history": [],
   "kg": 0.02,
   "kind": "new",
+  "last_errors": [],
+  "listed_title": "BlueSailor Silver Foil Washi Tape | Metallic Decorative Paper Tape | 15 mm x 5 m Single Roll | for Journals, Gift Wrap and Crafts",
+  "live_on": "2026-12-22",
   "n": 108,
   "notes": "Keepa 'washi tape' Amazon.in: 20 sellers, about 1,050 units a month, best rank 6,409, median price Rs 240. Our ASP Rs 380 is above competitors but the kind sells over Varun's 500/month bar and foil metallic colours are a niche among mostly printed washi. 1 roll, 5 m x 15 mm, 20 g.",
   "orders": 0,
@@ -5623,7 +5686,8 @@
    "/Users/varun/base/harness-amazon/work/1010000484162/clean/20ee95bd926f.jpg"
   ],
   "product_id": "1010000484162",
-  "state": "queued",
+  "sku": "101000048416200002",
+  "state": "live",
   "title": "Rose Gold Hot Stamping and Silver Washi Tape Cross-Border Supply Pure Color DIY Decorative Hand Ledger Tape",
   "variant_id": "101000048416200002",
   "visits": 0,
@@ -5631,6 +5695,7 @@
  },
  {
   "asp": 380,
+  "brand": "BlueSailor",
   "cancels": 0,
   "category": "Office Products",
   "checks": [
@@ -5640,6 +5705,9 @@
   "history": [],
   "kg": 0.02,
   "kind": "new",
+  "last_errors": [],
+  "listed_title": "BlueSailor Rose Gold Foil Washi Tape | Metallic Decorative Paper Tape | 15 mm x 5 m Single Roll | for Journals, Gift Wrap and Crafts",
+  "live_on": "2026-12-22",
   "n": 109,
   "notes": "Keepa 'washi tape' Amazon.in: 20 sellers, about 1,050 units a month, best rank 6,409, median price Rs 240. Our ASP Rs 380 is above competitors but the kind sells over Varun's 500/month bar and foil metallic colours are a niche among mostly printed washi. 1 roll, 5 m x 15 mm, 20 g.",
   "orders": 0,
@@ -5652,7 +5720,8 @@
    "/Users/varun/base/harness-amazon/work/1010000484162/clean/20ee95bd926f.jpg"
   ],
   "product_id": "1010000484162",
-  "state": "queued",
+  "sku": "101000048416200003",
+  "state": "live",
   "title": "Rose Gold Hot Stamping and Silver Washi Tape Cross-Border Supply Pure Color DIY Decorative Hand Ledger Tape",
   "variant_id": "101000048416200003",
   "visits": 0,
@@ -5660,6 +5729,7 @@
  },
  {
   "asp": 648,
+  "brand": "BLUEGEARS",
   "cancels": 0,
   "category": null,
   "checks": [
@@ -5669,6 +5739,9 @@
   "history": [],
   "kg": 0.05,
   "kind": "new",
+  "last_errors": [],
+  "listed_title": "BLUEGEARS Car Headrest Hooks | Set of 2 Black ABS Back Seat Hooks | Slide-On Hanger for Bags and Purses | 11.5 cm | Black",
+  "live_on": "2026-12-22",
   "n": 110,
   "notes": "Keepa 21 Dec 2026, car headrest hook: 20 sellers, 7,200/month, best rank 106, prices Rs 139-499 (median 258). Kind sells big, so it passes at our ASP Rs 648 (above competitors; priced by formula). Pair of black ABS hooks.",
   "orders": 0,
@@ -5680,7 +5753,8 @@
    "/Users/varun/base/harness-amazon/work/102000000271100002/box.jpg"
   ],
   "product_id": "1020000002711",
-  "state": "queued",
+  "sku": "102000000271100002",
+  "state": "live",
   "title": "Love Washboard Car Headrest Hook Single Pack",
   "variant_id": "102000000271100002",
   "visits": 0,
@@ -5688,6 +5762,7 @@
  },
  {
   "asp": 872,
+  "brand": "BLUETAILS",
   "cancels": 0,
   "category": null,
   "checks": [
@@ -5697,6 +5772,9 @@
   "history": [],
   "kg": 0.05,
   "kind": "new",
+  "last_errors": [],
+  "listed_title": "BLUETAILS Dog Poop Bag Dispenser | Red ABS Waste Bag Holder with Lanyard Loop | 9 x 4.5 cm | Bag Rolls Not Included",
+  "live_on": "2026-12-22",
   "n": 111,
   "notes": "dog poop bag holder (Keepa 21 Dec 2026): 20 sellers, 1,400 units/month, best rank 101, median price Rs 235. Kind sells above the 500/month bar; our ASP Rs 872 is above competitors, accepted under the relaxed rule. Colour-per-bet test of a lanyard dispenser. Photos: own-colour main, size, box and all-colours group images; no recoloured images.",
   "orders": 0,
@@ -5708,7 +5786,8 @@
    "/Users/varun/base/harness-amazon/work/102000000229400001/group.jpg"
   ],
   "product_id": "1020000002294",
-  "state": "queued",
+  "sku": "102000000229400001",
+  "state": "live",
   "title": "Portable PVC Poop Bag Dispenser Dog Waste Bag Holder",
   "variant_id": "102000000229400001",
   "visits": 0,
@@ -5716,6 +5795,7 @@
  },
  {
   "asp": 872,
+  "brand": "BLUETAILS",
   "cancels": 0,
   "category": null,
   "checks": [
@@ -5725,6 +5805,9 @@
   "history": [],
   "kg": 0.05,
   "kind": "new",
+  "last_errors": [],
+  "listed_title": "BLUETAILS Dog Poop Bag Dispenser | Pink ABS Waste Bag Holder with Lanyard Loop | 9 x 4.5 cm | Bag Rolls Not Included",
+  "live_on": "2026-12-22",
   "n": 112,
   "notes": "dog poop bag holder (Keepa 21 Dec 2026): 20 sellers, 1,400 units/month, best rank 101, median price Rs 235. Kind sells above the 500/month bar; our ASP Rs 872 is above competitors, accepted under the relaxed rule. Colour-per-bet test of a lanyard dispenser. Photos: own-colour main, size, box and all-colours group images; no recoloured images.",
   "orders": 0,
@@ -5736,7 +5819,8 @@
    "/Users/varun/base/harness-amazon/work/102000000229400002/group.jpg"
   ],
   "product_id": "1020000002294",
-  "state": "queued",
+  "sku": "102000000229400002",
+  "state": "live",
   "title": "Portable PVC Poop Bag Dispenser Dog Waste Bag Holder",
   "variant_id": "102000000229400002",
   "visits": 0,
@@ -5744,6 +5828,7 @@
  },
  {
   "asp": 872,
+  "brand": "BLUETAILS",
   "cancels": 0,
   "category": null,
   "checks": [
@@ -5753,6 +5838,9 @@
   "history": [],
   "kg": 0.05,
   "kind": "new",
+  "last_errors": [],
+  "listed_title": "BLUETAILS Dog Poop Bag Dispenser | Purple ABS Waste Bag Holder with Lanyard Loop | 9 x 4.5 cm | Bag Rolls Not Included",
+  "live_on": "2026-12-22",
   "n": 113,
   "notes": "dog poop bag holder (Keepa 21 Dec 2026): 20 sellers, 1,400 units/month, best rank 101, median price Rs 235. Kind sells above the 500/month bar; our ASP Rs 872 is above competitors, accepted under the relaxed rule. Colour-per-bet test of a lanyard dispenser. Photos: own-colour main, size, box and all-colours group images; no recoloured images.",
   "orders": 0,
@@ -5764,7 +5852,8 @@
    "/Users/varun/base/harness-amazon/work/102000000229400003/group.jpg"
   ],
   "product_id": "1020000002294",
-  "state": "queued",
+  "sku": "102000000229400003",
+  "state": "live",
   "title": "Portable PVC Poop Bag Dispenser Dog Waste Bag Holder",
   "variant_id": "102000000229400003",
   "visits": 0,
@@ -5772,6 +5861,7 @@
  },
  {
   "asp": 872,
+  "brand": "BLUETAILS",
   "cancels": 0,
   "category": null,
   "checks": [
@@ -5781,6 +5871,9 @@
   "history": [],
   "kg": 0.05,
   "kind": "new",
+  "last_errors": [],
+  "listed_title": "BLUETAILS Dog Poop Bag Dispenser | Brown ABS Waste Bag Holder with Lanyard Loop | 9 x 4.5 cm | Bag Rolls Not Included",
+  "live_on": "2026-12-22",
   "n": 114,
   "notes": "dog poop bag holder (Keepa 21 Dec 2026): 20 sellers, 1,400 units/month, best rank 101, median price Rs 235. Kind sells above the 500/month bar; our ASP Rs 872 is above competitors, accepted under the relaxed rule. Colour-per-bet test of a lanyard dispenser. Photos: own-colour main, size, box and all-colours group images; no recoloured images.",
   "orders": 0,
@@ -5792,7 +5885,8 @@
    "/Users/varun/base/harness-amazon/work/102000000229400004/group.jpg"
   ],
   "product_id": "1020000002294",
-  "state": "queued",
+  "sku": "102000000229400004",
+  "state": "live",
   "title": "Portable PVC Poop Bag Dispenser Dog Waste Bag Holder",
   "variant_id": "102000000229400004",
   "visits": 0,
@@ -5800,6 +5894,7 @@
  },
  {
   "asp": 872,
+  "brand": "BLUETAILS",
   "cancels": 0,
   "category": null,
   "checks": [
@@ -5809,6 +5904,9 @@
   "history": [],
   "kg": 0.05,
   "kind": "new",
+  "last_errors": [],
+  "listed_title": "BLUETAILS Dog Poop Bag Dispenser | Black ABS Waste Bag Holder with Lanyard Loop | 9 x 4.5 cm | Bag Rolls Not Included",
+  "live_on": "2026-12-22",
   "n": 115,
   "notes": "dog poop bag holder (Keepa 21 Dec 2026): 20 sellers, 1,400 units/month, best rank 101, median price Rs 235. Kind sells above the 500/month bar; our ASP Rs 872 is above competitors, accepted under the relaxed rule. Colour-per-bet test of a lanyard dispenser. Photos: own-colour main, size, box and all-colours group images; no recoloured images.",
   "orders": 0,
@@ -5820,7 +5918,8 @@
    "/Users/varun/base/harness-amazon/work/102000000229400005/group.jpg"
   ],
   "product_id": "1020000002294",
-  "state": "queued",
+  "sku": "102000000229400005",
+  "state": "live",
   "title": "Portable PVC Poop Bag Dispenser Dog Waste Bag Holder",
   "variant_id": "102000000229400005",
   "visits": 0,
@@ -5828,6 +5927,7 @@
  },
  {
   "asp": 872,
+  "brand": "BLUETAILS",
   "cancels": 0,
   "category": null,
   "checks": [
@@ -5837,6 +5937,9 @@
   "history": [],
   "kg": 0.05,
   "kind": "new",
+  "last_errors": [],
+  "listed_title": "BLUETAILS Dog Poop Bag Dispenser | Dark Blue ABS Waste Bag Holder with Lanyard Loop | 9 x 4.5 cm | Bag Rolls Not Included",
+  "live_on": "2026-12-22",
   "n": 116,
   "notes": "dog poop bag holder (Keepa 21 Dec 2026): 20 sellers, 1,400 units/month, best rank 101, median price Rs 235. Kind sells above the 500/month bar; our ASP Rs 872 is above competitors, accepted under the relaxed rule. Colour-per-bet test of a lanyard dispenser. Photos: own-colour main, size, box and all-colours group images; no recoloured images.",
   "orders": 0,
@@ -5848,7 +5951,8 @@
    "/Users/varun/base/harness-amazon/work/102000000229400006/group.jpg"
   ],
   "product_id": "1020000002294",
-  "state": "queued",
+  "sku": "102000000229400006",
+  "state": "live",
   "title": "Portable PVC Poop Bag Dispenser Dog Waste Bag Holder",
   "variant_id": "102000000229400006",
   "visits": 0,
@@ -5856,6 +5960,7 @@
  },
  {
   "asp": 872,
+  "brand": "BLUETAILS",
   "cancels": 0,
   "category": null,
   "checks": [
@@ -5865,6 +5970,9 @@
   "history": [],
   "kg": 0.05,
   "kind": "new",
+  "last_errors": [],
+  "listed_title": "BLUETAILS Dog Poop Bag Dispenser | Light Blue ABS Waste Bag Holder with Lanyard Loop | 9 x 4.5 cm | Bag Rolls Not Included",
+  "live_on": "2026-12-22",
   "n": 117,
   "notes": "dog poop bag holder (Keepa 21 Dec 2026): 20 sellers, 1,400 units/month, best rank 101, median price Rs 235. Kind sells above the 500/month bar; our ASP Rs 872 is above competitors, accepted under the relaxed rule. Colour-per-bet test of a lanyard dispenser. Photos: own-colour main, size, box and all-colours group images; no recoloured images.",
   "orders": 0,
@@ -5876,7 +5984,8 @@
    "/Users/varun/base/harness-amazon/work/102000000229400007/group.jpg"
   ],
   "product_id": "1020000002294",
-  "state": "queued",
+  "sku": "102000000229400007",
+  "state": "live",
   "title": "Portable PVC Poop Bag Dispenser Dog Waste Bag Holder",
   "variant_id": "102000000229400007",
   "visits": 0,
@@ -5884,6 +5993,7 @@
  },
  {
   "asp": 872,
+  "brand": "BLUETAILS",
   "cancels": 0,
   "category": null,
   "checks": [
@@ -5893,6 +6003,9 @@
   "history": [],
   "kg": 0.05,
   "kind": "new",
+  "last_errors": [],
+  "listed_title": "BLUETAILS Dog Poop Bag Dispenser | Gray ABS Waste Bag Holder with Lanyard Loop | 9 x 4.5 cm | Bag Rolls Not Included",
+  "live_on": "2026-12-22",
   "n": 118,
   "notes": "dog poop bag holder (Keepa 21 Dec 2026): 20 sellers, 1,400 units/month, best rank 101, median price Rs 235. Kind sells above the 500/month bar; our ASP Rs 872 is above competitors, accepted under the relaxed rule. Colour-per-bet test of a lanyard dispenser. Photos: own-colour main, size, box and all-colours group images; no recoloured images.",
   "orders": 0,
@@ -5904,7 +6017,8 @@
    "/Users/varun/base/harness-amazon/work/102000000229400008/group.jpg"
   ],
   "product_id": "1020000002294",
-  "state": "queued",
+  "sku": "102000000229400008",
+  "state": "live",
   "title": "Portable PVC Poop Bag Dispenser Dog Waste Bag Holder",
   "variant_id": "102000000229400008",
   "visits": 0,
@@ -5912,6 +6026,7 @@
  },
  {
   "asp": 872,
+  "brand": "BLUETAILS",
   "cancels": 0,
   "category": null,
   "checks": [
@@ -5921,6 +6036,9 @@
   "history": [],
   "kg": 0.05,
   "kind": "new",
+  "last_errors": [],
+  "listed_title": "BLUETAILS Dog Poop Bag Dispenser | Sand ABS Waste Bag Holder with Lanyard Loop | 9 x 4.5 cm | Bag Rolls Not Included",
+  "live_on": "2026-12-22",
   "n": 119,
   "notes": "dog poop bag holder (Keepa 21 Dec 2026): 20 sellers, 1,400 units/month, best rank 101, median price Rs 235. Kind sells above the 500/month bar; our ASP Rs 872 is above competitors, accepted under the relaxed rule. Colour-per-bet test of a lanyard dispenser. Photos: own-colour main, size, box and all-colours group images; no recoloured images.",
   "orders": 0,
@@ -5932,7 +6050,8 @@
    "/Users/varun/base/harness-amazon/work/102000000229400009/group.jpg"
   ],
   "product_id": "1020000002294",
-  "state": "queued",
+  "sku": "102000000229400009",
+  "state": "live",
   "title": "Portable PVC Poop Bag Dispenser Dog Waste Bag Holder",
   "variant_id": "102000000229400009",
   "visits": 0,
@@ -5940,6 +6059,7 @@
  },
  {
   "asp": 872,
+  "brand": "BLUETAILS",
   "cancels": 0,
   "category": null,
   "checks": [
@@ -5949,6 +6069,9 @@
   "history": [],
   "kg": 0.05,
   "kind": "new",
+  "last_errors": [],
+  "listed_title": "BLUETAILS Dog Poop Bag Dispenser | Yellow ABS Waste Bag Holder with Lanyard Loop | 9 x 4.5 cm | Bag Rolls Not Included",
+  "live_on": "2026-12-22",
   "n": 120,
   "notes": "dog poop bag holder (Keepa 21 Dec 2026): 20 sellers, 1,400 units/month, best rank 101, median price Rs 235. Kind sells above the 500/month bar; our ASP Rs 872 is above competitors, accepted under the relaxed rule. Colour-per-bet test of a lanyard dispenser. Photos: own-colour main, size, box and all-colours group images; no recoloured images.",
   "orders": 0,
@@ -5960,7 +6083,8 @@
    "/Users/varun/base/harness-amazon/work/102000000229400010/group.jpg"
   ],
   "product_id": "1020000002294",
-  "state": "queued",
+  "sku": "102000000229400010",
+  "state": "live",
   "title": "Portable PVC Poop Bag Dispenser Dog Waste Bag Holder",
   "variant_id": "102000000229400010",
   "visits": 0,
@@ -5968,6 +6092,7 @@
  },
  {
   "asp": 1040,
+  "brand": "BlueSailor",
   "cancels": 0,
   "category": "Storage Furniture",
   "checks": [
@@ -5977,6 +6102,9 @@
   "history": [],
   "kg": 0.221,
   "kind": "new",
+  "last_errors": [],
+  "listed_title": "BlueSailor Under Bed Storage Bag with Zip | Frosted Foldable Quilt and Clothes Organizer | Black Trim | 55 x 40 x 20 cm | 1 Piece",
+  "live_on": "2026-12-22",
   "n": 121,
   "notes": "Keepa 21 Dec 2026, term 'under bed storage bag': 20 competing products, about 9,500 units/month, best rank 90, median price Rs 399. Big-selling kind so passes despite our ASP Rs 1,040 being above competitors.",
   "orders": 0,
@@ -5988,7 +6116,8 @@
    "/Users/varun/base/harness-amazon/work/101000040966100001/final/04.jpg"
   ],
   "product_id": "1010000409661",
-  "state": "queued",
+  "sku": "101000040966100001",
+  "state": "live",
   "title": "Quilt Storage Bag Household Foldable Transparent Waterproof Quilt Storage Large Capacity Under-Bed Dustproof Clothes Bag",
   "variant_id": "101000040966100001",
   "visits": 0,
@@ -6023,12 +6152,16 @@
  },
  {
   "asp": 984,
+  "brand": "BlueSailor",
   "cancels": 0,
   "category": "Storage Furniture",
   "created": "2026-12-21",
   "history": [],
   "kg": 0.274,
   "kind": "new",
+  "last_errors": [],
+  "listed_title": "BlueSailor White Plastic Storage Box with Handles | Rectangular Desktop and Drawer Organizer | 23 x 8.5 x 7 cm | 1 Piece",
+  "live_on": "2026-12-22",
   "n": 123,
   "notes": "Keepa 21 Dec 2026, term 'storage basket': 20 competing products, about 21,600 units/month, best rank 212, median price Rs 248. Big-selling kind so passes even with our ASP Rs 984 well above competitors.",
   "orders": 0,
@@ -6040,7 +6173,8 @@
    "/Users/varun/base/harness-amazon/work/101000022898000001/size.jpg"
   ],
   "product_id": "1010000228980",
-  "state": "queued",
+  "sku": "101000022898000001",
+  "state": "live",
   "title": "Multifunctional Storage Box Portable Storage Basket Mobile Phone Case Fit Box Student Dormitory Sundries Stationery Storage Basket",
   "variant_id": "101000022898000001",
   "visits": 0,
@@ -6048,6 +6182,7 @@
  },
  {
   "asp": 1010,
+  "brand": "BlueSailor",
   "cancels": 0,
   "category": "Sports, Fitness & Outdoors",
   "checks": [
@@ -6057,6 +6192,9 @@
   "history": [],
   "kg": 0.001,
   "kind": "new",
+  "last_errors": [],
+  "listed_title": "BlueSailor Wrist Strengthener | Black Spring Wrist and Forearm Exerciser | Foam Covered Arc and Grooved Handle | with 1 Pair Elastic Gloves | 1 Piece",
+  "live_on": "2026-12-22",
   "n": 124,
   "notes": "Demand: hand grip strengthener (Keepa 21 Dec 2026) 20 sellers, 19,850 units/month, best rank 6, median price Rs 179. Our ASP Rs 1,010 (single wrist strengthener + gloves) and Rs 1,913 (2 wrist strengtheners + hand grip + gloves) sit far above competitors; passes because the kind sells 500+/month. Bundle with wrist strengthener is a niche.",
   "orders": 0,
@@ -6068,7 +6206,8 @@
    "/Users/varun/base/harness-amazon/work/101000001250000001/box.jpg"
   ],
   "product_id": "1010000012500",
-  "state": "queued",
+  "sku": "101000001250000001",
+  "state": "live",
   "title": "Wrist Strengthener Package, Grip Strengthener for Men, Professional Hand Strength Training Device, Wrist Exerciser, Basketball Shooting, For",
   "variant_id": "101000001250000001",
   "visits": 0,
@@ -6076,6 +6215,7 @@
  },
  {
   "asp": 1913,
+  "brand": "BlueSailor",
   "cancels": 0,
   "category": "Sports, Fitness & Outdoors",
   "checks": [
@@ -6085,6 +6225,9 @@
   "history": [],
   "kg": 0.001,
   "kind": "new",
+  "last_errors": [],
+  "listed_title": "BlueSailor Wrist and Hand Exercise Set | 2 Black Spring Wrist Strengtheners | 1 Adjustable Hand Grip | with 1 Pair Elastic Gloves | 4 Piece Kit",
+  "live_on": "2026-12-22",
   "n": 125,
   "notes": "Demand: hand grip strengthener (Keepa 21 Dec 2026) 20 sellers, 19,850 units/month, best rank 6, median price Rs 179. Our ASP Rs 1,010 (single wrist strengthener + gloves) and Rs 1,913 (2 wrist strengtheners + hand grip + gloves) sit far above competitors; passes because the kind sells 500+/month. Bundle with wrist strengthener is a niche.",
   "orders": 0,
@@ -6096,7 +6239,8 @@
    "/Users/varun/base/harness-amazon/work/101000001250000004/box.jpg"
   ],
   "product_id": "1010000012500",
-  "state": "queued",
+  "sku": "101000001250000004",
+  "state": "live",
   "title": "Wrist Strengthener Package, Grip Strengthener for Men, Professional Hand Strength Training Device, Wrist Exerciser, Basketball Shooting, For",
   "variant_id": "101000001250000004",
   "visits": 0,
@@ -6104,6 +6248,7 @@
  },
  {
   "asp": 611,
+  "brand": "BlueSailor",
   "cancels": 0,
   "category": "Sports, Fitness & Outdoors",
   "checks": [
@@ -6113,6 +6258,9 @@
   "history": [],
   "kg": 0.049,
   "kind": "new",
+  "last_errors": [],
+  "listed_title": "BlueSailor Sweat Wristband | Light Purple Terry Towel Wrist Sweatband | Polyester Stretch Fabric | 8 x 8 cm | for Gym, Running and Sports",
+  "live_on": "2026-12-22",
   "n": 126,
   "notes": "Demand: sweat wristband (Keepa 21 Dec 2026) 20 sellers, 1,350 units/month, best rank 337, median price Rs 149. Our ASP Rs 611 (grey Rs 567) is above competitors; passes because the kind sells 500+/month.",
   "orders": 0,
@@ -6124,7 +6272,8 @@
    "/Users/varun/base/harness-amazon/work/1010000230249/clean/98fa6c90e61f.jpg"
   ],
   "product_id": "1010000230249",
-  "state": "queued",
+  "sku": "101000023024900006",
+  "state": "live",
   "title": "Sports sweat-absorbent hand guard cotton basketball badminton wristband fitness running sprain protection joint towel wrist guard",
   "variant_id": "101000023024900006",
   "visits": 0,
@@ -6132,6 +6281,7 @@
  },
  {
   "asp": 611,
+  "brand": "BlueSailor",
   "cancels": 0,
   "category": "Sports, Fitness & Outdoors",
   "checks": [
@@ -6141,6 +6291,9 @@
   "history": [],
   "kg": 0.049,
   "kind": "new",
+  "last_errors": [],
+  "listed_title": "BlueSailor Sweat Wristband | Light Green Terry Towel Wrist Sweatband | Polyester Stretch Fabric | 8 x 8 cm | for Gym, Running and Sports",
+  "live_on": "2026-12-22",
   "n": 127,
   "notes": "Demand: sweat wristband (Keepa 21 Dec 2026) 20 sellers, 1,350 units/month, best rank 337, median price Rs 149. Our ASP Rs 611 (grey Rs 567) is above competitors; passes because the kind sells 500+/month.",
   "orders": 0,
@@ -6152,7 +6305,8 @@
    "/Users/varun/base/harness-amazon/work/1010000230249/clean/98fa6c90e61f.jpg"
   ],
   "product_id": "1010000230249",
-  "state": "queued",
+  "sku": "101000023024900007",
+  "state": "live",
   "title": "Sports sweat-absorbent hand guard cotton basketball badminton wristband fitness running sprain protection joint towel wrist guard",
   "variant_id": "101000023024900007",
   "visits": 0,
@@ -6160,6 +6314,7 @@
  },
  {
   "asp": 567,
+  "brand": "BlueSailor",
   "cancels": 0,
   "category": "Sports, Fitness & Outdoors",
   "checks": [
@@ -6170,6 +6325,9 @@
   "history": [],
   "kg": 0.049,
   "kind": "new",
+  "last_errors": [],
+  "listed_title": "BlueSailor Sweat Wristband | Grey Terry Towel Wrist Sweatband | Polyester Stretch Fabric | 8 x 8 cm | for Gym, Running and Sports",
+  "live_on": "2026-12-22",
   "n": 128,
   "notes": "Demand: sweat wristband (Keepa 21 Dec 2026) 20 sellers, 1,350 units/month, best rank 337, median price Rs 149. Our ASP Rs 611 (grey Rs 567) is above competitors; passes because the kind sells 500+/month.",
   "orders": 0,
@@ -6181,7 +6339,8 @@
    "/Users/varun/base/harness-amazon/work/1010000230249/clean/98fa6c90e61f.jpg"
   ],
   "product_id": "1010000230249",
-  "state": "queued",
+  "sku": "101000023024900001",
+  "state": "live",
   "title": "Sports sweat-absorbent hand guard cotton basketball badminton wristband fitness running sprain protection joint towel wrist guard",
   "variant_id": "101000023024900001",
   "visits": 0,
@@ -6189,6 +6348,7 @@
  },
  {
   "asp": 493,
+  "brand": "BlueSailor",
   "cancels": 0,
   "category": "Office Products",
   "checks": [
@@ -6198,6 +6358,9 @@
   "history": [],
   "kg": 0.035,
   "kind": "new",
+  "last_errors": [],
+  "listed_title": "BlueSailor Pastel Linen Bunting Banner | 12 Triangle Flags on 4 m Jute String | Reusable Party and Wedding Garland Decoration",
+  "live_on": "2026-12-22",
   "n": 129,
   "notes": "Keepa 'birthday banner' Amazon.in: 20 sellers, about 4,650 units a month, best rank 2,957, median price Rs 187. Our ASP Rs 493 is above competitors but the kind sells well over Varun's 500/month bar; pastel linen bunting is a decor niche within it.",
   "orders": 0,
@@ -6209,7 +6372,8 @@
    "/Users/varun/base/harness-amazon/work/1010000110592/clean/246bbc0d4440.jpg"
   ],
   "product_id": "1010000110592",
-  "state": "queued",
+  "sku": "101000011059200001",
+  "state": "live",
   "title": "6 color imitation linen flag colorful wedding decoration Christmas birthday party banner pull flag linen cloth pennant factory",
   "variant_id": "101000011059200001",
   "visits": 0,
@@ -6301,6 +6465,7 @@
  },
  {
   "asp": 720,
+  "brand": "BlueSailor",
   "cancels": 0,
   "category": "Office Products",
   "checks": [
@@ -6310,6 +6475,9 @@
   "history": [],
   "kg": 0.088,
   "kind": "new",
+  "last_errors": [],
+  "listed_title": "BlueSailor A6 Spiral Sketchbook | 160 GSM Thick Drawing Paper, 30 Sheets | Kraft Cover Top Coil Pad | 14.5 x 10.5 cm | for Pencil and Charcoal",
+  "live_on": "2026-12-22",
   "n": 133,
   "notes": "Keepa 'sketchbook' Amazon.in: 20 sellers, about 6,900 units a month, best rank 40, median price Rs 197. Our ASP is much higher (A4 Rs 1,622, 16K Rs 1,392, A5 Rs 1,067, A6 Rs 720) but the kind sells far above Varun's 500/month bar.",
   "orders": 0,
@@ -6321,7 +6489,8 @@
    "/Users/varun/base/harness-amazon/work/101000057840000005/final/04.jpg"
   ],
   "product_id": "1010000578400",
-  "state": "queued",
+  "sku": "101000057840000005",
+  "state": "live",
   "title": "A4 Coil Sketch Book Art Student Picture Book A5 Toddler Sketch Book Wholesale 8K Watercolor Painting Book Gouache Paper",
   "variant_id": "101000057840000005",
   "visits": 0,
@@ -6338,6 +6507,20 @@
   "history": [],
   "kg": 0.472,
   "kind": "new",
+  "last_errors": [
+   {
+    "attributeNames": [
+     "externally_assigned_product_identifier"
+    ],
+    "categories": [
+     "INVALID_ATTRIBUTE",
+     "MISSING_ATTRIBUTE"
+    ],
+    "code": "8560",
+    "message": "Your product details aren't complete enough to find a matching ASIN or create a new one. To fix this, verify your product identifiers (UPCs should have 12 digits, EANs 13 digits, and ISBNs 10 digits) are correct and include all required product information. You can then either search for your ASIN again or create a new one.",
+    "severity": "ERROR"
+   }
+  ],
   "n": 134,
   "notes": "Keepa 21 Dec 2026, car trash bin: 20 sellers, 5,850/month, best rank 110, median price Rs 279. Kind sells big, so passes the 500+/month bar even though our ASP Rs 1,580 is far above competitors.",
   "orders": 0,
@@ -6366,6 +6549,20 @@
   "history": [],
   "kg": 0.472,
   "kind": "new",
+  "last_errors": [
+   {
+    "attributeNames": [
+     "externally_assigned_product_identifier"
+    ],
+    "categories": [
+     "INVALID_ATTRIBUTE",
+     "MISSING_ATTRIBUTE"
+    ],
+    "code": "8560",
+    "message": "Your product details aren't complete enough to find a matching ASIN or create a new one. To fix this, verify your product identifiers (UPCs should have 12 digits, EANs 13 digits, and ISBNs 10 digits) are correct and include all required product information. You can then either search for your ASIN again or create a new one.",
+    "severity": "ERROR"
+   }
+  ],
   "n": 135,
   "notes": "Keepa 21 Dec 2026, car trash bin: 20 sellers, 5,850/month, best rank 110, median price Rs 279. Kind sells big, passes the 500+/month bar even though our ASP Rs 1,600 is far above competitors.",
   "orders": 0,
@@ -6382,5 +6579,293 @@
   "variant_id": "101000056509100003",
   "visits": 0,
   "weight_kg": 0.205
+ },
+ {
+  "asp": 828,
+  "cancels": 0,
+  "category": "Food Service Equipment & Supplies",
+  "checks": [
+   "Weight in doubt (API 50 g exactly, no figure on the photos): garlic press estimated 120 g; silicone mat 30 x 25 cm estimated 260 g (a photo gives 490 g for a bigger 43 x 32.5 cm mat). Mat size comes from the option name only; the photo's mat looks about 4:3."
+  ],
+  "created": "2026-12-22",
+  "history": [],
+  "kg": 0.05,
+  "kind": "new",
+  "n": 136,
+  "notes": "",
+  "orders": 0,
+  "photo_notes": "Black stainless rocker garlic press. Main is the supplier's white photo (pad). Size image is the supplier's own 10.5 x 4.5 x 7 cm photo. API weight exactly 50 g and no weight on any photo: weight estimated.",
+  "photos": [
+   "/Users/varun/base/harness-amazon/work/101000021827100001/final/01.jpg",
+   "/Users/varun/base/harness-amazon/work/1010000218271/clean/d3ea9583b2a2.jpg",
+   "/Users/varun/base/harness-amazon/work/1010000218271/clean/62fb4f73fff3.jpg",
+   "/Users/varun/base/harness-amazon/work/1010000218271/clean/6b569f55df2a.jpg",
+   "/Users/varun/base/harness-amazon/work/1010000218271/clean/57c75c28223e.jpg"
+  ],
+  "product_id": "1010000218271",
+  "state": "queued",
+  "title": "Stainless steel manual garlic press garlic press household garlic press garlic press garlic press garlic press garlic press kitchen tools",
+  "variant_id": "101000021827100001",
+  "visits": 0,
+  "weight_kg": 0.05
+ },
+ {
+  "asp": 406,
+  "cancels": 0,
+  "category": "Storage Furniture",
+  "created": "2026-12-22",
+  "history": [],
+  "kg": 0.042,
+  "kind": "new",
+  "n": 137,
+  "notes": "Keepa 21 Dec 2026, term \"soap box draining\" (soap dish kind): 20 sellers, 2,850 units/month, best rank 350, median price Rs 188. Our ASP Rs 406 sits above the median but the kind sells 500+/month; passes the relaxed bar.",
+  "orders": 0,
+  "photo_notes": "Soap dish, gray blue. Main is the variant's own real photo (dimension lines and text removed; cutout). Images 2-4 are real group shots of the 4 colours with this one in them; the photo with a branded-looking soap bar was left out. Size 10.5 x 7.5 x 2 cm from the supplier's own photo; box and size images drawn from the real photo. Chinese cosmetic print photo was dropped by the cleaner.",
+  "photos": [
+   "/Users/varun/base/harness-amazon/work/101000046550000001/final/01.jpg",
+   "/Users/varun/base/harness-amazon/work/1010000465500/clean/826e4b54a5ff.jpg",
+   "/Users/varun/base/harness-amazon/work/1010000465500/clean/a6194ece2e20.jpg",
+   "/Users/varun/base/harness-amazon/work/1010000465500/clean/e23cc0fd5efc.jpg",
+   "/Users/varun/base/harness-amazon/work/101000046550000001/size.jpg",
+   "/Users/varun/base/harness-amazon/work/101000046550000001/box.jpg"
+  ],
+  "product_id": "1010000465500",
+  "state": "queued",
+  "title": "Japanese-style double-layer draining soap box creative bathroom toilet handmade soap rack face washing plastic soap holder soap box set",
+  "variant_id": "101000046550000001",
+  "visits": 0,
+  "weight_kg": 0.042
+ },
+ {
+  "asp": 406,
+  "cancels": 0,
+  "category": "Storage Furniture",
+  "created": "2026-12-22",
+  "history": [],
+  "kg": 0.042,
+  "kind": "new",
+  "n": 138,
+  "notes": "Keepa 21 Dec 2026, term \"soap box draining\" (soap dish kind): 20 sellers, 2,850 units/month, best rank 350, median price Rs 188. Our ASP Rs 406 sits above the median but the kind sells 500+/month; passes the relaxed bar.",
+  "orders": 0,
+  "photo_notes": "Soap dish, khaki. Main is the variant's own real photo (dimension lines and text removed; cutout). Images 2-4 are real group shots of the 4 colours with this one in them; the photo with a branded-looking soap bar was left out. Size 10.5 x 7.5 x 2 cm from the supplier's own photo; box and size images drawn from the real photo. Chinese cosmetic print photo was dropped by the cleaner.",
+  "photos": [
+   "/Users/varun/base/harness-amazon/work/101000046550000002/final/01.jpg",
+   "/Users/varun/base/harness-amazon/work/1010000465500/clean/826e4b54a5ff.jpg",
+   "/Users/varun/base/harness-amazon/work/1010000465500/clean/a6194ece2e20.jpg",
+   "/Users/varun/base/harness-amazon/work/1010000465500/clean/e23cc0fd5efc.jpg",
+   "/Users/varun/base/harness-amazon/work/101000046550000002/size.jpg",
+   "/Users/varun/base/harness-amazon/work/101000046550000002/box.jpg"
+  ],
+  "product_id": "1010000465500",
+  "state": "queued",
+  "title": "Japanese-style double-layer draining soap box creative bathroom toilet handmade soap rack face washing plastic soap holder soap box set",
+  "variant_id": "101000046550000002",
+  "visits": 0,
+  "weight_kg": 0.042
+ },
+ {
+  "asp": 406,
+  "cancels": 0,
+  "category": "Storage Furniture",
+  "created": "2026-12-22",
+  "history": [],
+  "kg": 0.042,
+  "kind": "new",
+  "n": 139,
+  "notes": "Keepa 21 Dec 2026, term \"soap box draining\" (soap dish kind): 20 sellers, 2,850 units/month, best rank 350, median price Rs 188. Our ASP Rs 406 sits above the median but the kind sells 500+/month; passes the relaxed bar.",
+  "orders": 0,
+  "photo_notes": "Soap dish, light green. Main is the variant's own real photo (dimension lines and text removed; cutout). Images 2-4 are real group shots of the 4 colours with this one in them; the photo with a branded-looking soap bar was left out. Size 10.5 x 7.5 x 2 cm from the supplier's own photo; box and size images drawn from the real photo. Chinese cosmetic print photo was dropped by the cleaner.",
+  "photos": [
+   "/Users/varun/base/harness-amazon/work/101000046550000003/final/01.jpg",
+   "/Users/varun/base/harness-amazon/work/1010000465500/clean/826e4b54a5ff.jpg",
+   "/Users/varun/base/harness-amazon/work/1010000465500/clean/a6194ece2e20.jpg",
+   "/Users/varun/base/harness-amazon/work/1010000465500/clean/e23cc0fd5efc.jpg",
+   "/Users/varun/base/harness-amazon/work/101000046550000003/size.jpg",
+   "/Users/varun/base/harness-amazon/work/101000046550000003/box.jpg"
+  ],
+  "product_id": "1010000465500",
+  "state": "queued",
+  "title": "Japanese-style double-layer draining soap box creative bathroom toilet handmade soap rack face washing plastic soap holder soap box set",
+  "variant_id": "101000046550000003",
+  "visits": 0,
+  "weight_kg": 0.042
+ },
+ {
+  "asp": 513,
+  "cancels": 0,
+  "category": "Food Service Equipment & Supplies",
+  "created": "2026-12-22",
+  "history": [],
+  "kg": 0.021,
+  "kind": "new",
+  "n": 140,
+  "notes": "",
+  "orders": 0,
+  "photo_notes": "Yellow bristles, transparent handle (supplier's white photo, pad). Images 2 and 3 are the supplier's group photos with this brush in them. Length not given anywhere, no size image; weight 21 g from the API.",
+  "photos": [
+   "/Users/varun/base/harness-amazon/work/101000013845400001/final/01.jpg",
+   "/Users/varun/base/harness-amazon/work/1010000138454/clean/2fd57596b7c8.jpg",
+   "/Users/varun/base/harness-amazon/work/1010000138454/clean/7defafed72bf.jpg",
+   "/Users/varun/base/harness-amazon/work/101000013845400001/box.jpg"
+  ],
+  "product_id": "1010000138454",
+  "state": "queued",
+  "title": "Split Silicone Oil Brush Medium BBQ Oil Brush Kitchen Baking Tools Silicone Brush Spot Supply",
+  "variant_id": "101000013845400001",
+  "visits": 0,
+  "weight_kg": 0.021
+ },
+ {
+  "asp": 1097,
+  "cancels": 0,
+  "category": "Storage Furniture",
+  "created": "2026-12-22",
+  "history": [],
+  "kg": 0.288,
+  "kind": "new",
+  "n": 141,
+  "notes": "Keepa 21 Dec 2026, term \"toilet paper holder\": 20 sellers, 9,600 units/month, best rank 120, median price Rs 284. Our ASP Rs 1,097 is about 4x the median; a shelf-plus-roll holder is a niche above the plain rolls. Kind sells well above 500/month; passes.",
+  "orders": 0,
+  "photo_notes": "Black toilet paper holder with phone shelf. Main is the supplier's cutout on white (padded). The lifestyle photos with a phone (iPhone look-alike) and watch were left out, and the 'waterproof' caption photo (R15). Size 18 x 10 x 8 cm from the supplier photo. Variants 2 (white) and 3 skipped: shared photos are black only; 3 is near identical to this one with no option text.",
+  "photos": [
+   "/Users/varun/base/harness-amazon/work/101000013623000001/final/01.jpg",
+   "/Users/varun/base/harness-amazon/work/1010000136230/clean/12fe0119b10a.jpg",
+   "/Users/varun/base/harness-amazon/work/101000013623000001/size.jpg",
+   "/Users/varun/base/harness-amazon/work/101000013623000001/box.jpg"
+  ],
+  "product_id": "1010000136230",
+  "state": "queued",
+  "title": "Punch-free Toilet Tissue Holder Toilet Paper Box Storage Rack Wall-mounted Household Bathroom Mobile Phone Roll Paper Holder Paper Tube",
+  "variant_id": "101000013623000001",
+  "visits": 0,
+  "weight_kg": 0.09
+ },
+ {
+  "asp": 2453,
+  "cancels": 0,
+  "category": null,
+  "created": "2026-12-22",
+  "history": [],
+  "kg": 0.592,
+  "kind": "new",
+  "n": 142,
+  "notes": "Keepa 21 Dec 2026, term \"bath mat anti slip\": 20 sellers, 12,300 units/month, best rank 205, median price Rs 369. Our ASP Rs 2,453 is about 6.6x the median (72 x 36 cm, 592 g large mat); kind sells well above 500/month; passes the relaxed bar, price flagged.",
+  "orders": 0,
+  "photo_notes": "Mars green anti-slip mat 72 x 36 cm (supplier option 36*72). Only the green variant has real photos of its colour on white; the other five colours have a single lifestyle shot each and were not listed (no white-background real photo of the sold colour). Lifestyle image cropped from the real photo to remove bottles in the basket. The 'relieve fatigue' close-up was left out (unbacked claim).",
+  "photos": [
+   "/Users/varun/base/harness-amazon/work/101000029365200015/final/01.jpg",
+   "/Users/varun/base/harness-amazon/work/101000029365200015/final/02.jpg",
+   "/Users/varun/base/harness-amazon/work/101000029365200015/size.jpg",
+   "/Users/varun/base/harness-amazon/work/101000029365200015/box.jpg"
+  ],
+  "product_id": "1010000293652",
+  "state": "queued",
+  "title": "Square Anti-slip Mat Bathroom Mat Bath Anti-fall Environmental Protection Household Shower Room Suction Cup Floor Mat Bathroom Massage Foot ",
+  "variant_id": "101000029365200015",
+  "visits": 0,
+  "weight_kg": 0.51
+ },
+ {
+  "asp": 1329,
+  "cancels": 0,
+  "category": "Storage Furniture",
+  "created": "2026-12-22",
+  "history": [],
+  "kg": 0.3,
+  "kind": "new",
+  "n": 143,
+  "notes": "Keepa 21 Dec 2026, term \"towel rack\": 20 sellers, 6,900 units/month, best rank 171, median price Rs 998. Our ASP Rs 1,329-1,615 is above the median; suction cup telescopic rods are a niche inside it. Passes the 500+/month bar.",
+  "orders": 0,
+  "photo_notes": "Black suction cup telescopic towel rod. Own photo 1 has smears where Chinese text was erased, so it was left out; main is the shared white-background photo (one length shown). Milky white variants (4-6) skipped: only the smeared own photo shows white. Lengths 30-60 / 50-100 / 65-130 cm from the option text; main shows one length for all three.",
+  "photos": [
+   "/Users/varun/base/harness-amazon/work/101000051978200001/final/01.jpg",
+   "/Users/varun/base/harness-amazon/work/1010000519782/clean/34de07c74c29.jpg",
+   "/Users/varun/base/harness-amazon/work/1010000519782/clean/878325f5ed62.jpg",
+   "/Users/varun/base/harness-amazon/work/101000051978200001/features.jpg"
+  ],
+  "product_id": "1010000519782",
+  "state": "queued",
+  "title": "Suction Cup Towel Rack Toilet Non-perforated Bathroom Telescopic Towel Rack Toilet Bath Towel Storage Rack",
+  "variant_id": "101000051978200001",
+  "visits": 0,
+  "weight_kg": 0.3
+ },
+ {
+  "asp": 1476,
+  "cancels": 0,
+  "category": "Storage Furniture",
+  "created": "2026-12-22",
+  "history": [],
+  "kg": 0.35,
+  "kind": "new",
+  "n": 144,
+  "notes": "Keepa 21 Dec 2026, term \"towel rack\": 20 sellers, 6,900 units/month, best rank 171, median price Rs 998. Our ASP Rs 1,329-1,615 is above the median; suction cup telescopic rods are a niche inside it. Passes the 500+/month bar.",
+  "orders": 0,
+  "photo_notes": "Black suction cup telescopic towel rod. Own photo 1 has smears where Chinese text was erased, so it was left out; main is the shared white-background photo (one length shown). Milky white variants (4-6) skipped: only the smeared own photo shows white. Lengths 30-60 / 50-100 / 65-130 cm from the option text; main shows one length for all three.",
+  "photos": [
+   "/Users/varun/base/harness-amazon/work/101000051978200002/final/01.jpg",
+   "/Users/varun/base/harness-amazon/work/1010000519782/clean/34de07c74c29.jpg",
+   "/Users/varun/base/harness-amazon/work/1010000519782/clean/878325f5ed62.jpg",
+   "/Users/varun/base/harness-amazon/work/101000051978200002/features.jpg"
+  ],
+  "product_id": "1010000519782",
+  "state": "queued",
+  "title": "Suction Cup Towel Rack Toilet Non-perforated Bathroom Telescopic Towel Rack Toilet Bath Towel Storage Rack",
+  "variant_id": "101000051978200002",
+  "visits": 0,
+  "weight_kg": 0.35
+ },
+ {
+  "asp": 1615,
+  "cancels": 0,
+  "category": "Storage Furniture",
+  "created": "2026-12-22",
+  "history": [],
+  "kg": 0.4,
+  "kind": "new",
+  "n": 145,
+  "notes": "Keepa 21 Dec 2026, term \"towel rack\": 20 sellers, 6,900 units/month, best rank 171, median price Rs 998. Our ASP Rs 1,329-1,615 is above the median; suction cup telescopic rods are a niche inside it. Passes the 500+/month bar.",
+  "orders": 0,
+  "photo_notes": "Black suction cup telescopic towel rod. Own photo 1 has smears where Chinese text was erased, so it was left out; main is the shared white-background photo (one length shown). Milky white variants (4-6) skipped: only the smeared own photo shows white. Lengths 30-60 / 50-100 / 65-130 cm from the option text; main shows one length for all three.",
+  "photos": [
+   "/Users/varun/base/harness-amazon/work/101000051978200003/final/01.jpg",
+   "/Users/varun/base/harness-amazon/work/1010000519782/clean/34de07c74c29.jpg",
+   "/Users/varun/base/harness-amazon/work/1010000519782/clean/878325f5ed62.jpg",
+   "/Users/varun/base/harness-amazon/work/101000051978200003/features.jpg"
+  ],
+  "product_id": "1010000519782",
+  "state": "queued",
+  "title": "Suction Cup Towel Rack Toilet Non-perforated Bathroom Telescopic Towel Rack Toilet Bath Towel Storage Rack",
+  "variant_id": "101000051978200003",
+  "visits": 0,
+  "weight_kg": 0.4
+ },
+ {
+  "asp": 725,
+  "cancels": 0,
+  "category": "Storage Furniture",
+  "checks": [
+   "Weight in doubt (API 50 g exactly, no figure on the photos): garlic press estimated 120 g; silicone mat 30 x 25 cm estimated 260 g (a photo gives 490 g for a bigger 43 x 32.5 cm mat). Mat size comes from the option name only; the photo's mat looks about 4:3."
+  ],
+  "created": "2026-12-22",
+  "history": [],
+  "kg": 0.05,
+  "kind": "new",
+  "n": 146,
+  "notes": "",
+  "orders": 0,
+  "photo_notes": "Grey silicone drying mat, raised-slot pattern (option 'dot plus arc pad 30*25cm'). Main is the supplier's white photo (pad). Size 30 x 25 cm comes from the option name only; the photos' 43 x 32.5 cm figure is for another mat, so size and weight are estimates.",
+  "photos": [
+   "/Users/varun/base/harness-amazon/work/101000034704000007/final/01.jpg",
+   "/Users/varun/base/harness-amazon/work/1010000347040/clean/43aadcd3a541.jpg",
+   "/Users/varun/base/harness-amazon/work/1010000347040/clean/24767b38cc6e.jpg",
+   "/Users/varun/base/harness-amazon/work/101000034704000007/size.jpg"
+  ],
+  "product_id": "1010000347040",
+  "state": "queued",
+  "title": "Silicone Kitchen Drain Dish Rack Vegetable and Fruit Sink Water Filter Mat Storage Drying Storage Mat Heat Insulated Placemat Pot Plate Mat",
+  "variant_id": "101000034704000007",
+  "visits": 0,
+  "weight_kg": 0.05
  }
 ]

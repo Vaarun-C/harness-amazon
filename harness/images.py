@@ -1,6 +1,7 @@
 # Adapted from Pradyun's listing_tools (alaiy-tech/ai-native-alaiy-commerce): prep_image, grid, contact_sheet,
 # qa_mains and ai_image.
 import base64
+import hashlib
 import json
 import mimetypes
 import os
@@ -218,7 +219,7 @@ def upload(paths, days=7):
     bucket = env("S3_BUCKET")
     urls = []
     for p in paths:
-        key = "harness/" + "/".join(Path(p).parts[-2:])
+        key = f"harness/{hashlib.md5(Path(p).read_bytes()).hexdigest()}.jpg"  # same name for two photos would swap them
         s3.upload_file(p, bucket, key, ExtraArgs={"ContentType": "image/jpeg"})
         urls.append(s3.generate_presigned_url("get_object", Params={"Bucket": bucket, "Key": key}, ExpiresIn=days * 86400))
     return urls
