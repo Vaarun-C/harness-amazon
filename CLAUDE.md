@@ -96,7 +96,8 @@ The volatile part of selection, meant to change often and without code: edit the
 restart). `focus` (kinds to source now, with terms, why, optional `from`/`until` dates), `avoid` (kinds to skip, with
 why and `lift_when`), `max_fast_share` (skip a term when more than this share of its orders came within 2 days, once it
 has `min_orders_for_fast_share` orders) and `price_vs_paid` (when `dearer` fires). It holds what the latest analysis
-found; change it when a new analysis, a season or Varun says so, and put the date in `updated`.
+found; change it when a new analysis, a season or Varun says so, and put the date in `updated`. After each batch add
+what it taught to `lessons` (what dropped and why, which search wordings work), and fix what can be checked in code.
 The figures come from Amazon's Search Query Performance CSVs in `statistics/` (Brand Analytics, monthly, per brand):
 drop new months in and they are read at once.
 

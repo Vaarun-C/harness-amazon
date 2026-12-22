@@ -13,7 +13,7 @@ PRODUCTS = {
     "P2": {"id": "P2", "title": "LED desk lamp", "brand": None, "category": {"top": "Home"}, "images": [], "variants": [variant("V2")]},
     "P3": {"id": "P3", "title": "Plain storage box", "brand": "Kingshore", "category": {"top": "Home"}, "images": [], "variants": [variant("V3")]},
     "P5": {"id": "P5", "title": "Drawer divider", "brand": "Weisiyu", "category": {"top": "Home"}, "images": ["a", "b"], "variants": [variant("V6")]},
-    "P4": {"id": "P4", "title": "Kitchen sponge holder", "brand": "Other", "category": {"top": "Home"}, "images": ["x", "y"], "variants": [variant("V4"), variant("V5")]},
+    "P4": {"id": "P4", "title": "Kitchen sponge holder", "brand": "Other", "category": {"top": "Home"}, "images": ["x", "y"], "variants": [{**variant("V4"), "options": {"Color": "Red"}}, {**variant("V5"), "options": {"Color": "Blue"}}]},
 }
 
 
@@ -116,3 +116,18 @@ def test_reject_few_photos():
 def test_next_batch_shares_size_across_terms(fake, tmp_path):
     kept = funnel.next_batch(["x", "y"], size=2, existing=[], tried_path=tmp_path / "tried.json")
     assert [(v["id"], v["term"]) for v in kept] == [("V6", "x"), ("V4", "y")]
+
+
+def test_supplier_brand_read_off_photos():
+    from harness.funnel import brand_on_photos
+    assert brand_on_photos("DADAGOU", ["DaDaGou", "N"])
+    assert not brand_on_photos("Mori flute Meow", ["TORASI EMPUS"])
+    assert not brand_on_photos("Q", ["Q"])  # too short to tell
+
+
+def test_next_batch_drops_siblings_without_options(fake, tmp_path, monkeypatch):
+    monkeypatch.setitem(PRODUCTS, "P6", {"id": "P6", "title": "Cat bed", "brand": None, "category": {"top": "Pet"}, "images": ["a", "b"],
+                                         "variants": [variant("V7"), variant("V8")]})
+    tried = tmp_path / "tried.json"
+    kept = funnel.next_batch(["x"], size=10, existing=[], tried_path=tried)
+    assert "V7" not in [v["id"] for v in kept] and json.loads(tried.read_text())["variants"]["V7"] == "no options"

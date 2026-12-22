@@ -82,7 +82,8 @@ def next_batch(queries: list[str], size: int = 50, min_monthly: int = 1000) -> d
     size across the rest; fetch the next untried Nayaglobal variants, price and filter them (fewer than 3 photos
     drops one), remember every one in runs/tried.json, clean their photos (Chinese off the product rewritten in English,
     Chinese on the product drops the photo, recolour photos of another colour, upscale) and return terms, skipped and
-    the surviving variants (`dearer` notes an ASP well above what shoppers paid on its term)."""
+    the surviving variants (`dearer` notes an ASP well above what shoppers paid on its term). Variants without options
+    among siblings, and those whose photos show the supplier's brand (`brand_on_photos`), are dropped."""
     if why := run.check(source="nayaglobal"):
         return {"refused": why}
     checks = {q: selection.check(q) for q in queries}
@@ -92,9 +93,10 @@ def next_batch(queries: list[str], size: int = 50, min_monthly: int = 1000) -> d
     with bets.locked():
         known = {v["id"]: v for v in _kept()} | {v["id"]: v for v in kept}
         LATEST.write_text(json.dumps({"kept": list(known.values())}, ensure_ascii=False))
-    variants = [v | {"dearer": selection.dearer(v["asp"], checks.get(v["term"]))} for v in _with_photos(kept)]
+    variants, branded = _drop_branded(_with_photos(kept))
+    variants = [v | {"dearer": selection.dearer(v["asp"], checks.get(v["term"]))} for v in variants]
     return {"terms": terms, "skipped": {q: checks[q]["skip"] or f"sells under {min_monthly} a month" for q in queries if q not in good},
-            "variants": variants}
+            "brand_on_photos": branded, "variants": variants}
 
 
 def _demand_facts(r):
@@ -123,6 +125,11 @@ def _with_photos(kept):
     for o in out:
         o["text"] = [f"{t} = {english[t]}" if t in english else t for t in o["text"]]
     return out
+
+
+def _drop_branded(variants):
+    branded = {v["id"] for v in variants if funnel.brand_on_photos(v["check_logo"], v["text"])}
+    return [v for v in variants if v["id"] not in branded], sorted(branded)
 
 
 @mcp.tool()

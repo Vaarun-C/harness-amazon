@@ -23,7 +23,7 @@ def _match(term, entry):
 def plan():
     s, today = settings(), date.today().isoformat()
     return {"updated": s["updated"], "source": s["source"], "focus": [f for f in s["focus"] if _active(f, today)],
-            "later": [f for f in s["focus"] if f.get("from", "") > today], "avoid": s["avoid"],
+            "later": [f for f in s["focus"] if f.get("from", "") > today], "avoid": s["avoid"], "lessons": s.get("lessons", []),
             "limits": {k: s[k] for k in ("max_fast_share", "min_orders_for_fast_share", "price_vs_paid")}}
 
 

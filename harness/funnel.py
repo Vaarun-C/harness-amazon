@@ -1,4 +1,5 @@
 import json
+import re
 from collections import Counter
 from datetime import date
 from math import ceil
@@ -29,6 +30,16 @@ def reject(variant):
     if len({variant.get("image"), *(variant.get("images") or [])} - {"", None}) < MIN_PHOTOS:
         return "few photos"
     return None
+
+
+def _alnum(text):
+    return re.sub(r"[^a-z0-9]", "", text.lower())
+
+
+def brand_on_photos(brand, texts):
+    """The supplier's brand read off the photos: such a product is dropped (R72)."""
+    b = _alnum(brand or "")
+    return len(b) >= 4 and any(b in _alnum(t) for t in texts)
 
 
 def cheap(queries, target=5000, existing=None, per_query=None):
@@ -92,6 +103,8 @@ def next_batch(queries, size=50, existing=None, tried_path=None):
                     if len(kept) >= stop:
                         break
                     reason = "already a bet" if v["id"] in taken else reject(v)
+                    if not reason and len(found) > 1 and not any(v["options"].values()):
+                        reason = "no options"  # siblings can't be told apart
                     tried[v["id"]] = reason or "sent"
                     if not reason:
                         v["weight_doubt"] = v["weight_kg"] == 0.05
