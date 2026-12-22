@@ -26,8 +26,14 @@ def call(method, path, params=None, json=None):
         _token.update(value=reply.json()["access_token"], expires=time.time() + 3000)
     url = HOST + path.format(seller=env("ESHWAR_SELLER_ID"))
     for attempt in range(6):
-        reply = httpx.request(method, url, params={"marketplaceIds": IN, **(params or {})}, json=json, timeout=60,
-                              headers={"x-amz-access-token": _token["value"]})
+        try:
+            reply = httpx.request(method, url, params={"marketplaceIds": IN, **(params or {})}, json=json, timeout=60,
+                                  headers={"x-amz-access-token": _token["value"]})
+        except httpx.TransportError:  # connection resets happen behind the cloud proxy
+            if attempt == 5:
+                raise
+            time.sleep(2 ** attempt)
+            continue
         if reply.status_code != 429:
             break
         time.sleep(2 ** attempt)
