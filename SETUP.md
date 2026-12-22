@@ -48,7 +48,7 @@ uv sync
 ```
 
 ## 3. Copy the keys
-Copy `.env` from the old laptop (`~/base/harness-amazon/.env`, also on Windows) by AirDrop or your password manager, never by
+Copy `.env` from the old laptop (`~/base/harness-amazon/.env`, also on Windows) by your password manager (or AirDrop between Macs), never by
 email, chat or git. It is git-ignored. It holds:
 
 | Key | What it is |
