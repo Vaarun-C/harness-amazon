@@ -82,7 +82,8 @@ orders, cancels and the notes saying why we bet. Don't guess numbers; they come 
    and `extra` for colour, size, dimensions. Fix preview errors and call again.
    When Nayaglobal's weight looks wrong (1 g, exactly 50 g: placeholders), put your checked or estimated `weight_g`
    in the draft, or `package_cm` ([l, w, h] packed, from the photos) to price on volumetric weight (Varun's choice
-   for absurd weights). `list_bet` reprices with it, refuses anything at Rs 3,000 or more or 2 kg or more, and shows
+   for absurd weights). A weight or size on Nayaglobal's images (photos, description size tables) always beats the API's,
+   up or down (R96): put it in `weight_g`; for live bets, `reprice(bets, weight_g, source)`. `list_bet` reprices with it, refuses anything at Rs 3,000 or more or 2 kg or more, and shows
    the override under "Prices Claude changed" on the tracker, where Varun can revert it.
 7. Variation families: after listing, variants of one product at the same price go under one Amazon parent:
    `make_family(variant_ids, parent_variant_id, parent_title)`. Pick the variant with the best photos as the
