@@ -9417,6 +9417,19 @@
   "history": [],
   "kg": 0.06,
   "kind": "new",
+  "last_errors": [
+   {
+    "attributeNames": [
+     "net_content_count"
+    ],
+    "categories": [
+     "MISSING_ATTRIBUTE"
+    ],
+    "code": "90220",
+    "message": "'Net Content Count Unit' is required but missing.",
+    "severity": "ERROR"
+   }
+  ],
   "n": 182,
   "notes": "Term dishwashing gloves (Keepa, 22 Dec 2026): 20 sellers, 28,700/month, best rank 6, median Rs 168; our ASPs Rs 638-723 sit above competitors, kind sells far above 500/month.",
   "orders": 0,
@@ -9445,6 +9458,19 @@
   "history": [],
   "kg": 0.06,
   "kind": "new",
+  "last_errors": [
+   {
+    "attributeNames": [
+     "net_content_count"
+    ],
+    "categories": [
+     "MISSING_ATTRIBUTE"
+    ],
+    "code": "90220",
+    "message": "'Net Content Count Unit' is required but missing.",
+    "severity": "ERROR"
+   }
+  ],
   "n": 183,
   "notes": "Term dishwashing gloves (Keepa, 22 Dec 2026): 20 sellers, 28,700/month, best rank 6, median Rs 168; our ASPs Rs 638-723 sit above competitors, kind sells far above 500/month.",
   "orders": 0,
@@ -9473,6 +9499,19 @@
   "history": [],
   "kg": 0.06,
   "kind": "new",
+  "last_errors": [
+   {
+    "attributeNames": [
+     "net_content_count"
+    ],
+    "categories": [
+     "MISSING_ATTRIBUTE"
+    ],
+    "code": "90220",
+    "message": "'Net Content Count Unit' is required but missing.",
+    "severity": "ERROR"
+   }
+  ],
   "n": 184,
   "notes": "Term dishwashing gloves (Keepa, 22 Dec 2026): 20 sellers, 28,700/month, best rank 6, median Rs 168; our ASPs Rs 638-723 sit above competitors, kind sells far above 500/month.",
   "orders": 0,
@@ -9501,6 +9540,19 @@
   "history": [],
   "kg": 0.085,
   "kind": "new",
+  "last_errors": [
+   {
+    "attributeNames": [
+     "net_content_count"
+    ],
+    "categories": [
+     "MISSING_ATTRIBUTE"
+    ],
+    "code": "90220",
+    "message": "'Net Content Count Unit' is required but missing.",
+    "severity": "ERROR"
+   }
+  ],
   "n": 185,
   "notes": "Term dishwashing gloves (Keepa, 22 Dec 2026): 20 sellers, 28,700/month, best rank 6, median Rs 168; our ASPs Rs 638-723 sit above competitors, kind sells far above 500/month.",
   "orders": 0,
@@ -9529,6 +9581,19 @@
   "history": [],
   "kg": 0.085,
   "kind": "new",
+  "last_errors": [
+   {
+    "attributeNames": [
+     "net_content_count"
+    ],
+    "categories": [
+     "MISSING_ATTRIBUTE"
+    ],
+    "code": "90220",
+    "message": "'Net Content Count Unit' is required but missing.",
+    "severity": "ERROR"
+   }
+  ],
   "n": 186,
   "notes": "Term dishwashing gloves (Keepa, 22 Dec 2026): 20 sellers, 28,700/month, best rank 6, median Rs 168; our ASPs Rs 638-723 sit above competitors, kind sells far above 500/month.",
   "orders": 0,
@@ -9557,6 +9622,19 @@
   "history": [],
   "kg": 0.085,
   "kind": "new",
+  "last_errors": [
+   {
+    "attributeNames": [
+     "net_content_count"
+    ],
+    "categories": [
+     "MISSING_ATTRIBUTE"
+    ],
+    "code": "90220",
+    "message": "'Net Content Count Unit' is required but missing.",
+    "severity": "ERROR"
+   }
+  ],
   "n": 187,
   "notes": "Term dishwashing gloves (Keepa, 22 Dec 2026): 20 sellers, 28,700/month, best rank 6, median Rs 168; our ASPs Rs 638-723 sit above competitors, kind sells far above 500/month.",
   "orders": 0,
@@ -9573,5 +9651,276 @@
   "variant_id": "101000035730900007",
   "visits": 0,
   "weight_kg": 0.085
+ },
+ {
+  "asp": 718,
+  "cancels": 0,
+  "category": "Food Service Equipment & Supplies",
+  "checks": [
+   "Supplier size chart is hand-measured and partly garbled: 10.5 cm outer diameter and 2 cm height read from it; the other shapes of this product (heart, star, bear, flower in several colours) share the same photos and were not listed because only red round and red star have a single-colour photo, and the star could not be cleaned from its neighbours."
+  ],
+  "created": "2026-12-22",
+  "history": [],
+  "kg": 0.06,
+  "kind": "new",
+  "n": 188,
+  "notes": "Term egg poacher (Keepa, 22 Dec 2026): 20 sellers, 46,300/month, best rank 28, median Rs 429; our ASP Rs 718 is above the median but the kind sells far above 500/month.",
+  "orders": 0,
+  "photo_notes": "Red round silicone egg ring. Main is the red ring cropped from the supplier's white group photo (pad, others cropped off). Images 2 and 3 are the supplier's group photos with this ring in them (the dimension one carries English labels). Size 10.5 x 10.5 x 2 cm, 28 g from the supplier's size chart, which is hand-measured by their own note.",
+  "photos": [
+   "/Users/varun/base/harness-amazon/work/101000059116500005/final/01.jpg",
+   "/Users/varun/base/harness-amazon/work/1010000591165/clean/66c67993318c.jpg",
+   "/Users/varun/base/harness-amazon/work/1010000591165/clean/6d3dbaa12f2f.jpg",
+   "/Users/varun/base/harness-amazon/work/101000059116500005/size.jpg",
+   "/Users/varun/base/harness-amazon/work/101000059116500005/box.jpg"
+  ],
+  "product_id": "1010000591165",
+  "state": "queued",
+  "title": "Tianlin Thickeneded Silicone Omelette Round Silicone Omelette Ring Ring Pancake Mold Poached Egg Baking Mold High Temperature Resistance",
+  "variant_id": "101000059116500005",
+  "visits": 0,
+  "weight_kg": 0.04
+ },
+ {
+  "asp": 466,
+  "brand": "BlueSailor",
+  "cancels": 0,
+  "category": null,
+  "checks": [
+   "Dimensions estimated (about 19 x 4.5 x 3.5 cm) from the photos; none stated. Price Rs 466 vs Rs 68-329 field. Six pastel siblings (101000037094900002-07) not listed: one low-res photo each."
+  ],
+  "created": "2026-12-22",
+  "history": [],
+  "kg": 0.06,
+  "kind": "new",
+  "last_errors": [],
+  "listed_title": "BlueSailor Shoe Cleaning Brush | Yellow and Red Scrub Brush with Textured Grip | Soft Bristles for Sneakers and Laundry | Hanging Hole",
+  "live_on": "2026-12-22",
+  "n": 189,
+  "notes": "Bet: shoe/laundry scrub brush. Keepa for shoe cleaning brush: 20 sellers, about 9,700 units a month, best rank 70, prices Rs 68-329 (most Rs 100-200). Our ASP Rs 466 is above the field.",
+  "orders": 0,
+  "photo_notes": "Yellow-topped shoe brush with red textured handle. Main: own white-background photo (pad). Image 2 close-ups cut from it; image 3 the brushes beside a shoe (this one included); image 4 the four-colour group on white. Blue-only and in-hand photos left out (other variants alone). Six pastel siblings (Nordic green/blue/powder) dropped: one low-res photo each, no dimensions.",
+  "photos": [
+   "/Users/varun/base/harness-amazon/work/101000037094900008/main.jpg",
+   "/Users/varun/base/harness-amazon/work/101000037094900008/features.jpg",
+   "/Users/varun/base/harness-amazon/work/1010000370949/clean/0d786cc25def.jpg",
+   "/Users/varun/base/harness-amazon/work/1010000370949/clean/b5ada9fe7b2c.jpg"
+  ],
+  "product_id": "1010000370949",
+  "sku": "101000037094900008",
+  "state": "live",
+  "title": "Nano Shoe Brush, Multi-Functional, Non-Damaging, Household Clothes, Play Brush, Laundry, Shoe Cleaning Board, Household Soft Bristles",
+  "variant_id": "101000037094900008",
+  "visits": 0,
+  "weight_kg": 0.06
+ },
+ {
+  "asp": 1739,
+  "cancels": 0,
+  "category": null,
+  "checks": [
+   "Weight: API says 0.05-0.1 kg for foam sheets and rolls, which is too low for 77 x 70 cm x 4.5 mm sheets (about 0.2 kg) and for 70 cm x 3 m / 10 m rolls (about 0.5 / 1.5 kg), so the ASP is probably underpriced. Listed weights are my estimates.",
+   "Near-duplicates: 7 variants of one product (colours, 2 roll lengths). Rolls 70 cm x 3 m and x 10 m sold as 1 roll each; pack count assumed 1."
+  ],
+  "created": "2026-12-22",
+  "history": [],
+  "kg": 0.1,
+  "kind": "new",
+  "n": 190,
+  "notes": "Keepa '3D brick wall sticker' 22 Dec 2026: 20 sellers, about 2,550 units/month, best rank 36, prices Rs 86-499 (PE foam brick sheets Rs 86-396, one wood-look panel Rs 1,299). Ours are Rs 562 (sheet), Rs 789 (3 m roll) and Rs 1,739 (10 m roll): above the field, but the kind sells far over 500/month and pastel, red and blue brick colours are offered by few sellers.",
+  "orders": 0,
+  "photo_notes": "Own white panel photo as padded main, real installing photo, features and box drawn from the main.",
+  "photos": [
+   "/Users/varun/base/harness-amazon/work/101000044618300001/final/01.jpg",
+   "/Users/varun/base/harness-amazon/work/1010000446183/clean/dda9ac9702be.jpg",
+   "/Users/varun/base/harness-amazon/work/101000044618300001/features.jpg",
+   "/Users/varun/base/harness-amazon/work/101000044618300001/box.jpg"
+  ],
+  "product_id": "1010000446183",
+  "state": "queued",
+  "title": "Factory Direct Sales 3D Stereo Wall Stickers Self-Adhesive Waterproof and Anti-Collision Small Size Brick Pattern Wallpaper Wallpaper Cross-",
+  "variant_id": "101000044618300001",
+  "visits": 0,
+  "weight_kg": 0.1
+ },
+ {
+  "asp": 789,
+  "cancels": 0,
+  "category": null,
+  "checks": [
+   "Weight: API says 0.05-0.1 kg for foam sheets and rolls, which is too low for 77 x 70 cm x 4.5 mm sheets (about 0.2 kg) and for 70 cm x 3 m / 10 m rolls (about 0.5 / 1.5 kg), so the ASP is probably underpriced. Listed weights are my estimates.",
+   "Near-duplicates: 7 variants of one product (colours, 2 roll lengths). Rolls 70 cm x 3 m and x 10 m sold as 1 roll each; pack count assumed 1."
+  ],
+  "created": "2026-12-22",
+  "history": [],
+  "kg": 0.05,
+  "kind": "new",
+  "n": 191,
+  "notes": "Keepa '3D brick wall sticker' 22 Dec 2026: 20 sellers, about 2,550 units/month, best rank 36, prices Rs 86-499 (PE foam brick sheets Rs 86-396, one wood-look panel Rs 1,299). Ours are Rs 562 (sheet), Rs 789 (3 m roll) and Rs 1,739 (10 m roll): above the field, but the kind sells far over 500/month and pastel, red and blue brick colours are offered by few sellers.",
+  "orders": 0,
+  "photo_notes": "Own white panel photo as padded main, real installing photo, features and box drawn from the main.",
+  "photos": [
+   "/Users/varun/base/harness-amazon/work/101000044618300002/final/01.jpg",
+   "/Users/varun/base/harness-amazon/work/1010000446183/clean/dda9ac9702be.jpg",
+   "/Users/varun/base/harness-amazon/work/101000044618300002/features.jpg",
+   "/Users/varun/base/harness-amazon/work/101000044618300002/box.jpg"
+  ],
+  "product_id": "1010000446183",
+  "state": "queued",
+  "title": "Factory Direct Sales 3D Stereo Wall Stickers Self-Adhesive Waterproof and Anti-Collision Small Size Brick Pattern Wallpaper Wallpaper Cross-",
+  "variant_id": "101000044618300002",
+  "visits": 0,
+  "weight_kg": 0.05
+ },
+ {
+  "asp": 562,
+  "cancels": 0,
+  "category": null,
+  "checks": [
+   "Weight: API says 0.05-0.1 kg for foam sheets and rolls, which is too low for 77 x 70 cm x 4.5 mm sheets (about 0.2 kg) and for 70 cm x 3 m / 10 m rolls (about 0.5 / 1.5 kg), so the ASP is probably underpriced. Listed weights are my estimates.",
+   "Sheet size 77 x 70 cm taken from the banner on the white standard variant's own supplier photo (and the 4.5 mm thickness); not stated for the colour variants. Colour names read off the photo: 'Dark blue' looks mid blue, 'Beige' looks tan.",
+   "Near-duplicates: 7 variants of one product (colours, 2 roll lengths). Rolls 70 cm x 3 m and x 10 m sold as 1 roll each; pack count assumed 1."
+  ],
+  "created": "2026-12-22",
+  "history": [],
+  "kg": 0.05,
+  "kind": "new",
+  "n": 192,
+  "notes": "Keepa '3D brick wall sticker' 22 Dec 2026: 20 sellers, about 2,550 units/month, best rank 36, prices Rs 86-499 (PE foam brick sheets Rs 86-396, one wood-look panel Rs 1,299). Ours are Rs 562 (sheet), Rs 789 (3 m roll) and Rs 1,739 (10 m roll): above the field, but the kind sells far over 500/month and pastel, red and blue brick colours are offered by few sellers.",
+  "orders": 0,
+  "photo_notes": "Main is the variant's own photo, cropped above the painted-out banner and padded; size, features and box drawn from it. Group, woman and installing photos show other colours/designs so are not used.",
+  "photos": [
+   "/Users/varun/base/harness-amazon/work/101000044618300003/final/01.jpg",
+   "/Users/varun/base/harness-amazon/work/101000044618300003/size.jpg",
+   "/Users/varun/base/harness-amazon/work/101000044618300003/features.jpg",
+   "/Users/varun/base/harness-amazon/work/101000044618300003/box.jpg"
+  ],
+  "product_id": "1010000446183",
+  "state": "queued",
+  "title": "Factory Direct Sales 3D Stereo Wall Stickers Self-Adhesive Waterproof and Anti-Collision Small Size Brick Pattern Wallpaper Wallpaper Cross-",
+  "variant_id": "101000044618300003",
+  "visits": 0,
+  "weight_kg": 0.05
+ },
+ {
+  "asp": 562,
+  "cancels": 0,
+  "category": null,
+  "checks": [
+   "Weight: API says 0.05-0.1 kg for foam sheets and rolls, which is too low for 77 x 70 cm x 4.5 mm sheets (about 0.2 kg) and for 70 cm x 3 m / 10 m rolls (about 0.5 / 1.5 kg), so the ASP is probably underpriced. Listed weights are my estimates.",
+   "Sheet size 77 x 70 cm taken from the banner on the white standard variant's own supplier photo (and the 4.5 mm thickness); not stated for the colour variants. Colour names read off the photo: 'Dark blue' looks mid blue, 'Beige' looks tan.",
+   "Near-duplicates: 7 variants of one product (colours, 2 roll lengths). Rolls 70 cm x 3 m and x 10 m sold as 1 roll each; pack count assumed 1."
+  ],
+  "created": "2026-12-22",
+  "history": [],
+  "kg": 0.05,
+  "kind": "new",
+  "n": 193,
+  "notes": "Keepa '3D brick wall sticker' 22 Dec 2026: 20 sellers, about 2,550 units/month, best rank 36, prices Rs 86-499 (PE foam brick sheets Rs 86-396, one wood-look panel Rs 1,299). Ours are Rs 562 (sheet), Rs 789 (3 m roll) and Rs 1,739 (10 m roll): above the field, but the kind sells far over 500/month and pastel, red and blue brick colours are offered by few sellers.",
+  "orders": 0,
+  "photo_notes": "Main is the variant's own photo, cropped above the painted-out banner and padded; size, features and box drawn from it. Group, woman and installing photos show other colours/designs so are not used.",
+  "photos": [
+   "/Users/varun/base/harness-amazon/work/101000044618300004/final/01.jpg",
+   "/Users/varun/base/harness-amazon/work/101000044618300004/size.jpg",
+   "/Users/varun/base/harness-amazon/work/101000044618300004/features.jpg",
+   "/Users/varun/base/harness-amazon/work/101000044618300004/box.jpg"
+  ],
+  "product_id": "1010000446183",
+  "state": "queued",
+  "title": "Factory Direct Sales 3D Stereo Wall Stickers Self-Adhesive Waterproof and Anti-Collision Small Size Brick Pattern Wallpaper Wallpaper Cross-",
+  "variant_id": "101000044618300004",
+  "visits": 0,
+  "weight_kg": 0.05
+ },
+ {
+  "asp": 562,
+  "cancels": 0,
+  "category": null,
+  "checks": [
+   "Weight: API says 0.05-0.1 kg for foam sheets and rolls, which is too low for 77 x 70 cm x 4.5 mm sheets (about 0.2 kg) and for 70 cm x 3 m / 10 m rolls (about 0.5 / 1.5 kg), so the ASP is probably underpriced. Listed weights are my estimates.",
+   "Sheet size 77 x 70 cm taken from the banner on the white standard variant's own supplier photo (and the 4.5 mm thickness); not stated for the colour variants. Colour names read off the photo: 'Dark blue' looks mid blue, 'Beige' looks tan.",
+   "Near-duplicates: 7 variants of one product (colours, 2 roll lengths). Rolls 70 cm x 3 m and x 10 m sold as 1 roll each; pack count assumed 1."
+  ],
+  "created": "2026-12-22",
+  "history": [],
+  "kg": 0.05,
+  "kind": "new",
+  "n": 194,
+  "notes": "Keepa '3D brick wall sticker' 22 Dec 2026: 20 sellers, about 2,550 units/month, best rank 36, prices Rs 86-499 (PE foam brick sheets Rs 86-396, one wood-look panel Rs 1,299). Ours are Rs 562 (sheet), Rs 789 (3 m roll) and Rs 1,739 (10 m roll): above the field, but the kind sells far over 500/month and pastel, red and blue brick colours are offered by few sellers.",
+  "orders": 0,
+  "photo_notes": "Main is the variant's own photo, cropped above the painted-out banner and padded; size, features and box drawn from it. Group, woman and installing photos show other colours/designs so are not used.",
+  "photos": [
+   "/Users/varun/base/harness-amazon/work/101000044618300005/final/01.jpg",
+   "/Users/varun/base/harness-amazon/work/101000044618300005/size.jpg",
+   "/Users/varun/base/harness-amazon/work/101000044618300005/features.jpg",
+   "/Users/varun/base/harness-amazon/work/101000044618300005/box.jpg"
+  ],
+  "product_id": "1010000446183",
+  "state": "queued",
+  "title": "Factory Direct Sales 3D Stereo Wall Stickers Self-Adhesive Waterproof and Anti-Collision Small Size Brick Pattern Wallpaper Wallpaper Cross-",
+  "variant_id": "101000044618300005",
+  "visits": 0,
+  "weight_kg": 0.05
+ },
+ {
+  "asp": 562,
+  "cancels": 0,
+  "category": null,
+  "checks": [
+   "Weight: API says 0.05-0.1 kg for foam sheets and rolls, which is too low for 77 x 70 cm x 4.5 mm sheets (about 0.2 kg) and for 70 cm x 3 m / 10 m rolls (about 0.5 / 1.5 kg), so the ASP is probably underpriced. Listed weights are my estimates.",
+   "Sheet size 77 x 70 cm taken from the banner on the white standard variant's own supplier photo (and the 4.5 mm thickness); not stated for the colour variants. Colour names read off the photo: 'Dark blue' looks mid blue, 'Beige' looks tan.",
+   "Near-duplicates: 7 variants of one product (colours, 2 roll lengths). Rolls 70 cm x 3 m and x 10 m sold as 1 roll each; pack count assumed 1."
+  ],
+  "created": "2026-12-22",
+  "history": [],
+  "kg": 0.05,
+  "kind": "new",
+  "n": 195,
+  "notes": "Keepa '3D brick wall sticker' 22 Dec 2026: 20 sellers, about 2,550 units/month, best rank 36, prices Rs 86-499 (PE foam brick sheets Rs 86-396, one wood-look panel Rs 1,299). Ours are Rs 562 (sheet), Rs 789 (3 m roll) and Rs 1,739 (10 m roll): above the field, but the kind sells far over 500/month and pastel, red and blue brick colours are offered by few sellers.",
+  "orders": 0,
+  "photo_notes": "Main is the variant's own photo, cropped above the painted-out banner and padded; size, features and box drawn from it. Group, woman and installing photos show other colours/designs so are not used.",
+  "photos": [
+   "/Users/varun/base/harness-amazon/work/101000044618300006/final/01.jpg",
+   "/Users/varun/base/harness-amazon/work/101000044618300006/size.jpg",
+   "/Users/varun/base/harness-amazon/work/101000044618300006/features.jpg",
+   "/Users/varun/base/harness-amazon/work/101000044618300006/box.jpg"
+  ],
+  "product_id": "1010000446183",
+  "state": "queued",
+  "title": "Factory Direct Sales 3D Stereo Wall Stickers Self-Adhesive Waterproof and Anti-Collision Small Size Brick Pattern Wallpaper Wallpaper Cross-",
+  "variant_id": "101000044618300006",
+  "visits": 0,
+  "weight_kg": 0.05
+ },
+ {
+  "asp": 562,
+  "cancels": 0,
+  "category": null,
+  "checks": [
+   "Weight: API says 0.05-0.1 kg for foam sheets and rolls, which is too low for 77 x 70 cm x 4.5 mm sheets (about 0.2 kg) and for 70 cm x 3 m / 10 m rolls (about 0.5 / 1.5 kg), so the ASP is probably underpriced. Listed weights are my estimates.",
+   "Sheet size 77 x 70 cm taken from the banner on the white standard variant's own supplier photo (and the 4.5 mm thickness); not stated for the colour variants. Colour names read off the photo: 'Dark blue' looks mid blue, 'Beige' looks tan.",
+   "Near-duplicates: 7 variants of one product (colours, 2 roll lengths). Rolls 70 cm x 3 m and x 10 m sold as 1 roll each; pack count assumed 1."
+  ],
+  "created": "2026-12-22",
+  "history": [],
+  "kg": 0.05,
+  "kind": "new",
+  "n": 196,
+  "notes": "Keepa '3D brick wall sticker' 22 Dec 2026: 20 sellers, about 2,550 units/month, best rank 36, prices Rs 86-499 (PE foam brick sheets Rs 86-396, one wood-look panel Rs 1,299). Ours are Rs 562 (sheet), Rs 789 (3 m roll) and Rs 1,739 (10 m roll): above the field, but the kind sells far over 500/month and pastel, red and blue brick colours are offered by few sellers.",
+  "orders": 0,
+  "photo_notes": "White panel photo padded main, real installing photo (white), size, features and box drawn from the main.",
+  "photos": [
+   "/Users/varun/base/harness-amazon/work/101000044618300007/final/01.jpg",
+   "/Users/varun/base/harness-amazon/work/1010000446183/clean/dda9ac9702be.jpg",
+   "/Users/varun/base/harness-amazon/work/101000044618300007/size.jpg",
+   "/Users/varun/base/harness-amazon/work/101000044618300007/features.jpg",
+   "/Users/varun/base/harness-amazon/work/101000044618300007/box.jpg"
+  ],
+  "product_id": "1010000446183",
+  "state": "queued",
+  "title": "Factory Direct Sales 3D Stereo Wall Stickers Self-Adhesive Waterproof and Anti-Collision Small Size Brick Pattern Wallpaper Wallpaper Cross-",
+  "variant_id": "101000044618300007",
+  "visits": 0,
+  "weight_kg": 0.05
  }
 ]
