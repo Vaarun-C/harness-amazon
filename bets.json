@@ -13761,6 +13761,7 @@
  },
  {
   "asp": 651,
+  "brand": "BlueSailor",
   "cancels": 0,
   "category": null,
   "checks": [
@@ -13770,6 +13771,9 @@
   "history": [],
   "kg": 0.09,
   "kind": "new",
+  "last_errors": [],
+  "listed_title": "BlueSailor Inflatable Neck Pillow | Pink Press-to-Inflate U-Shaped Travel Pillow | Flocked Surface with Snap Buttons | for Flight and Car",
+  "live_on": "2026-12-22",
   "n": 260,
   "notes": "Demand (Keepa, neck pillow, 22 Dec 2026): 20 sellers, 19,500 units/month, best rank 4, median price Rs 299; our ASP Rs 651 is above theirs but the kind sells far above the 500/month bar.",
   "orders": 0,
@@ -13781,7 +13785,9 @@
    "/Users/varun/base/harness-amazon/work/101000030929400004/box.jpg"
   ],
   "product_id": "1010000309294",
-  "state": "queued",
+  "product_type": "BODY_POSITIONER",
+  "sku": "101000030929400004",
+  "state": "live",
   "title": "Inflatable Pillow, Travel Portable Neck Pillow, Press-Inflatable Neck Pillow, U-Shaped Pillow, Travel Neck Pillow, Nap Pillow, Airplane Pill",
   "variant_id": "101000030929400004",
   "visits": 0,
@@ -13789,6 +13795,7 @@
  },
  {
   "asp": 651,
+  "brand": "BlueSailor",
   "cancels": 0,
   "category": null,
   "checks": [
@@ -13798,6 +13805,9 @@
   "history": [],
   "kg": 0.09,
   "kind": "new",
+  "last_errors": [],
+  "listed_title": "BlueSailor Inflatable Neck Pillow | Navy Blue Press-to-Inflate U-Shaped Travel Pillow | Flocked Surface with Snap Buttons | for Flight and Car",
+  "live_on": "2026-12-22",
   "n": 261,
   "notes": "Demand (Keepa, neck pillow, 22 Dec 2026): 20 sellers, 19,500 units/month, best rank 4, median price Rs 299; our ASP Rs 651 is above theirs but the kind sells far above the 500/month bar.",
   "orders": 0,
@@ -13809,7 +13819,9 @@
    "/Users/varun/base/harness-amazon/work/101000030929400005/box.jpg"
   ],
   "product_id": "1010000309294",
-  "state": "queued",
+  "product_type": "BODY_POSITIONER",
+  "sku": "101000030929400005",
+  "state": "live",
   "title": "Inflatable Pillow, Travel Portable Neck Pillow, Press-Inflatable Neck Pillow, U-Shaped Pillow, Travel Neck Pillow, Nap Pillow, Airplane Pill",
   "variant_id": "101000030929400005",
   "visits": 0,
@@ -13846,6 +13858,7 @@
  },
  {
   "asp": 759,
+  "brand": "BLUETAILS",
   "cancels": 0,
   "category": "Pet Supplies",
   "checks": [
@@ -13855,6 +13868,9 @@
   "history": [],
   "kg": 0.146,
   "kind": "new",
+  "last_errors": [],
+  "listed_title": "BLUETAILS Hollow Dog Ball with Bell | Red Elastic Lattice Fetch and Chew Toy | 9 cm | for Small and Medium Dogs | 1 Piece",
+  "live_on": "2026-12-22",
   "n": 263,
   "notes": "Keepa 'dog squeaky toy' / 'dog ball toy' (22 Dec): 20 sellers, 3,900 and 5,800 units/month, best rank 116-118, median Rs 250; our ASP Rs 759 is above theirs but the kind sells far over the 500/month bar.",
   "orders": 0,
@@ -13866,7 +13882,9 @@
    "/Users/varun/base/harness-amazon/work/1010000589365/clean/36e089e9dc0a.jpg"
   ],
   "product_id": "1010000589365",
-  "state": "queued",
+  "product_type": "PET_TOY",
+  "sku": "101000058936500002",
+  "state": "live",
   "title": "Dog Chew Toy, Cat Self-Entertainment Sound-Making Tpr Ball, Pet Dropshipping Source Manufacturer, Dog Squeaky Ball",
   "variant_id": "101000058936500002",
   "visits": 0,
@@ -13874,6 +13892,7 @@
  },
  {
   "asp": 759,
+  "brand": "BLUETAILS",
   "cancels": 0,
   "category": "Pet Supplies",
   "checks": [
@@ -13883,6 +13902,9 @@
   "history": [],
   "kg": 0.146,
   "kind": "new",
+  "last_errors": [],
+  "listed_title": "BLUETAILS Hollow Dog Ball with Bell | Blue Elastic Lattice Fetch and Chew Toy | 9 cm | for Small and Medium Dogs | 1 Piece",
+  "live_on": "2026-12-22",
   "n": 264,
   "notes": "Keepa 'dog squeaky toy' / 'dog ball toy' (22 Dec): 20 sellers, 3,900 and 5,800 units/month, best rank 116-118, median Rs 250; our ASP Rs 759 is above theirs but the kind sells far over the 500/month bar.",
   "orders": 0,
@@ -13894,7 +13916,9 @@
    "/Users/varun/base/harness-amazon/work/1010000589365/clean/36e089e9dc0a.jpg"
   ],
   "product_id": "1010000589365",
-  "state": "queued",
+  "product_type": "PET_TOY",
+  "sku": "101000058936500008",
+  "state": "live",
   "title": "Dog Chew Toy, Cat Self-Entertainment Sound-Making Tpr Ball, Pet Dropshipping Source Manufacturer, Dog Squeaky Ball",
   "variant_id": "101000058936500008",
   "visits": 0,
@@ -13902,6 +13926,7 @@
  },
  {
   "asp": 759,
+  "brand": "BLUETAILS",
   "cancels": 0,
   "category": "Pet Supplies",
   "checks": [
@@ -13911,6 +13936,9 @@
   "history": [],
   "kg": 0.146,
   "kind": "new",
+  "last_errors": [],
+  "listed_title": "BLUETAILS Hollow Dog Ball with Bell | Green Elastic Lattice Fetch and Chew Toy | 9 cm | for Small and Medium Dogs | 1 Piece",
+  "live_on": "2026-12-22",
   "n": 265,
   "notes": "Keepa 'dog squeaky toy' / 'dog ball toy' (22 Dec): 20 sellers, 3,900 and 5,800 units/month, best rank 116-118, median Rs 250; our ASP Rs 759 is above theirs but the kind sells far over the 500/month bar.",
   "orders": 0,
@@ -13922,7 +13950,9 @@
    "/Users/varun/base/harness-amazon/work/1010000589365/clean/36e089e9dc0a.jpg"
   ],
   "product_id": "1010000589365",
-  "state": "queued",
+  "product_type": "PET_TOY",
+  "sku": "101000058936500010",
+  "state": "live",
   "title": "Dog Chew Toy, Cat Self-Entertainment Sound-Making Tpr Ball, Pet Dropshipping Source Manufacturer, Dog Squeaky Ball",
   "variant_id": "101000058936500010",
   "visits": 0,
