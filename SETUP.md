@@ -33,7 +33,7 @@ must change nothing outside this laptop. Follow these rules exactly:
 ## 2. Get the code
 ```sh
 mkdir -p ~/base && cd ~/base
-git clone https://github.com/Vaarun-C/harness-amazon.git
+git clone https://github.com/alaiy-tech/harness-amazon.git
 cd harness-amazon
 uv sync
 ```
