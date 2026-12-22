@@ -1909,10 +1909,13 @@
  },
  {
   "asin": "B0HX4WQ62Z",
-  "asp": 1078,
+  "asp": 1210,
   "brand": "BLUETAILS",
   "cancels": 0,
   "category": null,
+  "checks": [
+   "repriced Rs 1078 -> 1210 on the listed 0.1 kg (Varun agreed 22 Dec 2026); Nayaglobal said 0.05 kg"
+  ],
   "created": "2026-12-21",
   "history": [
    {
@@ -1951,7 +1954,7 @@
     "visits": 0
    }
   ],
-  "kg": 0.05,
+  "kg": 0.1,
   "kind": "new",
   "last_errors": [],
   "listed_title": "BLUETAILS Pet Bath Massage Glove | Red Rubber Bristle Mitt for Dogs and Cats | Deshedding and Shampoo Brush | Fits Left and Right Hand | 26 x 16 cm",
@@ -1970,8 +1973,11 @@
    "/Users/varun/base/harness-amazon/work/1020000001969/clean/eabe38cced29.jpg"
   ],
   "product_id": "1020000001969",
+  "product_type": "HAIR_BRUSH",
   "sku": "102000000196900001",
   "state": "waiting",
+  "supplier_asp": 1078,
+  "supplier_kg": 0.05,
   "title": "Pet Bathing Glove Pet Hair Glove Grooming Pet Hair Remover Mitt Pet Bathing Tool Cleaning Gloves Brush Gloves Are Combining A Cleaning Brush",
   "variant_id": "102000000196900001",
   "visits": 0,
@@ -7979,12 +7985,13 @@
  },
  {
   "asin": "B0HX7C6JC3",
-  "asp": 1010,
+  "asp": 1990,
   "brand": "BlueSailor",
   "cancels": 0,
   "category": "Sports, Fitness & Outdoors",
   "checks": [
-   "estimated dimensions: 22 x 13 cm wrist strengthener from the photos (data has none); estimated weight 300 g (single) / 700 g (set) because the API weight is a 0.001 kg placeholder: the ASP (Rs 1,010 / 1,913) was priced on that weight, so it may be low; ASP is also far above competitors (median Rs 179)"
+   "estimated dimensions: 22 x 13 cm wrist strengthener from the photos (data has none); estimated weight 300 g (single) / 700 g (set) because the API weight is a 0.001 kg placeholder: the ASP (Rs 1,010 / 1,913) was priced on that weight, so it may be low; ASP is also far above competitors (median Rs 179)",
+   "repriced Rs 1010 -> 1990 on the listed 0.3 kg (Varun agreed 22 Dec 2026); Nayaglobal said 0.001 kg"
   ],
   "created": "2026-12-21",
   "history": [
@@ -8003,7 +8010,7 @@
     "visits": 0
    }
   ],
-  "kg": 0.001,
+  "kg": 0.3,
   "kind": "new",
   "last_errors": [],
   "listed_title": "BlueSailor Wrist Strengthener | Black Spring Wrist and Forearm Exerciser | Foam Covered Arc and Grooved Handle | with 1 Pair Elastic Gloves | 1 Piece",
@@ -8022,8 +8029,11 @@
    "/Users/varun/base/harness-amazon/work/101000001250000001/box.jpg"
   ],
   "product_id": "1010000012500",
+  "product_type": "HAND_STRENGTHENER",
   "sku": "101000001250000001",
   "state": "waiting",
+  "supplier_asp": 1201,
+  "supplier_kg": 0.001,
   "title": "Wrist Strengthener Package, Grip Strengthener for Men, Professional Hand Strength Training Device, Wrist Exerciser, Basketball Shooting, For",
   "variant_id": "101000001250000001",
   "visits": 0,
@@ -8074,8 +8084,9 @@
    "/Users/varun/base/harness-amazon/work/101000001250000004/box.jpg"
   ],
   "product_id": "1010000012500",
+  "reason": "off sale (stock 0), Varun's call 22 Dec 2026: over the Rs 3,000 cap at any realistic weight (cap reached at 257 g)",
   "sku": "101000001250000004",
-  "state": "waiting",
+  "state": "failed",
   "title": "Wrist Strengthener Package, Grip Strengthener for Men, Professional Hand Strength Training Device, Wrist Exerciser, Basketball Shooting, For",
   "variant_id": "101000001250000004",
   "visits": 0,
@@ -8535,12 +8546,13 @@
  },
  {
   "asin": "B0HX7NHB5N",
-  "asp": 828,
+  "asp": 1013,
   "brand": "BlueSailor",
   "cancels": 0,
   "category": "Food Service Equipment & Supplies",
   "checks": [
-   "Weight in doubt (API 50 g exactly, no figure on the photos): garlic press estimated 120 g; silicone mat 30 x 25 cm estimated 260 g (a photo gives 490 g for a bigger 43 x 32.5 cm mat). Mat size comes from the option name only; the photo's mat looks about 4:3."
+   "Weight in doubt (API 50 g exactly, no figure on the photos): garlic press estimated 120 g; silicone mat 30 x 25 cm estimated 260 g (a photo gives 490 g for a bigger 43 x 32.5 cm mat). Mat size comes from the option name only; the photo's mat looks about 4:3.",
+   "repriced Rs 828 -> 1013 on the listed 0.12 kg (Varun agreed 22 Dec 2026); Nayaglobal said 0.05 kg"
   ],
   "created": "2026-12-22",
   "history": [
@@ -8559,7 +8571,7 @@
     "visits": 0
    }
   ],
-  "kg": 0.05,
+  "kg": 0.12,
   "kind": "new",
   "last_errors": [],
   "listed_title": "BlueSailor Garlic Press | Stainless Steel Rocker Garlic Crusher with Black Handle | Rolling Mincer for Garlic and Ginger | 10.5 cm",
@@ -8579,8 +8591,11 @@
    "/Users/varun/base/harness-amazon/work/1010000218271/clean/57c75c28223e.jpg"
   ],
   "product_id": "1010000218271",
+  "product_type": "GARLIC_PRESS",
   "sku": "101000021827100001",
   "state": "waiting",
+  "supplier_asp": 828,
+  "supplier_kg": 0.05,
   "title": "Stainless steel manual garlic press garlic press household garlic press garlic press garlic press garlic press garlic press kitchen tools",
   "variant_id": "101000021827100001",
   "visits": 0,
@@ -9062,12 +9077,13 @@
  },
  {
   "asin": "B0HX7VW6C6",
-  "asp": 725,
+  "asp": 1280,
   "brand": "BlueSailor",
   "cancels": 0,
   "category": "Storage Furniture",
   "checks": [
-   "Weight in doubt (API 50 g exactly, no figure on the photos): garlic press estimated 120 g; silicone mat 30 x 25 cm estimated 260 g (a photo gives 490 g for a bigger 43 x 32.5 cm mat). Mat size comes from the option name only; the photo's mat looks about 4:3."
+   "Weight in doubt (API 50 g exactly, no figure on the photos): garlic press estimated 120 g; silicone mat 30 x 25 cm estimated 260 g (a photo gives 490 g for a bigger 43 x 32.5 cm mat). Mat size comes from the option name only; the photo's mat looks about 4:3.",
+   "repriced Rs 725 -> 1280 on the listed 0.26 kg (Varun agreed 22 Dec 2026); Nayaglobal said 0.05 kg"
   ],
   "created": "2026-12-22",
   "history": [
@@ -9086,7 +9102,7 @@
     "visits": 0
    }
   ],
-  "kg": 0.05,
+  "kg": 0.26,
   "kind": "new",
   "last_errors": [],
   "listed_title": "BlueSailor Silicone Dish Drying Mat | Grey Raised Slot Draining Pad for Kitchen Counter and Sink | Heat Resistant Trivet | 30 x 25 cm",
@@ -9105,8 +9121,11 @@
    "/Users/varun/base/harness-amazon/work/101000034704000007/size.jpg"
   ],
   "product_id": "1010000347040",
+  "product_type": "DISH_DRYING_MAT",
   "sku": "101000034704000007",
   "state": "waiting",
+  "supplier_asp": 725,
+  "supplier_kg": 0.05,
   "title": "Silicone Kitchen Drain Dish Rack Vegetable and Fruit Sink Water Filter Mat Storage Drying Storage Mat Heat Insulated Placemat Pot Plate Mat",
   "variant_id": "101000034704000007",
   "visits": 0,
@@ -9433,12 +9452,13 @@
  },
  {
   "asin": "B0HX79KJ51",
-  "asp": 1159,
+  "asp": 2611,
   "brand": "BlueSailor",
   "cancels": 0,
   "category": null,
   "checks": [
-   "Weight in doubt: API 50 g exactly and no figure on the photos; wire basket 34 x 25 x 11 cm estimated 600 g."
+   "Weight in doubt: API 50 g exactly and no figure on the photos; wire basket 34 x 25 x 11 cm estimated 600 g.",
+   "repriced Rs 1159 -> 2611 on the listed 0.6 kg (Varun agreed 22 Dec 2026); Nayaglobal said 0.05 kg"
   ],
   "created": "2026-12-22",
   "history": [
@@ -9457,7 +9477,7 @@
     "visits": 0
    }
   ],
-  "kg": 0.05,
+  "kg": 0.6,
   "kind": "new",
   "last_errors": [],
   "listed_title": "BlueSailor Extendable Dish Drying Basket | Stainless Steel Over Sink Draining Rack with Soft Handles | 34 x 25 x 11 cm | Extends to 45 cm",
@@ -9476,8 +9496,11 @@
    "/Users/varun/base/harness-amazon/work/101000051138100001/size.jpg"
   ],
   "product_id": "1010000511381",
+  "product_type": "DRYING_RACK",
   "sku": "101000051138100001",
   "state": "waiting",
+  "supplier_asp": 1159,
+  "supplier_kg": 0.05,
   "title": "Pabas Draining Basket Stainless Steel Telescopic Draining Rack Sink Drying Dish Rack Telescopic Vegetable Washing Water Direct Selling",
   "variant_id": "101000051138100001",
   "visits": 0,
@@ -9485,12 +9508,13 @@
  },
  {
   "asin": "B0HX6S9J1V",
-  "asp": 1002,
+  "asp": 2032,
   "brand": "BlueSailor",
   "cancels": 0,
   "category": "Storage Furniture",
   "checks": [
-   "Dimensions and weight estimated from the use photos (about 40 x 40 cm mat, 400 g); API says 50 g and the photos show no size."
+   "Dimensions and weight estimated from the use photos (about 40 x 40 cm mat, 400 g); API says 50 g and the photos show no size.",
+   "repriced Rs 1002 -> 2032 on the listed 0.4 kg (Varun agreed 22 Dec 2026); Nayaglobal said 0.05 kg"
   ],
   "created": "2026-12-22",
   "history": [
@@ -9509,7 +9533,7 @@
     "visits": 0
    }
   ],
-  "kg": 0.05,
+  "kg": 0.4,
   "kind": "new",
   "last_errors": [],
   "listed_title": "BlueSailor Dish Drying Mat with Plate Rack | Grey Microfibre Absorbent Pad with Silicone Plate Holder | For Kitchen Counter and Sink | Foldable",
@@ -9528,8 +9552,11 @@
    "/Users/varun/base/harness-amazon/work/1010000346970/clean/d442912c2b96.jpg"
   ],
   "product_id": "1010000346970",
+  "product_type": "DISH_DRYING_MAT",
   "sku": "101000034697000001",
   "state": "waiting",
+  "supplier_asp": 1107,
+  "supplier_kg": 0.05,
   "title": "Sink Dish Drying Rack Kitchenware Storage Rack Multifunctional Non-Slip Water Absorbent Drying Mat Countertop Storage Rack",
   "variant_id": "101000034697000001",
   "visits": 0,
