@@ -93,7 +93,7 @@ R29 (supplier questions). Where Varun decided otherwise for this harness, his de
 - R97 In-use images (lifestyle and how-it-works, slots 2-3) may show another colour or variant of the same product,
   captioned "Shown in <colour>" (inuse_photo / steps_photo shown_in). Main, size, features and box show the variant's
   own colour. Every listing gets one how-it-works image. (Varun, 22 Dec 2026.)
-- R98 Group or lineup photos (several colours side by side) show only colours we sell in that listing's family
+- R99 Group or lineup photos (several colours or designs side by side) show only options we sell in that listing's family
   (its own colour for a single listing): crop the others out or drop the photo, or shoppers look for options that
   aren't there. When they can't be cut out cleanly, a family uses `family_photo` instead: every child's main on
   white, labelled, added to all children. R97 in-use images with "Shown in <colour>" are the exception.

@@ -7,6 +7,13 @@ Goal: 100 orders/day on Amazon.in (account eshwar) by February 2027. A bet is on
 the tracker; for winners, add up to 3 similar variants as new bets. Read `rules` (the tool) before any photo or
 listing work. Code style: KISS, DRY, no docstrings, short comments only where non-obvious.
 
+## Before any harness work (Varun's rule)
+1. `run_options`, then ask Varun which source to take products from, listing the `sources` it returns (what the harness
+   can already use). Wherever he names, sourcing starts there; filtering and everything after follow from it.
+2. Check `modal`: this month's Modal spend must be under $30. If it isn't, stop and tell him.
+3. Ask where the listings should end up, listing the `destinations` it returns. Then `start_run(source, destination)`.
+   Sourcing tools refuse any other source, and listing tools any other destination, until a new `start_run`.
+
 ## Keeping bets.json in step
 `git pull --rebase` before any work that changes bets, and commit and push `bets.json` after each batch of
 `list_bet`, `enhance_bet`, `save_*` or `next_batch` calls (with `runs/tried.json`). The nightly task commits it too.
@@ -77,12 +84,12 @@ orders, cancels and the notes saying why we bet. Don't guess numbers; they come 
    `make_family(variant_ids, parent_variant_id, parent_title)`. Pick the variant with the best photos as the
    parent; parent_title is its title without the colour or size. List them with one product type and a colour,
    size or style (a design, e.g. bookmark shapes) that differs, or Amazon can't group them. A supplier group photo showing colours the family doesn't sell
-   is cropped to the sold ones, or replaced in every child by `family_photo(parent_sku)` (R98).
+   is cropped to the sold ones, or replaced in every child by `family_photo(parent_sku)` (R99).
 8. Repeat from 1 with new terms until at least 500 bets are live.
 
 ## Adding images to live bets
 `add_photos(variant_id, photos, notes)` appends images (built with `inuse_photo` / `steps_photo`) to a listing that
-is already live, up to 9 in all. `set_photos(variant_id, photos, notes)` replaces them all (to crop or drop one, R98);
+is already live, up to 9 in all. `set_photos(variant_id, photos, notes)` replaces them all (to crop or drop one, R99);
 the family's parent follows when it was made from that variant.
 
 ## Enhance bets

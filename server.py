@@ -10,7 +10,7 @@ from mcp.server.mcpserver import MCPServer
 
 import httpx
 
-from harness import amazon, bets, chinese, drawn, funnel, images, judge, keepa, nayaglobal, photos, price, translate, usage, rules as rulebook
+from harness import amazon, bets, chinese, drawn, funnel, images, judge, keepa, nayaglobal, photos, price, translate, usage, run, rules as rulebook
 from harness.config import ROOT
 
 logging.getLogger("httpx").setLevel(logging.WARNING)  # request URLs carry the Keepa key
@@ -54,12 +54,29 @@ def search_check(terms: list[str]) -> dict:
 
 
 @mcp.tool()
+def run_options() -> dict:
+    """First call of any harness work. The sources the harness can take products from, this month's Modal spend against
+    the $30 limit, and the destinations it can list to. Show Varun the sources and ask which one, then the destinations
+    and ask which one; stop if Modal is not ok."""
+    return run.options()
+
+
+@mcp.tool()
+def start_run(source: str, destination: str) -> dict:
+    """Start a run with the source and destination Varun chose (keys from run_options). Refused when Modal spend this
+    month is $30 or more. Sourcing tools only read from this source and listing tools only send to this destination."""
+    return run.start(source, destination)
+
+
+@mcp.tool()
 def next_batch(queries: list[str], size: int = 50, min_monthly: int = 1000) -> dict:
     """Check each search term's Amazon.in demand with Keepa and skip terms selling under min_monthly a month; share
     size across the rest; fetch the next untried Nayaglobal variants, price and filter them (fewer than 3 photos
     drops one), remember every one in runs/tried.json, clean their photos (Chinese off the product rewritten in English,
     Chinese on the product drops the photo, recolour photos of another colour, upscale) and return terms, skipped and
     the surviving variants."""
+    if why := run.check(source="nayaglobal"):
+        return {"refused": why}
     terms = {q: _demand_facts(keepa.demand(q)) for q in queries}
     good = [q for q in queries if terms[q]["monthly_sold"] >= min_monthly]
     kept = funnel.next_batch(good, size) if good else []
@@ -225,7 +242,7 @@ def _live_bet(variant_id):
 @mcp.tool()
 def family_photo(parent_sku: str) -> str:
     """Draw one image of every option in a family: each child's main photo on white, labelled with its colour and
-    size. Use it in place of a supplier group photo showing colours we don't sell (R98)."""
+    size. Use it in place of a supplier group photo showing colours we don't sell (R99)."""
     children = sorted((b for b in bets.load() if b.get("parent_sku") == parent_sku), key=lambda b: b["n"])
     mains, labels = [], []
     for b in children:
@@ -351,6 +368,8 @@ def list_bet(variant_id: str, draft: dict) -> dict:
     """Publish a queued bet. draft: title, bullets (5), description, keywords, hsn, product_type, optional weight_g,
     package_cm ([l, w, h] packed: prices on volumetric weight when Nayaglobal's weight is a placeholder) and
     extra (attribute name -> list of values, e.g. color, size, item_length_width_height), brand when the rule picks wrong. Runs Amazon's preview first."""
+    if why := run.check(destination="amazon_in_eshwar"):
+        return {"refused": why}
     items = bets.load()
     bet = next((b for b in items if b["variant_id"] == variant_id), None)
     if not bet or not bet.get("photos"):
@@ -423,6 +442,8 @@ def revert_price(bets_numbers: list[int]) -> list[dict]:
 @mcp.tool()
 def enhance_candidates(limit: int = 100) -> list[dict]:
     """Listings in the account with visits but no orders in the last 30 days, most visited first."""
+    if why := run.check(source="eshwar_listings"):
+        return [{"refused": why}]
     end = date.today()
     sessions = amazon.traffic((end - timedelta(days=30)).isoformat(), end.isoformat())
     sold = {o["sku"] for o in amazon.orders_since((end - timedelta(days=30)).isoformat()) if o["status"] != "Canceled"}
@@ -436,6 +457,8 @@ def enhance_candidates(limit: int = 100) -> list[dict]:
 @mcp.tool()
 def enhance_bet(sku: str, product_type: str, patches: list[dict], notes: str) -> dict:
     """Rework an existing listing (any part). Saves a snapshot first, previews, then patches. Never change its brand (R94)."""
+    if why := run.check(destination="amazon_in_eshwar"):
+        return {"refused": why}
     SNAPSHOTS.mkdir(exist_ok=True)
     (SNAPSHOTS / f"{sku}-{date.today()}.json").write_text(json.dumps(amazon.listing(sku), ensure_ascii=False))
     errors = amazon.errors(amazon.patch_listing(sku, product_type, patches, preview=True))

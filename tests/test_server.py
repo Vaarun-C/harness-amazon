@@ -9,7 +9,7 @@ from harness import amazon, bets, images, keepa, nayaglobal, price
 TOOLS = {"cheap_funnel", "check_bet", "candidates", "variant_photos", "photo_grid", "prep_photo", "check_main", "ai_edit",
          "save_photo_verdict", "demand", "save_demand", "rules", "product_type", "list_bet", "enhance_candidates",
          "enhance_bet", "bets_find", "bets_summary", "claude_usage", "next_batch", "size_photo", "box_photo", "features_photo",
-         "required_attributes", "search_check", "revert_price", "steps_photo", "inuse_photo", "add_photos", "make_family", "set_photos", "family_photo"}
+         "required_attributes", "search_check", "revert_price", "steps_photo", "inuse_photo", "add_photos", "make_family", "set_photos", "family_photo", "run_options", "start_run"}
 
 DRAFT = {"title": "BlueSailor Box", "bullets": ["a"] * 5, "description": "d" * 1000, "keywords": "k", "hsn": "1",
          "weight_g": 100, "product_type": "HOME"}
@@ -108,6 +108,8 @@ def test_summary_orders_per_day(store):
 
 def test_enhance_candidates_skip_sold_and_bet(store, monkeypatch):
     path, _ = store
+    from harness import run
+    run.start("eshwar_listings", "amazon_in_eshwar")
     path.write_text(json.dumps([{"n": 1, "variant_id": "S3", "sku": "S3", "kind": "enhance", "state": "live"}]))
     monkeypatch.setattr(amazon, "traffic", lambda s, e: {"B1": 10, "B2": 50, "B3": 7, "B4": 0})
     monkeypatch.setattr(amazon, "orders_since", lambda a: [{"sku": "S2", "status": "Shipped"}])
