@@ -59,3 +59,9 @@ Code learned: description_photos tool (size tables live in the description image
 Also from batch 3: padded harness coat 1010000567611 (4 colours x S/M/L/XL, Rs 2,488-2,864, about 7x market:
 flagged), each colour with its own white photo and on-dog photo from the description. Dropped: red lucky-dog
 sweatshirt (one photo of its print). Knitted sweater families made (No. 6 and No. 10, COLOR).
+
+## Batch 4: dog sweater, cat bed, pet blanket (dog scarf skipped, 150/month)
+Keepa: dog sweater 2,450/month (Rs 372), cat bed 4,200 (Rs 399, 14% within 2 days), pet blanket 2,700 (Rs 419).
+Listed: rabbit-print blanket mat 1010000840853 (S/M/L/XL, Rs 1,561-1,867). Dropped: 10 cm doll clothes with a REDnote
+watermark, cat repellent spray (no photos, brand), HEYU flannel blankets, blanket styles without photos of their own.
+Code learned: social-app watermarks count as brand; shared_photos flag.

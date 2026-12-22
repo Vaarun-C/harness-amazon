@@ -36296,6 +36296,7 @@
   "weight_kg": 0.5
  },
  {
+  "asin": "B0HXB6B9BJ",
   "asp": 2647,
   "brand": "BLUETAILS",
   "cancels": 0,
@@ -36330,6 +36331,7 @@
   "weight_kg": 0.184
  },
  {
+  "asin": "B0HXB2MGBY",
   "asp": 2647,
   "brand": "BLUETAILS",
   "cancels": 0,
@@ -36364,6 +36366,7 @@
   "weight_kg": 0.184
  },
  {
+  "asin": "B0HXB9ZMYL",
   "asp": 2647,
   "brand": "BLUETAILS",
   "cancels": 0,
@@ -36398,6 +36401,7 @@
   "weight_kg": 0.184
  },
  {
+  "asin": "B0HX9XHWR8",
   "asp": 2647,
   "brand": "BLUETAILS",
   "cancels": 0,
@@ -36432,6 +36436,7 @@
   "weight_kg": 0.184
  },
  {
+  "asin": "B0HXBGB2VD",
   "asp": 2500,
   "brand": "BLUETAILS",
   "cancels": 0,
@@ -36466,6 +36471,7 @@
   "weight_kg": 0.163
  },
  {
+  "asin": "B0HX9XPB36",
   "asp": 2500,
   "brand": "BLUETAILS",
   "cancels": 0,
@@ -36500,6 +36506,7 @@
   "weight_kg": 0.163
  },
  {
+  "asin": "B0HX9JZH97",
   "asp": 2500,
   "brand": "BLUETAILS",
   "cancels": 0,
@@ -36534,6 +36541,7 @@
   "weight_kg": 0.163
  },
  {
+  "asin": "B0HXB9PCX9",
   "asp": 2500,
   "brand": "BLUETAILS",
   "cancels": 0,
@@ -36568,6 +36576,7 @@
   "weight_kg": 0.163
  },
  {
+  "asin": "B0HX9MZ2PZ",
   "asp": 2865,
   "brand": "BLUETAILS",
   "cancels": 0,
@@ -36602,6 +36611,7 @@
   "weight_kg": 0.232
  },
  {
+  "asin": "B0HX9ZB4N9",
   "asp": 2865,
   "brand": "BLUETAILS",
   "cancels": 0,
@@ -36636,6 +36646,7 @@
   "weight_kg": 0.232
  },
  {
+  "asin": "B0HXB9VJK1",
   "asp": 2865,
   "brand": "BLUETAILS",
   "cancels": 0,
@@ -36670,6 +36681,7 @@
   "weight_kg": 0.232
  },
  {
+  "asin": "B0HXB6CDFK",
   "asp": 2865,
   "brand": "BLUETAILS",
   "cancels": 0,
@@ -36704,6 +36716,7 @@
   "weight_kg": 0.232
  },
  {
+  "asin": "B0HXB1HWKW",
   "asp": 2687,
   "brand": "BLUETAILS",
   "cancels": 0,
@@ -36738,6 +36751,7 @@
   "weight_kg": 0.199
  },
  {
+  "asin": "B0HX9ZR6BH",
   "asp": 2687,
   "brand": "BLUETAILS",
   "cancels": 0,
@@ -36838,5 +36852,145 @@
   "variant_id": "101000056761100032",
   "visits": 0,
   "weight_kg": 0.199
+ },
+ {
+  "asp": 1561,
+  "brand": "BLUETAILS",
+  "cancels": 0,
+  "category": "Pet Supplies",
+  "checks": [
+   "Price doubt: ASP Rs 1,561-1,867 against about Rs 400 shoppers pay for pet blankets (dearer check); weight 0.4 kg is Nayaglobal's, the same for every size"
+  ],
+  "created": "2026-12-22",
+  "history": [],
+  "kg": 0.4,
+  "kind": "new",
+  "last_errors": [],
+  "listed_title": "BLUETAILS Pet Blanket Mat for Cats and Dogs | Yellow Rabbit Print Double-Layer Flannel and Fleece Bed Mat | Size S, 50 x 35 cm | Washable Winter Cat Bed",
+  "live_on": "2026-12-22",
+  "n": 340,
+  "notes": "Demand: bet. Keepa \"pet blanket\" 2,700/month, median Rs 419; \"cat bed\" 4,200/month, median Rs 399, only 14% of orders within 2 days (search reports): a kind where slower delivery matters less. Focus kind: cat beds and nests. Our ASP is about 4x what shoppers pay.",
+  "orders": 0,
+  "photo_notes": "Rabbit-print blanket mat. Main padded from the supplier's white photo; two real in-use photos of this print (one from the description, one cropped below its caption); features cropped from description close-ups; size chart from the size table the cleaning dropped (OCR: 50x35 to 90x50 cm). Cloud, bear, watermelon and striped styles dropped: no photo of their own.",
+  "photos": [
+   "/Users/varun/base/harness-amazon/work/1010000840853/main_rabbit.jpg",
+   "/Users/varun/base/harness-amazon/work/101000084085300006/inuse1.jpg",
+   "/Users/varun/base/harness-amazon/work/101000084085300006/inuse3.jpg",
+   "/Users/varun/base/harness-amazon/work/101000084085300006/features.jpg",
+   "/Users/varun/base/harness-amazon/work/101000084085300006/size_chart.jpg"
+  ],
+  "product_id": "1010000840853",
+  "product_type": "PET_BED_MAT",
+  "sku": "101000084085300015",
+  "state": "live",
+  "title": "All-Season Pet Blankets, Cat Blankets, Cat and Dog Bed Blankets, Sleeping Mats, Cat Mats, Cat Pads, Cross-Border Wholesale",
+  "variant_id": "101000084085300015",
+  "visits": 0,
+  "weight_kg": 0.4
+ },
+ {
+  "asp": 1644,
+  "brand": "BLUETAILS",
+  "cancels": 0,
+  "category": "Pet Supplies",
+  "checks": [
+   "Price doubt: ASP Rs 1,561-1,867 against about Rs 400 shoppers pay for pet blankets (dearer check); weight 0.4 kg is Nayaglobal's, the same for every size"
+  ],
+  "created": "2026-12-22",
+  "history": [],
+  "kg": 0.4,
+  "kind": "new",
+  "last_errors": [],
+  "listed_title": "BLUETAILS Pet Blanket Mat for Cats and Dogs | Yellow Rabbit Print Double-Layer Flannel and Fleece Bed Mat | Size M, 60 x 40 cm | Washable Winter Cat Bed",
+  "live_on": "2026-12-22",
+  "n": 341,
+  "notes": "Demand: bet. Keepa \"pet blanket\" 2,700/month, median Rs 419; \"cat bed\" 4,200/month, median Rs 399, only 14% of orders within 2 days (search reports): a kind where slower delivery matters less. Focus kind: cat beds and nests. Our ASP is about 4x what shoppers pay.",
+  "orders": 0,
+  "photo_notes": "Rabbit-print blanket mat. Main padded from the supplier's white photo; two real in-use photos of this print (one from the description, one cropped below its caption); features cropped from description close-ups; size chart from the size table the cleaning dropped (OCR: 50x35 to 90x50 cm). Cloud, bear, watermelon and striped styles dropped: no photo of their own.",
+  "photos": [
+   "/Users/varun/base/harness-amazon/work/1010000840853/main_rabbit.jpg",
+   "/Users/varun/base/harness-amazon/work/101000084085300006/inuse1.jpg",
+   "/Users/varun/base/harness-amazon/work/101000084085300006/inuse3.jpg",
+   "/Users/varun/base/harness-amazon/work/101000084085300006/features.jpg",
+   "/Users/varun/base/harness-amazon/work/101000084085300006/size_chart.jpg"
+  ],
+  "product_id": "1010000840853",
+  "product_type": "PET_BED_MAT",
+  "sku": "101000084085300009",
+  "state": "live",
+  "title": "All-Season Pet Blankets, Cat Blankets, Cat and Dog Bed Blankets, Sleeping Mats, Cat Mats, Cat Pads, Cross-Border Wholesale",
+  "variant_id": "101000084085300009",
+  "visits": 0,
+  "weight_kg": 0.4
+ },
+ {
+  "asp": 1778,
+  "brand": "BLUETAILS",
+  "cancels": 0,
+  "category": "Pet Supplies",
+  "checks": [
+   "Price doubt: ASP Rs 1,561-1,867 against about Rs 400 shoppers pay for pet blankets (dearer check); weight 0.4 kg is Nayaglobal's, the same for every size"
+  ],
+  "created": "2026-12-22",
+  "history": [],
+  "kg": 0.4,
+  "kind": "new",
+  "last_errors": [],
+  "listed_title": "BLUETAILS Pet Blanket Mat for Cats and Dogs | Yellow Rabbit Print Double-Layer Flannel and Fleece Bed Mat | Size L, 70 x 50 cm | Washable Winter Cat Bed",
+  "live_on": "2026-12-22",
+  "n": 342,
+  "notes": "Demand: bet. Keepa \"pet blanket\" 2,700/month, median Rs 419; \"cat bed\" 4,200/month, median Rs 399, only 14% of orders within 2 days (search reports): a kind where slower delivery matters less. Focus kind: cat beds and nests. Our ASP is about 4x what shoppers pay.",
+  "orders": 0,
+  "photo_notes": "Rabbit-print blanket mat. Main padded from the supplier's white photo; two real in-use photos of this print (one from the description, one cropped below its caption); features cropped from description close-ups; size chart from the size table the cleaning dropped (OCR: 50x35 to 90x50 cm). Cloud, bear, watermelon and striped styles dropped: no photo of their own.",
+  "photos": [
+   "/Users/varun/base/harness-amazon/work/1010000840853/main_rabbit.jpg",
+   "/Users/varun/base/harness-amazon/work/101000084085300006/inuse1.jpg",
+   "/Users/varun/base/harness-amazon/work/101000084085300006/inuse3.jpg",
+   "/Users/varun/base/harness-amazon/work/101000084085300006/features.jpg",
+   "/Users/varun/base/harness-amazon/work/101000084085300006/size_chart.jpg"
+  ],
+  "product_id": "1010000840853",
+  "product_type": "PET_BED_MAT",
+  "sku": "101000084085300012",
+  "state": "live",
+  "title": "All-Season Pet Blankets, Cat Blankets, Cat and Dog Bed Blankets, Sleeping Mats, Cat Mats, Cat Pads, Cross-Border Wholesale",
+  "variant_id": "101000084085300012",
+  "visits": 0,
+  "weight_kg": 0.4
+ },
+ {
+  "asp": 1867,
+  "brand": "BLUETAILS",
+  "cancels": 0,
+  "category": "Pet Supplies",
+  "checks": [
+   "Price doubt: ASP Rs 1,561-1,867 against about Rs 400 shoppers pay for pet blankets (dearer check); weight 0.4 kg is Nayaglobal's, the same for every size"
+  ],
+  "created": "2026-12-22",
+  "history": [],
+  "kg": 0.4,
+  "kind": "new",
+  "last_errors": [],
+  "listed_title": "BLUETAILS Pet Blanket Mat for Cats and Dogs | Yellow Rabbit Print Double-Layer Flannel and Fleece Bed Mat | Size XL, 90 x 50 cm | Washable Winter Cat Bed",
+  "live_on": "2026-12-22",
+  "n": 343,
+  "notes": "Demand: bet. Keepa \"pet blanket\" 2,700/month, median Rs 419; \"cat bed\" 4,200/month, median Rs 399, only 14% of orders within 2 days (search reports): a kind where slower delivery matters less. Focus kind: cat beds and nests. Our ASP is about 4x what shoppers pay.",
+  "orders": 0,
+  "photo_notes": "Rabbit-print blanket mat. Main padded from the supplier's white photo; two real in-use photos of this print (one from the description, one cropped below its caption); features cropped from description close-ups; size chart from the size table the cleaning dropped (OCR: 50x35 to 90x50 cm). Cloud, bear, watermelon and striped styles dropped: no photo of their own.",
+  "photos": [
+   "/Users/varun/base/harness-amazon/work/1010000840853/main_rabbit.jpg",
+   "/Users/varun/base/harness-amazon/work/101000084085300006/inuse1.jpg",
+   "/Users/varun/base/harness-amazon/work/101000084085300006/inuse3.jpg",
+   "/Users/varun/base/harness-amazon/work/101000084085300006/features.jpg",
+   "/Users/varun/base/harness-amazon/work/101000084085300006/size_chart.jpg"
+  ],
+  "product_id": "1010000840853",
+  "product_type": "PET_BED_MAT",
+  "sku": "101000084085300006",
+  "state": "live",
+  "title": "All-Season Pet Blankets, Cat Blankets, Cat and Dog Bed Blankets, Sleeping Mats, Cat Mats, Cat Pads, Cross-Border Wholesale",
+  "variant_id": "101000084085300006",
+  "visits": 0,
+  "weight_kg": 0.4
  }
 ]

@@ -101,6 +101,8 @@
     "2026-12-22 batch 3 (dog sweatshirt, pet cotton coat, cat sweater; dog pajamas sells only 250/month): listed the sherpa pullover (6 sizes, Rs 728-1,281) and 7 knitted Christmas sweaters in 2 sizes. 7 variants of a coat dropped for brand on photos (automatic now).",
     "Size tables are usually in the description images, not the photos: description_photos(variant_id) shows them. They also give the garment's real weight (knit sweaters 40-64 g against Nayaglobal's 0.5 kg).",
     "list_bet only raises a weight, never lowers it: an overstated Nayaglobal weight (0.5 kg for a 40 g sweater) keeps the dear price. Flag it with the price on the true weight for Varun.",
-    "Hand-held product photos: cut out, crop just under the hand (pick the row by eye, the skin test confuses pink and red knit), trim to the product, then pad. White collars blend into the white and fail."
+    "Hand-held product photos: cut out, crop just under the hand (pick the row by eye, the skin test confuses pink and red knit), trim to the product, then pad. White collars blend into the white and fail.",
+    "2026-12-22 batch 4 (dog sweater, cat bed, pet blanket; dog scarf sells only 150/month): 'dog sweater' also finds 10 cm doll clothes (read titles for 'doll'); a REDnote/Xiaohongshu watermark on photos (now dropped automatically); a blanket product whose cloud, bear, watermelon and striped styles all reuse the rabbit photos (now flagged shared_photos); flannel blankets with HEYU on the photos. Listed: rabbit blanket mat in 4 sizes.",
+    "Size tables the photo cleaning drops (Chinese on the 'product') still show in the OCR text: read `text` for 尺寸 rows before looking elsewhere."
   ]
 }

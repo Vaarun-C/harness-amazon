@@ -84,7 +84,8 @@ def next_batch(queries: list[str], size: int = 50, min_monthly: int = 1000) -> d
     Chinese on the product drops the photo, recolour photos of another colour, upscale) and return terms, skipped and
     the surviving variants (`dearer` notes an ASP well above what shoppers paid on its term). Variants without options
     among siblings are dropped, and `auto_dropped` lists those whose photos show the supplier's brand or a size that
-    makes the parcel 2 kg or more by volume."""
+    makes the parcel 2 kg or more by volume. `shared_photos` marks a variant whose photos all also belong to another
+    colour: look for a photo of its own colour or drop it."""
     if why := run.check(source="nayaglobal"):
         return {"refused": why}
     checks = {q: selection.check(q) for q in queries}
@@ -95,7 +96,8 @@ def next_batch(queries: list[str], size: int = 50, min_monthly: int = 1000) -> d
         known = {v["id"]: v for v in _kept()} | {v["id"]: v for v in kept}
         LATEST.write_text(json.dumps({"kept": list(known.values())}, ensure_ascii=False))
     variants, auto_dropped = _drop_branded(_with_photos(kept))
-    variants = [v | {"dearer": selection.dearer(v["asp"], checks.get(v["term"]))} for v in variants]
+    shared = funnel.shared_photos(variants)
+    variants = [v | {"dearer": selection.dearer(v["asp"], checks.get(v["term"])), "shared_photos": v["id"] in shared} for v in variants]
     return {"terms": terms, "skipped": {q: checks[q]["skip"] or f"sells under {min_monthly} a month" for q in queries if q not in good},
             "auto_dropped": auto_dropped, "variants": variants}
 

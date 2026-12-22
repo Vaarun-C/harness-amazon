@@ -131,3 +131,15 @@ def test_next_batch_drops_siblings_without_options(fake, tmp_path, monkeypatch):
     tried = tmp_path / "tried.json"
     kept = funnel.next_batch(["x"], size=10, existing=[], tried_path=tried)
     assert "V7" not in [v["id"] for v in kept] and json.loads(tried.read_text())["variants"]["V7"] == "no options"
+
+
+def test_social_app_watermark_counts_as_brand():
+    assert funnel.brand_on_photos("", ["小红书号4293435907 = Xiaohongshu ID"])
+    assert not funnel.brand_on_photos("", ["Soft fleece"])
+
+
+def test_shared_photos_marks_colours_without_their_own():
+    vs = [{"id": "a", "options": {"Color": "Rabbit"}, "photos": ["w/1.jpg", "w/2.jpg"]},
+          {"id": "b", "options": {"Color": "Bear"}, "photos": ["w/2.jpg", "w/1.jpg"]},
+          {"id": "c", "options": {"Color": "Striped"}, "photos": ["w/9.jpg", "w/1.jpg"]}]
+    assert funnel.shared_photos(vs) == {"a", "b"}

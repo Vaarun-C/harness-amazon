@@ -36,10 +36,23 @@ def _alnum(text):
     return re.sub(r"[^a-z0-9]", "", text.lower())
 
 
+WATERMARKS = ("小红书", "抖音", "淘宝", "xiaohongshu", "rednote", "douyin", "taobao")
+
+
 def brand_on_photos(brand, texts):
-    """The supplier's brand read off the photos: such a product is dropped (R72)."""
+    """The supplier's brand, or a shop's social-app watermark, read off the photos: such a product is dropped (R72)."""
     b = _alnum(brand or "")
-    return len(b) >= 4 and any(b in _alnum(t) for t in texts)
+    return any((len(b) >= 4 and b in _alnum(t)) or any(w in t.lower() for w in WATERMARKS) for t in texts)
+
+
+def shared_photos(variants):
+    """Ids of variants whose photos are all shared with a variant of another colour: they may not show this one."""
+    key = lambda v: tuple(sorted(p.split("/")[-1] for p in v["photos"]))
+    colour = lambda v: v["options"].get("Color") if isinstance(v.get("options"), dict) else v.get("options")
+    seen = {}
+    for v in variants:
+        seen.setdefault(key(v), set()).add(colour(v))
+    return {v["id"] for v in variants if len(seen[key(v)]) > 1}
 
 
 def cheap(queries, target=5000, existing=None, per_query=None):
