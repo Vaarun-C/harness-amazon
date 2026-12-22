@@ -17,9 +17,11 @@ CURRENT = ROOT / "runs" / "current.json"
 
 
 def modal_spend():
-    # this month's metered Modal cost for the whole workspace, before credits
+    # this month's Modal cost for the whole workspace that eats credits or is billed (free storage and egress left out)
     out = subprocess.run(["modal", "billing", "summary", "--json"], capture_output=True, text=True, check=True).stdout
-    return round(float(json.loads(out[out.index("{"):])["metered_cost"]), 2)
+    bill = json.loads(out[out.index("{"):])
+    free = sum(float(bill["adjustments"].get(k, 0)) for k in ("free_storage", "network_egress_allowance", "reservation_adjustment"))
+    return round(float(bill["metered_cost"]) + free, 2)
 
 
 def options():

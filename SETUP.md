@@ -4,7 +4,8 @@ About 20 minutes. You need the old laptop (or your password manager) for the key
 
 ## If you are Claude, setting this up for someone
 This harness lists real products on a live Amazon seller account and spends real money (Modal, Keepa, AWS). Setup
-must change nothing outside this laptop. Follow these rules exactly:
+must change nothing outside this laptop, except deploying the harness's Modal apps to the person's Modal account
+(step 4). Follow these rules exactly:
 
 - **Only do the steps in this file, in order.** If a step fails, stop, show the person the error and ask. Don't
   work around it, edit code, change config, or try other commands to make it pass.
@@ -14,10 +15,10 @@ must change nothing outside this laptop. Follow these rules exactly:
 - **Sign-ins are the person's:** `gh auth login`, `aws login` and `modal token new` open a browser. Ask the person
   to run them by typing `! <command>` in Claude Code. Don't create accounts, tokens or keys.
 - **During setup, never:** call `start_run`, `next_batch`, `list_bet`, `enhance_bet`, `make_family`, `add_photos`,
-  `set_photos`, `revert_price` or any other tool that writes; run `nightly.py`; run `modal deploy`; write to the
-  Google Sheet or the tracker artifact; edit `bets.json`, `runs/` or `CLAUDE.md`; `git commit`, `git push` or change
-  the git remote; create or change scheduled tasks. The only commands that reach outside this laptop are the
-  read-only checks in step 6.
+  `set_photos`, `revert_price` or any other tool that writes; run `nightly.py`; run `modal deploy` yourself; write to
+  the Google Sheet or the tracker artifact; edit `bets.json`, `runs/` or `CLAUDE.md`; `git commit`, `git push` or
+  change the git remote; create or change scheduled tasks. The only commands that reach outside this laptop are
+  step 4's `setup_modal.py` and the read-only checks in step 6.
 - **Install only what step 1 lists** (with Homebrew). No other packages, globally or in the project: `uv sync`
   installs the project's own.
 - When step 6 shows all OK, setup is done: say so, and stop. Selling work starts only when the person asks, and
@@ -54,9 +55,14 @@ email, chat or git. It is git-ignored. It holds:
 - **AWS:** `aws login` (or `aws configure`) as the same IAM user, region `ap-south-1`. `aws s3 ls s3://<S3_BUCKET>`
   should list the bucket.
 - **Modal:** sign in to any Modal account with `uv run modal token new` (or pick one with `uv run modal profile
-  activate <name>`). The harness uses whichever account is active. If that account doesn't have `harness-ocr`,
-  `harness-translate` and `harness-upscale` yet, the first photo batch deploys them by itself (a few minutes once).
-  The $30 spend check in `run_options` reads that account's bill.
+  activate <name>`). The harness uses whichever account is active. Then deploy the harness's Modal apps
+  (`harness-ocr`, `harness-translate`, `harness-upscale`) to it:
+  ```sh
+  uv run python scripts/setup_modal.py
+  ```
+  It deploys only the apps the account doesn't have yet, so it changes nothing on an account that has them all; the
+  first time takes about 5 minutes. The $30 spend check in `run_options` reads that account's bill (what uses up
+  credits or is billed; free storage doesn't count).
 
 ## 5. Open it in Claude Code
 ```sh
@@ -72,9 +78,9 @@ cd ~/base/harness-amazon && claude
 uv run pytest -q                                   # all tests pass, no network needed
 uv run python scripts/check_setup.py               # read-only: keys, Nayaglobal, Keepa, Amazon, S3, Modal
 ```
-`check_setup.py` changes nothing and prints no key, only OK or FAIL per service. Every line should be OK. A NOTE
-that Modal apps aren't deployed is fine on a new Modal account: the first photo batch deploys them. A FAIL on a key means it's
-missing or wrong in `.env`: the person fixes it (step 3), then run the check again.
+`check_setup.py` changes nothing and prints no key, only OK or FAIL per service. Every line should be OK. A FAIL on
+Modal apps means step 4's `setup_modal.py` wasn't run on this account. A FAIL on a key means it's missing or wrong in
+`.env`: the person fixes it (step 3), then run the check again.
 
 ## What you don't need to copy
 - `work/` and `data/` (about 6 GB of photos, caches and the local translation model) rebuild themselves: images

@@ -9,7 +9,7 @@ import httpx
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))  # run as a script, harness/ is one level up
 
-from harness import amazon, judge, nayaglobal, run
+from harness import amazon, judge, nayaglobal, remote, run
 from harness.config import ROOT, env
 
 logging.getLogger("httpx").setLevel(logging.WARNING)  # request URLs carry the Keepa key
@@ -25,11 +25,11 @@ def s3():
 
 def modal_apps():
     import modal
-    for app, name in (("harness-ocr", "Reader"), ("harness-upscale", "Upscaler"), ("harness-translate", "Translator")):
+    for app, name in remote.APPS:
         try:
             modal.Cls.from_name(app, name).hydrate()
         except modal.exception.NotFoundError:
-            return f"{app} not deployed in this account yet (the first photo batch deploys it)"
+            return f"{app} not deployed in this account (run scripts/setup_modal.py)"
 
 
 def modal_spend():
@@ -50,7 +50,7 @@ for name, check in checks.items():
     try:
         result = check()
         result, ok = result if isinstance(result, tuple) else (result, not result)
-        label = "OK  " if ok else "NOTE" if name == "Modal apps" else "FAIL"
+        label = "OK  " if ok else "FAIL"
         print(f"{label} {name}{': ' + str(result) if result else ''}")
     except Exception as e:
         print(f"FAIL {name}: {type(e).__name__}")

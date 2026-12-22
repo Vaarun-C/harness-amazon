@@ -1,6 +1,15 @@
+import os
 import subprocess
 
 from harness.config import ROOT
+
+APPS = (("harness-ocr", "Reader"), ("harness-upscale", "Upscaler"), ("harness-translate", "Translator"))
+
+
+def deploy(app):
+    # older workspaces default to the 2024.10 image builder, which this Modal client refuses
+    env = {**os.environ, "MODAL_IMAGE_BUILDER_VERSION": "2025.06"}
+    subprocess.run(["modal", "deploy", str(ROOT / "modal_apps" / f"{app.removeprefix('harness-')}.py")], check=True, env=env)
 
 
 def cls(app, name):
@@ -9,8 +18,13 @@ def cls(app, name):
     try:
         return modal.Cls.from_name(app, name).hydrate()
     except modal.exception.NotFoundError:
-        subprocess.run(["modal", "deploy", str(ROOT / "modal_apps" / f"{app.removeprefix('harness-')}.py")], check=True)
+        deploy(app)
         return modal.Cls.from_name(app, name).hydrate()
+
+
+def deploy_missing():
+    for app, name in APPS:
+        cls(app, name)
 
 
 def grouped(app, name, method, items, size=8):
