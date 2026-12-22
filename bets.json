@@ -22910,5 +22910,32 @@
   "variant_id": "101000048784200007",
   "visits": 0,
   "weight_kg": 0.05
+ },
+ {
+  "asp": 329,
+  "cancels": 0,
+  "category": "Shoes & Handbags",
+  "created": "2026-12-22",
+  "history": [],
+  "kg": 0.009,
+  "kind": "new",
+  "n": 284,
+  "notes": "Keepa \"forefoot pad\": 20 sellers, about 2,850 sold a month, best rank 2,876, median price Rs 283; our ASP Rs 329, close to the field. Ball-of-foot cushions for heels sell steadily; bet.",
+  "orders": 0,
+  "photo_notes": "Beige round-toe forefoot pad, 1 pair (option text: 圆头前掌垫-米色[1双装]). Main from the white photo (pad). In-use cropped from the high-heel photo, cut to leave out the black pad (other colour) and the \"Newlook\" script (a brand name on the supplier's image). How-it-works from the shoe and finger-press photos. Pink (01) dropped: one own photo; 03 dropped: colour unknown.",
+  "photos": [
+   "/Users/varun/base/harness-amazon/work/101000012401600002/main.jpg",
+   "/Users/varun/base/harness-amazon/work/101000012401600002/inuse2.jpg",
+   "/Users/varun/base/harness-amazon/work/101000012401600002/steps.jpg",
+   "/Users/varun/base/harness-amazon/work/1010000124016/clean/4ef5bffa9368.jpg",
+   "/Users/varun/base/harness-amazon/work/1010000124016/clean/c5060c124858.jpg",
+   "/Users/varun/base/harness-amazon/work/1010000124016/clean/c700039b50cf.jpg"
+  ],
+  "product_id": "1010000124016",
+  "state": "queued",
+  "title": "High-Heeled Shoes Forefoot Pads, Shoe Size Reducer, Anti-Slip Heel Support, Half-Size Insoles for Women, Ultra-Soft, Pain-Relief, Comfortabl",
+  "variant_id": "101000012401600002",
+  "visits": 0,
+  "weight_kg": 0.009
  }
 ]
