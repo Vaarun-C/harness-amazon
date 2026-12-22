@@ -1,6 +1,14 @@
+import json
 import re
+from datetime import date
+from functools import cache
 
-USD_TO_RMB = 7.2
+import httpx
+
+from .config import ROOT
+
+FX_URL = "https://api.frankfurter.dev/v1/latest?base=USD&symbols=CNY"  # central-bank reference rates, no key
+FX_SAVED = ROOT / "runs/fx.json"
 MAX_ASP = 3000
 MAX_KG = 2
 SIZE = re.compile(r"(\d+(?:\.\d+)?)\s*[*x×]\s*(\d+(?:\.\d+)?)\s*[*x×]\s*(\d+(?:\.\d+)?)\s*(mm|cm)?", re.I)
@@ -21,8 +29,24 @@ def option_dims(options):
     return None
 
 
+@cache
+def _usd_to_rmb(day):
+    try:
+        reply = httpx.get(FX_URL, timeout=15, follow_redirects=True)
+        reply.raise_for_status()
+        saved = {"rate": reply.json()["rates"]["CNY"], "date": reply.json()["date"]}
+        FX_SAVED.write_text(json.dumps(saved))
+    except (httpx.HTTPError, KeyError, ValueError):
+        saved = json.loads(FX_SAVED.read_text())  # the last rate fetched, committed with bets.json
+    return saved["rate"]
+
+
+def usd_to_rmb():
+    return _usd_to_rmb(date.today())
+
+
 def asp(usd, kg):
-    sv = (21.87 * usd * USD_TO_RMB + 1698 * kg + 97) * 1.2441
+    sv = (21.87 * usd * usd_to_rmb() + 1698 * kg + 97) * 1.2441
     margin = 100 if sv < 500 else 70
     return round((sv + margin) * 1.25)
 

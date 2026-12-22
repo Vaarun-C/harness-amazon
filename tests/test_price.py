@@ -45,3 +45,17 @@ def test_option_sizes_count_for_weight():
     assert price.viable(v) == (True, "") and v["kg"] == 0.2
     v = {"price": {"amount": 1}, "weight_kg": 0.05, "dimensions": None, "options": {"Spec": "regular 0.10*20mm"}}
     assert price.viable(v) == (True, "") and v["kg"] == 0.05
+
+
+def test_rate_falls_back_to_the_last_one_fetched(tmp_path, monkeypatch):
+    import httpx
+    monkeypatch.undo()
+    monkeypatch.setattr(price, "FX_SAVED", tmp_path / "fx.json")
+    monkeypatch.setattr(httpx, "get", lambda *a, **k: httpx.Response(200, json={"rates": {"CNY": 6.7}, "date": "2026-12-21"}, request=httpx.Request("GET", "x")))
+    price._usd_to_rmb.cache_clear()
+    assert price.usd_to_rmb() == 6.7
+    def down(*a, **k):
+        raise httpx.ConnectError("down")
+    monkeypatch.setattr(httpx, "get", down)
+    price._usd_to_rmb.cache_clear()
+    assert price.usd_to_rmb() == 6.7
