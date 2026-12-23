@@ -24,6 +24,10 @@ After each such push, refresh the tracker dashboard (see "The tracker" below) so
 orders, cancels and the notes saying why we bet. Don't guess numbers; they come from SP-API nightly.
 
 ## A selection run (always end with 500 or more viable bets, never fewer)
+0. Siblings first: `sibling_batch(product_ids, size)` fetches the untried variants (other colours, sizes, sets) of
+   products already live. Their kind already passed demand and the rules, and the live listing gives the text to copy
+   (attributes from `required_attributes`, which can ask more than older listings carry). It gave 198 of 200 bets in
+   December 2026; go to new terms (step 1) when siblings run dry.
 1. `selection_plan` first: take kinds from its `focus` (their terms and why) before anything else, never a kind on its
    `avoid` list, and keep `later` for its dates. Pick a category and its search terms; write why in `runs/<date>-plan.md`. One term per kind of product
    ("car cleaning brush", not "car accessories"), kinds that sell big on Amazon.in.
@@ -119,6 +123,11 @@ Its page source is `tracker-page/index.html` (stored in the artifact as `files/i
 "Amazon bets tracker data" (id 1XS7y0285o8jWimUzfMWV_Vm23jPoIyqHND8KQ62xHGM, tab `bets`) live. To refresh it:
 `uv run python nightly.py` writes `tracker/sheet.json` (header row + one row per bet); with the Google Sheets
 connector clear `bets!A2:AA5000`, then `update_values` `bets!A1` with those rows.
+The connector takes values inline only and one call holds about 25 rows (each row's notes are long), so overwrite in
+25-row pieces from `bets!A1`, then clear only the rows below the last one written. A subagent once cleared the tab and then refused to retype
+the rows, leaving the tracker empty. To check a refresh, put
+`=BYROW(bets!A1:AA600, LAMBDA(r, LEN(TEXTJOIN("|",FALSE,r))))` in `usage!Z1` and compare each row's length with
+`tracker/sheet.json`, then clear the cell (`bets` has only 27 columns).
 
 Price reverts: the tracker's "Prices Claude changed" table lets Varun ask to put a bet back on Nayaglobal's weight. At
 the start of a working session, `db_list` the tracker (slug above) collection `data/price_reverts`; for each document
