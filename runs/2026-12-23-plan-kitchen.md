@@ -20,3 +20,7 @@ mesh and check_main still returned []; white crops fail ragged_edge).
 Succulents gave 75 bets from one product because each shape had its own photo. Looking for more of that:
 artificial flowers, artificial plant, hair scrunchie, keychain, embroidered patch, socks (search_check: 30-50+ results,
 right kind). Dropped: fridge magnet (1 result), makeup pouch (10, mixed), bookmark (index stickers), tote bag (gift bags).
+
+## Batch 2 result
+15 bets: 11 silicone star ties (as KEYCHAIN; CABLE_TIE wants a GTIN), 4 gypsophila stems (purple and red fail
+ragged_edge). Both priced well over what shoppers pay (single pieces at Rs 426 and Rs 867): flagged for Varun.
