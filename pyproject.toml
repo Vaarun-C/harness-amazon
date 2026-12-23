@@ -5,7 +5,6 @@ requires-python = ">=3.12,<3.13"
 dependencies = [
     "httpx",
     "mcp",
-    "boto3[crt]",
     "opencv-python-headless",
     "rembg",
     "onnxruntime",
@@ -31,7 +30,7 @@ build-backend = "hatchling.build"
 only-include = ["server.py", "harness"]
 
 [dependency-groups]
-dev = ["pytest"]
+dev = ["pytest", "boto3[crt]"]  # boto3 only for scripts/setup_upload.py and its tests
 
 [tool.pytest.ini_options]
 pythonpath = ["."]

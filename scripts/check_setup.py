@@ -14,13 +14,14 @@ from harness.config import ROOT, env
 
 logging.getLogger("httpx").setLevel(logging.WARNING)  # request URLs carry the Keepa key
 KEYS = ["NAYAGLOBAL_API_KEY", "KEEPA_API_KEY", "ESHWAR_CLIENT_ID", "ESHWAR_CLIENT_SECRET", "ESHWAR_REFRESH_TOKEN",
-        "ESHWAR_SELLER_ID", "S3_BUCKET"]
+        "ESHWAR_SELLER_ID", "UPLOAD_URL", "UPLOAD_KEY"]
 bet = next(b for b in json.loads((ROOT / "bets.json").read_text()) if b.get("asin"))
 
 
-def s3():
-    import boto3
-    boto3.client("s3", region_name="ap-south-1").head_bucket(Bucket=env("S3_BUCKET"))
+def image_upload():
+    # an empty photo is refused after the key is checked, so nothing is saved
+    status = httpx.post(env("UPLOAD_URL"), headers={"x-upload-key": env("UPLOAD_KEY")}, timeout=30).status_code
+    return None if status == 400 else f"answered {status}" + (" (wrong UPLOAD_KEY)" if status == 403 else "")
 
 
 def modal_apps():
@@ -43,7 +44,7 @@ checks = {
     "Nayaglobal": lambda: nayaglobal.product(bet["product_id"]) and None,
     "Keepa": lambda: None if "tokensLeft" in httpx.get("https://api.keepa.com/token", params={"key": env("KEEPA_API_KEY")}, timeout=30).json() else "no token reply",
     "Amazon SP-API (eshwar)": lambda: None if amazon.listing(judge.sku(bet)).get("summaries") else "listing not readable",
-    "S3 image bucket": s3,
+    "Image upload": image_upload,
     "Modal apps": modal_apps,
     "Modal spend this month": modal_spend,
 }

@@ -447,7 +447,6 @@ name = "harness-amazon"
 version = "0.1.0"
 source = { editable = "." }
 dependencies = [
-    { name = "boto3", extra = ["crt"] },
     { name = "ctranslate2" },
     { name = "filelock" },
     { name = "httpx" },
@@ -466,12 +465,12 @@ dependencies = [
 
 [package.dev-dependencies]
 dev = [
+    { name = "boto3", extra = ["crt"] },
     { name = "pytest" },
 ]
 
 [package.metadata]
 requires-dist = [
-    { name = "boto3", extras = ["crt"] },
     { name = "ctranslate2", specifier = ">=4.9.4" },
     { name = "filelock" },
     { name = "httpx" },
@@ -489,7 +488,10 @@ requires-dist = [
 ]
 
 [package.metadata.requires-dev]
-dev = [{ name = "pytest" }]
+dev = [
+    { name = "boto3", extras = ["crt"] },
+    { name = "pytest" },
+]
 
 [[package]]
 name = "hf-xet"

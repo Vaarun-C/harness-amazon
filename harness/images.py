@@ -20,7 +20,6 @@ from .config import ROOT, env
 
 WORK = ROOT / "work"
 AI_LOG = ROOT / "logs" / "ai_image.jsonl"
-BUCKET_REGION = "ap-south-1"
 _session = None
 
 
@@ -250,13 +249,7 @@ def ai_edit(prompt, refs, out, model="google/gemini-3.1-flash-image"):
     return {"out": out, "cost": (reply.get("usage") or {}).get("cost"), "spent": round(_spent(), 2)}
 
 
-def upload(paths, days=7):
-    import boto3
-    s3 = boto3.client("s3", region_name=BUCKET_REGION)
-    bucket = env("S3_BUCKET")
-    urls = []
-    for p in paths:
-        key = f"harness/{hashlib.md5(Path(p).read_bytes()).hexdigest()}.jpg"  # same name for two photos would swap them
-        s3.upload_file(p, bucket, key, ExtraArgs={"ContentType": "image/jpeg"})
-        urls.append(s3.generate_presigned_url("get_object", Params={"Bucket": bucket, "Key": key}, ExpiresIn=days * 86400))
-    return urls
+def upload(paths):
+    with httpx.Client(transport=httpx.HTTPTransport(retries=3), timeout=60, headers={"x-upload-key": env("UPLOAD_KEY")}) as client:
+        return [client.post(env("UPLOAD_URL"), content=Path(p).read_bytes(), headers={"content-type": "image/jpeg"})
+                .raise_for_status().text for p in paths]

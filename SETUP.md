@@ -3,7 +3,7 @@
 About 20 minutes. You need the old laptop (or your password manager) for the keys in step 3.
 
 ## If you are Claude, setting this up for someone
-This harness lists real products on a live Amazon seller account and spends real money (Modal, Keepa, AWS). Setup
+This harness lists real products on a live Amazon seller account and spends real money (Modal, Keepa). Setup
 must change nothing outside this laptop, except deploying the harness's Modal apps to the person's Modal account
 (step 4). Follow these rules exactly:
 
@@ -12,7 +12,7 @@ must change nothing outside this laptop, except deploying the harness's Modal ap
 - **Keys:** never ask the person to paste a key into the chat, never print, echo, `cat` or log `.env` or any key,
   never commit it, never write a key into any file. Step 3 is done by the person, not by you. To see whether a key is
   there, run the check in step 6: it prints names only.
-- **Sign-ins are the person's:** `gh auth login`, `aws login` and `modal token new` open a browser. Ask the person
+- **Sign-ins are the person's:** `gh auth login` and `modal token new` open a browser. Ask the person
   to run them by typing `! <command>` in Claude Code. Don't create accounts, tokens or keys.
 - **During setup, never:** call `start_run`, `next_batch`, `list_bet`, `enhance_bet`, `make_family`, `add_photos`,
   `set_photos`, `revert_price` or any other tool that writes; run `nightly.py`; run `modal deploy` yourself; write to
@@ -29,11 +29,10 @@ must change nothing outside this laptop, except deploying the harness's Modal ap
 - **uv** (`brew install uv`). It installs Python 3.12 for the project by itself.
 - **Claude Code**, signed in to the same claude.ai account as the old laptop. The bets memories, the tracker
   artifact and the Google Sheets connector all come with the account.
-- **AWS CLI** (`brew install awscli`), for uploading listing images to S3.
 
 On **Windows**, in PowerShell, instead:
 ```powershell
-winget install Git.Git GitHub.cli astral-sh.uv Amazon.AWSCLI
+winget install Git.Git GitHub.cli astral-sh.uv
 setx PYTHONUTF8 1   # Python reads and writes the harness's files (Chinese text) as UTF-8
 ```
 Then close and reopen the terminal, `gh auth login`, and install Claude Code (it uses the Git Bash that Git brings).
@@ -56,12 +55,10 @@ email, chat or git. It is git-ignored. It holds:
 | `NAYAGLOBAL_API_KEY` | Nayaglobal supplier API |
 | `KEEPA_API_KEY` | Keepa (Amazon.in demand) |
 | `ESHWAR_CLIENT_ID`, `ESHWAR_CLIENT_SECRET`, `ESHWAR_REFRESH_TOKEN`, `ESHWAR_SELLER_ID` | Amazon SP-API for the eshwar seller account |
-| `S3_BUCKET` | Bucket (ap-south-1) that holds listing images for Amazon |
+| `UPLOAD_URL`, `UPLOAD_KEY` | Endpoint that stores listing images for Amazon, and its secret key (a Lambda, `upload_lambda/`; `scripts/setup_upload.py` made it, once for all laptops: don't run it in setup) |
 | `OPENROUTER_API_KEY` | Optional: only for `ai_edit`, not set up yet |
 
-## 4. Sign in to AWS and Modal
-- **AWS:** `aws login` (or `aws configure`) as the same IAM user, region `ap-south-1`. `aws s3 ls s3://<S3_BUCKET>`
-  should list the bucket.
+## 4. Sign in to Modal
 - **Modal:** sign in to any Modal account with `uv run modal token new` (or pick one with `uv run modal profile
   activate <name>`). The harness uses whichever account is active. Then deploy the harness's Modal apps
   (`harness-ocr`, `harness-translate`, `harness-upscale`) to it:
@@ -84,7 +81,7 @@ cd ~/base/harness-amazon && claude
 ## 6. Check it works
 ```sh
 uv run pytest -q                                   # all tests pass, no network needed
-uv run python scripts/check_setup.py               # read-only: keys, Nayaglobal, Keepa, Amazon, S3, Modal
+uv run python scripts/check_setup.py               # read-only: keys, Nayaglobal, Keepa, Amazon, image upload, Modal
 ```
 `check_setup.py` changes nothing and prints no key, only OK or FAIL per service. Every line should be OK. A FAIL on
 Modal apps means step 4's `setup_modal.py` wasn't run on this account. A FAIL on UTF-8 mode (Windows only) means `setx PYTHONUTF8 1` wasn't run or the terminal wasn't reopened. A FAIL on a key means it's missing or wrong in
