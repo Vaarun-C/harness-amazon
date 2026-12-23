@@ -29,3 +29,6 @@ ragged_edge). Both priced well over what shoppers pay (single pieces at Rs 426 a
 Leash sets gave 81 bets (sizes x colours). Trying the same shape: dog collar, dog harness, cat collar, pet bowl,
 passport cover, toiletry bag (search_check: right kind, 49-50+ results). Dropped: spectacle case (0), card holder
 (game card sleeves), luggage tag (key rings), water bottle (stickers and brushes), placemat (paper coasters).
+Result: 9 + 2 luggage tags, 12 passport cover + tag sets, 5 raised pet bowls live (28). Dropped: dog harnesses
+(KAFULI logo), leashes (one real photo), pet bells (pet bell 200/month), toiletry bags (one photo of the sold
+colour, the rest a cactus print), mesh swim bags (marketing text on most photos; one variant).
