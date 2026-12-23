@@ -1,39 +1,37 @@
-import json
+import copy
 from collections import Counter
 from contextlib import contextmanager
 from datetime import date, timedelta
 
 from filelock import FileLock
 
+from . import store
 from .config import ROOT
 
-PATH = ROOT / "bets.json"
 
-
-def load(path=None):
-    try:
-        return json.loads(open(path or PATH).read())
-    except FileNotFoundError:
-        return []
-
-
-def save(items, path=None):
-    open(path or PATH, "w").write(json.dumps(items, indent=1, sort_keys=True, ensure_ascii=False) + "\n")
+def load():
+    return sorted(store.read("bets").values(), key=lambda b: b["n"])
 
 
 @contextmanager
 def locked():
-    # parallel batch workers share bets.json, runs/tried.json and runs/latest-cheap.json
+    # parallel batch workers on this laptop share the bets and runs/latest-cheap.json
     with FileLock(ROOT / ".lock"):
         yield
 
 
 @contextmanager
-def edit(path=None):
+def edit():
     with locked():
-        items = load(path)
+        items = load()
+        before = {b["variant_id"]: b for b in copy.deepcopy(items)}
         yield items
-        save(items, path)
+        changes = {b["variant_id"]: _changed(before.get(b["variant_id"], {}), b) for b in items}
+        store.merge("bets", {v: fields for v, fields in changes.items() if fields})
+
+
+def _changed(old, new):
+    return {k: v for k, v in new.items() if k not in old or old[k] != v}
 
 
 def add(items, bet):

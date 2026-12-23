@@ -1,8 +1,9 @@
 import json
+import uuid
 from collections import defaultdict
 from datetime import UTC, datetime
 
-from harness import remote
+from harness import remote, store
 from harness.config import ROOT
 
 # what the harness can already source from and list to; a run picks one of each (start_run)
@@ -15,7 +16,6 @@ DESTINATIONS = {
 }
 MODAL_LIMIT_USD = 30
 CURRENT = ROOT / "runs" / "current.json"
-MODAL_WORK = ROOT / "runs" / "modal_work.jsonl"
 
 
 def modal_spend():
@@ -24,13 +24,12 @@ def modal_spend():
 
 def log_modal_work(photos_by_variant):
     day = datetime.now(UTC).date().isoformat()  # Modal bills by UTC day
-    with MODAL_WORK.open("a") as f:
-        f.writelines(json.dumps({"day": day, "variant": v, "photos": n}) + "\n" for v, n in photos_by_variant.items() if n)
+    store.merge("modal_work", {uuid.uuid4().hex: {"day": day, "photos": {v: n for v, n in photos_by_variant.items() if n}}})
 
 
 def modal_by_variant():
     # each day's harness app cost, split by the photos each variant sent to Modal that day
-    work = [json.loads(l) for l in MODAL_WORK.read_text().splitlines()] if MODAL_WORK.exists() else []
+    work = [{"day": w["day"], "variant": v, "photos": n} for w in store.read("modal_work").values() for v, n in w["photos"].items()]
     if not work:
         return {}
     bill = defaultdict(float)

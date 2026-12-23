@@ -37,7 +37,7 @@ def _usd_to_rmb(day):
         saved = {"rate": reply.json()["rates"]["CNY"], "date": reply.json()["date"]}
         FX_SAVED.write_text(json.dumps(saved))
     except (httpx.HTTPError, KeyError, ValueError):
-        saved = json.loads(FX_SAVED.read_text())  # the last rate fetched, committed with bets.json
+        saved = json.loads(FX_SAVED.read_text())  # the last rate fetched
     return saved["rate"]
 
 

@@ -96,15 +96,14 @@ def test_rate_limit_waits_and_retries(monkeypatch):
     assert nayaglobal.call("/products/detail", {"product_id": "P"}) == {"ok": 1} and waits
 
 
-def test_next_batch_skips_tried_and_remembers(fake, tmp_path):
-    tried = tmp_path / "tried.json"
-    first = funnel.next_batch(["x"], size=2, existing=[], tried_path=tried)
+def test_next_batch_skips_tried_and_remembers(fake, cloud):
+    first = funnel.next_batch(["x"], size=2, existing=[])
     assert [v["id"] for v in first] == ["V6", "V4"]
-    state = json.loads(tried.read_text())
+    state = cloud.data("tried")
     assert state["variants"]["V1"] == "asp>=3000" and state["variants"]["V6"] == "sent"
-    second = funnel.next_batch(["x"], size=2, existing=[], tried_path=tried)
+    second = funnel.next_batch(["x"], size=2, existing=[])
     assert [v["id"] for v in second] == ["V5"]
-    assert funnel.next_batch(["x"], size=2, existing=[], tried_path=tried) == []
+    assert funnel.next_batch(["x"], size=2, existing=[]) == []
 
 
 def test_reject_few_photos():
@@ -113,8 +112,8 @@ def test_reject_few_photos():
     assert funnel.reject({**v, "images": ["a", "b"]}) is None
 
 
-def test_next_batch_shares_size_across_terms(fake, tmp_path):
-    kept = funnel.next_batch(["x", "y"], size=2, existing=[], tried_path=tmp_path / "tried.json")
+def test_next_batch_shares_size_across_terms(fake, cloud):
+    kept = funnel.next_batch(["x", "y"], size=2, existing=[])
     assert [(v["id"], v["term"]) for v in kept] == [("V6", "x"), ("V4", "y")]
 
 
@@ -125,12 +124,11 @@ def test_supplier_brand_read_off_photos():
     assert not brand_on_photos("Q", ["Q"])  # too short to tell
 
 
-def test_next_batch_drops_siblings_without_options(fake, tmp_path, monkeypatch):
+def test_next_batch_drops_siblings_without_options(fake, cloud, monkeypatch):
     monkeypatch.setitem(PRODUCTS, "P6", {"id": "P6", "title": "Cat bed", "brand": None, "category": {"top": "Pet"}, "images": ["a", "b"],
                                          "variants": [variant("V7"), variant("V8")]})
-    tried = tmp_path / "tried.json"
-    kept = funnel.next_batch(["x"], size=10, existing=[], tried_path=tried)
-    assert "V7" not in [v["id"] for v in kept] and json.loads(tried.read_text())["variants"]["V7"] == "no options"
+    kept = funnel.next_batch(["x"], size=10, existing=[])
+    assert "V7" not in [v["id"] for v in kept] and cloud.data("tried")["variants"]["V7"] == "no options"
 
 
 def test_social_app_watermark_counts_as_brand():
@@ -157,9 +155,8 @@ def test_brand_misread_by_ocr_still_counts():
     assert not funnel.brand_on_photos("Mori", ["More warmth"])
 
 
-def test_siblings_takes_untried_variants_of_bet_products(fake, tmp_path, monkeypatch):
+def test_siblings_takes_untried_variants_of_bet_products(fake, cloud, monkeypatch):
     monkeypatch.setattr(funnel.bets, "load", lambda: [{"variant_id": "V4"}])
-    tried = tmp_path / "tried.json"
-    kept = funnel.siblings(["P4"], tried_path=tried)
+    kept = funnel.siblings(["P4"])
     assert [(v["id"], v["term"]) for v in kept] == [("V5", "siblings of P4")]
-    assert funnel.siblings(["P4"], tried_path=tried) == []
+    assert funnel.siblings(["P4"]) == []

@@ -16,9 +16,7 @@ DRAFT = {"title": "BlueSailor Box", "bullets": ["a"] * 5, "description": "d" * 1
 
 
 @pytest.fixture
-def store(tmp_path, monkeypatch):
-    path = tmp_path / "bets.json"
-    monkeypatch.setattr(bets, "PATH", path)
+def store(tmp_path, monkeypatch, cloud):
     monkeypatch.setattr(server, "SNAPSHOTS", tmp_path / "snapshots")
     sent = []
     monkeypatch.setattr(nayaglobal, "current", lambda p, v: {"id": v, "price": {"amount": 1.0}})
@@ -26,11 +24,11 @@ def store(tmp_path, monkeypatch):
     monkeypatch.setattr(images, "upload", lambda paths: ["https://x/" + p for p in paths])
     monkeypatch.setattr(server, "_variant", lambda vid: {"V1": {"id": "V1", "product_id": "P1", "title": "Box", "asp": 499, "kg": 0.2, "category": {}}}.get(vid))
     monkeypatch.setattr(amazon, "put_listing", lambda sku, pt, a, preview=False: sent.append(preview) or {"status": "ACCEPTED", "issues": []})
-    return path, sent
+    return cloud, sent
 
 
-def saved(path):
-    return json.loads(path.read_text())
+def saved(cloud):
+    return bets.load()
 
 
 def test_tools_registered():
@@ -92,7 +90,7 @@ def test_enhance_saves_snapshot(store, monkeypatch):
     monkeypatch.setattr(amazon, "patch_listing", lambda sku, pt, patches, preview=False: order.append(("patch", preview)) or {"status": "ACCEPTED", "issues": []})
     server.enhance_bet("ABC-1", "HOME", [{"op": "replace", "path": "/attributes/item_name", "value": []}], "visits, no orders")
     assert order == ["snapshot", ("patch", True), ("patch", False)]
-    assert list((path.parent / "snapshots").iterdir())
+    assert list(server.SNAPSHOTS.iterdir())
     bet = saved(path)[0]
     assert bet["kind"] == "enhance" and bet["sku"] == "ABC-1" and bet["state"] == "live"
 
@@ -100,8 +98,8 @@ def test_enhance_saves_snapshot(store, monkeypatch):
 def test_summary_orders_per_day(store):
     path, _ = store
     from datetime import date
-    path.write_text(json.dumps([{"n": 1, "variant_id": "V1", "kind": "new", "state": "winning",
-                                 "order_dates": [date.today().isoformat()] * 3}]))
+    path.fill_bets([{"n": 1, "variant_id": "V1", "kind": "new", "state": "winning",
+                                 "order_dates": [date.today().isoformat()] * 3}])
     s = server.bets_summary()
     assert s["orders_per_day_30d"] == 0.1 and s["by_state"] == {"winning": 1}
 
@@ -110,7 +108,7 @@ def test_enhance_candidates_skip_sold_and_bet(store, monkeypatch):
     path, _ = store
     from harness import run
     run.start("eshwar_listings", "amazon_in_eshwar")
-    path.write_text(json.dumps([{"n": 1, "variant_id": "S3", "sku": "S3", "kind": "enhance", "state": "live"}]))
+    path.fill_bets([{"n": 1, "variant_id": "S3", "sku": "S3", "kind": "enhance", "state": "live"}])
     monkeypatch.setattr(amazon, "traffic", lambda s, e: {"B1": 10, "B2": 50, "B3": 7, "B4": 0})
     monkeypatch.setattr(amazon, "orders_since", lambda a: [{"sku": "S2", "status": "Shipped"}])
     monkeypatch.setattr(amazon, "skus_for", lambda asins: {"B1": "S1", "B2": "S2", "B3": "S3"})

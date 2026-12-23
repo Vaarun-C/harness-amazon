@@ -33,10 +33,10 @@ def test_update_sets_fields():
     assert items[0]["state"] == "live" and items[0]["asin"] == "B0X"
 
 
-def test_save_load_roundtrip(tmp_path):
-    path = tmp_path / "bets.json"
-    items = []
-    bets.add(items, {"variant_id": "1", "title": "x"})
-    bets.save(items, path)
-    assert bets.load(path) == items
-    assert bets.load(tmp_path / "missing.json") == []
+def test_edit_saves_and_loads_in_number_order():
+    with bets.edit() as items:
+        bets.add(items, {"variant_id": "9", "title": "x"})
+        bets.add(items, {"variant_id": "1"})
+    assert [(b["variant_id"], b["n"]) for b in bets.load()] == [("9", 1), ("1", 2)] and bets.load()[0]["title"] == "x"
+
+

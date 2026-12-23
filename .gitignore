@@ -12,3 +12,6 @@ data/
 .lock
 runs/current.json
 .DS_Store
+bets.json
+runs/tried.json
+runs/modal_work.jsonl

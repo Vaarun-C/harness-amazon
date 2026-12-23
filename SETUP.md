@@ -14,8 +14,8 @@ must change nothing outside this laptop. Follow these rules exactly:
 - **Sign-ins are the person's:** `gh auth login` opens a browser. Ask the person
   to run them by typing `! <command>` in Claude Code. Don't create accounts, tokens or keys.
 - **During setup, never:** call `start_run`, `next_batch`, `list_bet`, `enhance_bet`, `make_family`, `add_photos`,
-  `set_photos`, `revert_price` or any other tool that writes; run `nightly.py`; run `scripts/setup_modal.py`, `scripts/setup_upload.py` or `modal deploy`; write to
-  the Google Sheet or the tracker artifact; edit `bets.json`, `runs/` or `CLAUDE.md`; `git commit`, `git push` or
+  `set_photos`, `revert_price` or any other tool that writes; run `nightly.py`; run `scripts/setup_modal.py`, `scripts/setup_upload.py`, `scripts/setup_bets.py` or `modal deploy`; write to
+  the Google Sheet or the tracker artifact; edit `runs/` or `CLAUDE.md`; `git commit`, `git push` or
   change the git remote; create or change scheduled tasks. The only commands that reach
   outside this laptop are the read-only checks in step 5.
 - **Install only what step 1 lists** (with Homebrew on a Mac, winget on Windows). No other packages, globally or in the project: `uv sync`
@@ -55,6 +55,7 @@ email, chat or git. It is git-ignored. It holds:
 | `KEEPA_API_KEY` | Keepa (Amazon.in demand) |
 | `ESHWAR_CLIENT_ID`, `ESHWAR_CLIENT_SECRET`, `ESHWAR_REFRESH_TOKEN`, `ESHWAR_SELLER_ID` | Amazon SP-API for the eshwar seller account |
 | `UPLOAD_URL`, `UPLOAD_KEY` | Endpoint that stores listing images for Amazon, and its secret key (a Lambda, `upload_lambda/`; `scripts/setup_upload.py` made it, once for all laptops: don't run it in setup) |
+| `BETS_URL`, `BETS_KEY` | Endpoint that reads and saves the bets, and its secret key: whoever has it can change any bet (`bets_lambda/`; `scripts/setup_bets.py` made it, once for all laptops: don't run it in setup) |
 | `MODAL_URL`, `MODAL_KEY` | Endpoint that runs the harness's photo work on Modal, and its secret key (a Lambda that holds the Modal token, `modal_lambda/`; `scripts/setup_modal.py` made it, once for all laptops: don't run it in setup) |
 | `OPENROUTER_API_KEY` | Optional: only for `ai_edit`, not set up yet |
 
@@ -83,5 +84,5 @@ Modal apps means the Modal account in use lacks them: tell Varun. A FAIL on UTF-
 - The nightly run is a cloud scheduled task, so it runs whichever laptop is open.
 
 ## Working from two laptops
-`bets.json` and `runs/tried.json` are the shared state. Always `git pull --rebase` before a batch and push right
-after it (see `CLAUDE.md`). Don't run batches on both laptops at the same time.
+Bets are shared live (S3, behind a Lambda), so both laptops and the nightly run can work at once. Give each batch its own
+search terms: two batches on the same term at the same moment can be handed the same products.

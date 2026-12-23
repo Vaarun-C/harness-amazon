@@ -4,7 +4,7 @@ from collections import Counter
 from datetime import date
 from math import ceil
 
-from . import bets, nayaglobal, price, rules
+from . import bets, nayaglobal, price, rules, store
 from .config import ROOT
 
 RUNS = ROOT / "runs"
@@ -107,12 +107,12 @@ def cheap(queries, target=5000, existing=None, per_query=None):
     return result
 
 
-TRIED = RUNS / "tried.json"
+def _tried():
+    return {"products": {}, "variants": {}, "pages": {}} | store.read("tried")
 
 
-def next_batch(queries, size=50, existing=None, tried_path=None):
-    path = tried_path or TRIED
-    state = json.loads(path.read_text()) if path.exists() else {"products": [], "variants": {}, "pages": {}}
+def next_batch(queries, size=50, existing=None):
+    state = _tried()
     done, tried = set(state["products"]), state["variants"]
     taken = {b["variant_id"] for b in (bets.load() if existing is None else existing)}
     kept = []
@@ -135,7 +135,7 @@ def next_batch(queries, size=50, existing=None, tried_path=None):
                     done.add(row["id"])
             if all(r["id"] in done for r in products):
                 state["pages"][query] = page + 1 if more else 0
-    _save(path, state, done, tried)
+    store.merge("tried", {"products": dict.fromkeys(done, 1), "variants": tried, "pages": {q: state["pages"][q] for q in queries if q in state["pages"]}})
     return kept
 
 
@@ -158,22 +158,11 @@ def _take(found, tried, taken, term, room):
     return kept
 
 
-def siblings(product_ids, size=50, tried_path=None):
+def siblings(product_ids, size=50):
     # untried variants of products we already bet on: their photos are mostly built already
-    path = tried_path or TRIED
-    state = json.loads(path.read_text()) if path.exists() else {"products": [], "variants": {}, "pages": {}}
+    state = _tried()
     tried, taken, kept = state["variants"], {b["variant_id"] for b in bets.load()}, []
     for pid in product_ids:
         kept += _take(nayaglobal.variants(pid), tried, taken, f"siblings of {pid}", size - len(kept))
-    _save(path, state, set(state["products"]), tried)
+    store.merge("tried", {"variants": tried})
     return kept
-
-
-def _save(path, state, done, tried):
-    path.parent.mkdir(exist_ok=True)
-    with bets.locked():  # merge with what parallel batches wrote meanwhile
-        now = json.loads(path.read_text()) if path.exists() else {"products": [], "variants": {}, "pages": {}}
-        state["products"] = sorted(done | set(now["products"]))
-        state["variants"] = now["variants"] | tried
-        state["pages"] = now["pages"] | state["pages"]
-        path.write_text(json.dumps(state, indent=0))

@@ -14,10 +14,12 @@ listing work. Code style: KISS, DRY, no docstrings, short comments only where no
 3. Ask where the listings should end up, listing the `destinations` it returns. Then `start_run(source, destination)`.
    Sourcing tools refuse any other source, and listing tools any other destination, until a new `start_run`.
 
-## Keeping bets.json in step
-`git pull --rebase` before any work that changes bets, and commit and push `bets.json` after each batch of
-`list_bet`, `enhance_bet`, `save_*` or `next_batch` calls (with `runs/tried.json`). The nightly task commits it too.
-After each such push, refresh the tracker dashboard (see "The tracker" below) so it shows the batch.
+## Where the bets live
+Bets, tried variants and Modal work are in S3 behind a Lambda (`harness/store.py`, `bets_lambda/`), shared live by every
+laptop and the nightly run: the tools read and save there, nothing to commit or pull. A save sends only the fields it
+changed, so sessions can run side by side. From a script use `bets.load()` and `bets.edit()`. If a tool says the bets
+store failed, stop listing and tell Varun: a listing that can't be saved would be live but unknown to us. After each
+batch, refresh the tracker dashboard (see "The tracker" below) so it shows the batch.
 
 ## Answering "how's my bet doing?"
 `bets_find` (number, variant id, SKU, ASIN or title words) or `bets_summary`. Report state, days live, visits,
@@ -36,14 +38,14 @@ orders, cancels and the notes saying why we bet. Don't guess numbers; they come 
 2. `next_batch(terms, 50)`: the script first skips terms on the avoid list or whose buyers mostly want delivery within
    2 days (`sqp` in `terms`: Amazon's search figures, what shoppers paid and our own clicks and carts), then checks the
    rest with Keepa and skips terms selling under `min_monthly` (1,000) a month (`terms` and `skipped` say why), shares the 50 across the rest, skips every variant in
-   `runs/tried.json`, fetches the next ones, prices them (a size in the options like "55*15*28" counts for weight),
+   the tried list, fetches the next ones, prices them (a size in the options like "55*15*28" counts for weight),
    drops price (ASP >= 3000), weight, banned kinds, protected brands, fewer than 3 photos and existing bets, records every variant it saw
-   in `runs/tried.json`, and returns only the survivors. Their photos come back cleaned (OCR on Modal): Chinese off the
+   in the tried list, and returns only the survivors. Their photos come back cleaned (OCR on Modal): Chinese off the
    product translated and written back in English (`translated`: look at each, drop garbled or misspelt ones), photos
    with Chinese on the product dropped (`dropped` says why), photos
    showing only another variant's colour recoloured locally to this variant's colour (`recoloured`; plain parts only,
    or dropped), everything upscaled to 1600 px. `text` is all text read off the photos, Chinese with its English. `short` means fewer than 4
-   photos are left. Commit `runs/tried.json` with bets.json.
+   photos are left. 
 3. Text check each survivor against the rules: drop what breaks one (batteries, wireless, mains without BIS, worn
    jewellery, famous designs, children's toys; pet toys are fine). Read `text` for brand names (the supplier's, a
    protected brand, `check_logo`): one there drops the product. If `dropped` shows Chinese on the main photo's product,
@@ -133,7 +135,7 @@ without `done`, call `revert_price([bet])`, then `db_write` merge `{"done": "<da
 
 ## Claude usage (keep it low)
 At the end of a working session call `listing_costs` (saves each bet's Claude tokens, per-field tokens and Modal USD;
-commit `bets.json` and `runs/modal_work.jsonl`, then refresh the tracker), and `claude_usage` and write its rows to `tracker/usage.json` and
+then refresh the tracker), and `claude_usage` and write its rows to `tracker/usage.json` and
 upload it ("The tracker" above); the tracker shows spend per day and per live bet from it. Ways to spend less:
 - Do bulk work in scripts, not one tool call per product: Claude should only look at photo sheets and decide.
 - Start a fresh session per batch of about 50 variants; a long conversation re-reads its whole history on every request.

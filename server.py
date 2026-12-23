@@ -80,7 +80,7 @@ def next_batch(queries: list[str], size: int = 50, min_monthly: int = 1000) -> d
     """Skip terms that rules/selection.json avoids or whose buyers mostly want delivery within 2 days (Amazon's search
     reports in statistics/), then check each term's Amazon.in demand with Keepa and skip terms selling under min_monthly a month; share
     size across the rest; fetch the next untried Nayaglobal variants, price and filter them (fewer than 3 photos
-    drops one), remember every one in runs/tried.json, clean their photos (Chinese off the product rewritten in English,
+    drops one), remember every one in the shared tried list, clean their photos (Chinese off the product rewritten in English,
     Chinese on the product drops the photo, recolour photos of another colour, upscale) and return terms, skipped and
     the surviving variants (`dearer` notes an ASP well above what shoppers paid on its term). Variants without options
     among siblings are dropped, and `auto_dropped` lists those whose photos show the supplier's brand or a size that
