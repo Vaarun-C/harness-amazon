@@ -33,3 +33,4 @@ Result: 9 + 2 luggage tags, 12 passport cover + tag sets, 5 raised pet bowls liv
 (KAFULI logo), leashes (one real photo), pet bells (pet bell 200/month), toiletry bags (one photo of the sold
 colour, the rest a cactus print), mesh swim bags (marketing text on most photos; one variant).
 Batch 4: 9 + 43 plush dog toys (dog toy 12,600/month). Dropped cat-bed results (children's plush), hooks (text collages), cable clips (3M logo), drawer boxes (character stickers).
+Batch 5: 15 more plush toys, 24 more raised bowl designs (plain-bag variant of each). Phone stands dropped (HYS supplier logo), pouches (brand props), drain mats (photo shows 3 sizes), straw brushes (identical photos per length).
