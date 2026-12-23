@@ -453,7 +453,6 @@ dependencies = [
     { name = "huggingface-hub" },
     { name = "jsonschema" },
     { name = "mcp" },
-    { name = "modal" },
     { name = "numpy" },
     { name = "onnxruntime" },
     { name = "opencv-python-headless" },
@@ -466,6 +465,7 @@ dependencies = [
 [package.dev-dependencies]
 dev = [
     { name = "boto3", extra = ["crt"] },
+    { name = "modal" },
     { name = "pytest" },
 ]
 
@@ -477,7 +477,6 @@ requires-dist = [
     { name = "huggingface-hub", specifier = ">=2.8.0" },
     { name = "jsonschema", specifier = ">=4.26.0" },
     { name = "mcp" },
-    { name = "modal", specifier = ">=1.7.1" },
     { name = "numpy" },
     { name = "onnxruntime" },
     { name = "opencv-python-headless" },
@@ -490,6 +489,7 @@ requires-dist = [
 [package.metadata.requires-dev]
 dev = [
     { name = "boto3", extras = ["crt"] },
+    { name = "modal", specifier = ">=1.7.1" },
     { name = "pytest" },
 ]
 

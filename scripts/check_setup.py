@@ -14,7 +14,7 @@ from harness.config import ROOT, env
 
 logging.getLogger("httpx").setLevel(logging.WARNING)  # request URLs carry the Keepa key
 KEYS = ["NAYAGLOBAL_API_KEY", "KEEPA_API_KEY", "ESHWAR_CLIENT_ID", "ESHWAR_CLIENT_SECRET", "ESHWAR_REFRESH_TOKEN",
-        "ESHWAR_SELLER_ID", "UPLOAD_URL", "UPLOAD_KEY"]
+        "ESHWAR_SELLER_ID", "UPLOAD_URL", "UPLOAD_KEY", "MODAL_URL", "MODAL_KEY"]
 bet = next(b for b in json.loads((ROOT / "bets.json").read_text()) if b.get("asin"))
 
 
@@ -25,12 +25,8 @@ def image_upload():
 
 
 def modal_apps():
-    import modal
-    for app, name in remote.APPS:
-        try:
-            modal.Cls.from_name(app, name).hydrate()
-        except modal.exception.NotFoundError:
-            return f"{app} not deployed in this account (run scripts/setup_modal.py)"
+    missing = remote.ask("status")["missing_apps"]
+    return f"{', '.join(missing)} not on the Modal account in use (Varun runs scripts/setup_modal.py)" if missing else None
 
 
 def modal_spend():

@@ -11,7 +11,6 @@ dependencies = [
     "pillow",
     "numpy",
     "rapidocr>=3.10.1",
-    "modal>=1.7.1",
     "ctranslate2>=4.9.4",
     "sentencepiece>=0.2.3",
     "huggingface-hub>=2.8.0",
@@ -30,7 +29,7 @@ build-backend = "hatchling.build"
 only-include = ["server.py", "harness"]
 
 [dependency-groups]
-dev = ["pytest", "boto3[crt]"]  # boto3 only for scripts/setup_upload.py and its tests
+dev = ["pytest", "boto3[crt]", "modal>=1.7.1"]  # boto3 and modal only for the Lambdas, their setup scripts and tests
 
 [tool.pytest.ini_options]
 pythonpath = ["."]

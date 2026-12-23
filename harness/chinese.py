@@ -36,6 +36,8 @@ def prefetch(paths):
     try:
         out = remote.grouped("harness-ocr", "Reader", "read_many", [Path(p).read_bytes() for p in todo.values()])
         _raw.update(zip(todo, out))
+    except remote.OverLimit:
+        raise
     except Exception as e:
         print("Modal OCR failed, reading locally:", e)
 

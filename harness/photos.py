@@ -22,6 +22,8 @@ def upscale(paths):
     try:
         for p, jpg in zip(small, _remote_upscale([Path(p).read_bytes() for p in small])):
             Path(p).write_bytes(jpg)
+    except remote.OverLimit:
+        raise
     except Exception as e:
         print("Modal upscaler failed, resizing instead:", e)
         for p in small:

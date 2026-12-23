@@ -1,12 +1,13 @@
 from pathlib import Path
 
+from harness.remote import OverLimit
+
 LOCAL_MODEL = Path("data/models/quickmt-zh-en")
 
 
 def remote(texts):
     from harness import remote
-    t = remote.cls("harness-translate", "Translator")()
-    return [x for part in t.translate.map([texts[i:i + 200] for i in range(0, len(texts), 200)]) for x in part]
+    return remote.grouped("harness-translate", "Translator", "translate", texts, size=200)
 
 
 def local(texts):
@@ -28,6 +29,8 @@ def english(texts):
     if new:
         try:
             out = remote(new)
+        except OverLimit:
+            raise
         except Exception as e:
             print("Modal translator failed, using local quickmt:", e)
             out = local(new)

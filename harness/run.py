@@ -1,8 +1,8 @@
 import json
-import subprocess
 from collections import defaultdict
 from datetime import UTC, datetime
 
+from harness import remote
 from harness.config import ROOT
 
 # what the harness can already source from and list to; a run picks one of each (start_run)
@@ -16,15 +16,10 @@ DESTINATIONS = {
 MODAL_LIMIT_USD = 30
 CURRENT = ROOT / "runs" / "current.json"
 MODAL_WORK = ROOT / "runs" / "modal_work.jsonl"
-APPS = ("harness-ocr", "harness-translate", "harness-upscale")
 
 
 def modal_spend():
-    # this month's Modal cost for the whole workspace that eats credits or is billed (free storage and egress left out)
-    out = subprocess.run(["modal", "billing", "summary", "--json"], capture_output=True, text=True, check=True).stdout
-    bill = json.loads(out[out.index("{"):])
-    free = sum(float(bill["adjustments"].get(k, 0)) for k in ("free_storage", "network_egress_allowance", "reservation_adjustment"))
-    return round(float(bill["metered_cost"]) + free, 2)
+    return remote.ask("spend")["spend_usd"]
 
 
 def log_modal_work(photos_by_variant):
@@ -38,12 +33,9 @@ def modal_by_variant():
     work = [json.loads(l) for l in MODAL_WORK.read_text().splitlines()] if MODAL_WORK.exists() else []
     if not work:
         return {}
-    out = subprocess.run(["modal", "billing", "report", "--start", min(w["day"] for w in work), "--json"],
-                         capture_output=True, text=True, check=True).stdout
     bill = defaultdict(float)
-    for r in json.loads(out[out.index("["):]):
-        if r["description"] in APPS:
-            bill[r["interval_start"][:10]] += float(r["cost"])
+    for r in remote.ask("costs", start=min(w["day"] for w in work)):
+        bill[r["day"]] += r["usd"]
     photos = defaultdict(int)
     for w in work:
         photos[w["day"]] += w["photos"]

@@ -122,6 +122,8 @@ def prefetch_masks(paths):
         out = remote.grouped("harness-ocr", "Masker", "mask_many", [Path(p).read_bytes() for p in todo.values()])
         for k, (shape, bits) in zip(todo, out):
             _masks[k] = np.unpackbits(np.frombuffer(bits, np.uint8))[:shape[0] * shape[1]].reshape(shape).astype(bool)
+    except remote.OverLimit:
+        raise
     except Exception as e:
         print("Modal masks failed, removing backgrounds locally:", e)
 
