@@ -8,3 +8,15 @@ tear-off), garlic press, door stopper, table runner, car sunshade, silicone baki
 Dropped: tea strainer (0 results), ice cube tray (4), vegetable peeler (7, mostly graters), cushion cover (disposable
 toilet covers), coaster set (casters, slate), shower cap (disposable hotel caps), spice jar (stickers), cable clips (3M
 adhesive in titles).
+
+## Batch 1 result
+5 sunshade sizes listed (VEHICLE_INTERIOR_SHADE: automotive_fit_type takes the enum universal_fit, not "Universal Fit").
+Dropped: door positioners (ZUODENGHAO logo), air fryer mats (supplier company name on photos, Rs 1,467+ against Rs 288),
+Christmas table runners (season over before they'd go live), spatulas (size arrows on every photo, bad recolours),
+choppers (text on photos, ~4x the median), straw brushes (one shared photo on a black mesh backdrop: the cutout kept the
+mesh and check_main still returned []; white crops fail ragged_edge).
+
+## Batch 2: many-design kinds
+Succulents gave 75 bets from one product because each shape had its own photo. Looking for more of that:
+artificial flowers, artificial plant, hair scrunchie, keychain, embroidered patch, socks (search_check: 30-50+ results,
+right kind). Dropped: fridge magnet (1 result), makeup pouch (10, mixed), bookmark (index stickers), tote bag (gift bags).
