@@ -24,3 +24,8 @@ right kind). Dropped: fridge magnet (1 result), makeup pouch (10, mixed), bookma
 ## Batch 2 result
 15 bets: 11 silicone star ties (as KEYCHAIN; CABLE_TIE wants a GTIN), 4 gypsophila stems (purple and red fail
 ragged_edge). Both priced well over what shoppers pay (single pieces at Rs 426 and Rs 867): flagged for Varun.
+
+## Batch 3: pet accessories and travel goods
+Leash sets gave 81 bets (sizes x colours). Trying the same shape: dog collar, dog harness, cat collar, pet bowl,
+passport cover, toiletry bag (search_check: right kind, 49-50+ results). Dropped: spectacle case (0), card holder
+(game card sleeves), luggage tag (key rings), water bottle (stickers and brushes), placemat (paper coasters).
