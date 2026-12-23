@@ -1,117 +1,118 @@
 {
- "updated": "2026-12-23",
- "source": "Search Query Performance analysis, Aug-Nov 2026 (statistics/, posted in #alaiy-commerce on 2026-12-22)",
- "max_fast_share": 0.5,
- "min_orders_for_fast_share": 30,
- "price_vs_paid": 1.3,
- "focus": [
-  {
-   "kind": "Pet winter clothing",
-   "brand": "BLUETAILS",
-   "until": "2027-02-28",
-   "terms": [
-    "dog sweater",
-    "cat sweater",
-    "pet sweater",
-    "dog winter jacket",
-    "dog coat",
-    "pet hoodie",
-    "dog hoodie",
-    "cat winter clothes",
-    "pet winter vest"
-   ],
-   "why": "Dog sweater searches rose from 6,805 (Oct) to 29,746 (Nov); our cart rate 17% beats the market's 13.7%; buyers paid Rs 374-559; 25-42% want delivery within 2 days."
-  },
-  {
-   "kind": "Cat houses, nests and beds",
-   "brand": "BLUETAILS",
-   "until": "2027-12-31",
-   "terms": [
-    "cat nest",
-    "cat house",
-    "cat bed"
-   ],
-   "why": "cat house: 51,565 searches and 558 orders in Oct at Rs 725, 38% within 2 days; our cart rate 33% against 20% (27 clicks)."
-  },
-  {
-   "kind": "Car seat gap fillers",
-   "brand": "BLUEGEARS",
-   "until": "2027-12-31",
-   "terms": [
-    "car seat gap filler"
-   ],
-   "why": "11,040 searches, 329 orders, 3% purchase rate, only 12% within 2 days; buyers paid Rs 229, so keep our price under about Rs 350."
-  },
-  {
-   "kind": "Cat scratch mats",
-   "brand": "BLUETAILS",
-   "until": "2027-12-31",
-   "terms": [
-    "cat scratch mat"
-   ],
-   "why": "4.4% purchase rate at Rs 299, 28% within 2 days."
-  },
-  {
-   "kind": "Pet festival costumes",
-   "brand": "BLUETAILS",
-   "from": "2027-09-01",
-   "until": "2027-10-31",
-   "terms": [
-    "dog halloween costume",
-    "cat halloween costume"
-   ],
-   "why": "Best click rate of any kind (7%); searches peak in October and collapse after Halloween."
-  }
- ],
- "avoid": [
-  {
-   "kind": "Cheap fast-delivery kinds",
-   "lift_when": "our delivery is within 3 days",
-   "terms": [
-    "decoration light",
-    "fairy light",
-    "led strip",
-    "cat toy",
-    "phone holder",
-    "mobile holder"
-   ],
-   "why": "58-65% of buyers take delivery within 2 days at Rs 200-340; we got clicks and carts but no orders."
-  },
-  {
-   "kind": "Backpacks and luggage",
-   "lift_when": "our delivery is within 3 days",
-   "terms": [
-    "backpack",
-    "rucksack",
-    "trolley bag",
-    "suitcase",
-    "luggage"
-   ],
-   "why": "Searches are led by brands, we were twice the market price, and half of laptop-backpack buyers want fast delivery."
-  }
- ],
- "lessons": [
-  "2026-12-22 pet winter batch 1: 1 product of 7 survived. Pet clothes often carry the supplier's brand on photos (now dropped automatically) or have only group shots of all colours (one real photo per colour: drop).",
-  "Products sold in sizes give one bet per size with the same photos: prefer them when the photos show the single design sold.",
-  "Nayaglobal search: 'dog sweater' finds mostly doll clothes (use 'pet sweater'); 'cat house', 'cat bed', 'pet hoodie', 'cat scratch mat' find mixed household items.",
-  "Our formula prices pet clothes at Rs 900-1,050 against Rs 299-560 paid; listed anyway and flagged (Varun, 22 Dec).",
-  "2026-12-22 pet winter batch 2: frog hoodie listed in 11 sizes (green, pink). Dropped: MAIZAI vest (brand on photos), 'sunnyday come' quilted vest (text label printed on the product), SUNEAST cat brush (logo the OCR missed: always look), jute cat scratching boards (61x40x9 cm, 4.4 kg by volume: now dropped automatically), fleece coat (S and M only, no size table).",
-  "Pet clothes need a size chart image: size_chart_photo draws one from the supplier's table, usually one of the description images (尺码表; 1 jin = 0.5 kg).",
-  "List many sizes with one script calling server.list_bet from a template, not one tool call per size.",
-  "2026-12-22 batch 3 (dog sweatshirt, pet cotton coat, cat sweater; dog pajamas sells only 250/month): listed the sherpa pullover (6 sizes, Rs 728-1,281) and 7 knitted Christmas sweaters in 2 sizes. 7 variants of a coat dropped for brand on photos (automatic now).",
-  "Size tables are usually in the description images, not the photos: description_photos(variant_id) shows them. They also give the garment's real weight (knit sweaters 40-64 g against Nayaglobal's 0.5 kg).",
-  "list_bet only raises a weight, never lowers it: an overstated Nayaglobal weight (0.5 kg for a 40 g sweater) keeps the dear price. Flag it with the price on the true weight for Varun.",
-  "Hand-held product photos: cut out, crop just under the hand (pick the row by eye, the skin test confuses pink and red knit), trim to the product, then pad. White collars blend into the white and fail.",
-  "2026-12-22 batch 4 (dog sweater, cat bed, pet blanket; dog scarf sells only 150/month): 'dog sweater' also finds 10 cm doll clothes (read titles for 'doll'); a REDnote/Xiaohongshu watermark on photos (now dropped automatically); a blanket product whose cloud, bear, watermelon and striped styles all reuse the rabbit photos (now flagged shared_photos); flannel blankets with HEYU on the photos. Listed: rabbit blanket mat in 4 sizes.",
-  "Size tables the photo cleaning drops (Chinese on the 'product') still show in the OCR text: read `text` for 尺寸 rows before looking elsewhere.",
-  "2026-12-22 batches 5-6: rerunning a term fetches more sizes of products already listed (knit sweaters No. 4/No. 8, coat 2XL): cheap bets, since the photos are already built. OCR misreads brands ('DaDaGon' for DADAGOU): the brand check now allows a letter or two off. Cat nests and padded vests dropped: one photo per print, the rest show prints not sold.",
-  "2026-12-22 batches 7-8: pet clothes often copy brands on the print: 'drew' smiley (Drew House), 'Pomii' leaping cat (Puma). The protected-brand pattern now also runs on the photos' OCR text. Character onesie groups (Totoro, Spider-Man) drop for famous designs.",
-  "2026-12-22 run200 batch 1 (dog winter jacket, pet winter vest, cat winter clothes, dog hoodie, cat nest, cat scratch pad/mat; 50 variants): 0 bets. Pet clothes on these terms are mined out: what is left shows all colours in group shots, a printed label on the garment ('HELLO BABY') or garbled overlay text. 'dog hoodie' finds children's jackets. Nest prints don't match their option names and one copies LEGO bricks. 'car seat gap filler' returned nothing new (all tried). Move to kinds photographed alone on white (home, car, kitchen).",
-  "2026-12-22 run200 batch 2 (car neck pillow, sink/drawer organizer, toothbrush holder, kitchen towel holder, cable organizer, dog bed): 2 bets. New home terms are mostly tried or branded: Hello Kitty racks, KURO stickers, other brands on soap racks, 3M on hooks, composite hook photos, neck pillows sharing one photo. 'steering wheel cover' fell under min_monthly (950).",
-  "2026-12-22 run200 siblings: untried variants of products already live (other colours, sizes, sets) gave 198 of the run's 200 bets: leash sets 81, claw clips 46, suitcase covers 35, shoe bags 21, resistance bands 9, bath mat sizes 3, dog balls 3. Use sibling_batch(product_ids) before new terms: the kind already passed demand and rules, and live listings give the text and attributes to copy. Pick variants whose own photo shows them; a photo used by two options (with/without a level mark) fits only the one it shows. A colour with one own photo still makes 4 images: the main, a real in-use photo of another colour captioned 'Shown in X' (R97), feature close-ups cut from its own photo, and a box image. Amazon now asks more attributes than older live listings carry (SUITCASE: shell_type, style, material, department; PET_TOY: directions, specific_uses_for_product): copy from required_attributes, not only from the live listing.",
-  "2026-12-22 run200: cutout fails on patterned or light-grey fabric over a grey or wood backdrop (shoe bags: shoe outline only, ragged edges, grey turned silver) and on styled flat-lays (claw clips on plates, magazines, ribbed trays): look at every main and drop those variants. A unitless size read off a photo ('600*50*0.9') is millimetres: the bulky check now leaves it to the eye instead of dropping the product.",
-  "2026-12-23 run400 siblings: 165 bets from untried variants of live products (wall stickers 37, succulents 75, oil brushes 11, claw clips 9, waist belts 7, rope hangers 7, screw pads 12, grey gloves 3, nose pads 2). What is left is 1-2 variants per product with shared or unclear photos.",
-  "2026-12-23 run400 new terms: car sunshade gave 5 sizes (VEHICLE_INTERIOR_SHADE: automotive_fit_type takes the enum value universal_fit). Dropped: door positioners (ZUODENGHAO logo), air fryer mats (supplier company name stamped on photos), choppers and spatulas (text or size arrows on every photo), straw brushes (one photo on a black mesh: cutout kept the mesh yet check_main returned []; white crops fail ragged_edge).",
-  "2026-12-23 run400 batch 2 (artificial flowers, artificial plant, hair scrunchie, keychain, socks): 15 bets: 11 silicone star ties and 4 gypsophila stems. CABLE_TIE asks for a GTIN (8560): list ties as KEYCHAIN (department, target_gender 'unisex', theme, size, item_dimensions). Thin stems on white fail ragged_edge in pad mode but pass in cutout mode. Dropped: satin scrunchies ('nyu nyu Made in Korea' card on every photo), socks (shared group photos), sprout hairpins (65 designs but 'sprout hair clip' sells ~300/month), money-leaf stems (option names don't match the photos)."
- ]
+  "updated": "2026-12-23",
+  "source": "Search Query Performance analysis, Aug-Nov 2026 (statistics/, posted in #alaiy-commerce on 2026-12-22)",
+  "max_fast_share": 0.5,
+  "min_orders_for_fast_share": 30,
+  "price_vs_paid": 1.3,
+  "focus": [
+    {
+      "kind": "Pet winter clothing",
+      "brand": "BLUETAILS",
+      "until": "2027-02-28",
+      "terms": [
+        "dog sweater",
+        "cat sweater",
+        "pet sweater",
+        "dog winter jacket",
+        "dog coat",
+        "pet hoodie",
+        "dog hoodie",
+        "cat winter clothes",
+        "pet winter vest"
+      ],
+      "why": "Dog sweater searches rose from 6,805 (Oct) to 29,746 (Nov); our cart rate 17% beats the market's 13.7%; buyers paid Rs 374-559; 25-42% want delivery within 2 days."
+    },
+    {
+      "kind": "Cat houses, nests and beds",
+      "brand": "BLUETAILS",
+      "until": "2027-12-31",
+      "terms": [
+        "cat nest",
+        "cat house",
+        "cat bed"
+      ],
+      "why": "cat house: 51,565 searches and 558 orders in Oct at Rs 725, 38% within 2 days; our cart rate 33% against 20% (27 clicks)."
+    },
+    {
+      "kind": "Car seat gap fillers",
+      "brand": "BLUEGEARS",
+      "until": "2027-12-31",
+      "terms": [
+        "car seat gap filler"
+      ],
+      "why": "11,040 searches, 329 orders, 3% purchase rate, only 12% within 2 days; buyers paid Rs 229, so keep our price under about Rs 350."
+    },
+    {
+      "kind": "Cat scratch mats",
+      "brand": "BLUETAILS",
+      "until": "2027-12-31",
+      "terms": [
+        "cat scratch mat"
+      ],
+      "why": "4.4% purchase rate at Rs 299, 28% within 2 days."
+    },
+    {
+      "kind": "Pet festival costumes",
+      "brand": "BLUETAILS",
+      "from": "2027-09-01",
+      "until": "2027-10-31",
+      "terms": [
+        "dog halloween costume",
+        "cat halloween costume"
+      ],
+      "why": "Best click rate of any kind (7%); searches peak in October and collapse after Halloween."
+    }
+  ],
+  "avoid": [
+    {
+      "kind": "Cheap fast-delivery kinds",
+      "lift_when": "our delivery is within 3 days",
+      "terms": [
+        "decoration light",
+        "fairy light",
+        "led strip",
+        "cat toy",
+        "phone holder",
+        "mobile holder"
+      ],
+      "why": "58-65% of buyers take delivery within 2 days at Rs 200-340; we got clicks and carts but no orders."
+    },
+    {
+      "kind": "Backpacks and luggage",
+      "lift_when": "our delivery is within 3 days",
+      "terms": [
+        "backpack",
+        "rucksack",
+        "trolley bag",
+        "suitcase",
+        "luggage"
+      ],
+      "why": "Searches are led by brands, we were twice the market price, and half of laptop-backpack buyers want fast delivery."
+    }
+  ],
+  "lessons": [
+    "2026-12-22 pet winter batch 1: 1 product of 7 survived. Pet clothes often carry the supplier's brand on photos (now dropped automatically) or have only group shots of all colours (one real photo per colour: drop).",
+    "Products sold in sizes give one bet per size with the same photos: prefer them when the photos show the single design sold.",
+    "Nayaglobal search: 'dog sweater' finds mostly doll clothes (use 'pet sweater'); 'cat house', 'cat bed', 'pet hoodie', 'cat scratch mat' find mixed household items.",
+    "Our formula prices pet clothes at Rs 900-1,050 against Rs 299-560 paid; listed anyway and flagged (Varun, 22 Dec).",
+    "2026-12-22 pet winter batch 2: frog hoodie listed in 11 sizes (green, pink). Dropped: MAIZAI vest (brand on photos), 'sunnyday come' quilted vest (text label printed on the product), SUNEAST cat brush (logo the OCR missed: always look), jute cat scratching boards (61x40x9 cm, 4.4 kg by volume: now dropped automatically), fleece coat (S and M only, no size table).",
+    "Pet clothes need a size chart image: size_chart_photo draws one from the supplier's table, usually one of the description images (尺码表; 1 jin = 0.5 kg).",
+    "List many sizes with one script calling server.list_bet from a template, not one tool call per size.",
+    "2026-12-22 batch 3 (dog sweatshirt, pet cotton coat, cat sweater; dog pajamas sells only 250/month): listed the sherpa pullover (6 sizes, Rs 728-1,281) and 7 knitted Christmas sweaters in 2 sizes. 7 variants of a coat dropped for brand on photos (automatic now).",
+    "Size tables are usually in the description images, not the photos: description_photos(variant_id) shows them. They also give the garment's real weight (knit sweaters 40-64 g against Nayaglobal's 0.5 kg).",
+    "list_bet only raises a weight, never lowers it: an overstated Nayaglobal weight (0.5 kg for a 40 g sweater) keeps the dear price. Flag it with the price on the true weight for Varun.",
+    "Hand-held product photos: cut out, crop just under the hand (pick the row by eye, the skin test confuses pink and red knit), trim to the product, then pad. White collars blend into the white and fail.",
+    "2026-12-22 batch 4 (dog sweater, cat bed, pet blanket; dog scarf sells only 150/month): 'dog sweater' also finds 10 cm doll clothes (read titles for 'doll'); a REDnote/Xiaohongshu watermark on photos (now dropped automatically); a blanket product whose cloud, bear, watermelon and striped styles all reuse the rabbit photos (now flagged shared_photos); flannel blankets with HEYU on the photos. Listed: rabbit blanket mat in 4 sizes.",
+    "Size tables the photo cleaning drops (Chinese on the 'product') still show in the OCR text: read `text` for 尺寸 rows before looking elsewhere.",
+    "2026-12-22 batches 5-6: rerunning a term fetches more sizes of products already listed (knit sweaters No. 4/No. 8, coat 2XL): cheap bets, since the photos are already built. OCR misreads brands ('DaDaGon' for DADAGOU): the brand check now allows a letter or two off. Cat nests and padded vests dropped: one photo per print, the rest show prints not sold.",
+    "2026-12-22 batches 7-8: pet clothes often copy brands on the print: 'drew' smiley (Drew House), 'Pomii' leaping cat (Puma). The protected-brand pattern now also runs on the photos' OCR text. Character onesie groups (Totoro, Spider-Man) drop for famous designs.",
+    "2026-12-22 run200 batch 1 (dog winter jacket, pet winter vest, cat winter clothes, dog hoodie, cat nest, cat scratch pad/mat; 50 variants): 0 bets. Pet clothes on these terms are mined out: what is left shows all colours in group shots, a printed label on the garment ('HELLO BABY') or garbled overlay text. 'dog hoodie' finds children's jackets. Nest prints don't match their option names and one copies LEGO bricks. 'car seat gap filler' returned nothing new (all tried). Move to kinds photographed alone on white (home, car, kitchen).",
+    "2026-12-22 run200 batch 2 (car neck pillow, sink/drawer organizer, toothbrush holder, kitchen towel holder, cable organizer, dog bed): 2 bets. New home terms are mostly tried or branded: Hello Kitty racks, KURO stickers, other brands on soap racks, 3M on hooks, composite hook photos, neck pillows sharing one photo. 'steering wheel cover' fell under min_monthly (950).",
+    "2026-12-22 run200 siblings: untried variants of products already live (other colours, sizes, sets) gave 198 of the run's 200 bets: leash sets 81, claw clips 46, suitcase covers 35, shoe bags 21, resistance bands 9, bath mat sizes 3, dog balls 3. Use sibling_batch(product_ids) before new terms: the kind already passed demand and rules, and live listings give the text and attributes to copy. Pick variants whose own photo shows them; a photo used by two options (with/without a level mark) fits only the one it shows. A colour with one own photo still makes 4 images: the main, a real in-use photo of another colour captioned 'Shown in X' (R97), feature close-ups cut from its own photo, and a box image. Amazon now asks more attributes than older live listings carry (SUITCASE: shell_type, style, material, department; PET_TOY: directions, specific_uses_for_product): copy from required_attributes, not only from the live listing.",
+    "2026-12-22 run200: cutout fails on patterned or light-grey fabric over a grey or wood backdrop (shoe bags: shoe outline only, ragged edges, grey turned silver) and on styled flat-lays (claw clips on plates, magazines, ribbed trays): look at every main and drop those variants. A unitless size read off a photo ('600*50*0.9') is millimetres: the bulky check now leaves it to the eye instead of dropping the product.",
+    "2026-12-23 run400 siblings: 165 bets from untried variants of live products (wall stickers 37, succulents 75, oil brushes 11, claw clips 9, waist belts 7, rope hangers 7, screw pads 12, grey gloves 3, nose pads 2). What is left is 1-2 variants per product with shared or unclear photos.",
+    "2026-12-23 run400 new terms: car sunshade gave 5 sizes (VEHICLE_INTERIOR_SHADE: automotive_fit_type takes the enum value universal_fit). Dropped: door positioners (ZUODENGHAO logo), air fryer mats (supplier company name stamped on photos), choppers and spatulas (text or size arrows on every photo), straw brushes (one photo on a black mesh: cutout kept the mesh yet check_main returned []; white crops fail ragged_edge).",
+    "2026-12-23 run400 batch 2 (artificial flowers, artificial plant, hair scrunchie, keychain, socks): 15 bets: 11 silicone star ties and 4 gypsophila stems. CABLE_TIE asks for a GTIN (8560): list ties as KEYCHAIN (department, target_gender 'unisex', theme, size, item_dimensions). Thin stems on white fail ragged_edge in pad mode but pass in cutout mode. Dropped: satin scrunchies ('nyu nyu Made in Korea' card on every photo), socks (shared group photos), sprout hairpins (65 designs but 'sprout hair clip' sells ~300/month), money-leaf stems (option names don't match the photos).",
+    "2026-12-23 batch 3-4: plush dog toys (1010000532525) gave 52 bets: each toy has one own photo, so each listing is main + in-use dog photo + the real range photo captioned 'each sold separately' + box (+ size where printed). features_photo halves of a small toy are straight cuts: don't. Drop toys photographed as two pieces (pack count unclear) and ones with 'mimo' printed. PU leather luggage tags (LABEL type) and passport cover sets (WALLET: inner/outer material, wallet_compartment_type passport, closure Open) list cleanly. 'cat bed' search returns children's plush toys; 'cable organizer' clips carry the 3M logo; 'drawer organizer' boxes carry cartoon-character stickers."
+  ]
 }

@@ -32,3 +32,4 @@ passport cover, toiletry bag (search_check: right kind, 49-50+ results). Dropped
 Result: 9 + 2 luggage tags, 12 passport cover + tag sets, 5 raised pet bowls live (28). Dropped: dog harnesses
 (KAFULI logo), leashes (one real photo), pet bells (pet bell 200/month), toiletry bags (one photo of the sold
 colour, the rest a cactus print), mesh swim bags (marketing text on most photos; one variant).
+Batch 4: 9 + 43 plush dog toys (dog toy 12,600/month). Dropped cat-bed results (children's plush), hooks (text collages), cable clips (3M logo), drawer boxes (character stickers).
