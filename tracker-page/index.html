@@ -50,16 +50,16 @@
     <div class="bt-card" id="tile-bets">
       <p class="bt-label">Bets placed</p>
       <p class="bt-big" data-draw="total" data-source="counts" data-field="bets" data-row="0">—</p>
-      <p class="bt-sub"><span data-draw="live" data-source="counts" data-field="live" data-row="0">—</span> live on Amazon</p>
+      <p class="bt-sub"><span data-draw="live" data-source="counts" data-field="live" data-row="0">—</span> on Amazon</p>
     </div>
     <div class="bt-card" id="tile-winning">
       <p class="bt-label">Winning</p>
       <p class="bt-big" data-draw="winning" data-source="counts" data-field="winning" data-row="0">—</p>
       <p class="bt-sub">At least one order not cancelled</p>
     </div>
-    <div class="bt-card" id="tile-waiting">
-      <p class="bt-label">Waiting</p>
-      <p class="bt-big" data-draw="waiting" data-source="counts" data-field="waiting" data-row="0">—</p>
+    <div class="bt-card" id="tile-live">
+      <p class="bt-label">Live</p>
+      <p class="bt-big" data-draw="live_only" data-source="counts" data-field="live_only" data-row="0">—</p>
       <p class="bt-sub">Live under 30 days, no order yet</p>
     </div>
     <div class="bt-card" id="tile-flagged">
@@ -73,7 +73,7 @@
     <h2 class="bt-h">Bets by category and state</h2>
     <div class="bt-legend">
       <span><i class="bt-sw" style="background: var(--color-ok)"></i>Winning</span>
-      <span><i class="bt-sw" style="background: var(--cds-chart-muted)"></i>Waiting</span>
+      <span><i class="bt-sw" style="background: var(--cds-chart-muted)"></i>Live</span>
       <span><i class="bt-sw" style="background: var(--color-bad)"></i>Flagged</span>
       <span><i class="bt-sw" style="background: var(--cds-chart-grid)"></i>Not live yet or failed</span>
     </div>
@@ -136,9 +136,8 @@
       <select class="dash-select" id="bt-state" aria-label="Filter by state">
         <option value="">All states</option>
         <option value="winning">Winning</option>
-        <option value="waiting">Waiting</option>
         <option value="flagged">Flagged</option>
-        <option value="live">Live, not judged yet</option>
+        <option value="live">Live</option>
         <option value="queued">Queued</option>
         <option value="failed">Failed</option>
       </select>
@@ -222,7 +221,7 @@
 
   <details>
     <summary class="bt-label">What the states mean</summary>
-    <p class="bt-sub">Queued: passed photo and demand checks, not on Amazon yet. Live: just published. Waiting: live under 30 days with no order yet. Winning: at least one order that wasn't cancelled; the harness then bets on up to 3 similar products. Flagged: live 30 days or more with no order. Failed: Amazon refused the listing or the product left Nayaglobal. Visits are Amazon sessions over the last 30 days. Updated nightly from Amazon's Selling Partner API.</p>
+    <p class="bt-sub">Queued: passed photo and demand checks, not on Amazon yet. Live: on Amazon under 30 days with no order yet. Winning: at least one order that wasn't cancelled; the harness then bets on up to 3 similar products. Flagged: live 30 days or more with no order. Failed: Amazon refused the listing or the product left Nayaglobal. Visits are Amazon sessions over the last 30 days. Updated nightly from Amazon's Selling Partner API.</p>
   </details>
 </div>
 
@@ -232,7 +231,7 @@
     view: { state: '', sort: 'bet', desc: false },
     rows: () => { const d = dash.data('bets'); return d.status === 'ok' ? d.data : []; },
     num: (v) => v == null || v === '' ? '—' : d3.format(',')(v),
-    stateWord: { winning: 'Winning', waiting: 'Waiting', flagged: 'Flagged', live: 'Live', queued: 'Queued', failed: 'Failed' },
+    stateWord: { winning: 'Winning', flagged: 'Flagged', live: 'Live', queued: 'Queued', failed: 'Failed' },
     cell: (tr, text, cls) => { const td = document.createElement('td'); td.textContent = text; if (cls) td.className = cls; tr.appendChild(td); return td; },
   };
 
@@ -287,8 +286,8 @@
       const since = last ? d3.utcFormat('%Y-%m-%d')(d3.utcDay.offset(new Date(last + 'T00:00:00Z'), -30)) : '';
       const dates = (b) => (typeof b.order_dates === 'string' ? JSON.parse(b.order_dates || '[]') : b.order_dates || []);
       const orders = d3.sum(bets, (b) => dates(b).filter((d) => d >= since).length);
-      return [{ bets: bets.length, live: bets.filter((b) => ['live', 'waiting', 'winning', 'flagged'].includes(b.state)).length,
-        winning: by('winning'), waiting: by('waiting'), flagged: by('flagged'), queued: by('queued'), failed: by('failed'),
+      return [{ bets: bets.length, live: bets.filter((b) => ['live', 'winning', 'flagged'].includes(b.state)).length,
+        winning: by('winning'), live_only: by('live'), flagged: by('flagged'), queued: by('queued'), failed: by('failed'),
         per_day: Math.round((orders / 30) * 100) / 100 }];
     },
   });
@@ -299,11 +298,11 @@
     inputs: ['bets'],
     fn: (bets) => d3.rollups(bets, (g) => ({
       winning: g.filter((b) => b.state === 'winning').length,
-      waiting: g.filter((b) => b.state === 'waiting' || b.state === 'live').length,
+      live: g.filter((b) => b.state === 'live').length,
       flagged: g.filter((b) => b.state === 'flagged').length,
       other: g.filter((b) => b.state === 'queued' || b.state === 'failed').length,
     }), (b) => b.category || 'Uncategorised')
-      .map(([category, c]) => ({ category, ...c, total: c.winning + c.waiting + c.flagged + c.other }))
+      .map(([category, c]) => ({ category, ...c, total: c.winning + c.live + c.flagged + c.other }))
       .sort((a, b) => b.total - a.total),
   });
 
@@ -327,7 +326,7 @@
   dash.draw('total', one('bets', d3.format(',')));
   dash.draw('live', one('live', d3.format(',')));
   dash.draw('winning', one('winning', d3.format(',')));
-  dash.draw('waiting', one('waiting', d3.format(',')));
+  dash.draw('live_only', one('live_only', d3.format(',')));
   dash.draw('flagged', one('flagged', d3.format(',')));
   const money = (field) => (el) => {
     const c = dash.data('usage_total');
@@ -390,10 +389,10 @@
     if (c.status !== 'ok' || !c.data) { el.textContent = '—'; return; }
     if (!c.data.length) { el.replaceChildren(Object.assign(document.createElement('p'), { className: 'bt-empty', textContent: 'No bets yet.' })); return; }
     const rows = c.data.slice(0, 15);
-    const keys = [['winning', 'var(--color-ok)'], ['waiting', 'var(--cds-chart-muted)'], ['flagged', 'var(--color-bad)'], ['other', 'var(--cds-chart-grid)']];
+    const keys = [['winning', 'var(--color-ok)'], ['live', 'var(--cds-chart-muted)'], ['flagged', 'var(--color-bad)'], ['other', 'var(--cds-chart-grid)']];
     el.replaceChildren();
     const width = el.clientWidth, bar = 22, top = 4;
-    const svg = d3.select(el).append('svg').attr('role', 'img').attr('aria-label', 'Bets by category, split into winning, waiting, flagged and not live');
+    const svg = d3.select(el).append('svg').attr('role', 'img').attr('aria-label', 'Bets by category, split into winning, live, flagged and not live');
     const probe = svg.append('g');
     const labelW = Math.min(width * 0.4, d3.max(rows, (r) => probe.append('text').text(r.category).node().getComputedTextLength()) + 12);
     probe.remove();

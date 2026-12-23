@@ -284,7 +284,7 @@ def test_make_family_puts_a_parent_and_links_the_children(store, monkeypatch):
     path, _ = store
     with bets.edit() as items:
         for v, colour in (("V1", "Red"), ("V2", "Blue")):
-            items.append({"n": len(items) + 1, "variant_id": v, "product_id": "P1", "asp": 499, "asin": "B" + v, "state": "waiting",
+            items.append({"n": len(items) + 1, "variant_id": v, "product_id": "P1", "asp": 499, "asin": "B" + v, "state": "live",
                           "photos": ["m.jpg"], "history": []})
     attrs = {"V1": {"item_name": [{"value": "Red box"}], "color": [{"value": "Red"}], "purchasable_offer": [1]},
              "V2": {"item_name": [{"value": "Blue box"}], "color": [{"value": "Blue"}]}}

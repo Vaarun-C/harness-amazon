@@ -14,10 +14,10 @@ def order(status="Shipped", oid="O1"):
     return {"sku": "V1", "order_id": oid, "status": status, "date": "2027-01-25", "units": 1}
 
 
-def test_waiting_before_30_days():
+def test_live_before_30_days():
     items = [bet()]
     judge.apply(items, [], {}, TODAY)
-    assert items[0]["state"] == "waiting"
+    assert items[0]["state"] == "live"
 
 
 def test_flagged_after_30_days_without_orders():
@@ -37,7 +37,7 @@ def test_winning_on_good_order():
 def test_cancelled_order_doesnt_count():
     items = [bet()]
     judge.apply(items, [order("Canceled")], {}, TODAY)
-    assert items[0]["state"] == "waiting" and items[0]["cancels"] == 1 and items[0]["orders"] == 0
+    assert items[0]["state"] == "live" and items[0]["cancels"] == 1 and items[0]["orders"] == 0
 
 
 def test_winning_reverts_when_order_cancelled_later():
@@ -75,4 +75,4 @@ def test_keeps_good_order_dates():
 def test_orders_before_live_on_dont_count():
     items = [bet(live_on="2027-01-28")]
     judge.apply(items, [order()], {}, TODAY)
-    assert items[0]["orders"] == 0 and items[0]["state"] == "waiting"
+    assert items[0]["orders"] == 0 and items[0]["state"] == "live"

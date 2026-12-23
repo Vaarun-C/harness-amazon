@@ -56,7 +56,7 @@ Bets are experiments: nobody kills them. Winners lead to more bets like them; lo
 - `server.py`: MCP server exposing those as tools to Claude Code.
 - `select.py`: runs funnel steps 1–3 and 5 in bulk; step 4 and listing writing are done by Claude through the tools.
 - `nightly.py`: pulls SP-API orders, cancellations and traffic per bet, sets each bet's state
-  (waiting / winning / flagged), queues similar-product bets for winners, and republishes the tracker.
+  (live / winning / flagged), queues similar-product bets for winners, and republishes the tracker.
 - `CLAUDE.md`: the bet rules above, so a session knows how to answer and act.
 - Tracker: a private Claude artifact, a dashboard of all bets (kind, category, ASP, live date, visits, orders,
   cancels, state), shared by Varun with Eshwar and Pradyun.
@@ -74,7 +74,7 @@ Bets are experiments: nobody kills them. Winners lead to more bets like them; lo
 - **Brand (decided by Varun):** animal/pet products → BLUETAILS; car and bike accessories and parts → BLUEGEARS;
   home decor and everything else → BlueSailor. Any SKU in the account may be enhanced, whatever its format.
 - **Main image:** use a Nayaglobal photo that already has a white background (often photo 4 or 5) before editing one.
-- **When a bet is judged:** a new bet is "waiting" for its first 30 days live; "winning" once it has an order that
+- **When a bet is judged:** a new bet is "live" for its first 30 days live; "winning" once it has an order that
   wasn't cancelled; "flagged" after 30 days live with none.
 - **Image editing tool:** chosen at plan time; must erase text and put the main photo on white without visible edits.
 - **Split of the 500:** start with mostly `new` bets (around 400) and around 100 `enhance` bets on existing listings

@@ -1,6 +1,6 @@
 from datetime import date
 
-JUDGED = {"live", "waiting", "winning", "flagged"}
+JUDGED = {"live", "winning", "flagged"}
 
 
 def sku(bet):
@@ -12,7 +12,7 @@ def state(bet, today):
         return "winning"
     if (today - date.fromisoformat(bet["live_on"])).days >= 30:
         return "flagged"
-    return "waiting"
+    return "live"
 
 
 def apply(items, orders, traffic, today):
