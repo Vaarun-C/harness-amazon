@@ -10,6 +10,7 @@ def test_nightly_updates_and_writes_tracker(tmp_path, monkeypatch, cloud):
     cloud.fill_bets([
         {"n": 1, "variant_id": "V1", "kind": "new", "state": "live", "live_on": "2027-01-20", "title": "Bowl", "orders": 0,
          "cancels": 0, "visits": 0, "history": [], "asp": 499, "notes": "niche",
+         "claude_account": {"name": "Asha", "email": "asha@example.com"},
          "cost": {"claude_tokens": 900, "claude_usd": 0.5, "modal_usd": 0.01, "fields": {"title": 40}}},
         {"n": 2, "variant_id": "V2", "kind": "new", "state": "live", "live_on": "2026-12-01", "title": "Box", "orders": 0,
          "cancels": 0, "visits": 0, "history": [], "asp": 699, "notes": "big sales"},
@@ -29,7 +30,7 @@ def test_nightly_updates_and_writes_tracker(tmp_path, monkeypatch, cloud):
     assert rows[0] == {"bet": 1, "title": "Bowl", "kind": "new", "category": "", "state": "winning", "asp": 499,
                        "live_on": "2027-01-20", "days_live": 11, "visits": 12, "orders": 1, "cancels": 0,
                        "asin": "B0V1", "notes": "niche", "order_dates": ["2027-01-30"], "updated": "2027-01-31", "checks": "",
-                       "kg": None, "nayaglobal_kg": None, "nayaglobal_asp": None,
+                       "kg": None, "nayaglobal_kg": None, "nayaglobal_asp": None, "claude_account": "Asha",
                        "claude_tokens": 900, "claude_usd": 0.5, "modal_usd": 0.01, "title_tokens": 40, "bullets_tokens": None,
                        "description_tokens": None, "keywords_tokens": None, "attributes_tokens": None}
     assert rows[2]["days_live"] is None

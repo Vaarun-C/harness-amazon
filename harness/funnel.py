@@ -75,13 +75,13 @@ def shared_photos(variants):
     return {v["id"] for v in variants if len(seen[key(v)]) > 1}
 
 
-def cheap(queries, target=5000, existing=None, per_query=None):
+def cheap(queries, target=5000, existing=None, per_query=None, platform=None):
     taken = {b["variant_id"] for b in (bets.load() if existing is None else existing)}
     kept, dropped, seen = [], Counter(), set()
     for query in queries:
         page, more, stop = 1, True, min(target, len(kept) + (per_query or target))
         while more and len(kept) < stop:
-            products, more = nayaglobal.search(query, page)
+            products, more = nayaglobal.search(query, page, platform)
             page += 1
             for row in products:
                 if len(kept) >= stop:
@@ -111,16 +111,17 @@ def _tried():
     return {"products": {}, "variants": {}, "pages": {}} | store.read("tried")
 
 
-def next_batch(queries, size=50, existing=None):
+def next_batch(queries, size=50, existing=None, platform=None):
     state = _tried()
     done, tried = set(state["products"]), state["variants"]
     taken = {b["variant_id"] for b in (bets.load() if existing is None else existing)}
+    page_key = lambda q: f"{platform}: {q}" if platform else q  # a filtered search has its own pages
     kept = []
     for i, query in enumerate(queries):
         stop = len(kept) + ceil((size - len(kept)) / (len(queries) - i))  # each term gets its share
-        while len(kept) < stop and state["pages"].get(query, 1):
-            page = state["pages"].get(query, 1)
-            products, more = nayaglobal.search(query, page)
+        while len(kept) < stop and state["pages"].get(page_key(query), 1):
+            page = state["pages"].get(page_key(query), 1)
+            products, more = nayaglobal.search(query, page, platform)
             for row in products:
                 if len(kept) >= stop:
                     break
@@ -134,8 +135,8 @@ def next_batch(queries, size=50, existing=None):
                 if all(v["id"] in tried for v in found):
                     done.add(row["id"])
             if all(r["id"] in done for r in products):
-                state["pages"][query] = page + 1 if more else 0
-    store.merge("tried", {"products": dict.fromkeys(done, 1), "variants": tried, "pages": {q: state["pages"][q] for q in queries if q in state["pages"]}})
+                state["pages"][page_key(query)] = page + 1 if more else 0
+    store.merge("tried", {"products": dict.fromkeys(done, 1), "variants": tried, "pages": {k: state["pages"][k] for k in map(page_key, queries) if k in state["pages"]}})
     return kept
 
 
@@ -163,6 +164,10 @@ def siblings(product_ids, size=50):
     state = _tried()
     tried, taken, kept = state["variants"], {b["variant_id"] for b in bets.load()}, []
     for pid in product_ids:
-        kept += _take(nayaglobal.variants(pid), tried, taken, f"siblings of {pid}", size - len(kept))
+        try:
+            found = nayaglobal.variants(pid)
+        except nayaglobal.Gone:
+            continue
+        kept += _take(found, tried, taken, f"siblings of {pid}", size - len(kept))
     store.merge("tried", {"variants": tried})
     return kept

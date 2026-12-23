@@ -11,8 +11,8 @@ def test_start_checks_choices_and_modal_spend(monkeypatch):
 
 
 def test_tools_keep_to_the_runs_source_and_destination():
-    assert run.check(source="nayaglobal", destination="amazon_in_eshwar") is None
-    assert "not eshwar_listings" in run.check(source="eshwar_listings")
+    assert run.check(sources=["nayaglobal"], destination="amazon_in_eshwar") is None
+    assert "not eshwar_listings" in run.check(sources=["eshwar_listings"])
     run.CURRENT.unlink()
     assert "no run started" in run.check(destination="amazon_in_eshwar")
 

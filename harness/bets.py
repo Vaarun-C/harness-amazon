@@ -64,5 +64,6 @@ def summary(items, today=None):
     orders = sum(1 for b in items for d in b.get("order_dates") or [] if d >= since)
     return {"bets": len(items), "by_state": dict(Counter(b["state"] for b in items)),
             "by_kind": dict(Counter(b["kind"] for b in items)),
+            "live_by_claude_account": dict(Counter((b.get("claude_account") or {}).get("name", "not recorded") for b in items if b["state"] in ("live", "winning", "flagged"))),
             "by_category": Counter(b.get("category", "") for b in items).most_common(15),
             "orders_per_day_30d": round(orders / 30, 2), "goal_per_day": 100}

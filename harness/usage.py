@@ -1,4 +1,5 @@
 import json
+import os
 import re
 from collections import Counter, defaultdict
 from pathlib import Path
@@ -14,6 +15,14 @@ PRICES = {
     "claude-haiku-5-5": {"input": 0.1, "output": 0.5, "cache_5m": 0.125, "cache_1h": 0.2, "cache_read": 0.01},
     "claude-fable-5-2": {"input": 8, "output": 40, "cache_5m": 10, "cache_1h": 16, "cache_read": 0.2},
 }
+
+
+
+def account():
+    # the Claude account signed in to Claude Code on this laptop, read each time: people switch with /login
+    path = Path(os.environ.get("CLAUDE_CONFIG_DIR") or Path.home()) / ".claude.json"
+    who = (json.loads(path.read_text()).get("oauthAccount") if path.exists() else None) or {}
+    return {"name": who.get("displayName") or who.get("fullName") or "unknown", "email": who.get("emailAddress")}
 
 
 def _requests(folder):

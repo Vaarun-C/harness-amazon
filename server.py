@@ -31,7 +31,7 @@ def _variant(variant_id):
 @mcp.tool()
 def cheap_funnel(queries: list[str], target: int = 5000) -> dict:
     """Pull Nayaglobal variants for search terms and drop those failing price, weight, banned kinds, brands or already bet."""
-    result = funnel.cheap(queries, target, per_query=max(50, 2 * target // len(queries)))
+    result = funnel.cheap(queries, target, per_query=max(50, 2 * target // len(queries)), platform=run.platform())
     LATEST.write_text(json.dumps(result, ensure_ascii=False))
     return {"kept": len(result["kept"]), "dropped": result["dropped"], "file": str(LATEST)}
 
@@ -48,7 +48,7 @@ def search_check(terms: list[str]) -> dict:
     """Page 1 of Nayaglobal's results per term: how many and their titles, to see a term finds the right kind of product before next_batch."""
     out = {}
     for t in terms:
-        rows, more = nayaglobal.search(t, 1)
+        rows, more = nayaglobal.search(t, 1, run.platform())
         out[t] = {"results": f"{len(rows)}{'+' if more else ''}", "titles": [r["title"][:90] for r in rows[:25]]}
     return out
 
@@ -86,12 +86,12 @@ def next_batch(queries: list[str], size: int = 50, min_monthly: int = 1000) -> d
     among siblings are dropped, and `auto_dropped` lists those whose photos show the supplier's brand or a size that
     makes the parcel 2 kg or more by volume. `shared_photos` marks a variant whose photos all also belong to another
     colour: look for a photo of its own colour or drop it."""
-    if why := run.check(source="nayaglobal"):
+    if why := run.check(sources=run.PLATFORMS):
         return {"refused": why}
     checks = {q: selection.check(q) for q in queries}
     terms = {q: checks[q] if checks[q]["skip"] else checks[q] | _demand_facts(keepa.demand(q)) for q in queries}
     good = [q for q in queries if not checks[q]["skip"] and terms[q]["monthly_sold"] >= min_monthly]
-    kept = funnel.next_batch(good, size) if good else []
+    kept = funnel.next_batch(good, size, platform=run.platform()) if good else []
     return {"terms": terms, "skipped": {q: checks[q]["skip"] or f"sells under {min_monthly} a month" for q in queries if q not in good}} | _survivors(kept, checks)
 
 
@@ -99,7 +99,7 @@ def next_batch(queries: list[str], size: int = 50, min_monthly: int = 1000) -> d
 def sibling_batch(product_ids: list[str], size: int = 50) -> dict:
     """Like next_batch, for untried variants (other sizes, colours, sets) of products we already bet on: their live
     siblings' listing text and many of their images can be reused."""
-    if why := run.check(source="nayaglobal"):
+    if why := run.check(sources=run.PLATFORMS):
         return {"refused": why}
     return _survivors(funnel.siblings(product_ids, size), {})
 
@@ -473,7 +473,7 @@ def list_bet(variant_id: str, draft: dict) -> dict:
     state = "failed" if errors else "live"
     with bets.edit() as items:
         bets.update(items, variant_id, state=state, last_errors=errors, brand=brand, sku=variant_id, asp=asp, kg=kg, product_type=draft["product_type"], **override,
-                    listed_title=draft["title"], live_on=date.today().isoformat())
+                    listed_title=draft["title"], live_on=date.today().isoformat(), claude_account=usage.account())
     return {"state": state, "errors": errors}
 
 
@@ -524,7 +524,7 @@ def reprice(bets_numbers: list[int], weight_g: int, source: str) -> list[dict]:
 @mcp.tool()
 def enhance_candidates(limit: int = 100) -> list[dict]:
     """Listings in the account with visits but no orders in the last 30 days, most visited first."""
-    if why := run.check(source="eshwar_listings"):
+    if why := run.check(sources=["eshwar_listings"]):
         return [{"refused": why}]
     end = date.today()
     sessions = amazon.traffic((end - timedelta(days=30)).isoformat(), end.isoformat())
@@ -549,7 +549,7 @@ def enhance_bet(sku: str, product_type: str, patches: list[dict], notes: str) ->
     errors = amazon.errors(amazon.patch_listing(sku, product_type, patches))
     with bets.edit() as items:
         bets.add(items, {"variant_id": sku, "sku": sku, "kind": "enhance", "notes": notes, "title": sku})
-        bets.update(items, sku, state="failed" if errors else "live", live_on=date.today().isoformat(), last_errors=errors)
+        bets.update(items, sku, state="failed" if errors else "live", live_on=date.today().isoformat(), last_errors=errors, claude_account=usage.account())
     return {"state": "failed" if errors else "live", "errors": errors}
 
 
@@ -589,7 +589,7 @@ def claude_usage() -> list[list]:
 
 @mcp.tool()
 def bets_summary() -> dict:
-    """Counts by state, kind and category, and orders per day over the last 30 days against the 100/day goal."""
+    """Counts by state, kind, category and the Claude account that listed them, and orders per day over the last 30 days against the 100/day goal."""
     return bets.summary(bets.load())
 
 

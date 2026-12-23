@@ -154,6 +154,7 @@
           <th data-field="visits" class="bt-num"><button data-sort="visits">Visits (30d)</button></th>
           <th data-field="orders" class="bt-num"><button data-sort="orders">Orders</button></th>
           <th data-field="cancels" class="bt-num"><button data-sort="cancels">Cancelled</button></th>
+          <th data-field="claude_account"><button data-sort="claude_account">Listed from</button></th>
           <th data-field="notes">Why we bet</th>
         </tr></thead>
         <tbody data-draw="allRows"></tbody>
@@ -516,7 +517,7 @@
       BT.cell(tr, b.kind === 'enhance' ? 'Enhance' : 'New');
       BT.cell(tr, BT.stateWord[b.state] || b.state, 'bt-state bt-state-' + b.state);
       BT.cell(tr, BT.num(b.asp), 'bt-num'); BT.cell(tr, BT.num(b.days_live), 'bt-num'); BT.cell(tr, BT.num(b.visits), 'bt-num');
-      BT.cell(tr, BT.num(b.orders), 'bt-num'); BT.cell(tr, BT.num(b.cancels), 'bt-num'); BT.cell(tr, b.notes || '', 'bt-notes');
+      BT.cell(tr, BT.num(b.orders), 'bt-num'); BT.cell(tr, BT.num(b.cancels), 'bt-num'); BT.cell(tr, b.claude_account || '—'); BT.cell(tr, b.notes || '', 'bt-notes');
       el.appendChild(tr);
     });
   });

@@ -16,6 +16,12 @@ def fixed_rate(monkeypatch):
 
 
 @pytest.fixture(autouse=True)
+def claude_login(monkeypatch, tmp_path):
+    (tmp_path / ".claude.json").write_text('{"oauthAccount": {"displayName": "Asha", "emailAddress": "asha@example.com"}}')
+    monkeypatch.setenv("CLAUDE_CONFIG_DIR", str(tmp_path))
+
+
+@pytest.fixture(autouse=True)
 def open_run(monkeypatch, tmp_path):
     # tests run as a Nayaglobal -> Amazon.in run unless they change it
     from harness import run

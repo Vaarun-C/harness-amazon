@@ -8,9 +8,11 @@ from harness.config import ROOT
 
 # what the harness can already source from and list to; a run picks one of each (start_run)
 SOURCES = {
-    "nayaglobal": "Nayaglobal supplier catalogue: search terms, then filter, clean photos, demand check (next_batch)",
+    "nayaglobal": "Nayaglobal supplier catalogue (1688 and CJ Dropshipping products): search terms, then filter, clean photos, demand check (next_batch)",
+    "nayaglobal_cj": "Only the CJ Dropshipping products on Nayaglobal (its ids and prices): same steps as nayaglobal",
     "eshwar_listings": "Listings already in the Amazon.in account eshwar with visits but no orders, to rework (enhance_candidates)",
 }
+PLATFORMS = {"nayaglobal": None, "nayaglobal_cj": "cj"}  # Nayaglobal's platform_code
 DESTINATIONS = {
     "amazon_in_eshwar": "Amazon.in, seller account eshwar: new listings, variation families, reworked listings",
 }
@@ -61,12 +63,20 @@ def start(source, destination):
     return run
 
 
-def check(source=None, destination=None):
+def current():
+    return json.loads(CURRENT.read_text()) if CURRENT.exists() else {}
+
+
+def platform():
+    return PLATFORMS.get(current().get("source"))
+
+
+def check(sources=(), destination=None):
     # None when the current run allows it, else why not
-    run = json.loads(CURRENT.read_text()) if CURRENT.exists() else {}
+    run = current()
     if not run:
         return "no run started: call run_options, ask Varun for the source and destination, then start_run"
-    if source and run["source"] != source:
-        return f"this run sources from {run['source']}, not {source}"
+    if sources and run["source"] not in sources:
+        return f"this run sources from {run['source']}, not {' or '.join(sources)}"
     if destination and run["destination"] != destination:
         return f"this run lists to {run['destination']}, not {destination}"

@@ -160,3 +160,15 @@ def test_siblings_takes_untried_variants_of_bet_products(fake, cloud, monkeypatc
     kept = funnel.siblings(["P4"])
     assert [(v["id"], v["term"]) for v in kept] == [("V5", "siblings of P4")]
     assert funnel.siblings(["P4"]) == []
+
+
+def test_a_cj_run_searches_only_cj_and_keeps_its_own_pages(fake, cloud):
+    from harness import run
+    run.start("nayaglobal_cj", "amazon_in_eshwar")
+    assert funnel.next_batch(["x"], size=9, existing=[], platform=run.platform())
+    assert next(body for path, body in fake if path == "/products/list")["platform_code"] == "cj"
+    assert cloud.data("tried")["pages"] == {"cj: x": 0}
+
+
+def test_siblings_skip_a_product_gone(fake, cloud):
+    assert [v["id"] for v in funnel.siblings(["P9", "P4"])] == ["V4", "V5"]

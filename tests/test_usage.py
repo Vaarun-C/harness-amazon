@@ -43,3 +43,8 @@ def test_fields_split_output_tokens_by_length(tmp_path):
                                            {"list_bet": {"variant_id": "101000000000000001", "draft": draft}}))
     fields = usage.by_variant(tmp_path, PRICES)["101000000000000001"]["fields"]
     assert fields["keywords"] == 2 * fields["title"] and set(fields) == {"title", "keywords", "attributes"}
+
+
+def test_account_is_unknown_when_nobody_is_signed_in(monkeypatch, tmp_path):
+    monkeypatch.setenv("CLAUDE_CONFIG_DIR", str(tmp_path / "none"))
+    assert usage.account() == {"name": "unknown", "email": None}

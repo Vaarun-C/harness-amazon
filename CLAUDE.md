@@ -21,6 +21,16 @@ changed, so sessions can run side by side. From a script use `bets.load()` and `
 store failed, stop listing and tell Varun: a listing that can't be saved would be live but unknown to us. After each
 batch, refresh the tracker dashboard (see "The tracker" below) so it shows the batch.
 
+## CJ Dropshipping products
+They come through Nayaglobal, which has its own ids and prices for them: never source from CJ directly. Source `nayaglobal_cj`
+searches only CJ products, `nayaglobal` searches 1688 and CJ together. Nayaglobal carried about 3,350 CJ products on 23 Dec 2026
+(CJ itself: 1.7 million), with ids starting 102, so a CJ product picked elsewhere may not be there.
+
+## Whose Claude account listed a bet
+`list_bet` and `enhance_bet` save `claude_account` (name and email) on the bet, read from the Claude Code sign-in on that
+laptop. `bets_summary` counts live bets per account; the tracker shows the name only, as guests can read it. Bets
+listed before 23 Dec 2026 have none: never guess whose they were.
+
 ## Answering "how's my bet doing?"
 `bets_find` (number, variant id, SKU, ASIN or title words) or `bets_summary`. Report state, days live, visits,
 orders, cancels and the notes saying why we bet. Don't guess numbers; they come from SP-API nightly.

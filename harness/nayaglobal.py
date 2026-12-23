@@ -26,8 +26,9 @@ def call(path, body):
     return data["data"]
 
 
-def search(query, page):
-    data = call("/products/list", {"query": query, "page": page, "page_size": 50})
+def search(query, page, platform=None):
+    # platform: "cj" or "1688", None for both
+    data = call("/products/list", {"query": query, "page": page, "page_size": 50} | ({"platform_code": platform} if platform else {}))
     return data["products"], data["page"]["has_more"]
 
 

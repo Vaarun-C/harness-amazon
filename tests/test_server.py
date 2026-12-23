@@ -51,6 +51,8 @@ def test_list_bet_goes_live(store):
     assert sent == [True, False]
     bet = saved(path)[0]
     assert bet["state"] == "live" and bet["live_on"] and "Niche" in bet["notes"]
+    assert bet["claude_account"] == {"name": "Asha", "email": "asha@example.com"}
+    assert bets.summary(bets.load())["live_by_claude_account"] == {"Asha": 1}
 
 
 def test_list_bet_stops_on_preview_errors(store, monkeypatch):
@@ -140,7 +142,7 @@ def test_next_batch_returns_cleaned_photos_and_translated_text(tmp_path, monkeyp
     v = {"id": "v1", "product_id": "p1", "title": "Bowl", "options": "Red", "asp": 499, "kg": 0.3,
          "check_logo": "Meng", "weight_doubt": False}
     monkeypatch.setattr(server, "LATEST", tmp_path / "latest.json")
-    monkeypatch.setattr(funnel, "next_batch", lambda q, size: [v])
+    monkeypatch.setattr(funnel, "next_batch", lambda q, size, platform: [v])
     monkeypatch.setattr(keepa, "demand", lambda term: {"sellers": 20, "monthly_sold": 9000, "best_rank": 5, "prices": [99]})
     monkeypatch.setattr(images, "sheet", lambda paths, out=None: str(out))
     monkeypatch.setattr(images, "WORK", tmp_path)
@@ -190,7 +192,7 @@ def test_next_batch_skips_terms_that_sell_little(tmp_path, monkeypatch):
     monkeypatch.setattr(server, "LATEST", tmp_path / "latest.json")
     monkeypatch.setattr(keepa, "demand", lambda term: {"sellers": 20, "monthly_sold": {"brush": 52000, "mat": 600}[term],
                                                       "best_rank": 9, "prices": [100, 200, 300]})
-    monkeypatch.setattr(funnel, "next_batch", lambda q, size: asked.append(q) or [])
+    monkeypatch.setattr(funnel, "next_batch", lambda q, size, platform: asked.append(q) or [])
     r = server.next_batch(["brush", "mat"], 10)
     assert asked == [["brush"]] and r["skipped"] == {"mat": "sells under 1000 a month"}
     assert r["terms"]["mat"] == {"sqp": None, "focus": None, "skip": None, "sellers": 20, "monthly_sold": 600, "best_rank": 9, "median_price": 200}
@@ -221,7 +223,7 @@ def test_photo_verdict_keeps_scratch_images_in_work(store, tmp_path, monkeypatch
 
 
 def test_search_check_shows_titles(monkeypatch):
-    monkeypatch.setattr(server.nayaglobal, "search", lambda q, page: ([{"title": "Dog poop bag holder"}], True))
+    monkeypatch.setattr(server.nayaglobal, "search", lambda q, page, platform: ([{"title": "Dog poop bag holder"}], True))
     assert server.search_check(["poop bag"]) == {"poop bag": {"results": "1+", "titles": ["Dog poop bag holder"]}}
 
 
@@ -308,7 +310,7 @@ def test_next_batch_skips_avoided_terms_without_asking_keepa(tmp_path, monkeypat
         "focus": [], "avoid": [{"kind": "Lights", "terms": ["fairy light"], "why": "fast delivery"}]}))
     monkeypatch.setattr(server, "LATEST", tmp_path / "latest.json")
     monkeypatch.setattr(keepa, "demand", lambda term: pytest.fail("Keepa asked about an avoided term"))
-    monkeypatch.setattr(funnel, "next_batch", lambda q, size: [])
+    monkeypatch.setattr(funnel, "next_batch", lambda q, size, platform: [])
     r = server.next_batch(["warm fairy lights"], 10)
     assert r["skipped"] == {"warm fairy lights": "avoid list: Lights (fast delivery)"}
 

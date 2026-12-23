@@ -15,6 +15,7 @@ def row(bet, today):
             "orders": bet["orders"], "cancels": bet["cancels"], "asin": bet.get("asin"), "notes": bet.get("notes", ""),
             "order_dates": bet.get("order_dates", []), "updated": today.isoformat(), "checks": "; ".join(bet.get("checks", [])),
             "kg": bet.get("kg"), "nayaglobal_kg": bet.get("supplier_kg"), "nayaglobal_asp": bet.get("supplier_asp"),
+            "claude_account": (bet.get("claude_account") or {}).get("name", ""),  # the name only: guests read the tracker
             "claude_tokens": cost.get("claude_tokens"), "claude_usd": cost.get("claude_usd"), "modal_usd": cost.get("modal_usd"),
             **{f"{k}_tokens": (cost.get("fields") or {}).get(k) for k in (*usage.FIELDS, "attributes")}}
 
