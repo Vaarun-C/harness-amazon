@@ -119,15 +119,13 @@ is there (R79), keep the listing's brand (R94), then `enhance_bet(sku, product_t
 
 ## The tracker
 Dashboard artifact https://claude.ai/artifact/AZf9YBjBQYTjq1SJSpwgK9 (slug 4d718ec0-b48f-45b3-8d85-093b9a15a458).
-Its page source is `tracker-page/index.html` (stored in the artifact as `files/index.html`). It reads the Google Sheet
-"Amazon bets tracker data" (id 1XS7y0285o8jWimUzfMWV_Vm23jPoIyqHND8KQ62xHGM, tab `bets`) live. To refresh it:
-`uv run python nightly.py` writes `tracker/sheet.json` (header row + one row per bet); with the Google Sheets
-connector clear `bets!A2:AA5000`, then `update_values` `bets!A1` with those rows.
-The connector takes values inline only and one call holds about 25 rows (each row's notes are long), so overwrite in
-25-row pieces from `bets!A1`, then clear only the rows below the last one written. A subagent once cleared the tab and then refused to retype
-the rows, leaving the tracker empty. To check a refresh, put
-`=BYROW(bets!A1:AA600, LAMBDA(r, LEN(TEXTJOIN("|",FALSE,r))))` in `usage!Z1` and compare each row's length with
-`tracker/sheet.json`, then clear the cell (`bets` has only 27 columns).
+Its page source is `tracker-page/index.html` (stored in the artifact as `files/index.html`). It reads two attached
+JSON files, not a live source: Pradyun opens it as a guest from outside the claude.ai organisation, and guests get no
+live connector data (it showed them only dashes). Everyone who can open the tracker can read the whole files. To refresh it:
+1. `uv run python nightly.py` writes `tracker/sheet.json` (header row + one row per bet).
+2. `upload_asset` it to the slug above as `bets.json`.
+3. `db_get` `datasets/bets`, then `db_write` `update` with its `ifVersion`: `source.url` (the `/_blob/...` the upload gave)
+   and `updated.at` (now, UTC ISO). `usage` works the same from `tracker/usage.json` (the rows of `claude_usage`).
 
 Price reverts: the tracker's "Prices Claude changed" table lets Varun ask to put a bet back on Nayaglobal's weight. At
 the start of a working session, `db_list` the tracker (slug above) collection `data/price_reverts`; for each document
@@ -135,8 +133,8 @@ without `done`, call `revert_price([bet])`, then `db_write` merge `{"done": "<da
 
 ## Claude usage (keep it low)
 At the end of a working session call `listing_costs` (saves each bet's Claude tokens, per-field tokens and Modal USD;
-commit `bets.json` and `runs/modal_work.jsonl`, then refresh the tracker), and `claude_usage` and write its rows to the Sheet's `usage` tab (clear `usage!A1:H2000`,
-then `update_values` at `usage!A1`); the tracker shows spend per day and per live bet from it. Ways to spend less:
+commit `bets.json` and `runs/modal_work.jsonl`, then refresh the tracker), and `claude_usage` and write its rows to `tracker/usage.json` and
+upload it ("The tracker" above); the tracker shows spend per day and per live bet from it. Ways to spend less:
 - Do bulk work in scripts, not one tool call per product: Claude should only look at photo sheets and decide.
 - Start a fresh session per batch of about 50 variants; a long conversation re-reads its whole history on every request.
 - Use Sonnet for selection batches; keep Opus for design and reviews.

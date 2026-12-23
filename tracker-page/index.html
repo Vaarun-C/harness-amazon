@@ -1,7 +1,7 @@
 <meta name="dash-one-writer">
 <meta name="dash-form" content="dashboard">
 <style>
-  .bt { display: grid; gap: var(--cds-gap-lg); font-family: var(--font-anthropic-sans); color: var(--color-fg); }
+  .bt { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--cds-gap-lg); font-family: var(--font-anthropic-sans); color: var(--color-fg); }
   .bt-title { font-family: var(--font-anthropic-serif); font-weight: 400; font-size: var(--cds-font-size-title); margin: 0; }
   .bt-lede { color: var(--color-fg-muted); margin: var(--cds-gap-xs) 0 0; }
   .bt-tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: var(--cds-gap-md); }
@@ -237,8 +237,8 @@
   };
 
   const sheetRows = (numbers) => ({ answer }) => {
-    if (!answer || !Array.isArray(answer.values)) throw new Error('The Sheet answered without values');
-    const [head, ...body] = answer.values;
+    if (!Array.isArray(answer) || !answer.length) throw new Error('The data file has no rows');
+    const [head, ...body] = answer;
     const rows = body.filter((r) => r.length).map((r) => Object.fromEntries(head.map((h, i) => {
       const v = r[i] ?? '';
       return [h, numbers.includes(h) ? (v === '' ? null : +String(v).replace(/,/g, '')) : v];
@@ -246,12 +246,12 @@
     return { data: rows, columns: head };
   };
   dash.loader('bets', {
-    description: 'Turns the Sheet\'s rows of cells into one row per bet, using the header row for names; number columns become numbers.',
+    description: 'Turns the file\'s rows of cells into one row per bet, using the header row for names; number columns become numbers.',
     fn: sheetRows(['bet', 'asp', 'days_live', 'visits', 'orders', 'cancels', 'kg', 'nayaglobal_kg', 'nayaglobal_asp', 'claude_tokens', 'claude_usd',
       'modal_usd', 'title_tokens', 'bullets_tokens', 'description_tokens', 'keywords_tokens', 'attributes_tokens']),
   });
   dash.loader('usage', {
-    description: 'Turns the Sheet\'s usage tab into one row per day, using the header row for names; number columns become numbers.',
+    description: 'Turns the file\'s rows of cells into one row per day, using the header row for names; number columns become numbers.',
     fn: sheetRows(['requests', 'usd', 'cache_read_m', 'cache_write_m', 'output_m', 'live_bets']),
   });
   dash.calc('usage_total', {
@@ -416,7 +416,9 @@
           .on('mouseleave', () => tip.style('display', 'none'));
         start += r[k];
       });
-      svg.append('text').attr('x', labelW - 8).attr('y', y(r.category) + y.bandwidth() / 2).attr('dy', '0.35em').attr('text-anchor', 'end').text(r.category);
+      svg.append('text').attr('x', labelW - 8).attr('y', y(r.category) + y.bandwidth() / 2).attr('dy', '0.35em').attr('text-anchor', 'end').text(r.category).each(function () {
+        for (let s = r.category; s && this.getComputedTextLength() > labelW - 8; this.textContent = s + '…') s = s.slice(0, -1);
+      });
       svg.append('text').attr('x', x(r.total) + 6).attr('y', y(r.category) + y.bandwidth() / 2).attr('dy', '0.35em').text(r.total);
     });
     svg.append('g').attr('transform', `translate(0,${y.range()[1]})`).call(d3.axisBottom(x).ticks(Math.max(2, Math.floor((width - labelW) / 80))).tickFormat(d3.format('d')))
