@@ -36,7 +36,7 @@ R29 (supplier questions). Where Varun decided otherwise for this harness, his de
   "Not Applicable"; supplier_declared_has_product_identifier_exemption true; country_of_origin CN;
   importer_contact_information and packer_contact_information "Globali,Delhi"; rtip_manufacturer_contact_information
   "Nayaglobal"; condition_type new_new; warranty_description "No warranty"; HSN code in external_product_information;
-  requirements LISTING. Price is our ASP (price and MRP). (Varun, 21 Dec 2026: stock 1, handling time 25 days.)
+  requirements LISTING. Price is our ASP, MRP is ASP x 1.20 (Varun, 24 Dec 2026). (Varun, 21 Dec 2026: stock 1, handling time 25 days.)
 - R73-R77 Never use: MM FOAM, THERMOS, Rubik's, Rubik's Cube, Pikachu.
 
 ## Text

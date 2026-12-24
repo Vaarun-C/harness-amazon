@@ -10,7 +10,7 @@ def test_offer_attributes():
     offer = a["purchasable_offer"][0]
     assert offer["marketplace_id"] == IN and offer["currency"] == "INR"
     assert offer["our_price"][0]["schedule"][0]["value_with_tax"] == 2239
-    assert offer["maximum_retail_price"][0]["schedule"][0]["value_with_tax"] == 2239
+    assert offer["maximum_retail_price"][0]["schedule"][0]["value_with_tax"] == 2687
 
 
 def test_brand_by_category():

@@ -105,9 +105,13 @@ def _text(v):
     return [{"value": v, "marketplace_id": IN, "language_tag": "en_IN"}]
 
 
+def mrp(asp):
+    return round(asp * 1.2)
+
+
 def offer_attributes(asp):
-    price = lambda: [{"schedule": [{"value_with_tax": asp}]}]
-    return {"purchasable_offer": [{"marketplace_id": IN, "currency": "INR", "our_price": price(), "maximum_retail_price": price()}],
+    price = lambda value: [{"schedule": [{"value_with_tax": value}]}]
+    return {"purchasable_offer": [{"marketplace_id": IN, "currency": "INR", "our_price": price(asp), "maximum_retail_price": price(mrp(asp))}],
             "fulfillment_availability": [{"fulfillment_channel_code": "DEFAULT", "quantity": 1, "lead_time_to_ship_max_days": 21}]}
 
 
