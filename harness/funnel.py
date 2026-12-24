@@ -4,7 +4,7 @@ from collections import Counter
 from datetime import date
 from math import ceil
 
-from . import bets, nayaglobal, price, rules, store
+from . import bets, cj, nayaglobal, price, rules, store
 from .config import ROOT
 
 RUNS = ROOT / "runs"
@@ -75,13 +75,26 @@ def shared_photos(variants):
     return {v["id"] for v in variants if len(seen[key(v)]) > 1}
 
 
+def search(query, page, platform):
+    return cj.search(query, page) if platform == "cj" else nayaglobal.search(query, page, platform)
+
+
+def _variants(row, platform, unchecked):
+    if platform != "cj":
+        return nayaglobal.variants(row["id"])
+    if nayaglobal.words(row["title"]) in unchecked:
+        return []
+    return [v | {"on_nayaglobal": False} for v in cj.variants(row["id"])]
+
+
 def cheap(queries, target=5000, existing=None, per_query=None, platform=None):
     taken = {b["variant_id"] for b in (bets.load() if existing is None else existing)}
     kept, dropped, seen = [], Counter(), set()
+    unchecked = nayaglobal.unchecked() if platform == "cj" else set()
     for query in queries:
         page, more, stop = 1, True, min(target, len(kept) + (per_query or target))
         while more and len(kept) < stop:
-            products, more = nayaglobal.search(query, page, platform)
+            products, more = search(query, page, platform)
             page += 1
             for row in products:
                 if len(kept) >= stop:
@@ -90,7 +103,7 @@ def cheap(queries, target=5000, existing=None, per_query=None, platform=None):
                     continue
                 seen.add(row["id"])
                 try:
-                    found = nayaglobal.variants(row["id"])
+                    found = _variants(row, platform, unchecked)
                 except nayaglobal.Gone:
                     continue
                 for v in found:
@@ -115,20 +128,21 @@ def next_batch(queries, size=50, existing=None, platform=None):
     state = _tried()
     done, tried = set(state["products"]), state["variants"]
     taken = {b["variant_id"] for b in (bets.load() if existing is None else existing)}
-    page_key = lambda q: f"{platform}: {q}" if platform else q  # a filtered search has its own pages
+    page_key = lambda q: f"cj: {q}" if platform == "cj" else q  # CJ's own search has its own pages
+    unchecked = nayaglobal.unchecked() if platform == "cj" else set()
     kept = []
     for i, query in enumerate(queries):
         stop = len(kept) + ceil((size - len(kept)) / (len(queries) - i))  # each term gets its share
         while len(kept) < stop and state["pages"].get(page_key(query), 1):
             page = state["pages"].get(page_key(query), 1)
-            products, more = nayaglobal.search(query, page, platform)
+            products, more = search(query, page, platform)
             for row in products:
                 if len(kept) >= stop:
                     break
                 if row["id"] in done:
                     continue
                 try:
-                    found = nayaglobal.variants(row["id"])
+                    found = _variants(row, platform, unchecked)
                 except nayaglobal.Gone:
                     found = []
                 kept += _take(found, tried, taken, query, stop - len(kept))

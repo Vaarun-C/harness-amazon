@@ -1,3 +1,4 @@
+import re
 import time
 
 import httpx
@@ -7,14 +8,26 @@ from .config import env
 URL = "https://api.nayaglobalshop.com/v1"
 
 
+# answers of the import that trying again won't change; anything else may pass
+FINAL = {"VALIDATION_ERROR", "RESTRICTED", "NOT_MATCHED", "VARIANTS_NOT_MATCHED", "NEEDS_CHECKING", "AUTH_FAILED", "FORBIDDEN"}
+
+
 class Gone(Exception):
     pass
 
 
-def call(path, body):
+class Refused(RuntimeError):
+    def __init__(self, path, error):
+        super().__init__(f"Nayaglobal {path}: {error}")
+        self.error = error
+
+UNCHECKED = "/products/unchecked"  # the one path that takes no destination
+
+
+def call(path, body, timeout=60):
     for wait in (5, 15, 30, 60, 120, 240):
-        reply = httpx.post(URL + path, json={"destination": {"country": "IN"}, **body},
-                           headers={"Authorization": "Bearer " + env("NAYAGLOBAL_API_KEY")}, timeout=60)
+        reply = httpx.post(URL + path, json=body if path == UNCHECKED else {"destination": {"country": "IN"}, **body},
+                           headers={"Authorization": "Bearer " + env("NAYAGLOBAL_API_KEY")}, timeout=timeout)
         if reply.status_code == 404:
             raise Gone(body)
         data = reply.json()
@@ -22,7 +35,7 @@ def call(path, body):
             break
         time.sleep(wait)
     if not data.get("success"):
-        raise RuntimeError(f"Nayaglobal {path}: {data.get('error')}")
+        raise Refused(path, data.get("error"))
     return data["data"]
 
 
@@ -49,6 +62,46 @@ def current(product_id, variant_id):
         return next((v for v in product(product_id)["variants"] if v["id"] == variant_id), None)
     except Gone:
         return None
+
+
+def words(title):
+    return tuple(re.findall(r"\w+", title[:140].lower()))  # Nayaglobal cuts titles at 140 characters
+
+
+def _import_call(path, body, **kw):
+    try:
+        return call(path, body, **kw)
+    except Gone:
+        raise RuntimeError(f"Nayaglobal answered 'not found' to {path}: its import endpoint isn't live, or the product is in a category it has switched off") from None
+
+
+def add(listing):
+    # a new CJ product with its finished listing, no price: Nayaglobal works that out. Sending it again carries on where it
+    # stopped, and until it finishes buyers may see the supplier's own photos, so a failure that can pass is tried again
+    for wait in (5, 30, 60, None):
+        try:
+            return _import_call("/products/import", {"listing": listing}, timeout=300)
+        except Refused as e:
+            problem = e
+            if (e.error or {}).get("code") in FINAL:
+                raise
+        except (httpx.TransportError, ValueError) as e:  # ValueError: a server error page instead of JSON
+            problem = e
+        if wait:
+            time.sleep(wait)
+    raise Refused("/products/import", {"code": "NOT_FINISHED", "message": f"push it again later, or tell Varun: buyers may "
+                                       f"see the supplier's own listing until it finishes. Last problem: {problem}"})
+
+
+def unchecked():
+    # titles of CJ products someone put on Nayaglobal without a checked listing
+    titles, body = set(), {"page_size": 100}
+    while True:
+        page = _import_call(UNCHECKED, body)
+        titles |= {words(p["title"]) for p in page["products"]}
+        if not page["next"]:
+            return titles
+        body["after"] = page["next"]
 
 
 def still_there(product_id, variant_id):

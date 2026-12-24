@@ -22,9 +22,19 @@ store failed, stop listing and tell Varun: a listing that can't be saved would b
 batch, refresh the tracker dashboard (see "The tracker" below) so it shows the batch.
 
 ## CJ Dropshipping products
-They come through Nayaglobal, which has its own ids and prices for them: never source from CJ directly. Source `nayaglobal_cj`
-searches only CJ products, `nayaglobal` searches 1688 and CJ together. Nayaglobal carried about 3,350 CJ products on 23 Dec 2026
-(CJ itself: 1.7 million), with ids starting 102, so a CJ product picked elsewhere may not be there.
+Source `cj`, destination `nayaglobal+amazon_in_eshwar`: new products only, pulled from CJ (`CJ_API_KEY` in `.env`), pushed to
+Nayaglobal first (it works out its own FOB price and gives the ids), then to Amazon with that price and id. Same steps as a
+selection run, with these differences:
+- `next_batch` leaves out products on Nayaglobal's unchecked list. CJ products already there, whoever added them, may not be
+  clean: they are handled separately, never through this source. `nayaglobal` searches 1688 only.
+- The ids and ASP it returns are CJ's, for choosing only. Nayaglobal's price came to about a third more than CJ's.
+- After the photos (step 4) and demand (step 5), before `save_photo_verdict`: `cj_variants(product_id)`, look at the sheet of
+  every variant, then `push_nayaglobal`. Buyers on Nayaglobal see the result: no Amazon brand in the title or on images.
+  From there use the Nayaglobal ids it returns: `save_photo_verdict`, `save_demand`, `list_bet`.
+- `NOT_FINISHED`: the push failed after several tries and buyers may see the supplier's own photos. Run the same `push_nayaglobal`
+  again; if it still fails, tell Varun which product.
+- `NEEDS_CHECKING` (Nayaglobal already had it), `RESTRICTED` or `NOT_MATCHED`: drop the product. Its ASP can now be over the
+  Rs 3,000 cap: it stays on Nayaglobal and `list_bet` refuses it for Amazon.
 
 ## Whose Claude account listed a bet
 `list_bet` and `enhance_bet` save `claude_account` (name and email) on the bet, read from the Claude Code sign-in on that

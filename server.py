@@ -10,7 +10,7 @@ from mcp.server.mcpserver import MCPServer
 
 import httpx
 
-from harness import amazon, bets, chinese, selection, drawn, funnel, images, judge, keepa, nayaglobal, photos, price, translate, usage, run, rules as rulebook
+from harness import amazon, bets, chinese, selection, drawn, funnel, images, judge, keepa, nayaglobal, photos, price, push, translate, usage, run, rules as rulebook
 from harness.config import ROOT
 
 logging.getLogger("httpx").setLevel(logging.WARNING)  # request URLs carry the Keepa key
@@ -30,7 +30,7 @@ def _variant(variant_id):
 
 @mcp.tool()
 def cheap_funnel(queries: list[str], target: int = 5000) -> dict:
-    """Pull Nayaglobal variants for search terms and drop those failing price, weight, banned kinds, brands or already bet."""
+    """Pull variants from the run's source for search terms and drop those failing price, weight, banned kinds, brands or already bet."""
     result = funnel.cheap(queries, target, per_query=max(50, 2 * target // len(queries)), platform=run.platform())
     LATEST.write_text(json.dumps(result, ensure_ascii=False))
     return {"kept": len(result["kept"]), "dropped": result["dropped"], "file": str(LATEST)}
@@ -45,10 +45,10 @@ def candidates(start: int = 0, count: int = 50) -> list[dict]:
 
 @mcp.tool()
 def search_check(terms: list[str]) -> dict:
-    """Page 1 of Nayaglobal's results per term: how many and their titles, to see a term finds the right kind of product before next_batch."""
+    """Page 1 of the run's source (Nayaglobal or CJ) per term: how many and their titles, to see a term finds the right kind of product before next_batch."""
     out = {}
     for t in terms:
-        rows, more = nayaglobal.search(t, 1, run.platform())
+        rows, more = funnel.search(t, 1, run.platform())
         out[t] = {"results": f"{len(rows)}{'+' if more else ''}", "titles": [r["title"][:90] for r in rows[:25]]}
     return out
 
@@ -79,7 +79,7 @@ def selection_plan() -> dict:
 def next_batch(queries: list[str], size: int = 50, min_monthly: int = 1000) -> dict:
     """Skip terms that rules/selection.json avoids or whose buyers mostly want delivery within 2 days (Amazon's search
     reports in statistics/), then check each term's Amazon.in demand with Keepa and skip terms selling under min_monthly a month; share
-    size across the rest; fetch the next untried Nayaglobal variants, price and filter them (fewer than 3 photos
+    size across the rest; fetch the next untried variants from the run's source, price and filter them (fewer than 3 photos
     drops one), remember every one in the shared tried list, clean their photos (Chinese off the product rewritten in English,
     Chinese on the product drops the photo, recolour photos of another colour, upscale) and return terms, skipped and
     the surviving variants (`dearer` notes an ASP well above what shoppers paid on its term). Variants without options
@@ -132,7 +132,7 @@ def _with_photos(kept):
     out = []
     for v in kept:
         r = done[v["id"]]
-        out.append({k: v.get(k) for k in ("id", "title", "options", "asp", "kg", "check_logo", "weight_doubt", "term")}
+        out.append({k: v.get(k) for k in ("id", "product_id", "title", "options", "asp", "kg", "check_logo", "weight_doubt", "term")}
                    | {"sheet": images.sheet(r["kept"], out=images.WORK / v["id"] / "sheet.jpg") if r["kept"] else None, "photos": r["kept"],
                       "already_white": [p for p in r["kept"] if images.is_white(p)], "dropped": r["dropped"],
                       "recoloured": r["recoloured"], "translated": r["translated"], "text": r["text"], "short": len(r["kept"]) < 4})
@@ -359,15 +359,54 @@ def _keep(variant_id, i, path):
 
 
 @mcp.tool()
+def cj_variants(product_id: str) -> dict:
+    """Every variant CJ has of a product, with its cleaned photo, weight (kg) and size (cm), and one sheet of the photos to
+    look at. Nayaglobal takes a product with all its variants, so check them all before push_nayaglobal."""
+    if why := run.check(sources=["cj"]):
+        return {"refused": why}
+    found = push.variants(product_id)
+    shown = list(dict.fromkeys(v["photo"] for v in found if v["photo"]))
+    return {"sheet": images.sheet(shown, out=images.WORK / product_id / "variants_sheet.jpg") if shown else None,
+            "variants": [{k: v[k] for k in ("id", "options", "weight_kg", "dimensions", "photo")} for v in found]}
+
+
+@mcp.tool()
+def push_nayaglobal(product_id: str, listing: dict, photos: list[str], variant_photos: dict[str, str] | None = None) -> dict:
+    """Put a new CJ product on Nayaglobal, where buyers see it, with its finished listing. Do this before save_photo_verdict. listing:
+    title and description (no Amazon brand), bullet_points (3-5), search_keywords, attributes (name -> value); never a price.
+    photos: the built images, main first. variant_photos: CJ variant id -> photo, only where cj_variants shows none or a
+    bad one. Returns our variants under their Nayaglobal ids, with the ASP from Nayaglobal's price: use those ids from here on.
+    Safe to run again. NEEDS_CHECKING means Nayaglobal already had it: drop it."""
+    if why := run.check(sources=["cj"], destination="nayaglobal"):
+        return {"refused": why}
+    mine = lambda v: product_id in (v["product_id"], v.get("cj_product_id"))
+    if not any(map(mine, _kept())):
+        return {"refused": f"{product_id} is not in the last batch"}
+    if issues := images.qa_main(photos[0]) if photos else ["no photos"]:
+        return {"refused": "main image: " + ", ".join(issues)}
+    sent = push.send(product_id, listing, photos, variant_photos or {})
+    if "refused" in sent:
+        return sent
+    with bets.locked():
+        ready, left_out = push.rekey([v for v in _kept() if mine(v)], sent["product"])
+        LATEST.write_text(json.dumps({"kept": [v for v in _kept() if not mine(v)] + ready}, ensure_ascii=False))
+    return {"status": sent["status"], "nayaglobal_product_id": sent["product"]["id"], "left_out": left_out,
+            "variants": [{k: v[k] for k in ("id", "cj_id", "options", "asp", "kg")} for v in ready]}
+
+
+@mcp.tool()
 def save_photo_verdict(variant_id: str, photos: list[str], notes: str) -> dict:
     """Record that a variant passed the photo review, with its final images in order (main first). Adds a queued bet."""
     v = _variant(variant_id)
     if not v:
         return {"refused": f"{variant_id} is not in the last cheap_funnel run"}
+    if v.get("on_nayaglobal") is False:
+        return {"refused": "not on Nayaglobal yet: push_nayaglobal first, then use the id it returns"}
     fields = {"photos": [_keep(variant_id, i, p) for i, p in enumerate(photos)], "photo_notes": notes}
     with bets.edit() as items:
         if not bets.add(items, {"variant_id": v["id"], "product_id": v["product_id"], "title": v["title"], "asp": v["asp"],
-                                "kg": v["kg"], "weight_kg": v.get("weight_kg"), "category": v.get("category", {}).get("top", ""), **fields}):
+                                "kg": v["kg"], "weight_kg": v.get("weight_kg"), "category": v.get("category", {}).get("top", ""),
+                                **({"cj_id": v["cj_id"]} if v.get("cj_id") else {}), **fields}):
             bets.update(items, v["id"], **fields)
     return {"queued": v["id"]}
 
@@ -567,8 +606,9 @@ def listing_costs() -> dict:
     claude, modal = usage.by_variant(), run.modal_by_variant()
     with bets.edit() as items:
         for b in items:
-            if b["variant_id"] in claude or b["variant_id"] in modal:
-                b["cost"] = claude.get(b["variant_id"], {}) | {"modal_usd": modal.get(b["variant_id"])}
+            photos_id = b.get("cj_id", b["variant_id"])  # a CJ product's photos were cleaned before it had a Nayaglobal id
+            if b["variant_id"] in claude or photos_id in modal:
+                b["cost"] = claude.get(b["variant_id"], {}) | {"modal_usd": modal.get(photos_id)}
     costed = [b["cost"] for b in items if b.get("cost")]
     return {"bets_costed": len(costed), "claude_usd": round(sum(c.get("claude_usd", 0) for c in costed), 2),
             "modal_usd": round(sum(c["modal_usd"] or 0 for c in costed), 4)}

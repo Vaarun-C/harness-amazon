@@ -52,6 +52,7 @@ email, chat or git. It is git-ignored. It holds:
 | Key | What it is |
 |---|---|
 | `NAYAGLOBAL_API_KEY` | Nayaglobal supplier API |
+| `CJ_API_KEY` | Optional: only to source new products from CJ Dropshipping (`run_options` says how to get it) |
 | `KEEPA_API_KEY` | Keepa (Amazon.in demand) |
 | `ESHWAR_CLIENT_ID`, `ESHWAR_CLIENT_SECRET`, `ESHWAR_REFRESH_TOKEN`, `ESHWAR_SELLER_ID` | Amazon SP-API for the eshwar seller account |
 | `UPLOAD_URL`, `UPLOAD_KEY` | Endpoint that stores listing images for Amazon, and its secret key (a Lambda, `upload_lambda/`; `scripts/setup_upload.py` made it, once for all laptops: don't run it in setup) |

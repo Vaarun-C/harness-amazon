@@ -9,7 +9,7 @@ from harness import amazon, bets, images, keepa, nayaglobal, price
 TOOLS = {"cheap_funnel", "listing_costs", "check_bet", "candidates", "variant_photos", "photo_grid", "prep_photo", "check_main", "ai_edit",
          "save_photo_verdict", "demand", "save_demand", "rules", "product_type", "list_bet", "enhance_candidates",
          "enhance_bet", "bets_find", "bets_summary", "claude_usage", "next_batch", "size_photo", "box_photo", "features_photo",
-         "required_attributes", "search_check", "revert_price", "reprice", "steps_photo", "inuse_photo", "add_photos", "make_family", "set_photos", "family_photo", "run_options", "start_run", "selection_plan", "size_chart_photo", "description_photos", "sibling_batch"}
+         "required_attributes", "search_check", "revert_price", "reprice", "steps_photo", "inuse_photo", "add_photos", "make_family", "set_photos", "family_photo", "run_options", "start_run", "selection_plan", "size_chart_photo", "description_photos", "sibling_batch", "cj_variants", "push_nayaglobal"}
 
 DRAFT = {"title": "BlueSailor Box", "bullets": ["a"] * 5, "description": "d" * 1000, "keywords": "k", "hsn": "1",
          "product_type": "HOME"}

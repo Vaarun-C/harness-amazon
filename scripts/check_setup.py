@@ -10,7 +10,7 @@ import httpx
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))  # run as a script, harness/ is one level up
 
-from harness import amazon, bets, judge, nayaglobal, remote, run
+from harness import amazon, bets, cj, judge, nayaglobal, remote, run
 from harness.config import ROOT, env
 
 logging.getLogger("httpx").setLevel(logging.WARNING)  # request URLs carry the Keepa key
@@ -44,6 +44,7 @@ checks = {
     ".env keys present": lambda: [k for k in KEYS if not os.environ.get(k)] or None,
     "Bets store": lambda: bet() and None,
     "Nayaglobal": lambda: nayaglobal.product(bet()["product_id"]) and None,
+    **({"CJ Dropshipping": lambda: None if cj.search("pet brush", 1)[0] else "search found nothing"} if os.environ.get("CJ_API_KEY") else {}),
     "Keepa": lambda: None if "tokensLeft" in httpx.get("https://api.keepa.com/token", params={"key": env("KEEPA_API_KEY")}, timeout=30).json() else "no token reply",
     "Amazon SP-API (eshwar)": lambda: None if amazon.listing(judge.sku(bet())).get("summaries") else "listing not readable",
     "Image upload": image_upload,
