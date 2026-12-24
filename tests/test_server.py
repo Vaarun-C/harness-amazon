@@ -300,6 +300,7 @@ def test_make_family_puts_a_parent_and_links_the_children(store, monkeypatch):
     assert {s for s, _ in patched} == {"V1", "V2"} and patched[0][1][1]["value"][0]["parent_sku"] == "P1-P499"
     assert {(b["parent_sku"], b["parent_from"]) for b in saved(path)} == {("P1-P499", "V1")}
     assert "refused" in server.make_family(["V1", "V2"], "V3", "x")
+    assert server.make_family(["V1"], "V1", "x", theme="STYLE")["parent_sku"] == "P1-P499-2"  # V2 still holds the first
 
 
 def test_next_batch_skips_avoided_terms_without_asking_keepa(tmp_path, monkeypatch):

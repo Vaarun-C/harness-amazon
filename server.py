@@ -233,10 +233,11 @@ def inuse_photo(variant_id: str, photo: str, caption: str, crop: list[float] | N
 
 
 @mcp.tool()
-def make_family(variant_ids: list[str], parent_variant_id: str, parent_title: str) -> dict:
+def make_family(variant_ids: list[str], parent_variant_id: str, parent_title: str, theme: str | None = None) -> dict:
     """Group live variants of one product at one price under an Amazon parent listing. The parent (no offer, its own
     SKU) copies parent_variant_id's text and images with parent_title (the title without the colour or size); every
-    variant, the chosen one included, becomes a child. The theme is whichever of colour and size differ."""
+    variant, the chosen one included, becomes a child. The theme is whichever of colour, size and style differ, or the
+    one given (e.g. STYLE), when Amazon doesn't allow that mix for the product type."""
     items = {b["variant_id"]: b for b in bets.load()}
     family = [items.get(v) for v in variant_ids]
     if parent_variant_id not in variant_ids or not all(b and b.get("asin") for b in family):
@@ -245,10 +246,12 @@ def make_family(variant_ids: list[str], parent_variant_id: str, parent_title: st
         return {"refused": "a family is one product at one price"}
     listings = {b["variant_id"]: amazon.listing(judge.sku(b)) for b in family}
     ptypes = {r["summaries"][0]["productType"] for r in listings.values()}
-    theme = amazon.variation_theme([r["attributes"] for r in listings.values()])
+    theme = theme or amazon.variation_theme([r["attributes"] for r in listings.values()])
     if len(ptypes) > 1 or not theme:
         return {"refused": f"children need one product type ({sorted(ptypes)}) and a colour, size or style that differs"}
-    ptype, parent_sku = ptypes.pop(), f"{family[0]['product_id']}-P{family[0]['asp']}"
+    ptype, base = ptypes.pop(), f"{family[0]['product_id']}-P{family[0]['asp']}"
+    taken = {b.get("parent_sku") for v, b in items.items() if v not in variant_ids}
+    parent_sku = next(s for s in (base, *(f"{base}-{n}" for n in range(2, 100))) if s not in taken)
     attrs = amazon.parent_attributes(listings[parent_variant_id]["attributes"], parent_title, theme)
     for preview in (True, False):
         reply = amazon.put_listing(parent_sku, ptype, attrs, preview, requirements="LISTING_PRODUCT_ONLY")
