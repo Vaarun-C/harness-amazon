@@ -10,6 +10,8 @@ logs/
 data/
 *.log
 .lock
+.laptop
+.picking
 runs/current.json
 .DS_Store
 bets.json

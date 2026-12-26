@@ -10,7 +10,7 @@ from mcp.server.mcpserver import MCPServer
 
 import httpx
 
-from harness import amazon, bets, chinese, selection, drawn, funnel, images, judge, keepa, nayaglobal, photos, price, push, translate, usage, run, rules as rulebook
+from harness import amazon, bets, chinese, claims, selection, drawn, funnel, images, judge, keepa, nayaglobal, photos, price, push, translate, usage, run, rules as rulebook
 from harness.config import ROOT
 
 logging.getLogger("httpx").setLevel(logging.WARNING)  # request URLs carry the Keepa key
@@ -98,10 +98,16 @@ def next_batch(queries: list[str], size: int = 50, min_monthly: int = 1000) -> d
 @mcp.tool()
 def sibling_batch(product_ids: list[str], size: int = 50) -> dict:
     """Like next_batch, for untried variants (other sizes, colours, sets) of products we already bet on: their live
-    siblings' listing text and many of their images can be reused."""
+    siblings' listing text and many of their images can be reused. held_by_another_laptop: products left out for now."""
     if why := run.check(sources=run.PLATFORMS):
         return {"refused": why}
-    return _survivors(funnel.siblings(product_ids, size), {})
+    return _survivors(funnel.siblings(product_ids, size), {}) | {"held_by_another_laptop": claims.taken(product_ids)}
+
+
+@mcp.tool()
+def claims_now() -> list[dict]:
+    """Which laptop and Claude account is working on which products (or SKUs being reworked), and when they free up if it stops."""
+    return claims.current()
 
 
 def _survivors(kept, checks):
@@ -387,12 +393,15 @@ def push_nayaglobal(product_id: str, listing: dict, photos: list[str], variant_p
         return {"refused": f"{product_id} is not in the last batch"}
     if issues := images.qa_main(photos[0]) if photos else ["no photos"]:
         return {"refused": "main image: " + ", ".join(issues)}
+    if why := claims.refusal([product_id]):
+        return {"refused": why}
     sent = push.send(product_id, listing, photos, variant_photos or {})
     if "refused" in sent:
         return sent
     with bets.locked():
         ready, left_out = push.rekey([v for v in _kept() if mine(v)], sent["product"])
         LATEST.write_text(json.dumps({"kept": [v for v in _kept() if not mine(v)] + ready}, ensure_ascii=False))
+    claims.claim([sent["product"]["id"]])  # from here on it goes by Nayaglobal's id
     return {"status": sent["status"], "nayaglobal_product_id": sent["product"]["id"], "left_out": left_out,
             "variants": [{k: v[k] for k in ("id", "cj_id", "options", "asp", "kg")} for v in ready]}
 
@@ -405,6 +414,8 @@ def save_photo_verdict(variant_id: str, photos: list[str], notes: str) -> dict:
         return {"refused": f"{variant_id} is not in the last cheap_funnel run"}
     if v.get("on_nayaglobal") is False:
         return {"refused": "not on Nayaglobal yet: push_nayaglobal first, then use the id it returns"}
+    if why := claims.refusal([v["product_id"]]):
+        return {"refused": why}
     fields = {"photos": [_keep(variant_id, i, p) for i, p in enumerate(photos)], "photo_notes": notes}
     with bets.edit() as items:
         if not bets.add(items, {"variant_id": v["id"], "product_id": v["product_id"], "title": v["title"], "asp": v["asp"],
@@ -423,6 +434,8 @@ def demand(term: str) -> dict:
 @mcp.tool()
 def save_demand(variant_ids: list[str], notes: str) -> dict:
     """Write the demand verdict and its reasons (sellers, monthly units, rank, our ASP vs theirs) into queued bets."""
+    if why := claims.refusal({b.get("product_id", b["variant_id"]) for b in bets.load() if b["variant_id"] in variant_ids}):
+        return {"refused": why}
     with bets.edit() as items:
         for vid in variant_ids:
             bets.update(items, vid, notes=notes)
@@ -475,6 +488,8 @@ def list_bet(variant_id: str, draft: dict) -> dict:
         return {"refused": "no photo verdict saved"}
     if bet["state"] not in ("queued", "failed"):
         return {"refused": f"bet is already {bet['state']}"}
+    if why := claims.refusal([bet["product_id"]]):
+        return {"refused": why}
     if not bet.get("notes"):
         return {"refused": "no demand notes saved"}
     if not 900 <= len(draft["description"]) <= 1100:
@@ -565,7 +580,8 @@ def reprice(bets_numbers: list[int], weight_g: int, source: str) -> list[dict]:
 
 @mcp.tool()
 def enhance_candidates(limit: int = 100) -> list[dict]:
-    """Listings in the account with visits but no orders in the last 30 days, most visited first."""
+    """Listings in the account with visits but no orders in the last 30 days, most visited first. Claims them for
+    this laptop, so ask only for as many as you will rework."""
     if why := run.check(sources=["eshwar_listings"]):
         return [{"refused": why}]
     end = date.today()
@@ -575,13 +591,18 @@ def enhance_candidates(limit: int = 100) -> list[dict]:
     visited = sorted((a for a, n in sessions.items() if n), key=lambda a: -sessions[a])
     skus = amazon.skus_for(visited[:limit * 2])
     rows = [{"sku": skus[a], "asin": a, "visits": sessions[a]} for a in visited if a in skus and skus[a] not in sold | taken]
-    return rows[:limit]
+    held = claims.taken([r["sku"] for r in rows])
+    rows = [r for r in rows if r["sku"] not in held][:limit]
+    mine = claims.claim([r["sku"] for r in rows])["mine"]
+    return [r for r in rows if r["sku"] in mine]
 
 
 @mcp.tool()
 def enhance_bet(sku: str, product_type: str, patches: list[dict], notes: str) -> dict:
     """Rework an existing listing (any part). Saves a snapshot first, previews, then patches. Never change its brand (R94)."""
     if why := run.check(destination="amazon_in_eshwar"):
+        return {"refused": why}
+    if why := claims.refusal([sku]):
         return {"refused": why}
     SNAPSHOTS.mkdir(exist_ok=True)
     (SNAPSHOTS / f"{sku}-{date.today()}.json").write_text(json.dumps(amazon.listing(sku), ensure_ascii=False))

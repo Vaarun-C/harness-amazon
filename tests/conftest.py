@@ -31,12 +31,13 @@ def open_run(monkeypatch, tmp_path):
 
 
 @pytest.fixture(autouse=True)
-def cloud(monkeypatch, request):
+def cloud(monkeypatch, tmp_path):
     # the real bets Lambda over a fake S3 that, like the real one, refuses a write onto a copy it has since replaced
     for k, v in {"AWS_DEFAULT_REGION": "ap-south-1", "BUCKET": "b", "BETS_KEY": "secret", "BETS_URL": "https://bets"}.items():
         monkeypatch.setenv(k, v)
     from bets_lambda import handler
-    from harness import store
+    from harness import claims, store
+    monkeypatch.setattr(claims, "FILE", tmp_path / "laptop")
     s3 = FakeS3(handler)
     monkeypatch.setattr(handler, "s3", s3)
     monkeypatch.setattr(store.time, "sleep", lambda s: None)

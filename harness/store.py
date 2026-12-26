@@ -29,7 +29,11 @@ def _ask(**ask):
 
 
 def read(name):
-    return _ask(action="read", name=name)
+    return _ask(action="read", name=name, claims=True)  # claims: this code claims products before pulling them
+
+
+def claim(ids, laptop, name, account):
+    return _ask(action="claim", name="claims", ids=ids, who={"laptop": laptop, "name": name, "account": account})
 
 
 def merge(name, changes):

@@ -21,6 +21,13 @@ changed, so sessions can run side by side. From a script use `bets.load()` and `
 store failed, stop listing and tell Varun: a listing that can't be saved would be live but unknown to us. After each
 batch, refresh the tracker dashboard (see "The tracker" below) so it shows the batch.
 
+## Several computers at once
+A run claims a product, with all its variants, before pulling it (`harness/claims.py`), so other computers pass it over.
+`next_batch`, `sibling_batch` and `enhance_candidates` claim; saving and listing tools refuse a product another computer
+holds: skip it. Claims free up 12 hours after that computer's last batch, save or listing. `claims_now` shows who has
+what. "too old to source products": `git pull` and restart Claude Code on that computer. `.laptop` is the computer's id:
+never copy it to another one.
+
 ## CJ Dropshipping products
 Source `cj`, destination `nayaglobal+amazon_in_eshwar`: new products only, pulled from CJ (`CJ_API_KEY` in `.env`), pushed to
 Nayaglobal first (it works out its own FOB price and gives the ids), then to Amazon with that price and id. Same steps as a

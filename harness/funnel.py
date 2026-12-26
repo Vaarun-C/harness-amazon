@@ -4,10 +4,13 @@ from collections import Counter
 from datetime import date
 from math import ceil
 
-from . import bets, cj, nayaglobal, price, rules, store
+from filelock import FileLock
+
+from . import bets, cj, claims, nayaglobal, price, rules, store
 from .config import ROOT
 
 RUNS = ROOT / "runs"
+PICKING = ROOT / ".picking"  # sessions on one laptop share its claims, so they pick one after the other
 MIN_PHOTOS = 3
 NO_BRAND = {"", "other", "others", "other/other", "generic", "no", "none", "nothing", "-", "--", "n/a", "na", "null", "oem", "/"}
 
@@ -124,22 +127,30 @@ def _tried():
     return {"products": {}, "variants": {}, "pages": {}} | store.read("tried")
 
 
-def next_batch(queries, size=50, existing=None, platform=None):
+def next_batch(*args, **kwargs):
+    with FileLock(PICKING):
+        return _next_batch(*args, **kwargs)
+
+
+def _next_batch(queries, size=50, existing=None, platform=None):
     state = _tried()
     done, tried = set(state["products"]), state["variants"]
     taken = {b["variant_id"] for b in (bets.load() if existing is None else existing)}
     page_key = lambda q: f"cj: {q}" if platform == "cj" else q  # CJ's own search has its own pages
     unchecked = nayaglobal.unchecked() if platform == "cj" else set()
-    kept = []
+    kept, pages = [], {}
     for i, query in enumerate(queries):
         stop = len(kept) + ceil((size - len(kept)) / (len(queries) - i))  # each term gets its share
-        while len(kept) < stop and state["pages"].get(page_key(query), 1):
-            page = state["pages"].get(page_key(query), 1)
+        page, held = state["pages"].get(page_key(query), 1), set()
+        while len(kept) < stop and page:
             products, more = search(query, page, platform)
             for row in products:
                 if len(kept) >= stop:
                     break
                 if row["id"] in done:
+                    continue
+                if not claims.claim([row["id"]])["mine"]:
+                    held.add(row["id"])
                     continue
                 try:
                     found = _variants(row, platform, unchecked)
@@ -148,9 +159,12 @@ def next_batch(queries, size=50, existing=None, platform=None):
                 kept += _take(found, tried, taken, query, stop - len(kept))
                 if all(v["id"] in tried for v in found):
                     done.add(row["id"])
-            if all(r["id"] in done for r in products):
-                state["pages"][page_key(query)] = page + 1 if more else 0
-    store.merge("tried", {"products": dict.fromkeys(done, 1), "variants": tried, "pages": {k: state["pages"][k] for k in map(page_key, queries) if k in state["pages"]}})
+            if any(r["id"] not in done | held for r in products):
+                break
+            page = page + 1 if more else 0
+            if not held:  # what others hold may free up, so a later batch looks at that page again
+                pages[page_key(query)] = page
+    store.merge("tried", {"products": dict.fromkeys(done, 1), "variants": tried, "pages": pages})
     return kept
 
 
@@ -174,10 +188,19 @@ def _take(found, tried, taken, term, room):
 
 
 def siblings(product_ids, size=50):
+    with FileLock(PICKING):
+        return _siblings(product_ids, size)
+
+
+def _siblings(product_ids, size):
     # untried variants of products we already bet on: their photos are mostly built already
     state = _tried()
     tried, taken, kept = state["variants"], {b["variant_id"] for b in bets.load()}, []
     for pid in product_ids:
+        if len(kept) >= size:
+            break
+        if not claims.claim([pid])["mine"]:
+            continue
         try:
             found = nayaglobal.variants(pid)
         except nayaglobal.Gone:

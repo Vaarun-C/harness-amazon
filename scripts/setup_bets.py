@@ -32,14 +32,25 @@ def create_bucket(name):
         s3.put_object(Bucket=name, Key=key + ".json.gz", Body=gzip.compress(json.dumps(data, ensure_ascii=False).encode()))
 
 
+def add_claims(bucket):
+    # claims came after the other files; never replaces one that is there
+    try:
+        aws["s3"].put_object(Bucket=bucket, Key="claims.json.gz", Body=gzip.compress(b"{}"), IfNoneMatch="*")
+    except aws["s3"].exceptions.ClientError as e:
+        if e.response["Error"]["Code"] != "PreconditionFailed":
+            raise
+
+
 if __name__ == "__main__":
+    bucket = f"{NAME}-{aws['sts'].get_caller_identity()['Account']}"
     code = zipped({"handler.py": ROOT / "bets_lambda" / "handler.py"})
     if exists(NAME):
+        add_claims(bucket)
         update(NAME, code, {})
         print("Updated", NAME)
     else:
-        bucket = f"{NAME}-{aws['sts'].get_caller_identity()['Account']}"
         create_bucket(bucket)
+        add_claims(bucket)
         key = secrets.token_urlsafe(32)
         url = create(NAME, code, [{"Effect": "Allow", "Action": ["s3:GetObject", "s3:PutObject"], "Resource": f"arn:aws:s3:::{bucket}/*"}],
                      {"BUCKET": bucket, "BETS_KEY": key}, memory=1024, timeout=60, concurrency=20, arch="arm64")
