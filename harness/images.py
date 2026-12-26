@@ -28,8 +28,9 @@ def fetch(variant):
     folder.mkdir(parents=True, exist_ok=True)
     urls = list(dict.fromkeys([variant.get("image")] + list(variant.get("images") or [])))
     paths = [folder / f"{i + 1:02d}.jpg" for i in range(len([u for u in urls if u]))]
-    get = lambda pu: pu[0].exists() or pu[0].write_bytes(httpx.get(pu[1], timeout=60, follow_redirects=True).content)
-    with ThreadPoolExecutor(8) as pool:  # one at a time took ~1.5 s a photo
+    get = lambda pu: pu[0].exists() or pu[0].write_bytes(client.get(pu[1]).content)
+    # one at a time took ~1.5 s a photo; CJ's photo server drops some new connections, so reuse them and retry
+    with httpx.Client(timeout=60, follow_redirects=True, transport=httpx.HTTPTransport(retries=5)) as client, ThreadPoolExecutor(8) as pool:
         list(pool.map(get, zip(paths, [u for u in urls if u])))
     return [str(p) for p in paths]
 
